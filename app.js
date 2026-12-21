@@ -559,11 +559,12 @@
     }
     if (R.tie) {
       if (R.a + R.b === 0) return { big: `${W.label} 승!`, sub: '배심원 전원 기권 · 재판장 단독 판결', stamp: '판결', score: [R.winner === 'A' ? 1 : 0, R.winner === 'A' ? 0 : 1] };
-      return { big: `${W.label} 승!`, sub: `${R.a}:${R.b} 팽팽! 재판장이 한 표 더 던져 ${ws + 1} 대 ${ls}`, stamp: '신승', score: R.winner === 'A' ? [R.a + 1, R.b] : [R.a, R.b + 1] };
+      return { big: `${W.label} 승!`, sub: `${R.a}:${R.b} 팽팽! 재판장이 한 표 더 던져 ${ws + 1} 대 ${ls}`, stamp: '아슬아슬 승', score: R.winner === 'A' ? [R.a + 1, R.b] : [R.a, R.b + 1] };
     }
     const d = ws - ls;
     const word = ls === 0 && ws >= 4 ? '완승' : d >= 4 ? '압승' : d === 1 ? '신승' : '승';
-    return { big: `${W.label} ${word}!`, sub: `${ws} 대 ${ls}${R.x ? ` · 기권 ${R.x}` : ''}`, stamp: word === '승' ? '판결' : word, score: [R.a, R.b] };
+    const stampWord = word === '신승' ? '아슬아슬 승' : word;
+    return { big: `${W.label} ${word}!`, sub: `${ws} 대 ${ls}${R.x ? ` · 기권 ${R.x}` : ''}`, stamp: word === '승' ? '판결' : stampWord, score: [R.a, R.b] };
   }
 
   // ── 패인 한 줄 ──
@@ -670,7 +671,11 @@
     if (R.tie) dots.push(el('span', { class: `dot judge ${R.winner === 'A' ? 'a' : 'b'}`, title: '재판장' }, '⚖️'));
     $('#voteDots').replaceChildren(...dots);
     $('#lossLine').textContent = lossLine(R);
-    const stamp = $('#stamp'); stamp.textContent = R.upset ? '이변' : H.stamp; stamp.classList.toggle('upset', !!R.upset);
+    const stamp = $('#stamp'); const stampRaw = R.upset ? '이변' : H.stamp;
+    const stampMulti = stampRaw.length > 2 && /\s/.test(stampRaw);
+    stamp.textContent = stampMulti ? stampRaw.replace(/\s+/, '\n') : stampRaw;
+    stamp.classList.toggle('long', stampMulti);
+    stamp.classList.toggle('upset', !!R.upset);
     stamp.classList.remove('hit'); void stamp.offsetWidth; stamp.classList.add('hit');
     $('#sentence').textContent = `${J(L.label, '은', '는')} 「${input.penalty}」`;
 
@@ -940,8 +945,17 @@
     x.fillText(`출처: GenRank.com · 측정 주 ${S.meta?.weekStart || ''} 주차 (최근 4주 집계)${S.meta?.sample ? ' (샘플)' : ''}`, 100, Hh - 110);
     x.fillText('AI가 추천한 순위는 품질이나 판매 순위가 아닙니다.', 100, Hh - 78);
     x.save(); x.translate(W - 200, 230); x.rotate(-0.25); x.strokeStyle = R.upset ? '#e8590c' : '#c8102e'; x.lineWidth = 8;
-    x.beginPath(); x.arc(0, 0, 82, 0, Math.PI * 2); x.stroke(); x.fillStyle = x.strokeStyle; x.font = F(900, 48); x.textAlign = 'center';
-    x.fillText($('#stamp').textContent, 0, 16); x.restore();
+    x.beginPath(); x.arc(0, 0, 82, 0, Math.PI * 2); x.stroke(); x.fillStyle = x.strokeStyle; x.textAlign = 'center';
+    const stampTxt = $('#stamp').textContent;
+    const stampLines = stampTxt.split('\n');
+    if (stampLines.length > 1) {
+      x.font = F(900, 32);
+      stampLines.forEach((l, i) => x.fillText(l, 0, -6 + i * 34));
+    } else {
+      x.font = F(900, 48);
+      x.fillText(stampTxt, 0, 16);
+    }
+    x.restore();
 
     c.toBlob(async (blob) => {
       const file = new File([blob], 'ai-court-verdict.png', { type: 'image/png' });
