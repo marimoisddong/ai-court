@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { MODELS, profileFromCitations } from './models.mjs';
 
 const DATA = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'data');
-const SKIP = new Set(['meta.json', 'sources.json', 'categories.json']);
+const SKIP = new Set(['meta.json', 'sources.json', 'categories.json', 'items-index.json', 'highlights.json']);
 const ids = new Set(MODELS.map((m) => m.id));
 
 const rows = [];

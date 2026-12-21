@@ -1,0 +1,76 @@
+{
+ "reversals": [
+  {
+   "key": "content-gaming-console",
+   "catName": "콘솔 게임",
+   "group": "게임",
+   "winner": "젤다의 전설: 브레스 오브 더 와일드",
+   "winnerRank": 1,
+   "winnerPrev": 3,
+   "loser": "The Legend of Zelda: Ocarina of Time",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 116
+  },
+  {
+   "key": "products-beauty-suncare",
+   "catName": "선케어 및 자외선 차단제",
+   "group": "뷰티 및 퍼스널케어",
+   "winner": "라운드랩 자작나무 수분 선크림",
+   "winnerRank": 1,
+   "winnerPrev": 3,
+   "loser": "구달 맑은 어성초 진정 수분 선크림",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 116
+  },
+  {
+   "key": "products-food-condiments",
+   "catName": "소스 및 조미료",
+   "group": "식품 및 음료",
+   "winner": "청정원",
+   "winnerRank": 1,
+   "winnerPrev": 3,
+   "loser": "샘표",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 116
+  },
+  {
+   "key": "content-film-hollywood",
+   "catName": "할리우드",
+   "group": "영화 및 시네마",
+   "winner": "스타워즈: 새로운 희망",
+   "winnerRank": 1,
+   "winnerPrev": 2,
+   "loser": "대부",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 106
+  },
+  {
+   "key": "places-accommodations",
+   "catName": "호텔 및 숙박",
+   "group": "여행 및 교통",
+   "winner": "파라다이스시티",
+   "winnerRank": 1,
+   "winnerPrev": 2,
+   "loser": "서울 신라호텔",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 106
+  },
+  {
+   "key": "products-baby-boardgames",
+   "catName": "보드게임 및 퍼즐",
+   "group": "베이비 및 키즈",
+   "winner": "할리갈리",
+   "winnerRank": 1,
+   "winnerPrev": 2,
+   "loser": "스팟 잇!",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 106
+  }
+ ]
+}

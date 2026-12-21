@@ -25,6 +25,8 @@
  *
  * API 키는 환경변수로만 받는다. 생성되는 data/*.json·로그·오류 메시지에 키를 쓰지 않는다.
  */
+import { isExcludedCategory } from './category-policy.mjs';
+import { buildDerived, DERIVED_FILES } from './build-derived.mjs';
 import { mkdir, writeFile, readFile, readdir, unlink, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
@@ -56,7 +58,7 @@ const DATA_DIR = process.env.DATA_DIR
 const RAW_DIR = path.join(ROOT, '.raw');
 const CATS_CACHE = path.join(RAW_DIR, 'categories.json');
 const CATS_CACHE_MAX_AGE_MS = 12 * 3600e3;
-const RESERVED = new Set(['meta', 'sources', 'categories']);
+const RESERVED = new Set(['meta', 'sources', 'categories', 'items-index', 'highlights']);
 
 if (!KEY) {
   console.error('✖ GENRANK_API_KEY 환경변수가 없습니다. (GitHub Actions에서는 Repository Secret으로 주입)');
@@ -188,7 +190,7 @@ function selectCategories(catsRes, limitOverride = LIMIT) {
   const info = buildCatIndex(categories);
   const eligible = categories
     .map((c) => info.get(c.key))
-    .filter((x) => x.isLeaf && Number(x.brands || 0) >= 2 && Number(x.questions || 0) >= 1 && !RESERVED.has(x.key));
+    .filter((x) => x.isLeaf && Number(x.brands || 0) >= 2 && Number(x.questions || 0) >= 1 && !RESERVED.has(x.key) && !isExcludedCategory(x)); // 의료·금융·실존 인물 제외
   const eligibleByKey = new Map(eligible.map((x) => [x.key, x]));
   const picked = [];
   const seen = new Set();
@@ -416,7 +418,7 @@ async function writeDoc(key, doc) {
 
 async function finalize(selected, catsRes, editionWeek, sourceProfile, panel, fullKeys) {
   const index = [];
-  const keep = new Set(['meta.json', 'sources.json', 'categories.json']);
+  const keep = new Set(['meta.json', 'sources.json', 'categories.json', ...DERIVED_FILES]);
   let windowFrom = null, windowTo = null, methodologyVersion = catsRes?.meta?.methodology_version || null, weekFromDocs = null;
 
   for (const c of selected) {
@@ -466,6 +468,9 @@ async function finalize(selected, catsRes, editionWeek, sourceProfile, panel, fu
       const keyOf = f.replace(/\.json$/, '');
       if (!fullKeys.has(keyOf)) await unlink(path.join(DATA_DIR, f));
     }
+    // 파생 파일: 제외 정책 재확인 + 브랜드 이름 색인 + 이번 주 순위 역전
+    const dv = await buildDerived(DATA_DIR);
+    console.log(`  파생 데이터: 카테고리 ${dv.kept}개 · 별칭 ${dv.aliases}개 · 순위 역전 ${dv.picked}건`);
   }
   return { index, meta };
 }

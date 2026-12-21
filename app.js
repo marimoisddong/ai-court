@@ -36,6 +36,9 @@
     { t: '여사친 술자리', a: '애인 있으면 여사친이랑 단둘이 술 먹는 건 선 넘은 거지. 내 입장 생각하면 서운함.', b: '10년 된 친구고 그냥 친구니까 괜찮지. 의심하는 게 더 신뢰 문제 아님?' },
     { t: '겐지 vs 트레이서', a: '겐지가 낫지. 튕겨내기로 궁 받아치는 맛, 요즘 메타에서도 근본 딜러임 ㅋㅋ', b: '트레이서가 픽률·승률 데이터상 더 안정적. 점멸이랑 역행으로 생존력 자체가 다름.' },
     { t: '부먹 vs 찍먹', a: '부먹이 국룰이지. 소스가 배어들어야 탕수육 완성임 ㅋㅋ', b: '찍먹이 바삭함 유지돼서 끝까지 맛있음. 각자 취향대로 찍어 먹으면 효율적이고 편함.' },
+    // 브랜드 이름이 들어 있어 GenRank 실데이터로 자동 연결되는 예시
+    { t: '카스 vs 테라 🍺', a: '카스가 국민 맥주지. 어느 식당을 가도 다 있음 ㅋㅋ', b: '요즘은 테라지. 청량감이 확실히 다르고 다들 테라 시킴', data: true },
+    { t: '스타벅스 vs 메가커피 ☕', a: '공부할 땐 스타벅스가 최고. 자리 넓고 분위기가 다름', b: '메가커피가 가성비 압승. 같은 돈이면 두 잔 마심', data: true },
   ];
 
   // 자유 모드 키워드 사전 (논쟁 성향 분석)
@@ -85,7 +88,7 @@
   }
 
   // ───────────────────── 상태 ─────────────────────
-  const S = { mode: 'free', meta: null, models: MODELS_DEFAULT, profiles: [], categories: [], catCache: {}, last: null };
+  const S = { mode: 'free', meta: null, models: MODELS_DEFAULT, profiles: [], categories: [], catKeys: new Set(), catCache: {}, index: null, last: null };
 
   // ───────────────────── AI 성향 프로필 ─────────────────────
   function buildProfiles(sources) {
@@ -260,6 +263,56 @@
     return `${op} ${pick.t}`;
   }
 
+  // ───────────────────── 브랜드 이름 색인 (자유 모드 자동 연결 · 검색) ─────────────────────
+  // data/items-index.json: [[별칭, 카테고리 key, 항목 이름, 순위], ...] (긴 별칭부터 정렬)
+  function loadIndex() {
+    if (!S.index) {
+      S.index = getJSON('data/items-index.json')
+        .then((j) => (j.entries || []).filter((e) => S.catKeys.has(e[1])))
+        .catch(() => []);
+    }
+    return S.index;
+  }
+  // 짧은 이름(한글 2자·영문 3자 이하)은 '다짐'·'라인' 같은 일반 단어 오탐을 막기 위해 토큰 단위로만 맞춘다
+  const PARTICLE = /(이랑|랑|하고|보다|에서|으로|로|이가|이는|이지|이냐|이|가|은|는|을|를|도|만|의|파|지|임|냐|야|요|쪽)$/;
+  function findMentions(text, entries) {
+    const lower = text.toLowerCase();
+    const tokSet = new Set();
+    for (const t of text.split(/[\s,.!?~·…"'“”‘’()\[\]/]+/).filter(Boolean)) {
+      let u = t.toLowerCase(); tokSet.add(u);
+      for (let i = 0; i < 2; i++) { const v = u.replace(PARTICLE, ''); if (v === u || v.length < 2) break; u = v; tokSet.add(u); }
+    }
+    const hangulToks = [...tokSet].filter((t) => /^[가-힣]{2,}$/.test(t));
+    const out = [], seen = new Set();
+    for (const [alias, key, item, rank] of entries) {
+      const a = alias.toLowerCase();
+      const short = /[가-힣]/.test(alias) ? alias.length <= 2 : alias.length <= 3;
+      let weak = false;
+      let hit = short ? tokSet.has(a) : lower.includes(a);
+      // 약칭: 토큰이 이름의 앞부분이고 차이가 3자 이내 (불닭 → 불닭볶음면, 메가 → 메가커피)
+      if (!hit && /^[가-힣]/.test(a)) hit = weak = hangulToks.some((t) => a.startsWith(t) && a.length - t.length <= 3);
+      if (!hit) continue;
+      const id = `${key}|${item}`;
+      if (!seen.has(id)) { seen.add(id); out.push({ key, item, rank: rank + (weak ? 15 : 0), id }); }
+    }
+    return out;
+  }
+  /** 원고·피고 주장에서 같은 카테고리의 서로 다른 브랜드를 찾으면 { key, a, b } */
+  async function findLink(textA, textB) {
+    const entries = await loadIndex();
+    if (!entries.length) return null;
+    const ma = findMentions(textA, entries), mb = findMentions(textB, entries);
+    const inA = new Set(ma.map((x) => x.id)), inB = new Set(mb.map((x) => x.id));
+    let best = null;
+    for (const x of ma) for (const y of mb) {
+      if (x.key !== y.key || x.item === y.item) continue;
+      // 양쪽 주장에 다 나오는 이름은 누구 편인지 애매하므로 뒤로 미룸
+      const sc = (inB.has(x.id) ? 50 : 0) + (inA.has(y.id) ? 50 : 0) + x.rank + y.rank;
+      if (!best || sc < best.sc) best = { key: x.key, a: x.item, b: y.item, sc };
+    }
+    return best;
+  }
+
   // ───────────────────── 데이터 배틀 판결 엔진 ─────────────────────
   // GenRank 실제 answer_text에서 해당 브랜드가 나오는 문장을 찾아 발췌한다.
   // 전체 이름이 없으면 가장 긴 낱말(예: '농심 신라면' → '신라면')로 한 번 더 찾는다.
@@ -369,13 +422,16 @@
     const wScore = R.winner === 'A' ? R.a : R.b, lScore = R.winner === 'A' ? R.b : R.a;
     const title = input.mode === 'data'
       ? `${input.catName}: ${R.A.item} vs ${R.B.item}`
-      : input.topic || `${clip(R.A.text, 14)} vs ${clip(R.B.text, 14)}`;
+      : input.topic || (R.linked ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 14)} vs ${clip(R.B.text, 14)}`);
+    const ln = $('#linkNote');
+    ln.hidden = !R.linked;
+    if (R.linked) ln.textContent = `🔗 주장 속 「${R.A.item}」·${J(`「${R.B.item}」`, '을', '를')} GenRank 「${R.cat.name}」 데이터에서 찾았어요. AI 6곳의 실제 답변 데이터로 판결합니다.`;
 
     $('#caseNo').textContent = caseNo(JSON.stringify(input));
     $('#caseTitle').textContent = `사건: ${title}`;
     const cb = $('#claimsBox'); cb.replaceChildren(
-      el('div', { class: `claim a ${R.winner === 'A' ? 'win' : 'lose'}` }, el('b', {}, R.A.label), el('p', {}, input.mode === 'data' ? R.A.item : R.A.text)),
-      el('div', { class: `claim b ${R.winner === 'B' ? 'win' : 'lose'}` }, el('b', {}, R.B.label), el('p', {}, input.mode === 'data' ? R.B.item : R.B.text)));
+      el('div', { class: `claim a ${R.winner === 'A' ? 'win' : 'lose'}` }, el('b', {}, R.A.label), el('p', {}, R.A.text ?? R.A.item)),
+      el('div', { class: `claim b ${R.winner === 'B' ? 'win' : 'lose'}` }, el('b', {}, R.B.label), el('p', {}, R.B.text ?? R.B.item)));
     const abst = R.x ? ` (기권 ${R.x})` : '';
     $('#verdictText').textContent = (R.upset ? '🚨 이변! ' : '') + (R.tie
       ? (R.a + R.b === 0 ? `전원 기권! ${R.tieReason} ${W.label} 승` : `${R.a} 대 ${R.b} 동률${abst}! ${R.tieReason} ${W.label} 승`)
@@ -389,7 +445,7 @@
 
     // 증거 자료 (데이터 모드)
     const ev = $('#evidence');
-    if (input.mode === 'data') {
+    if (R.cat) {
       ev.hidden = false;
       const win = R.cat.window ? `${R.cat.window.from_week} ~ ${R.cat.window.to_week}` : '';
       ev.replaceChildren(el('h3', {}, '📂 증거 자료'),
@@ -480,7 +536,17 @@
     let R;
     if (input.mode === 'free') {
       if (input.a.length < 2 || input.b.length < 2) { err.textContent = '원고와 피고 주장을 모두 적어주세요.'; return; }
-      R = judgeFree({ text: input.a, label: partyLabel('A', input.nameA) }, { text: input.b, label: partyLabel('B', input.nameB) });
+      const LA = partyLabel('A', input.nameA), LB = partyLabel('B', input.nameB);
+      // 주장에 같은 카테고리의 브랜드가 양쪽에 있으면 GenRank 실데이터로 판결
+      const link = await findLink(input.a, input.b).catch(() => null);
+      const cat = link ? await loadCategory(link.key).catch(() => null) : null;
+      if (cat) {
+        input.catName = cat.name;
+        R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
+        R.cat = cat; R.linked = true;
+      } else {
+        R = judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
+      }
     } else {
       const cat = await loadCategory(input.cat);
       if (input.ia) $('#itemA').value = input.ia;
@@ -554,8 +620,8 @@
     x.fillStyle = '#fbf6ea'; roundRect(x, 50, 50, W - 100, H - 100, 36); x.fill();
     x.fillStyle = '#8a7a55'; x.font = F(600, 28); x.fillText(`${$('#caseNo').textContent} · AI 6인 말싸움 종결 재판소`, 100, 120);
     x.fillStyle = '#1b1c24'; x.font = F(800, 46); let y = 190 + wrap(x, `사건: ${title}`, 100, 190, W - 400, 58, 2);
-    x.font = F(600, 30); x.fillStyle = '#2b5cd6'; y += wrap(x, `${R.A.label}: ${R.A.item || R.A.text}`, 100, y + 20, W - 200, 40, 2) + 10;
-    x.fillStyle = '#d6452b'; y += wrap(x, `${R.B.label}: ${R.B.item || R.B.text}`, 100, y + 20, W - 200, 40, 2) + 40;
+    x.font = F(600, 30); x.fillStyle = '#2b5cd6'; y += wrap(x, `${R.A.label}: ${R.A.text || R.A.item}`, 100, y + 20, W - 200, 40, 2) + 10;
+    x.fillStyle = '#d6452b'; y += wrap(x, `${R.B.label}: ${R.B.text || R.B.item}`, 100, y + 20, W - 200, 40, 2) + 40;
     x.fillStyle = '#1b1c24'; x.font = F(900, 52); y += wrap(x, $('#verdictText').textContent, 100, y + 50, W - 200, 64, 2) + 50;
     R.votes.forEach((v, i) => {
       x.fillStyle = v.side === 'A' ? '#2b5cd6' : v.side === 'B' ? '#d6452b' : '#9a9aa6';
@@ -591,9 +657,86 @@
   function roundRect(x, l, t, w, h, r) { x.beginPath(); x.moveTo(l + r, t); x.arcTo(l + w, t, l + w, t + h, r); x.arcTo(l + w, t + h, l, t + h, r); x.arcTo(l, t + h, l, t, r); x.arcTo(l, t, l + w, t, r); x.closePath(); }
 
   // ───────────────────── 초기화 ─────────────────────
+  function renderCatOptions(list) {
+    const groups = {};
+    for (const c of list) (groups[c.group || '기타'] ??= []).push(c);
+    $('#catSelect').replaceChildren(...Object.entries(groups).map(([g, cs]) =>
+      el('optgroup', { label: g }, ...cs.map((c) => el('option', { value: c.key }, c.name)))));
+  }
+
+  // 카테고리 이름·그룹 + 브랜드 이름으로 검색
+  async function searchCategories(qRaw) {
+    const q = qRaw.trim().toLowerCase();
+    const msg = $('#searchMsg');
+    if (!q) { renderCatOptions(S.categories); msg.textContent = ''; return; }
+    const byCat = S.categories.filter((c) => `${c.name} ${c.group}`.toLowerCase().includes(q));
+    const best = new Map(); // key → { item, sc } (정확히 일치 우선, 다음은 순위)
+    if (q.length >= 2) {
+      for (const [alias, key, item, rank] of await loadIndex()) {
+        const a = alias.toLowerCase();
+        if (!a.includes(q)) continue;
+        const sc = (a === q ? 0 : 1000) + rank;
+        if (!best.has(key) || sc < best.get(key).sc) best.set(key, { item, sc });
+      }
+    }
+    const brandHits = new Map([...best].map(([k, v]) => [k, v.item]));
+    if (qRaw.trim().toLowerCase() !== $('#catSearch').value.trim().toLowerCase()) return; // 늦게 끝난 이전 검색 무시
+    const keys = new Set([...byCat.map((c) => c.key), ...brandHits.keys()]);
+    const list = S.categories.filter((c) => keys.has(c.key));
+    if (!list.length) { msg.textContent = `'${qRaw.trim()}' 검색 결과가 없어요`; return; }
+    renderCatOptions(list);
+    const first = [...brandHits.keys()].find((k) => keys.has(k)) || list[0].key;
+    $('#catSelect').value = first;
+    await loadCategory(first);
+    if (brandHits.has(first) && !byCat.some((c) => c.key === first)) $('#itemA').value = brandHits.get(first);
+    if ($('#itemA').value === $('#itemB').value) {
+      const other = [...$('#itemB').options].find((o) => o.value !== $('#itemA').value);
+      if (other) $('#itemB').value = other.value;
+    }
+    msg.textContent = `카테고리 ${list.length}개${brandHits.size ? ` · 브랜드 일치 ${brandHits.size}개` : ''}`;
+  }
+
+  async function startMatch(key, a, b) {
+    setMode('data');
+    $('#catSearch').value = ''; $('#searchMsg').textContent = '';
+    renderCatOptions(S.categories);
+    $('#catSelect').value = key;
+    await loadCategory(key);
+    $('#itemA').value = a; $('#itemB').value = b;
+    run(readInput());
+  }
+
+  async function randomMatch() {
+    if (!S.categories.length) return;
+    const c = S.categories[Math.floor(Math.random() * S.categories.length)];
+    const cat = await loadCategory(c.key);
+    const pool = cat.items.slice(0, Math.min(8, cat.items.length)).map((x) => x.name);
+    const i = Math.floor(Math.random() * pool.length);
+    let j = Math.floor(Math.random() * (pool.length - 1)); if (j >= i) j++;
+    toast(`🎲 ${cat.name}: ${pool[i]} vs ${pool[j]}`);
+    await startMatch(c.key, pool[i], pool[j]);
+  }
+
+  function renderHighlights(h) {
+    const list = (h?.reversals || []).filter((r) => S.catKeys.has(r.key)).slice(0, 3);
+    if (!list.length) return;
+    $('#hotWeek').textContent = S.meta?.weekStart ? `${S.meta.weekStart} 주차` : '';
+    $('#hotList').replaceChildren(...list.map((r) => el('button', { type: 'button', class: 'hot-card', onclick: () => startMatch(r.key, r.winner, r.loser) },
+      el('span', { class: 'hot-cat' }, r.catName),
+      el('span', { class: 'hot-main' }, el('b', {}, `${r.winnerRank === 1 ? '👑 ' : '⬆️ '}${r.winner}`), el('em', {}, ` ${r.winnerPrev}위→${r.winnerRank}위`)),
+      el('span', { class: 'hot-sub' }, `제친 상대: ${r.loser} (${r.loserPrev}위→${r.loserRank}위)`),
+      el('span', { class: 'hot-cta' }, '재판 열기 →'))));
+    $('#hot').hidden = false;
+  }
+
   async function init() {
     // 프리셋 칩
-    $('#presetChips').append(...PRESETS.map((p) => el('button', { type: 'button', class: 'chip', onclick: () => { $('#topic').value = p.t; $('#claimA').value = p.a; $('#claimB').value = p.b; } }, p.t)));
+    $('#presetChips').append(...PRESETS.map((p) => el('button', { type: 'button', class: `chip${p.data ? ' chip-data' : ''}`, onclick: () => { $('#topic').value = p.t.replace(/\s*[🍺☕]$/u, ''); $('#claimA').value = p.a; $('#claimB').value = p.b; } }, p.t)));
+    let st;
+    $('#catSearch').addEventListener('input', (e) => { clearTimeout(st); st = setTimeout(() => searchCategories(e.target.value).catch(() => {}), 220); });
+    $('#catSearch').addEventListener('focus', () => loadIndex(), { once: true });
+    $('#catSearch').addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
+    $('#randomMatch').addEventListener('click', () => randomMatch().catch(() => toast('랜덤 매치업 실패')));
     $$('.tab').forEach((t) => t.addEventListener('click', () => setMode(t.dataset.mode)));
     $$('input[name=pmode]').forEach((r) => r.addEventListener('change', () => { $('#penaltyCustom').hidden = r.value !== 'custom' || !r.checked; }));
     $('#catSelect').addEventListener('change', (e) => loadCategory(e.target.value).catch(() => toast('카테고리 로드 실패')));
@@ -606,22 +749,21 @@
       const [meta, sources, cats] = await Promise.all([getJSON('data/meta.json'), getJSON('data/sources.json'), getJSON('data/categories.json')]);
       S.meta = meta; if (Array.isArray(meta.models) && meta.models.length === 6) S.models = meta.models;
       S.categories = cats.categories || [];
+      S.catKeys = new Set(S.categories.map((c) => c.key));
       S.profiles = buildProfiles(sources);
       const basis = { 'category-citations': `카테고리 ${sources.categories || ''}개 답변의 인용 출처를 도메인 단위로 집계`, 'sources-domains': 'GenRank 전체 인용 상위 도메인을 도메인 단위로 집계' }[sources.basis];
       if (basis) $('#profileHint').textContent = `각 AI가 답변에 인용한 출처를 유형별로 나눈 비중입니다 (${basis}, 합계 100%, genrank.com 제외). 자유 모드에선 이 비중이 각 배심원의 판단 기준이 됩니다.`;
       $('#weekLabel').textContent = meta.weekLabel || `${meta.weekStart} ~ ${meta.weekEnd}`;
       $('#sampleBanner').hidden = !meta.sample;
-      $('#catCount').textContent = `(${S.categories.length}${meta.totalCategories ? ` / 전체 ${meta.totalCategories}` : ''}개)`;
+      $('#catCount').textContent = `(주간 인기 ${S.categories.length}개${meta.totalCategories ? ` · GenRank 전체 ${meta.totalCategories}개 중` : ''})`;
+      getJSON('data/highlights.json').then(renderHighlights).catch(() => {});
     } catch (e) {
       console.error(e);
       S.profiles = buildProfiles({});
       toast('데이터를 불러오지 못했어요. 기본 성향으로 판결합니다.');
     }
     // 카테고리 셀렉트 (그룹별)
-    const groups = {};
-    for (const c of S.categories) (groups[c.group || '기타'] ??= []).push(c);
-    $('#catSelect').replaceChildren(...Object.entries(groups).map(([g, cs]) =>
-      el('optgroup', { label: g }, ...cs.map((c) => el('option', { value: c.key }, c.name)))));
+    renderCatOptions(S.categories);
     if (!S.categories.length) $$('.tab')[1].disabled = true;
     renderProfiles();
 

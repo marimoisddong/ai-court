@@ -5,8 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>AI 6인 말싸움 종결 재판소</title>
   <meta name="description" content="말싸움 붙었을 때, AI 6인(ChatGPT·Claude·Gemini·네이버 AI 브리핑·네이버 AI탭·구글 AI 개요)이 GenRank 데이터로 승패를 판결해 드립니다." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AI 6인 말싸움 종결 재판소" />
+  <meta property="og:url" content="https://marimoisddong.github.io/ai-court/" />
   <meta property="og:title" content="AI 6인 말싸움 종결 재판소 ⚖️" />
-  <meta property="og:description" content="원고 vs 피고, AI 배심원 6명이 판결합니다. 패자는 벌칙!" />
+  <meta property="og:description" content="원고 vs 피고, AI 배심원 6명이 GenRank 실데이터로 판결합니다. 패자는 벌칙!" />
+  <meta property="og:image" content="https://marimoisddong.github.io/ai-court/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="AI 6인 말싸움 종결 재판소 — 4 대 2로 원고 승!" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AI 6인 말싸움 종결 재판소 ⚖️" />
+  <meta name="twitter:description" content="원고 vs 피고, AI 배심원 6명이 판결합니다. 패자는 벌칙!" />
+  <meta name="twitter:image" content="https://marimoisddong.github.io/ai-court/og.png" />
+  <link rel="canonical" href="https://marimoisddong.github.io/ai-court/" />
   <meta name="theme-color" content="#14151d" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
@@ -22,6 +35,12 @@
   </header>
 
   <main>
+    <!-- 이번 주 순위 역전 (data/highlights.json) -->
+    <section id="hot" class="hot" hidden>
+      <h2 class="hot-title">🔥 이번 주 순위 역전 재판 <em id="hotWeek"></em></h2>
+      <div id="hotList" class="hot-list"></div>
+    </section>
+
     <!-- 모드 선택 -->
     <nav class="tabs" role="tablist">
       <button role="tab" class="tab active" data-mode="free" aria-selected="true">🔥 자유 말싸움</button>
@@ -36,14 +55,20 @@
           <input id="topic" maxlength="40" placeholder="예: 부먹 vs 찍먹" />
         </label>
         <div class="chips" id="presetChips"></div>
+        <p class="tip">💡 브랜드·메뉴·작품 이름을 쓰면 GenRank 실데이터를 찾아 판결해요 (예: 카스 vs 테라)</p>
       </section>
 
       <!-- 데이터 모드 -->
       <section class="mode-data" hidden>
-        <label class="field">
+        <div class="field">
           <span>카테고리 <em id="catCount"></em></span>
-          <select id="catSelect"></select>
-        </label>
+          <div class="search-row">
+            <input id="catSearch" type="search" placeholder="카테고리·브랜드 검색 (예: 맥주, 신라면)" enterkeyhint="search" />
+            <button type="button" id="randomMatch" class="btn-random" title="랜덤 매치업">🎲 랜덤</button>
+          </div>
+          <p class="search-msg" id="searchMsg" aria-live="polite"></p>
+          <select id="catSelect" aria-label="카테고리"></select>
+        </div>
       </section>
 
       <div class="parties">
@@ -79,6 +104,7 @@
 
     <!-- 결과 -->
     <section id="result" hidden>
+      <p id="linkNote" class="link-note" hidden></p>
       <article id="verdictCard" class="verdict">
         <div class="verdict-top">
           <span class="caseno" id="caseNo"></span>

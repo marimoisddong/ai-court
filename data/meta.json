@@ -11,7 +11,7 @@
  "methodologyVersion": "7.2",
  "generatedAt": "2026-12-21T04:47:57.066Z",
  "totalCategories": 622,
- "categoryCount": 125,
+ "categoryCount": 111,
  "plannedCount": 125,
  "models": [
   {
@@ -106,5 +106,6 @@
    "provider": "Naver",
    "weight": 0.08
   }
- ]
+ ],
+ "excludedPolicy": "의료·금융·실존 인물 카테고리 제외"
 }

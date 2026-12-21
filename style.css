@@ -177,3 +177,35 @@ textarea { resize: vertical; min-height: 84px; }
   .btn.ghost { grid-column: auto; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ── 이번 주 순위 역전 ── */
+.hot { margin-bottom: 14px; }
+.hot-title { font-size: 16px; margin: 0 0 10px; font-weight: 800; }
+.hot-title em { font-style: normal; font-weight: 500; font-size: 12px; color: var(--muted); margin-left: 4px; }
+.hot-list { display: grid; grid-auto-flow: column; grid-auto-columns: 82%; gap: 8px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; margin: 0 -16px; padding-left: 16px; padding-right: 16px; scrollbar-width: none; }
+.hot-list::-webkit-scrollbar { display: none; }
+.hot-card { scroll-snap-align: start; }
+.hot-card {
+  display: grid; gap: 3px; text-align: left; width: 100%; cursor: pointer;
+  background: linear-gradient(135deg, rgba(224, 180, 90, .14), rgba(255, 95, 74, .08)), var(--bg2);
+  border: 1px solid rgba(224, 180, 90, .35); border-radius: 14px; padding: 12px 14px; position: relative;
+}
+.hot-card:active { transform: scale(.99); }
+.hot-cat { font-size: 12px; color: var(--gold); font-weight: 700; }
+.hot-main b { font-size: 16px; word-break: keep-all; }
+.hot-main em { font-style: normal; font-size: 13px; color: #7ee2a8; font-weight: 700; }
+.hot-sub { font-size: 13px; color: var(--muted); word-break: keep-all; }
+.hot-cta { font-size: 12px; font-weight: 800; color: var(--gold); justify-self: end; }
+@media (min-width: 560px) { .hot-list { grid-auto-flow: row; grid-template-columns: repeat(3, 1fr); grid-auto-columns: auto; overflow: visible; margin: 0; padding: 0; } }
+
+/* ── 자유 모드 팁 / 데이터 연결 프리셋 ── */
+.tip { font-size: 13px; color: var(--muted); margin: -4px 0 12px; }
+.chip-data { border-style: solid; border-color: rgba(224, 180, 90, .5); color: var(--gold); }
+
+/* ── 카테고리 검색 ── */
+.search-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-bottom: 6px; }
+.btn-random { border: 1px solid rgba(224, 180, 90, .5); background: rgba(224, 180, 90, .12); color: var(--gold); border-radius: 12px; padding: 0 14px; font-weight: 800; font-size: 15px; cursor: pointer; white-space: nowrap; }
+.search-msg { font-size: 12px; color: var(--muted); margin: 0 0 8px; min-height: 1em; }
+
+/* ── 실데이터 연결 안내 ── */
+.link-note { background: rgba(126, 226, 168, .1); border: 1px solid rgba(126, 226, 168, .35); color: #b9f0cf; border-radius: 12px; padding: 10px 12px; font-size: 13.5px; margin: 0 0 12px; word-break: keep-all; }
