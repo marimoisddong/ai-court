@@ -16,6 +16,15 @@ on:
         type: boolean
         required: false
         default: false
+      max_items:
+        description: '카테고리별 수집 순위 (2~50, 기본 50)'
+        required: false
+        default: '50'
+      force:
+        description: '이번 주 파일이 이미 있어도 전부 다시 받기 (순위 범위를 바꿨을 때 켜기 · 125개 × 6회 = 약 750회 사용)'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -40,8 +49,10 @@ jobs:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
           CATEGORY_LIMIT: ${{ github.event.inputs.category_limit || '125' }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
-          MAX_ITEMS: '20'
-        run: node scripts/fetch-genrank.mjs
+          # 2026-12-21 테스트: rankings·matrix(limit=50)·history(top=50) 모두 정상 → 기본 50위 (롯데리아 22위 등 포함)
+          MAX_ITEMS: ${{ github.event.inputs.max_items || '50' }}
+          FORCE_FLAG: ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+        run: node scripts/fetch-genrank.mjs $FORCE_FLAG
 
       - name: Commit data/ if changed
         if: github.event.inputs.dry_run != 'true'
@@ -53,5 +64,10 @@ jobs:
             echo "변경 없음"
           else
             git commit -m "data: GenRank 주간 갱신 $(TZ=Asia/Seoul date +%F)"
-            git push
+            # 수집하는 동안 다른 커밋이 올라왔으면 그 위에 얹어서 푸시 (최대 3번 재시도)
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+              echo "푸시 재시도 $i"; sleep $((i * 5))
+            done
+            exit 1
           fi
