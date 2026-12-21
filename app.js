@@ -193,10 +193,14 @@
       return { model: p, side, conf: Math.abs(sa - sb), reason: best, kws };
     });
     const used = { tpl: new Set(), kw: new Set() }; // 한 판결 안에서 같은 문장·같은 키워드 반복 금지
-    return finalize(votes, A, B, (v) => freeComment(v, A, B, seedBase, used));
+    // 둘 다 이유 없이 이름만 적었는지 (키워드가 하나도 안 걸림)
+    const bare = isNameLike(A.text) && isNameLike(B.text) && !Object.values(fa.hits).flat().length && !Object.values(fb.hits).flat().length;
+    const R = finalize(votes, A, B, (v) => freeComment(v, A, B, seedBase, used, bare));
+    R.bare = bare;
+    return R;
   }
 
-  function freeComment(v, A, B, seedBase, used) {
+  function freeComment(v, A, B, seedBase, used, bare = false) {
     const p = v.model;
     const W = v.side === 'A' ? A : B, L = v.side === 'A' ? B : A;
     const s = `${p.id}|c|${seedBase}`;
@@ -256,6 +260,16 @@
     // 수치를 내세우는 문장(%)은 그 출처군이 이 AI의 강점(6명 평균 이상)일 때만 쓴다
     const STAT = { logic: 'official', heart: 'community', trend: 'trend', practical: 'shop' };
     const okStat = (key, t) => !/\d+%/.test(t) || !STAT[key] || p.strong?.[STAT[key]];
+    if (bare) {
+      T.vibe = [
+        `이유는 안 적으셨지만… 제 취향은 ${W.label} 쪽.`,
+        `근거 0개 vs 근거 0개. 동전 던지기 대신 ${W.label}.`,
+        `한 단어 승부네요. 어감으로 ${W.label} 손.`,
+        `${p.arch}의 촉으로는 ${W.label}. 다음엔 이유도 한 줄 적어 주세요.`,
+        `${J(L.label, '이', '가')} 이유를 한 줄만 붙였어도 결과가 달랐을 거예요. ${W.label}.`,
+        `이름만으론 판단 불가… 라고 하고 싶지만 ${W.label}.`,
+      ];
+    }
     const pool = (key) => (T[key] || []).map((t, i) => ({ t, id: `${key}${i}` })).filter((x) => !used.tpl.has(x.id) && okStat(key, x.t));
     let cand = pool(v.reason);
     if (!cand.length) cand = pool('vibe');
@@ -327,6 +341,55 @@
     }
     return best;
   }
+
+  // 이름만 적은 짧은 주장인가 (예: '롯데리아', '롯데리아지', '롯데리아가 최고')
+  const isNameLike = (t) => { const x = String(t).trim(); return x.replace(/\s/g, '').length <= 12 && x.split(/\s+/).length <= 2; };
+  const bareName = (t) => String(t).trim().split(/\s+/)[0].replace(/[!?.~ㅋㅎ]+$/, '').replace(PARTICLE, '') || String(t).trim();
+
+  /** 한쪽 주장만 GenRank 순위권 브랜드이고, 다른 쪽은 이름만 적었는데 어떤 순위에도 없으면 → 부전승 후보 */
+  async function findWalkover(textA, textB) {
+    const entries = await loadIndex();
+    if (!entries.length) return null;
+    const ma = findMentions(textA, entries), mb = findMentions(textB, entries);
+    const pick = (list) => list.slice().sort((x, y) => x.rank - y.rank)[0];
+    if (ma.length && !mb.length && isNameLike(textB)) { const x = pick(ma); return { key: x.key, side: 'A', item: x.item, absent: bareName(textB) }; }
+    if (mb.length && !ma.length && isNameLike(textA)) { const y = pick(mb); return { key: y.key, side: 'B', item: y.item, absent: bareName(textA) }; }
+    return null;
+  }
+
+  /** 부전승 판결: 순위권 브랜드의 AI별 언급률로 투표 (그 AI 답변에도 안 나왔으면 기권) */
+  function judgeWalkover(cat, wo, A, B) {
+    const it = cat.items.find((x) => x.name === wo.item);
+    const topN = cat.items.length;
+    const used = new Set();
+    const votes = S.profiles.map((p) => {
+      const r = it.byModel?.[p.id] ?? it.mentionRate ?? 0;
+      return { model: p, side: r > 0 ? wo.side : 'X', conf: r, ra: r };
+    });
+    const R = finalize(votes, A, B, (v) => {
+      const op = pickBy(OPENERS[v.model.id], `${v.model.id}|wo|${cat.key}|${wo.item}`);
+      if (v.side === 'X') return { text: `${op} 제 답변엔 ${wo.item}도 ${wo.absent}도 안 나왔어요. 기권합니다.`, quote: null, cite: null };
+      const T = [
+        `제 답변에서 ${wo.item} 언급률 ${pct(v.ra)}. ${J(wo.absent, '은', '는')} 상위 ${topN}위 안에 이름이 없어요.`,
+        `${eunJ(wo.item)} 이번 주 ${it.rank}위인데, ${J(wo.absent, '은', '는')} 순위표에서 찾을 수가 없네요. 부전승.`,
+        `데이터가 한쪽에만 있어요. ${wo.item} ${pct(v.ra)} vs ${wo.absent} 순위권 밖.`,
+        `${J(wo.absent, '을', '를')} 찾아봤지만 「${cat.name}」 상위 ${topN}위엔 없었어요. ${wo.item} 손.`,
+        `AI 답변 속 존재감으로는 ${wo.item} 쪽이 확실합니다 (${pct(v.ra)}).`,
+        `${J(wo.absent, '이', '가')} 순위권에 들 때까지는 ${wo.item} 편입니다.`,
+      ];
+      let i = (S.profiles.indexOf(v.model) + hash(wo.item)) % T.length;
+      while (used.has(i)) i = (i + 1) % T.length;
+      used.add(i);
+      return { text: `${op} ${T[i]}`, quote: excerpt(cat.responses?.[v.model.id], wo.item), cite: cat.citations?.[v.model.id]?.[0]?.domain };
+    });
+    // 전원 기권이면 순위권에 있는 쪽이 재판장 판결로 승리
+    if (R.a + R.b === 0) R.winner = wo.side;
+    R.walkover = { ...wo, rank: it.rank, topN };
+    R.cat = cat;
+    if (wo.side === 'A') { R.ia = it; R.A.item = wo.item; R.B.item = wo.absent; } else { R.ib = it; R.B.item = wo.item; R.A.item = wo.absent; }
+    return R;
+  }
+  const eunJ = (w) => J(w, '은', '는');
 
   // ───────────────────── 데이터 배틀 판결 엔진 ─────────────────────
   // GenRank 실제 answer_text에서 해당 브랜드가 나오는 문장을 찾아 발췌한다.
@@ -490,6 +553,10 @@
   function headline(R) {
     const W = R.winner === 'A' ? R.A : R.B;
     const ws = R.winner === 'A' ? R.a : R.b, ls = R.winner === 'A' ? R.b : R.a;
+    if (R.walkover) {
+      const w = R.walkover;
+      return { big: `${W.label} 부전승!`, sub: `${J(w.absent, '은', '는')} 「${R.cat.name}」 상위 ${w.topN}위 밖 · ${ws} 대 ${ls}${R.x ? ` · 기권 ${R.x}` : ''}`, stamp: '부전승', score: [R.a, R.b] };
+    }
     if (R.tie) {
       if (R.a + R.b === 0) return { big: `${W.label} 승!`, sub: '배심원 전원 기권 · 재판장 단독 판결', stamp: '판결', score: [R.winner === 'A' ? 1 : 0, R.winner === 'A' ? 0 : 1] };
       return { big: `${W.label} 승!`, sub: `${R.a}:${R.b} 팽팽! 재판장이 한 표 더 던져 ${ws + 1} 대 ${ls}`, stamp: '신승', score: R.winner === 'A' ? [R.a + 1, R.b] : [R.a, R.b + 1] };
@@ -506,6 +573,8 @@
   };
   function lossLine(R) {
     const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
+    if (R.walkover) return `패인: ${L.label}의 「${R.walkover.absent}」는 GenRank 「${R.cat.name}」 이번 주 상위 ${R.walkover.topN}위에 없었어요. AI 답변에 거의 안 나온다는 뜻이에요.`;
+    if (R.bare) return '판결 메모: 둘 다 이유 없이 이름만 적어서 배심원 취향으로 갈렸어요. 이유를 한 줄 붙이면 제대로 따져요!';
     if (R.cat) {
       const wi = R.winner === 'A' ? R.ia : R.ib, li = R.winner === 'A' ? R.ib : R.ia;
       const n = R.votes.filter((v) => v.side === R.winner).length;
@@ -580,11 +649,12 @@
   function renderResult(R, input) {
     const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
     const H = headline(R);
-    const title = input.mode === 'data' || R.linked ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 12)} vs ${clip(R.B.text, 12)}`;
+    const title = input.mode === 'data' || R.linked || R.walkover ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 12)} vs ${clip(R.B.text, 12)}`;
 
     // 안내 (실데이터 연결 / 지난주 링크)
     const ln = $('#linkNote');
     const notes = [];
+    if (R.walkover) notes.push(`🔗 「${R.walkover.item}」는 GenRank 「${R.cat.name}」 이번 주 ${R.walkover.rank}위, 「${R.walkover.absent}」는 상위 ${R.walkover.topN}위 밖이라 부전승으로 판결했어요.`);
     if (R.linked) notes.push(`🔗 주장 속 「${R.A.item}」·${J(`「${R.B.item}」`, '을', '를')} GenRank 「${R.cat.name}」 데이터에서 찾아 AI 6곳의 실제 답변으로 판결했어요.`);
     if (input.week && S.meta?.weekStart && input.week !== S.meta.weekStart) notes.push(`🗓 ${input.week} 주차 판결 링크라 최신 ${S.meta.weekStart} 주차 데이터로 다시 계산했어요.`);
     ln.textContent = notes.join(' '); ln.hidden = !notes.length;
@@ -630,9 +700,10 @@
       const win = R.cat.window ? `${R.cat.window.from_week} ~ ${R.cat.window.to_week}` : '';
       ev.hidden = false;
       ev.replaceChildren(el('summary', {}, `📂 증거 자료 — GenRank 「${R.cat.name}」`),
-        ...[R.ia, R.ib].map((it, i) => el('div', { class: `ev-row ${i ? 'b' : 'a'}` },
+        ...[R.ia, R.ib].map((it, i) => (it ? el('div', { class: `ev-row ${i ? 'b' : 'a'}` },
           el('div', { class: 'ev-info' }, el('b', {}, it.name), el('span', {}, `전체 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`)),
-          sparkline(it.trend || []))),
+          sparkline(it.trend || []))
+          : el('div', { class: `ev-row ${i ? 'b' : 'a'}` }, el('div', { class: 'ev-info' }, el('b', {}, R.walkover?.absent || '-'), el('span', {}, `이번 주 상위 ${R.walkover?.topN || 20}위 밖 (순위 데이터 없음)`)), el('span')))),
         el('p', { class: 'hint' }, `질문: “${R.cat.question || R.cat.name}” · 최근 4주(${win}) · 선 = 주별 GenRank 점수`));
     } else ev.hidden = true;
 
@@ -676,7 +747,11 @@
           R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
           R.cat = cat; R.linked = true;
         } else {
-          R = judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
+          // 한쪽만 GenRank 순위권 브랜드이고 상대는 이름만 적었으면 부전승 판결
+          const wo = await findWalkover(input.a, input.b).catch(() => null);
+          const wcat = wo ? await getCategory(wo.key).catch(() => null) : null;
+          R = wcat ? judgeWalkover(wcat, wo, { text: input.a, label: LA }, { text: input.b, label: LB })
+            : judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
         }
       } else {
         const cat = await getCategory(input.cat);
