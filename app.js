@@ -26,19 +26,17 @@
   };
 
   const PENALTIES = [
-    '다음 만남 커피 쏘기 ☕', '단톡방에 "제가 졌습니다" 공지 올리기', '상대 칭찬 3줄 써서 보내기',
-    '편의점 아이스크림 쏘기 🍦', '다음 배달 메뉴 선택권 넘기기', '1시간 동안 존댓말 쓰기',
-    '오늘 설거지 담당 🍽️', '노래방 첫 곡 상대가 고른 노래 부르기', '프사를 "패소" 사진으로 24시간 변경',
-    '상대 주장 큰 소리로 세 번 읽기', '다음 약속 장소 상대 동네로 가기', '"판사님 제가 틀렸습니다" 음성메시지 보내기',
+    '오늘 저녁 메뉴 결정권 박탈 🍽️', '이긴 사람이 고른 음료 사 주기 🧋', '다음 데이트 코스는 이긴 사람 마음대로 🗺️',
+    '단톡방에 "제가 졌습니다" 공지 올리기 📢', '24시간 동안 "네 말이 다 맞아" 봇 되기 🤖', '이긴 사람 칭찬 3줄 써서 보내기 ✍️',
+    '편의점 디저트 쏘기 🍮', '다음 배달 메뉴 선택권 넘기기 🛵', '1시간 동안 존댓말 모드 🙇',
+    '프사를 "패소" 짤로 하루 동안 변경 🖼️', '오늘 설거지 당번 🧽', '노래방 첫 곡은 이긴 사람이 골라 주기 🎤',
   ];
 
   const PRESETS = [
-    { t: '여사친 술자리', a: '애인 있으면 여사친이랑 단둘이 술 먹는 건 선 넘은 거지. 내 입장 생각하면 서운함.', b: '10년 된 친구고 그냥 친구니까 괜찮지. 의심하는 게 더 신뢰 문제 아님?' },
-    { t: '겐지 vs 트레이서', a: '겐지가 낫지. 튕겨내기로 궁 받아치는 맛, 요즘 메타에서도 근본 딜러임 ㅋㅋ', b: '트레이서가 픽률·승률 데이터상 더 안정적. 점멸이랑 역행으로 생존력 자체가 다름.' },
-    { t: '부먹 vs 찍먹', a: '부먹이 국룰이지. 소스가 배어들어야 탕수육 완성임 ㅋㅋ', b: '찍먹이 바삭함 유지돼서 끝까지 맛있음. 각자 취향대로 찍어 먹으면 효율적이고 편함.' },
+    { t: '부먹 vs 찍먹', na: '민수', a: '부먹이 국룰이지. 소스가 배어들어야 탕수육 완성임 ㅋㅋ', nb: '지수', b: '찍먹이 바삭함 유지돼서 끝까지 맛있음. 각자 취향대로 찍으면 효율적' },
+    { t: '여사친 술자리', na: '지수', a: '애인 있으면 여사친이랑 단둘이 술 먹는 건 선 넘은 거지. 내 입장 생각하면 서운함.', nb: '민수', b: '10년 된 친구고 그냥 친구니까 괜찮지. 의심하는 게 더 신뢰 문제 아님?' },
     // 브랜드 이름이 들어 있어 GenRank 실데이터로 자동 연결되는 예시
-    { t: '카스 vs 테라 🍺', a: '카스가 국민 맥주지. 어느 식당을 가도 다 있음 ㅋㅋ', b: '요즘은 테라지. 청량감이 확실히 다르고 다들 테라 시킴', data: true },
-    { t: '스타벅스 vs 메가커피 ☕', a: '공부할 땐 스타벅스가 최고. 자리 넓고 분위기가 다름', b: '메가커피가 가성비 압승. 같은 돈이면 두 잔 마심', data: true },
+    { t: '카스 vs 테라 🍺', na: '민수', a: '카스가 국민 맥주지. 어느 식당을 가도 다 있음 ㅋㅋ', nb: '지수', b: '요즘은 테라지. 청량감이 확실히 다르고 다들 테라 시킴', data: true },
   ];
 
   // 자유 모드 키워드 사전 (논쟁 성향 분석)
@@ -74,7 +72,7 @@
   const josa = (w, a, b) => { const c = w.charCodeAt(w.length - 1); return (c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28) ? a : b; };
   // 라벨 뒤 조사: '원고(A)'·'피고(B)'는 모음(에이/비)으로 읽으므로 받침 없음 처리
   const J = (w, a, b) => { const t = w.replace(/['"」\s]+$/, ''); return w + (/\)$/.test(t) || /[A-Za-z]$/.test(t) ? b : josa(t, a, b)); };
-  const NUM_RO = ['으로', '로', '로', '으로', '로', '로', '으로']; // 영·일·이·삼·사·오·육
+  const NUM_RO = ['으로', '로', '로', '으로', '로', '로', '으로', '로']; // 영·일·이·삼·사·오·육·칠
 
   async function getJSON(path) {
     const r = await fetch(path, { cache: 'no-cache' });
@@ -88,7 +86,7 @@
   }
 
   // ───────────────────── 상태 ─────────────────────
-  const S = { mode: 'free', meta: null, models: MODELS_DEFAULT, profiles: [], categories: [], catKeys: new Set(), catCache: {}, index: null, last: null };
+  const S = { meta: null, models: MODELS_DEFAULT, profiles: [], categories: [], catKeys: new Set(), catCache: {}, index: null, last: null, challenge: null, busy: false, sound: false };
 
   // ───────────────────── AI 성향 프로필 ─────────────────────
   function buildProfiles(sources) {
@@ -124,6 +122,9 @@
       p.strong = Object.fromEntries(Object.keys(ARCH).map((k) => [k, p.groups[k] >= gMean[k]]));
       p.archKey = Object.keys(ARCH).sort((x, y) => p.groups[y] / (gMean[y] || 1) - p.groups[x] / (gMean[x] || 1))[0];
       p.arch = ARCH[p.archKey];
+      // 말풍선용 짧은 성향 태그 (예: 블로그·커뮤파 77%)
+      const SHORT = { official: '공식파', community: '블로그·커뮤파', trend: '영상·뉴스파', shop: '쇼핑파' };
+      p.tag = `${SHORT[p.archKey]} ${pct(p.groups[p.archKey])}`;
     }
     // 6명 평균 대비 편차를 키워서 개성을 살림 → 가중치
     const keys = ['logic', 'heart', 'trend', 'practical'];
@@ -463,74 +464,107 @@
     return { votes, a, b, x, winner, tie, tieReason, upset, A, B, ...rest };
   }
 
-  // ───────────────────── 렌더 ─────────────────────
-  function partyLabel(side, name) { return name ? `${side === 'A' ? '원고' : '피고'} ${name}` : side === 'A' ? '원고(A)' : '피고(B)'; }
-
+  // ───────────────────── 표시 도우미 ─────────────────────
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const reduceMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const buzz = (p) => { try { navigator.vibrate?.(p); } catch {} };
+  const normText = (t) => String(t).replace(/\s+/g, '').toLowerCase();
+  function partyLabel(side, name) { return name || (side === 'A' ? '원고' : '피고'); }
   function caseNo(seed) { return `2026고말 제${String(hash(seed) % 9000 + 1000)}호`; }
+  const randPenalty = (not) => { const pool = PENALTIES.filter((p) => p !== not); return pool[Math.floor(Math.random() * pool.length)]; };
 
-  async function renderResult(R, input) {
-    const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
-    const wScore = R.winner === 'A' ? R.a : R.b, lScore = R.winner === 'A' ? R.b : R.a;
-    const title = input.mode === 'data'
-      ? `${input.catName}: ${R.A.item} vs ${R.B.item}`
-      : input.topic || (R.linked ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 14)} vs ${clip(R.B.text, 14)}`);
-    const ln = $('#linkNote');
-    ln.hidden = !R.linked;
-    const staleWeek = input.week && S.meta?.weekStart && input.week !== S.meta.weekStart;
-    if (staleWeek) ln.hidden = false;
-    if (R.linked) ln.textContent = `🔗 주장 속 「${R.A.item}」·${J(`「${R.B.item}」`, '을', '를')} GenRank 「${R.cat.name}」 데이터에서 찾았어요. AI 6곳의 실제 답변 데이터로 판결합니다.`;
-    if (staleWeek) ln.textContent = `${R.linked ? `${ln.textContent} ` : ''}🗓 ${input.week} 주차에 공유된 판결이라 최신 ${S.meta.weekStart} 주차 데이터로 다시 계산했어요. 결과가 달라졌을 수 있어요.`;
-
-    $('#caseNo').textContent = caseNo(JSON.stringify(input));
-    $('#caseTitle').textContent = `사건: ${title}`;
-    const cb = $('#claimsBox'); cb.replaceChildren(
-      el('div', { class: `claim a ${R.winner === 'A' ? 'win' : 'lose'}` }, el('b', {}, R.A.label), el('p', {}, R.A.text ?? R.A.item)),
-      el('div', { class: `claim b ${R.winner === 'B' ? 'win' : 'lose'}` }, el('b', {}, R.B.label), el('p', {}, R.B.text ?? R.B.item)));
-    const abst = R.x ? ` (기권 ${R.x})` : '';
-    $('#verdictText').textContent = (R.upset ? '🚨 이변! ' : '') + (R.tie
-      ? (R.a + R.b === 0 ? `전원 기권! ${R.tieReason} ${W.label} 승` : `${R.a} 대 ${R.b} 동률${abst}! ${R.tieReason} ${W.label} 승`)
-      : `${wScore} 대 ${lScore}${NUM_RO[lScore]} ${W.label} 승!${abst}`);
-    const sideCls = (v) => (v.side === 'A' ? 'a' : v.side === 'B' ? 'b' : 'x');
-    const dots = $('#voteDots'); dots.replaceChildren(...R.votes.map((v) =>
-      el('span', { class: `dot ${sideCls(v)}`, title: `${v.model.name} → ${v.side === 'X' ? '기권' : v.side}` }, AVATAR[v.model.id])));
-    $('#sentence').textContent = `패자 ${J(L.label, '은', '는')} 「${input.penalty}」 벌칙에 처한다.`;
-    $('#stamp').textContent = R.upset ? '이변' : wScore - lScore >= 4 ? '압승' : R.tie ? '신승' : '판결';
-    $('#stamp').classList.toggle('upset', !!R.upset);
-
-    // 증거 자료 (데이터 모드)
-    const ev = $('#evidence');
-    if (R.cat) {
-      ev.hidden = false;
-      const win = R.cat.window ? `${R.cat.window.from_week} ~ ${R.cat.window.to_week}` : '';
-      ev.replaceChildren(el('h3', {}, '📂 증거 자료'),
-        ...[R.ia, R.ib].map((it, i) => el('div', { class: `ev-row ${i ? 'b' : 'a'}` },
-          el('div', { class: 'ev-info' },
-            el('b', {}, it.name),
-            el('span', {}, `전체 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`)),
-          sparkline(it.trend || []))),
-        el('p', { class: 'hint' }, `질문: “${R.cat.question || R.cat.name}” · GenRank 최근 4주(${win}) 순위·점수 추이 · 선 그래프 = 주별 GenRank 점수`));
-    } else ev.hidden = true;
-
-    // 배심원 말풍선 (순차 등장)
-    const jury = $('#jury'); jury.replaceChildren();
-    R.votes.forEach((v, i) => {
-      const side = v.side === 'A' ? R.A : R.B;
-      const li = el('li', { class: `bubble ${sideCls(v)}`, style: `animation-delay:${i * 0.12}s` },
-        avatar(v.model),
-        el('div', { class: 'bubble-body' },
-          el('div', { class: 'bubble-head' }, el('b', {}, v.model.name, v.model.apiName ? el('small', { class: 'api' }, ` ${v.model.apiName}`) : null), el('span', { class: `pick ${sideCls(v)}` }, v.side === 'X' ? '기권' : `${side.label} 지지`)),
-          el('p', {}, v.text),
-          v.quote ? el('blockquote', {}, `“${v.quote}”`) : null,
-          v.cite ? el('small', {}, `주요 인용 출처: ${v.cite}`) : null));
-      jury.append(li);
-    });
-
-    $('#result').hidden = false;
-    S.last = { R, input, W, L, title };
-    try { S.ownHash = new URL(shareURL()).hash; history.replaceState(null, '', S.ownHash); } catch {}
-    $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // ── 효과음 (기본 꺼짐, 헤더 🔇 버튼으로 켬) ──
+  let actx = null;
+  function sfx(kind) {
+    if (!S.sound) return;
+    try {
+      actx ??= new (window.AudioContext || window.webkitAudioContext)();
+      const t = actx.currentTime, o = actx.createOscillator(), g = actx.createGain();
+      o.connect(g); g.connect(actx.destination);
+      if (kind === 'tick') { o.type = 'triangle'; o.frequency.setValueAtTime(880, t); g.gain.setValueAtTime(0.08, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.07); o.start(t); o.stop(t + 0.08); }
+      else { o.type = 'sine'; o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(45, t + 0.25); g.gain.setValueAtTime(0.5, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.35); o.start(t); o.stop(t + 0.36); }
+    } catch {}
   }
 
+  // ── 판결 문구 ──
+  function headline(R) {
+    const W = R.winner === 'A' ? R.A : R.B;
+    const ws = R.winner === 'A' ? R.a : R.b, ls = R.winner === 'A' ? R.b : R.a;
+    if (R.tie) {
+      if (R.a + R.b === 0) return { big: `${W.label} 승!`, sub: '배심원 전원 기권 · 재판장 단독 판결', stamp: '판결', score: [R.winner === 'A' ? 1 : 0, R.winner === 'A' ? 0 : 1] };
+      return { big: `${W.label} 승!`, sub: `${R.a}:${R.b} 팽팽! 재판장이 한 표 더 던져 ${ws + 1} 대 ${ls}`, stamp: '신승', score: R.winner === 'A' ? [R.a + 1, R.b] : [R.a, R.b + 1] };
+    }
+    const d = ws - ls;
+    const word = ls === 0 && ws >= 4 ? '완승' : d >= 4 ? '압승' : d === 1 ? '신승' : '승';
+    return { big: `${W.label} ${word}!`, sub: `${ws} 대 ${ls}${R.x ? ` · 기권 ${R.x}` : ''}`, stamp: word === '승' ? '판결' : word, score: [R.a, R.b] };
+  }
+
+  // ── 패인 한 줄 ──
+  const LOSS = {
+    logic: '근거 싸움에서 밀렸어요', heart: '마음을 못 읽었어요', trend: '요즘 분위기를 못 탔어요',
+    practical: '실속 계산에서 밀렸어요', norm: '상식선을 넘었어요', rude: '말투에서 감점당했어요', vibe: '한 끗 차 문장력에서 밀렸어요',
+  };
+  function lossLine(R) {
+    const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
+    if (R.cat) {
+      const wi = R.winner === 'A' ? R.ia : R.ib, li = R.winner === 'A' ? R.ib : R.ia;
+      const n = R.votes.filter((v) => v.side === R.winner).length;
+      return `패인: AI ${n}곳의 실제 답변에서 ${W.item}${J(W.item, '이', '가').slice(W.item.length)} 더 자주 언급됐어요 (4주 평균 ${pct(wi.mentionRate)} vs ${pct(li.mentionRate)})`;
+    }
+    const pro = R.votes.filter((v) => v.side === R.winner);
+    const cnt = {};
+    for (const v of pro) cnt[v.reason] = (cnt[v.reason] || 0) + 1;
+    const top = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0]?.[0] || 'vibe';
+    const kw = pro.find((v) => v.reason === top)?.kws?.[0];
+    return `패인: ${J(L.label, '은', '는')} ${LOSS[top] || LOSS.vibe}${kw && top !== 'vibe' ? ` (결정타: '${kw}')` : ''}`;
+  }
+
+  // ── 판결 선고 연출 (어두운 법정 → 한 명씩 투표 → 도장 쾅) ──
+  let skipCeremony = false;
+  function openCourt(msg) {
+    const ov = $('#court');
+    skipCeremony = false;
+    $('#courtMsg').textContent = msg;
+    $('#courtScore').hidden = true; $('#courtJury').replaceChildren(); $('#courtStamp').hidden = true;
+    ov.hidden = false; requestAnimationFrame(() => ov.classList.add('show'));
+  }
+  function closeCourt() { const ov = $('#court'); ov.classList.remove('show'); ov.hidden = true; }
+  async function ceremony(R) {
+    const H = headline(R);
+    $('#courtA').textContent = R.A.label; $('#courtB').textContent = R.B.label;
+    const sa = $('#courtSA'), sb = $('#courtSB'); sa.textContent = '0'; sb.textContent = '0';
+    $('#courtScore').hidden = false;
+    $('#courtMsg').textContent = '배심원 6명 투표 중…';
+    const row = $('#courtJury');
+    const cells = R.votes.map((v) => { const c = el('div', { class: 'cj' }, avatar(v.model), el('small', {}, '…')); row.append(c); return c; });
+    const step = async (ms) => { if (!skipCeremony) await wait(ms); };
+    await step(450);
+    let a = 0, b = 0;
+    for (let i = 0; i < R.votes.length; i++) {
+      const v = R.votes[i];
+      cells[i].classList.add('voted', v.side === 'A' ? 'a' : v.side === 'B' ? 'b' : 'x');
+      cells[i].querySelector('small').textContent = v.side === 'X' ? '기권' : (v.side === 'A' ? R.A.label : R.B.label);
+      if (v.side === 'A') sa.textContent = ++a; else if (v.side === 'B') sb.textContent = ++b;
+      if (!skipCeremony) { sfx('tick'); buzz(8); }
+      await step(360);
+    }
+    if (R.tie) {
+      $('#courtMsg').textContent = R.a + R.b === 0 ? '전원 기권! 재판장이 직접 판결합니다…' : `${R.a}:${R.b} 팽팽! 재판장이 한 표 더…`;
+      await step(800);
+      const judge = el('div', { class: `cj voted judge ${R.winner === 'A' ? 'a' : 'b'}` }, el('span', { class: 'avatar' }, '⚖️'), el('small', {}, '재판장'));
+      row.append(judge);
+      if (R.winner === 'A') sa.textContent = ++a; else sb.textContent = ++b;
+      await step(500);
+    }
+    $('#courtMsg').textContent = '';
+    const st = $('#courtStamp'); st.textContent = H.big; st.classList.toggle('upset', !!R.upset); st.hidden = false;
+    $('#court').classList.add('slam');
+    sfx('thump'); buzz([30, 40, 90]);
+    await step(1150);
+    $('#court').classList.remove('slam');
+  }
+
+  // ───────────────────── 결과 렌더 ─────────────────────
   function sparkline(vals) {
     const arr = Array.isArray(vals) ? vals : [];
     const ptsv = arr.map((v, i) => ({ v, i })).filter((o) => typeof o.v === 'number' && Number.isFinite(o.v));
@@ -543,152 +577,240 @@
     return svg;
   }
 
-  // ───────────────────── 입력 처리 ─────────────────────
-  function setMode(mode) {
-    S.mode = mode;
-    $$('.tab').forEach((t) => { const on = t.dataset.mode === mode; t.classList.toggle('active', on); t.setAttribute('aria-selected', on); });
-    $$('.mode-free').forEach((n) => (n.hidden = mode !== 'free'));
-    $$('.mode-data').forEach((n) => (n.hidden = mode !== 'data'));
-    $('#formError').textContent = '';
-    if (mode === 'data' && !$('#itemA').options.length) loadCategory($('#catSelect').value);
+  function renderResult(R, input) {
+    const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
+    const H = headline(R);
+    const title = input.mode === 'data' || R.linked ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 12)} vs ${clip(R.B.text, 12)}`;
+
+    // 안내 (실데이터 연결 / 지난주 링크)
+    const ln = $('#linkNote');
+    const notes = [];
+    if (R.linked) notes.push(`🔗 주장 속 「${R.A.item}」·${J(`「${R.B.item}」`, '을', '를')} GenRank 「${R.cat.name}」 데이터에서 찾아 AI 6곳의 실제 답변으로 판결했어요.`);
+    if (input.week && S.meta?.weekStart && input.week !== S.meta.weekStart) notes.push(`🗓 ${input.week} 주차 판결 링크라 최신 ${S.meta.weekStart} 주차 데이터로 다시 계산했어요.`);
+    ln.textContent = notes.join(' '); ln.hidden = !notes.length;
+
+    $('#caseNo').textContent = caseNo(JSON.stringify([input.a, input.b, input.cat, input.ia, input.ib]));
+    $('#claimsBox').replaceChildren(...[['A', R.A], ['B', R.B]].map(([side, P]) =>
+      el('div', { class: `claim ${side.toLowerCase()} ${R.winner === side ? 'win' : 'lose'}` },
+        el('b', {}, `${R.winner === side ? '👑 ' : ''}${P.label}`),
+        el('p', {}, P.text ?? (() => { const it = side === 'A' ? R.ia : R.ib; return `이번 주 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`; })()))));
+    $('#verdictSub').textContent = `${R.upset ? '🚨 이변! ' : ''}${H.sub}`;
+    $('#verdictText').textContent = H.big;
+    const dots = R.votes.map((v) => el('span', { class: `dot ${v.side === 'A' ? 'a' : v.side === 'B' ? 'b' : 'x'}`, title: `${v.model.name}: ${v.side === 'X' ? '기권' : v.side === 'A' ? R.A.label : R.B.label}` }, AVATAR[v.model.id]));
+    if (R.tie) dots.push(el('span', { class: `dot judge ${R.winner === 'A' ? 'a' : 'b'}`, title: '재판장' }, '⚖️'));
+    $('#voteDots').replaceChildren(...dots);
+    $('#lossLine').textContent = lossLine(R);
+    const stamp = $('#stamp'); stamp.textContent = R.upset ? '이변' : H.stamp; stamp.classList.toggle('upset', !!R.upset);
+    stamp.classList.remove('hit'); void stamp.offsetWidth; stamp.classList.add('hit');
+    $('#sentence').textContent = `${J(L.label, '은', '는')} 「${input.penalty}」`;
+
+    // 배심원 한 줄 평 (눌러서 자세히)
+    $('#jury').replaceChildren(...R.votes.map((v) => {
+      const side = v.side === 'A' ? 'a' : v.side === 'B' ? 'b' : 'x';
+      const face = v.side === 'X' ? '🤐' : v.side === R.winner ? '😎' : '😭';
+      const pick = v.side === 'X' ? '기권' : `${v.side === 'A' ? R.A.label : R.B.label} 편`;
+      const extra = [
+        v.model.apiName ? el('span', {}, `측정 모델: ${v.model.apiName}`) : null,
+        v.quote ? el('blockquote', {}, `“${v.quote}”`) : null,
+        v.cite ? el('span', {}, `주요 인용 출처: ${v.cite}`) : null,
+      ].filter(Boolean);
+      const head = el('div', { class: 'juror-head' },
+        el('span', { class: 'face-wrap' }, avatar(v.model), el('i', { class: 'face' }, face)),
+        el('div', { class: 'juror-main' },
+          el('div', { class: 'juror-top' }, el('b', {}, v.model.name), el('em', { class: 'tag' }, v.model.tag || ''), el('span', { class: `pick ${side}` }, pick)),
+          el('p', {}, v.text)));
+      return el('li', { class: `juror ${side}` }, extra.length
+        ? el('details', {}, el('summary', {}, head), el('div', { class: 'juror-more' }, ...extra))
+        : head);
+    }));
+
+    // 증거 자료 (실데이터 판결일 때)
+    const ev = $('#evidence');
+    if (R.cat) {
+      const win = R.cat.window ? `${R.cat.window.from_week} ~ ${R.cat.window.to_week}` : '';
+      ev.hidden = false;
+      ev.replaceChildren(el('summary', {}, `📂 증거 자료 — GenRank 「${R.cat.name}」`),
+        ...[R.ia, R.ib].map((it, i) => el('div', { class: `ev-row ${i ? 'b' : 'a'}` },
+          el('div', { class: 'ev-info' }, el('b', {}, it.name), el('span', {}, `전체 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`)),
+          sparkline(it.trend || []))),
+        el('p', { class: 'hint' }, `질문: “${R.cat.question || R.cat.name}” · 최근 4주(${win}) · 선 = 주별 GenRank 점수`));
+    } else ev.hidden = true;
+
+    $('#retrial').hidden = input.mode === 'data';
+    $('#form').hidden = true; $('#today').hidden = true;
+    $('#result').hidden = false;
+    S.last = { R, input, W, L, title, H };
+    try { S.ownHash = new URL(shareURL()).hash; history.replaceState(null, '', S.ownHash); } catch {}
+    window.scrollTo({ top: 0, behavior: reduceMotion() ? 'auto' : 'smooth' });
   }
 
+  // ───────────────────── 판결 실행 ─────────────────────
   async function getCategory(key) {
     if (!key) return null;
     if (!S.catCache[key]) S.catCache[key] = getJSON(`data/${encodeURIComponent(key)}.json`).catch((e) => { delete S.catCache[key]; throw e; });
     return S.catCache[key];
   }
 
-  let catFillSeq = 0;
-  async function loadCategory(key) {
-    const seq = ++catFillSeq;
-    const cat = await getCategory(key);
-    if (!cat || seq !== catFillSeq) return cat; // 뒤늦게 끝난 이전 요청이 선택을 덮어쓰지 않게
-    for (const [id, def] of [['#itemA', 0], ['#itemB', 1]]) {
-      const s = $(id); const prev = s.value;
-      s.replaceChildren(...cat.items.map((it) => el('option', { value: it.name }, `${it.rank}위 ${it.name}`)));
-      s.value = cat.items.some((x) => x.name === prev) ? prev : cat.items[Math.min(def, cat.items.length - 1)].name;
-    }
-    return cat;
-  }
-
-  function readInput() {
-    const pm = $('input[name=pmode]:checked').value;
-    const custom = $('#penaltyCustom').value.trim();
-    return {
-      mode: S.mode,
-      nameA: $('#nameA').value.trim(), nameB: $('#nameB').value.trim(),
-      topic: $('#topic').value.trim(),
-      a: $('#claimA').value.trim(), b: $('#claimB').value.trim(),
-      cat: $('#catSelect').value, ia: $('#itemA').value, ib: $('#itemB').value,
-      penalty: pm === 'custom' && custom ? custom : PENALTIES[Math.floor(Math.random() * PENALTIES.length)],
-    };
-  }
-
-  function fillInput(i) {
-    if (i.cat && [...$('#catSelect').options].some((o) => o.value === i.cat)) $('#catSelect').value = i.cat;
-    setMode(i.mode === 'data' ? 'data' : 'free');
-    $('#nameA').value = i.nameA || ''; $('#nameB').value = i.nameB || '';
-    $('#topic').value = i.topic || ''; $('#claimA').value = i.a || ''; $('#claimB').value = i.b || '';
-    if (i.cat) $('#catSelect').value = i.cat;
-  }
-
-  const normText = (t) => String(t).replace(/\s+/g, '').toLowerCase();
-
   async function run(input, { animate = true, fromLink = false } = {}) {
-    if (S.busy) return; // 판결 버튼 연타·카드 연타 방지
+    if (S.busy) return; // 연타 방지
     const err = $('#formError'); err.textContent = '';
-    const d = $('#deliberation');
-    const fail = (msg) => { err.textContent = msg; if (fromLink) toast(msg); d.hidden = true; };
-
-    // 네트워크 없이 바로 끝나는 검증
+    const fail = (msg) => { err.textContent = msg; if (fromLink) toast(msg); closeCourt(); };
     if (input.mode === 'free') {
-      if (input.a.length < 2 || input.b.length < 2) return fail('원고와 피고 주장을 모두 적어주세요.');
-      if (normText(input.a) === normText(input.b)) return fail('원고와 피고 주장이 똑같아요. 서로 다른 주장을 적어주세요.');
+      if (input.a.length < 2 || input.b.length < 2) return fail('두 사람의 주장을 모두 적어 주세요.');
+      if (normText(input.a) === normText(input.b)) return fail('두 주장이 똑같아요. 서로 다른 주장을 적어 주세요.');
     } else if (!S.catKeys.has(input.cat)) {
-      return fail(fromLink ? '이 판결 링크의 카테고리는 이번 주 데이터에 없어요.' : '카테고리를 골라주세요.');
+      return fail(fromLink ? '이 판결 링크의 카테고리는 이번 주 데이터에 없어요.' : '카테고리를 찾을 수 없어요.');
     }
-
-    S.busy = true; $('#judgeBtn').disabled = true;
-    // 심의 화면부터 띄운다 (느린 네트워크에서 데이터 받는 동안에도 바로 반응)
-    if (animate) {
-      $('#result').hidden = true; d.hidden = false;
-      $('#delibText').textContent = '사건 접수 중…';
-      d.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
+    input.penalty ||= randPenalty();
+    S.busy = true; $$('#judgeBtn, #challengeBtn').forEach((b) => (b.disabled = true));
+    const anim = animate && !reduceMotion();
+    if (anim) openCourt('사건 접수 중…');
     try {
       let R;
       if (input.mode === 'free') {
         const LA = partyLabel('A', input.nameA), LB = partyLabel('B', input.nameB);
-        if (animate) $('#delibText').textContent = 'GenRank 데이터에서 증거 찾는 중…';
-        // 주장에 같은 카테고리의 브랜드가 양쪽에 있으면 GenRank 실데이터로 판결
+        if (anim) $('#courtMsg').textContent = 'GenRank 데이터에서 증거 찾는 중…';
         const link = await findLink(input.a, input.b).catch(() => null);
         const cat = link ? await getCategory(link.key).catch(() => null) : null;
         if (cat) {
-          input.catName = cat.name;
           R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
           R.cat = cat; R.linked = true;
         } else {
           R = judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
         }
       } else {
-        const cat = await loadCategory(input.cat);
-        if (!cat) return fail('카테고리를 불러오지 못했어요.');
+        const cat = await getCategory(input.cat);
         const has = (n) => cat.items.some((x) => x.name === n);
-        if (input.ia || input.ib) {
-          // 공유 링크의 대상이 이번 주 상위 순위에서 빠졌으면 (주간 갱신으로 흔히 생김)
-          if (!has(input.ia) || !has(input.ib)) return fail(fromLink ? '이 판결 링크의 대상이 이번 주 순위에서 빠졌어요. 대상을 다시 골라 주세요.' : '대상을 다시 골라주세요.');
-          $('#itemA').value = input.ia; $('#itemB').value = input.ib;
-        }
-        input.ia = $('#itemA').value; input.ib = $('#itemB').value;
-        if (input.ia === input.ib) return fail('서로 다른 대상을 골라주세요.');
-        input.catName = cat.name;
-        R = judgeData(cat, { item: input.ia, label: partyLabel('A', input.nameA) }, { item: input.ib, label: partyLabel('B', input.nameB) });
+        if (!has(input.ia) || !has(input.ib)) return fail(fromLink ? '이 판결 링크의 대상이 이번 주 순위에서 빠졌어요.' : '대상을 찾을 수 없어요.');
+        if (input.ia === input.ib) return fail('서로 다른 대상이어야 해요.');
+        // 브랜드 대결은 브랜드 이름이 곧 당사자
+        R = judgeData(cat, { item: input.ia, label: input.nameA || input.ia }, { item: input.ib, label: input.nameB || input.ib });
         R.cat = cat;
       }
-      if (animate) {
-        for (const m of S.profiles) { $('#delibText').textContent = `${m.name} 심의 중…`; await new Promise((r) => setTimeout(r, 230)); }
-      }
-      d.hidden = true;
-      await renderResult(R, input);
+      if (anim) await ceremony(R);
+      closeCourt();
+      renderResult(R, input);
     } catch (e) {
       console.error(e);
       fail('판결 중 문제가 생겼어요. 다시 시도해 주세요.');
     } finally {
-      S.busy = false; $('#judgeBtn').disabled = false;
+      S.busy = false; $$('#judgeBtn, #challengeBtn').forEach((b) => (b.disabled = false));
     }
   }
 
-  // ───────────────────── 공유 링크 ─────────────────────
+  // ───────────────────── 링크 (판결 공유 · 도전장) ─────────────────────
   const b64e = (o) => btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(o)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
   const b64d = (s) => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
+  const base = () => `${location.origin}${location.pathname}`;
 
   function shareURL() {
     const i = S.last.input;
     const o = i.mode === 'data'
       ? { m: 'd', c: i.cat, x: i.ia, y: i.ib, na: i.nameA, nb: i.nameB, p: i.penalty, w: S.meta?.weekStart }
-      : { m: 'f', t: i.topic, a: i.a, b: i.b, na: i.nameA, nb: i.nameB, p: i.penalty, w: S.meta?.weekStart };
-    return `${location.origin}${location.pathname}#v=${b64e(o)}`;
+      : { m: 'f', a: i.a, b: i.b, na: i.nameA, nb: i.nameB, p: i.penalty, w: S.meta?.weekStart };
+    return `${base()}#v=${b64e(o)}`;
   }
 
-  function fromHash() {
-    const m = location.hash.match(/#v=([\w-]+)/);
+  function readHash() {
+    const m = location.hash.match(/#([vc])=([\w-]+)/);
     if (!m) return null;
     try {
-      const o = b64d(m[1]);
+      const o = b64d(m[2]);
       const s = (x, n) => String(x ?? '').slice(0, n);
+      if (m[1] === 'c') return { kind: 'challenge', a: s(o.a, 120), nameA: s(o.na, 8) };
       return o.m === 'd'
-        ? { mode: 'data', cat: s(o.c, 80), ia: s(o.x, 80), ib: s(o.y, 80), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0], week: s(o.w, 10) }
-        : { mode: 'free', topic: s(o.t, 40), a: s(o.a, 120), b: s(o.b, 120), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0], week: s(o.w, 10) };
+        ? { kind: 'verdict', mode: 'data', cat: s(o.c, 80), ia: s(o.x, 80), ib: s(o.y, 80), nameA: s(o.na, 8), nameB: s(o.nb, 8), penalty: s(o.p, 40), week: s(o.w, 10) }
+        : { kind: 'verdict', mode: 'free', a: s(o.a, 120), b: s(o.b, 120), nameA: s(o.na, 8), nameB: s(o.nb, 8), penalty: s(o.p, 40), week: s(o.w, 10) };
     } catch { return null; }
   }
 
-  async function share() {
-    const url = shareURL();
-    const text = `⚖️ ${S.last.title} — ${$('#verdictText').textContent}`;
-    if (navigator.share) { try { await navigator.share({ title: 'AI 6인 말싸움 종결 재판소', text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
-    try { await navigator.clipboard.writeText(`${text}\n${url}`); toast('판결 링크를 복사했어요'); }
-    catch { prompt('링크를 복사하세요', url); }
+  async function shareOrCopy(text, url, okMsg) {
+    if (navigator.share) {
+      try { await navigator.share({ title: 'AI 6인 말싸움 종결 재판소', text, url }); return true; }
+      catch (e) { if (e.name === 'AbortError') return false; }
+    }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); toast(okMsg); return true; }
+    catch { prompt('링크를 복사하세요', url); return true; }
+  }
+
+  function shareVerdict() {
+    const { H, title } = S.last;
+    shareOrCopy(`⚖️ [${title}] ${H.big} (${H.sub}) 판결문 보러 가기 👇`, shareURL(), '판결 링크를 복사했어요. 단톡방에 붙여 넣으세요!');
+  }
+
+  // 도전장: 내 주장만 담아 상대에게 보내고, 상대가 반박하면 판결
+  function sendChallenge() {
+    const a = $('#claimA').value.trim(), na = $('#nameA').value.trim();
+    if (a.length < 2) { $('#formError').textContent = '내 주장을 먼저 적어 주세요.'; $('#claimA').focus(); return; }
+    const url = `${base()}#c=${b64e({ a, na })}`;
+    const who = na || '원고';
+    $('#sentPreview').textContent = `“${a}”`;
+    $('#sent').hidden = false; $('#form').hidden = true; $('#today').hidden = true;
+    $('#sentCopy').onclick = () => shareOrCopy(`⚖️ ${who}의 도전장이 도착했어요! 「${clip(a, 40)}」 반박하고 AI 6인 판결 받기 👇`, url, '도전장 링크를 복사했어요. 상대에게 보내세요!');
+    $('#sentCopy').click();
+  }
+
+  function enterRespond(ch) {
+    S.challenge = ch;
+    $('#chName').textContent = `📨 ${J(ch.nameA || '원고', '이', '가')} 도전장을 보냈어요`;
+    $('#chClaim').textContent = `“${ch.a}”`;
+    $('#respond').hidden = false;
+    $('#partyA').hidden = true; $('#challengeBtn').hidden = true; $('#presetChips').hidden = true;
+    $('#judgeBtn').textContent = '⚖️ 반박하고 판결 받기';
+    $('#nameB').placeholder = '✎ 내 이름'; $('#claimB').placeholder = '반박을 1~3줄로 적어 주세요';
+    $('#claimB').focus({ preventScroll: true });
+  }
+  function leaveRespond() {
+    S.challenge = null;
+    $('#respond').hidden = true; $('#partyA').hidden = false; $('#challengeBtn').hidden = false; $('#presetChips').hidden = false;
+    $('#judgeBtn').textContent = '⚖️ 바로 판결';
+    $('#nameB').placeholder = '✎ 상대 이름'; $('#claimB').placeholder = '상대 주장 (비워 두고 아래 ‘반박 받기’로 보내도 돼요)';
+  }
+
+  function readForm() {
+    const ch = S.challenge;
+    return {
+      mode: 'free',
+      a: ch ? ch.a : $('#claimA').value.trim(), nameA: ch ? ch.nameA : $('#nameA').value.trim(),
+      b: $('#claimB').value.trim(), nameB: $('#nameB').value.trim(),
+    };
+  }
+
+  function showHome() {
+    $('#result').hidden = true; $('#sent').hidden = true;
+    $('#form').hidden = false; $('#today').hidden = !$('#todayList').children.length;
+    S.ownHash = ''; history.replaceState(null, '', location.pathname);
+  }
+
+  function handleHash() {
+    const h = readHash();
+    if (!h) return;
+    if (h.kind === 'challenge') {
+      if (h.a.length < 2) return;
+      showHomeKeepHash(); enterRespond(h);
+    } else {
+      leaveRespond();
+      if (h.mode === 'free') { $('#claimA').value = h.a; $('#claimB').value = h.b; $('#nameA').value = h.nameA; $('#nameB').value = h.nameB; }
+      run({ ...h }, { animate: false, fromLink: true });
+    }
+  }
+  function showHomeKeepHash() { $('#result').hidden = true; $('#sent').hidden = true; $('#form').hidden = false; }
+
+  // ───────────────────── 오늘의 재판 (이번 주 순위 역전) ─────────────────────
+  function renderToday(h) {
+    const list = (h?.reversals || []).filter((r) => S.catKeys.has(r.key)).slice(0, 6);
+    if (!list.length) return;
+    const HOOK = [
+      (r) => `👑 ${r.catName} 왕좌 교체! ${J(r.winner, '이', '가')} ${J(r.loser, '을', '를')} 끌어내렸다`,
+      (r) => `🔥 ${r.loser}파 긴장해라, ${J(r.winner, '이', '가')} 치고 올라왔다`,
+      (r) => `⚔️ 이번 주 순위 뒤집힘: ${r.winner} vs ${r.loser}, 누가 맞아?`,
+    ];
+    $('#todayList').replaceChildren(...list.map((r, i) => el('button', { type: 'button', class: 'today-card', onclick: () => run({ mode: 'data', cat: r.key, ia: r.winner, ib: r.loser, nameA: '', nameB: '' }) },
+      el('span', { class: 'today-cat' }, r.catName),
+      el('b', { class: 'today-hook' }, (r.winnerRank === 1 ? HOOK[0] : HOOK[1 + (i % 2)])(r)),
+      el('span', { class: 'today-sub' }, `${r.winner} ${r.winnerPrev}→${r.winnerRank}위 · ${r.loser} ${r.loserPrev}→${r.loserRank}위`),
+      el('span', { class: 'today-cta' }, '재판 열기 →'))));
+    $('#today').hidden = $('#form').hidden;
   }
 
   // ───────────────────── 이미지 저장 (캔버스 직접 렌더) ─────────────────────
@@ -702,43 +824,49 @@
     lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh));
     return lines.length * lh;
   }
+  function roundRect(x, l, t, w, h, r) { x.beginPath(); x.moveTo(l + r, t); x.arcTo(l + w, t, l + w, t + h, r); x.arcTo(l + w, t + h, l, t + h, r); x.arcTo(l, t + h, l, t, r); x.arcTo(l, t, l + w, t, r); x.closePath(); }
 
   async function saveImage() {
     await document.fonts?.ready;
-    const { R, title, L } = S.last;
-    const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H;
+    const { R, L, H, input } = S.last;
+    const W = 1080, Hh = 1350, c = document.createElement('canvas'); c.width = W; c.height = Hh;
     const x = c.getContext('2d'); const F = (w, s) => `${w} ${s}px "Pretendard Variable", Pretendard, system-ui, sans-serif`;
-    x.fillStyle = '#14151d'; x.fillRect(0, 0, W, H);
-    x.fillStyle = '#fbf6ea'; roundRect(x, 50, 50, W - 100, H - 100, 36); x.fill();
-    x.fillStyle = '#8a7a55'; x.font = F(600, 28); x.fillText(`${$('#caseNo').textContent} · AI 6인 말싸움 종결 재판소`, 100, 120);
-    x.fillStyle = '#1b1c24'; x.font = F(800, 46); let y = 190 + wrap(x, `사건: ${title}`, 100, 190, W - 400, 58, 2);
-    x.font = F(600, 30); x.fillStyle = '#2b5cd6'; y += wrap(x, `${R.A.label}: ${R.A.text || R.A.item}`, 100, y + 20, W - 200, 40, 2) + 10;
-    x.fillStyle = '#d6452b'; y += wrap(x, `${R.B.label}: ${R.B.text || R.B.item}`, 100, y + 20, W - 200, 40, 2) + 40;
-    x.fillStyle = '#1b1c24'; x.font = F(900, 52); y += wrap(x, $('#verdictText').textContent, 100, y + 50, W - 200, 64, 2) + 50;
-    R.votes.forEach((v, i) => {
-      x.fillStyle = v.side === 'A' ? '#2b5cd6' : v.side === 'B' ? '#d6452b' : '#9a9aa6';
-      x.beginPath(); x.arc(130 + i * 95, y, 36, 0, Math.PI * 2); x.fill();
-      x.fillStyle = '#fff'; x.font = F(800, 22); x.textAlign = 'center'; x.fillText(AVATAR[v.model.id], 130 + i * 95, y + 8); x.textAlign = 'left';
-    });
-    y += 80;
-    // 배심원 한 줄 평: 이름(색) + 본문을 같은 폰트로 이어 쓰고 이름만 덧칠 → 최대 2줄
-    y = Math.max(y, 0) + 10;
-    x.font = F(600, 24);
-    for (const v of R.votes) {
-      if (y > H - (R.cat ? 290 : 250)) break;
-      x.fillStyle = '#3a3b45'; const used = wrap(x, `${v.model.name}  ${v.text}`, 100, y, W - 200, 31, 2);
-      x.fillStyle = v.model.color; x.fillText(v.model.name, 100, y);
-      y += used + 16;
+    x.fillStyle = '#14151d'; x.fillRect(0, 0, W, Hh);
+    x.fillStyle = '#fbf6ea'; roundRect(x, 50, 50, W - 100, Hh - 100, 36); x.fill();
+    x.fillStyle = '#8a7a55'; x.font = F(600, 26); x.fillText(`${$('#caseNo').textContent} · AI 6인 말싸움 종결 재판소`, 100, 120);
+    let y = 185;
+    for (const [P, col] of [[R.A, '#2b5cd6'], [R.B, '#d6452b']]) {
+      x.fillStyle = col; x.font = F(800, 30); x.fillText(`${P === (R.winner === 'A' ? R.A : R.B) ? '👑 ' : ''}${P.label}`, 100, y);
+      x.fillStyle = '#3a3b45'; x.font = F(500, 28); y += wrap(x, P.text ?? P.item, 100, y + 42, W - 330, 38, 2) + 52;
     }
-    if (R.cat) { x.fillStyle = '#2f7a52'; x.font = F(700, 22); x.fillText(`🔗 GenRank 「${R.cat.name}」 실데이터 판결`, 100, H - 212); }
-    x.fillStyle = '#b3261e'; x.font = F(700, 30); wrap(x, `벌칙: ${L.label} → ${S.last.input.penalty}`, 100, H - 170, W - 200, 38, 1);
+    x.fillStyle = '#8a7a55'; x.font = F(700, 30); x.fillText(`${R.upset ? '🚨 이변! ' : ''}${H.sub}`, 100, y + 20);
+    x.fillStyle = '#1b1c24'; x.font = F(900, 84); y += wrap(x, H.big, 100, y + 110, W - 200, 96, 2) + 80;
+    const dots = [...R.votes.map((v) => [v.side, AVATAR[v.model.id]]), ...(R.tie ? [[R.winner, '⚖️']] : [])];
+    dots.forEach(([side, t], i) => {
+      x.fillStyle = side === 'A' ? '#2b5cd6' : side === 'B' ? '#d6452b' : '#9a9aa6';
+      x.beginPath(); x.arc(136 + i * 92, y, 36, 0, Math.PI * 2); x.fill();
+      x.fillStyle = '#fff'; x.font = F(800, 22); x.textAlign = 'center'; x.fillText(t, 136 + i * 92, y + 8); x.textAlign = 'left';
+    });
+    y += 76;
+    x.fillStyle = '#5a5b66'; x.font = F(600, 26); y += wrap(x, lossLine(R), 100, y, W - 200, 34, 2) + 26;
+    x.font = F(500, 24);
+    for (const v of R.votes) {
+      if (y > Hh - 300) break;
+      // 이름(굵게)을 먼저 쓰고, 그 폭만큼 띄워서 한 줄 평
+      x.fillStyle = v.model.color; x.font = F(800, 24); x.fillText(v.model.name, 100, y);
+      const nw = x.measureText(v.model.name).width + 14;
+      x.fillStyle = '#3a3b45'; x.font = F(500, 24);
+      const used = wrap(x, v.text, 100 + nw, y, W - 200 - nw, 31, 1);
+      y += used + 14;
+    }
+    if (R.cat) { x.fillStyle = '#2f7a52'; x.font = F(700, 22); x.fillText(`🔗 GenRank 「${R.cat.name}」 실데이터 판결`, 100, Hh - 220); }
+    x.fillStyle = '#b3261e'; x.font = F(800, 32); wrap(x, `벌칙: ${L.label} → ${input.penalty}`, 100, Hh - 170, W - 200, 40, 1);
     x.fillStyle = '#8a7a55'; x.font = F(500, 22);
-    x.fillText(`출처: GenRank.com · 측정 주 ${S.meta?.weekStart || ''} 주차 (최근 4주 집계)${S.meta?.sample ? ' (샘플)' : ''}`, 100, H - 110);
-    x.fillText('AI가 추천한 순위는 품질이나 판매 순위가 아닙니다.', 100, H - 78);
-    // 도장
-    x.save(); x.translate(W - 190, 200); x.rotate(-0.25); x.strokeStyle = '#c8102e'; x.lineWidth = 8;
-    x.beginPath(); x.arc(0, 0, 80, 0, Math.PI * 2); x.stroke(); x.fillStyle = '#c8102e'; x.font = F(900, 52); x.textAlign = 'center';
-    x.fillText($('#stamp').textContent, 0, 18); x.restore();
+    x.fillText(`출처: GenRank.com · 측정 주 ${S.meta?.weekStart || ''} 주차 (최근 4주 집계)${S.meta?.sample ? ' (샘플)' : ''}`, 100, Hh - 110);
+    x.fillText('AI가 추천한 순위는 품질이나 판매 순위가 아닙니다.', 100, Hh - 78);
+    x.save(); x.translate(W - 200, 230); x.rotate(-0.25); x.strokeStyle = R.upset ? '#e8590c' : '#c8102e'; x.lineWidth = 8;
+    x.beginPath(); x.arc(0, 0, 82, 0, Math.PI * 2); x.stroke(); x.fillStyle = x.strokeStyle; x.font = F(900, 48); x.textAlign = 'center';
+    x.fillText($('#stamp').textContent, 0, 16); x.restore();
 
     c.toBlob(async (blob) => {
       const file = new File([blob], 'ai-court-verdict.png', { type: 'image/png' });
@@ -747,97 +875,64 @@
       setTimeout(() => URL.revokeObjectURL(a.href), 2000); toast('판결문 이미지를 저장했어요');
     }, 'image/png');
   }
-  function roundRect(x, l, t, w, h, r) { x.beginPath(); x.moveTo(l + r, t); x.arcTo(l + w, t, l + w, t + h, r); x.arcTo(l + w, t + h, l, t + h, r); x.arcTo(l, t + h, l, t, r); x.arcTo(l, t, l + w, t, r); x.closePath(); }
 
   // ───────────────────── 초기화 ─────────────────────
-  function renderCatOptions(list) {
-    const groups = {};
-    for (const c of list) (groups[c.group || '기타'] ??= []).push(c);
-    $('#catSelect').replaceChildren(...Object.entries(groups).map(([g, cs]) =>
-      el('optgroup', { label: g }, ...cs.map((c) => el('option', { value: c.key }, c.name)))));
-  }
-
-  // 카테고리 이름·그룹 + 브랜드 이름으로 검색
-  async function searchCategories(qRaw) {
-    const q = qRaw.trim().toLowerCase();
-    const msg = $('#searchMsg');
-    if (!q) { renderCatOptions(S.categories); msg.textContent = ''; return; }
-    const byCat = S.categories.filter((c) => `${c.name} ${c.group}`.toLowerCase().includes(q));
-    const best = new Map(); // key → { item, sc } (정확히 일치 우선, 다음은 순위)
-    if (q.length >= 2) {
-      for (const [alias, key, item, rank] of await loadIndex()) {
-        const a = alias.toLowerCase();
-        if (!a.includes(q)) continue;
-        const sc = (a === q ? 0 : 1000) + rank;
-        if (!best.has(key) || sc < best.get(key).sc) best.set(key, { item, sc });
-      }
-    }
-    const brandHits = new Map([...best].map(([k, v]) => [k, v.item]));
-    if (qRaw.trim().toLowerCase() !== $('#catSearch').value.trim().toLowerCase()) return; // 늦게 끝난 이전 검색 무시
-    const keys = new Set([...byCat.map((c) => c.key), ...brandHits.keys()]);
-    const list = S.categories.filter((c) => keys.has(c.key));
-    if (!list.length) { msg.textContent = `'${qRaw.trim()}' 검색 결과가 없어요`; return; }
-    renderCatOptions(list);
-    const first = [...brandHits.keys()].find((k) => keys.has(k)) || list[0].key;
-    $('#catSelect').value = first;
-    await loadCategory(first);
-    if (brandHits.has(first) && !byCat.some((c) => c.key === first)) $('#itemA').value = brandHits.get(first);
-    if ($('#itemA').value === $('#itemB').value) {
-      const other = [...$('#itemB').options].find((o) => o.value !== $('#itemA').value);
-      if (other) $('#itemB').value = other.value;
-    }
-    msg.textContent = `카테고리 ${list.length}개${brandHits.size ? ` · 브랜드 일치 ${brandHits.size}개` : ''}`;
-  }
-
-  async function startMatch(key, a, b) {
-    if (S.busy) return; // 판결 중에는 폼을 바꾸지 않음
-    $('#catSearch').value = ''; $('#searchMsg').textContent = '';
-    renderCatOptions(S.categories);
-    $('#catSelect').value = key;
-    setMode('data');
-    await loadCategory(key);
-    $('#itemA').value = a; $('#itemB').value = b;
-    run(readInput());
-  }
-
-  async function randomMatch() {
-    if (!S.categories.length || S.busy) return;
-    const c = S.categories[Math.floor(Math.random() * S.categories.length)];
-    const cat = await loadCategory(c.key);
-    const pool = cat.items.slice(0, Math.min(8, cat.items.length)).map((x) => x.name);
-    const i = Math.floor(Math.random() * pool.length);
-    let j = Math.floor(Math.random() * (pool.length - 1)); if (j >= i) j++;
-    toast(`🎲 ${cat.name}: ${pool[i]} vs ${pool[j]}`);
-    await startMatch(c.key, pool[i], pool[j]);
-  }
-
-  function renderHighlights(h) {
-    const list = (h?.reversals || []).filter((r) => S.catKeys.has(r.key)).slice(0, 3);
-    if (!list.length) return;
-    $('#hotWeek').textContent = S.meta?.weekStart ? `${S.meta.weekStart} 주차` : '';
-    $('#hotList').replaceChildren(...list.map((r) => el('button', { type: 'button', class: 'hot-card', onclick: () => startMatch(r.key, r.winner, r.loser) },
-      el('span', { class: 'hot-cat' }, r.catName),
-      el('span', { class: 'hot-main' }, el('b', {}, `${r.winnerRank === 1 ? '👑 ' : '⬆️ '}${r.winner}`), el('em', {}, ` ${r.winnerPrev}위→${r.winnerRank}위`)),
-      el('span', { class: 'hot-sub' }, `제친 상대: ${r.loser} (${r.loserPrev}위→${r.loserRank}위)`),
-      el('span', { class: 'hot-cta' }, '재판 열기 →'))));
-    $('#hot').hidden = false;
-  }
-
   async function init() {
-    // 프리셋 칩
-    $('#presetChips').append(...PRESETS.map((p) => el('button', { type: 'button', class: `chip${p.data ? ' chip-data' : ''}`, onclick: () => { $('#topic').value = p.t.replace(/\s*[🍺☕]$/u, ''); $('#claimA').value = p.a; $('#claimB').value = p.b; } }, p.t)));
-    let st;
-    $('#catSearch').addEventListener('input', (e) => { clearTimeout(st); st = setTimeout(() => searchCategories(e.target.value).catch(() => {}), 220); });
-    $('#catSearch').addEventListener('focus', () => loadIndex(), { once: true });
-    $('#catSearch').addEventListener('keydown', (e) => { if (e.key === 'Enter') e.preventDefault(); });
-    $('#randomMatch').addEventListener('click', () => randomMatch().catch(() => toast('랜덤 매치업 실패')));
-    $$('.tab').forEach((t) => t.addEventListener('click', () => setMode(t.dataset.mode)));
-    $$('input[name=pmode]').forEach((r) => r.addEventListener('change', () => { $('#penaltyCustom').hidden = r.value !== 'custom' || !r.checked; }));
-    $('#catSelect').addEventListener('change', (e) => loadCategory(e.target.value).catch(() => toast('카테고리 로드 실패')));
-    $('#caseForm').addEventListener('submit', (e) => { e.preventDefault(); run(readInput()); });
+    // 예시 버튼
+    $('#presetChips').append(...PRESETS.map((p) => el('button', { type: 'button', class: `chip${p.data ? ' chip-data' : ''}`,
+      onclick: () => { $('#nameA').value = p.na; $('#claimA').value = p.a; $('#nameB').value = p.nb; $('#claimB').value = p.b; $('#formError').textContent = ''; } }, p.t)));
+
+    $('#caseForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const inp = readForm();
+      if (S.challenge && inp.b.length < 2) { $('#formError').textContent = '반박을 적어 주세요.'; return; }
+      run(inp).then(() => { if (S.challenge && !$('#result').hidden) { toast('판결 완료! 결과를 단톡방에 공유해 주세요 ⚖️'); $('#shareLink').classList.add('pulse'); } });
+    });
+    $('#challengeBtn').addEventListener('click', sendChallenge);
+    $('#sentBack').addEventListener('click', () => { showHome(); });
+    $('#chCancel').addEventListener('click', () => { leaveRespond(); showHome(); });
+    $('#shareLink').addEventListener('click', () => { $('#shareLink').classList.remove('pulse'); shareVerdict(); });
     $('#saveImg').addEventListener('click', saveImage);
-    $('#shareLink').addEventListener('click', share);
-    $('#retry').addEventListener('click', () => { $('#result').hidden = true; S.ownHash = ''; history.replaceState(null, '', location.pathname); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    $('#rerollPenalty').addEventListener('click', () => {
+      const i = S.last.input; i.penalty = randPenalty(i.penalty);
+      $('#sentence').textContent = `${J(S.last.L.label, '은', '는')} 「${i.penalty}」`;
+      $('#sentence').classList.remove('flip'); void $('#sentence').offsetWidth; $('#sentence').classList.add('flip');
+      try { S.ownHash = new URL(shareURL()).hash; history.replaceState(null, '', S.ownHash); } catch {}
+      buzz(10);
+    });
+    $('#customPenalty').addEventListener('click', () => {
+      const v = prompt('벌칙을 직접 입력하세요 (40자)', S.last.input.penalty);
+      if (v && v.trim()) { S.last.input.penalty = v.trim().slice(0, 40); $('#sentence').textContent = `${J(S.last.L.label, '은', '는')} 「${S.last.input.penalty}」`; try { S.ownHash = new URL(shareURL()).hash; history.replaceState(null, '', S.ownHash); } catch {} }
+    });
+    $('#fairUp').addEventListener('click', () => toast(pickBy(['인정 접수 완료 🤝 패자는 벌칙 이행하세요!', '깔끔한 승복! 멋진 패자 👏', '배심원 6명이 고개를 끄덕입니다 🧑‍⚖️'], String(Date.now()))));
+    $('#fairDown').addEventListener('click', () => {
+      toast('억울함 접수 😤 재심 청구로 다시 붙어 보세요!');
+      const r = $('#retrial'); if (!r.hidden) { r.classList.remove('pulse'); void r.offsetWidth; r.classList.add('pulse'); }
+    });
+    // 리매치: 같은 두 사람, 새 주제
+    $('#rematch').addEventListener('click', () => {
+      leaveRespond(); showHome();
+      $('#claimA').value = ''; $('#claimB').value = '';
+      if (S.last?.input.mode === 'data') { $('#nameA').value = ''; $('#nameB').value = ''; }
+      $('#claimA').focus();
+    });
+    // 재심 청구: 같은 주제, 패자가 주장을 고쳐서 다시
+    $('#retrial').addEventListener('click', () => {
+      const { input, R } = S.last;
+      leaveRespond(); showHome();
+      $('#nameA').value = input.nameA || ''; $('#nameB').value = input.nameB || '';
+      $('#claimA').value = input.a; $('#claimB').value = input.b;
+      const loserBox = R.winner === 'A' ? $('#claimB') : $('#claimA');
+      loserBox.focus(); loserBox.select();
+      toast(`${J(R.winner === 'A' ? R.B.label : R.A.label, '은', '는')} 주장을 고쳐서 다시 판결받을 수 있어요`);
+    });
+    $('#court').addEventListener('click', () => { skipCeremony = true; });
+    // 효과음 토글 (기본 꺼짐)
+    try { S.sound = localStorage.getItem('court-sound') === '1'; } catch {}
+    const sb = $('#soundBtn');
+    const paint = () => { sb.textContent = S.sound ? '🔊' : '🔇'; sb.setAttribute('aria-label', S.sound ? '효과음 끄기' : '효과음 켜기'); };
+    paint();
+    sb.addEventListener('click', () => { S.sound = !S.sound; try { localStorage.setItem('court-sound', S.sound ? '1' : '0'); } catch {} paint(); if (S.sound) sfx('tick'); });
 
     try {
       const [meta, sources, cats] = await Promise.all([getJSON('data/meta.json'), getJSON('data/sources.json'), getJSON('data/categories.json')]);
@@ -846,31 +941,21 @@
       S.catKeys = new Set(S.categories.map((c) => c.key));
       S.profiles = buildProfiles(sources);
       const basis = { 'category-citations': `카테고리 ${sources.categories || ''}개 답변의 인용 출처를 도메인 단위로 집계`, 'sources-domains': 'GenRank 전체 인용 상위 도메인을 도메인 단위로 집계' }[sources.basis];
-      if (basis) $('#profileHint').textContent = `각 AI가 답변에 인용한 출처를 유형별로 나눈 비중입니다 (${basis}, 합계 100%, genrank.com 제외). 자유 모드에선 이 비중이 각 배심원의 판단 기준이 됩니다.`;
+      if (basis) $('#profileHint').textContent = `각 AI가 답변에 인용한 출처를 유형별로 나눈 비중이에요 (${basis}, 합계 100%, genrank.com 제외). 자유 판결에선 이 비중이 각 배심원의 판단 기준이 됩니다.`;
       $('#weekLabel').textContent = meta.weekLabel || `${meta.weekStart} ~ ${meta.weekEnd}`;
       $('#sampleBanner').hidden = !meta.sample;
-      $('#catCount').textContent = `(주간 인기 ${S.categories.length}개${meta.totalCategories ? ` · GenRank 전체 ${meta.totalCategories}개 중` : ''})`;
-      getJSON('data/highlights.json').then(renderHighlights).catch(() => {});
+      getJSON('data/highlights.json').then(renderToday).catch(() => {});
     } catch (e) {
       console.error(e);
       S.profiles = buildProfiles({});
       toast('데이터를 불러오지 못했어요. 기본 성향으로 판결합니다.');
     }
-    // 카테고리 셀렉트 (그룹별)
-    renderCatOptions(S.categories);
-    if (!S.categories.length) $$('.tab')[1].disabled = true;
     renderProfiles();
 
-    const shared = fromHash();
-    if (shared) { fillInput(shared); run(shared, { animate: false, fromLink: true }); }
-    // 자유 모드 첫 판결이 기다리지 않게, 한가할 때 이름 색인 미리 받기 (데이터 절약 모드면 생략)
+    handleHash();
+    window.addEventListener('hashchange', () => { if (location.hash !== S.ownHash) handleHash(); });
+    // 첫 판결이 기다리지 않게, 한가할 때 이름 색인 미리 받기 (데이터 절약 모드면 생략)
     if (!navigator.connection?.saveData) (window.requestIdleCallback || ((f) => setTimeout(f, 2500)))(() => loadIndex());
-    // 이미 열린 탭에서 다른 판결 링크를 열면 해시만 바뀌므로 다시 판결 (카톡 인앱 브라우저 등)
-    window.addEventListener('hashchange', () => {
-      if (location.hash === S.ownHash) return;
-      const next = fromHash();
-      if (next) { fillInput(next); run(next, { animate: false, fromLink: true }); }
-    });
   }
 
   document.addEventListener('DOMContentLoaded', init);

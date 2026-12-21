@@ -15,6 +15,8 @@ import { fileURLToPath } from 'node:url';
 import { isExcludedCategory } from './category-policy.mjs';
 
 export const DERIVED_FILES = ['items-index.json', 'highlights.json'];
+// 오늘의 재판 우선 카테고리 (커플·친구 말싸움 소재)
+const DAILY_PREFIXES = ['products-food-', 'places-cafes', 'places-dining-', 'services-restaurant-', 'products-home-coffee', 'software-entertainment-', 'content-tv-', 'content-film-korean', 'content-music-kpop'];
 const SYSTEM = new Set(['meta.json', 'sources.json', 'categories.json', ...DERIVED_FILES]);
 
 /** 이름 → 검색용 별칭들: 전체 이름, 괄호 안/밖, 여러 단어면 마지막 단어(3자 이상) */
@@ -82,7 +84,9 @@ export async function buildDerived(dataDir) {
     for (const a of top) for (const b of top) {
       if (a.rank < b.rank && a.previousRank > b.previousRank) {
         const jump = a.previousRank - a.rank;
-        const score = (a.rank === 1 ? 100 : 0) + jump * 10 - a.rank * 3 - (b.rank - a.rank);
+        // 말싸움 소재로 잘 먹히는 일상 카테고리(음식·카페·음료·외식·OTT)를 우선
+        const daily = DAILY_PREFIXES.some((p) => c.key.startsWith(p)) ? 1000 : 0;
+        const score = daily + (a.rank === 1 ? 100 : 0) + jump * 10 - a.rank * 3 - (b.rank - a.rank);
         reversals.push({
           key: c.key, catName: d.name || c.name, group: d.group || c.group,
           winner: a.name, winnerRank: a.rank, winnerPrev: a.previousRank,
@@ -95,10 +99,10 @@ export async function buildDerived(dataDir) {
 
   // 카테고리·그룹이 겹치지 않게 상위 몇 개만
   reversals.sort((x, y) => y.score - x.score || x.key.localeCompare(y.key));
-  const picked = [], seenKey = new Set(), seenGroup = new Set();
+  const picked = [], seenKey = new Set(), seenGroup = new Map();
   for (const r of reversals) {
-    if (seenKey.has(r.key) || seenGroup.has(r.group)) continue;
-    picked.push(r); seenKey.add(r.key); seenGroup.add(r.group);
+    if (seenKey.has(r.key) || (seenGroup.get(r.group) || 0) >= 2) continue;
+    picked.push(r); seenKey.add(r.key); seenGroup.set(r.group, (seenGroup.get(r.group) || 0) + 1);
     if (picked.length === 6) break;
   }
   await writeFile(path.join(dataDir, 'highlights.json'), JSON.stringify({ reversals: picked }, null, 1) + '\n');

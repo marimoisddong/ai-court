@@ -9,7 +9,7 @@
   <meta property="og:site_name" content="AI 6인 말싸움 종결 재판소" />
   <meta property="og:url" content="https://marimoisddong.github.io/ai-court/" />
   <meta property="og:title" content="AI 6인 말싸움 종결 재판소 ⚖️" />
-  <meta property="og:description" content="원고 vs 피고, AI 배심원 6명이 GenRank 실데이터로 판결합니다. 패자는 벌칙!" />
+  <meta property="og:description" content="내 주장 쓰고 링크 던지면, 상대가 반박하는 순간 AI 배심원 6명이 판결합니다. 패자는 벌칙!" />
   <meta property="og:image" content="https://marimoisddong.github.io/ai-court/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -30,117 +30,116 @@
   <div id="sampleBanner" class="sample-banner" hidden>🧪 샘플 데이터로 체험 중이에요 — 수치는 실제 GenRank 값이 아닙니다</div>
 
   <header class="hero">
-    <div class="gavel" aria-hidden="true">⚖️</div>
-    <h1>AI 6인 말싸움<br /><span>종결 재판소</span></h1>
-    <p class="sub">원고 vs 피고, 한 줄씩 적으면<br />AI 배심원 6명이 판결합니다. 패자는 벌칙.</p>
+    <button type="button" id="soundBtn" class="sound-btn" aria-label="효과음 켜기">🔇</button>
+    <h1><span class="gavel" aria-hidden="true">⚖️</span> AI 6인 말싸움 <span class="gold">종결 재판소</span></h1>
+    <p class="sub">한 줄씩 적으면 AI 배심원 6명이 판결. 패자는 벌칙.</p>
   </header>
 
   <main>
-    <!-- 이번 주 순위 역전 (data/highlights.json) -->
-    <section id="hot" class="hot" hidden>
-      <h2 class="hot-title">🔥 이번 주 순위 역전 재판 <em id="hotWeek"></em></h2>
-      <div id="hotList" class="hot-list"></div>
+    <!-- 입력 -->
+    <section id="form">
+      <form id="caseForm" class="card form" autocomplete="off">
+        <!-- 도전장을 받아서 열었을 때 -->
+        <div id="respond" class="respond" hidden>
+          <p class="respond-name" id="chName"></p>
+          <p class="respond-claim" id="chClaim"></p>
+          <button type="button" class="link-btn" id="chCancel">도전장 무시하고 새로 시작</button>
+        </div>
+
+        <div class="party a" id="partyA">
+          <input id="nameA" class="name" maxlength="8" placeholder="✎ 내 이름" aria-label="내 이름" />
+          <textarea id="claimA" rows="2" maxlength="120" placeholder="내 주장 (예: 부먹이 국룰이지)" aria-label="내 주장"></textarea>
+        </div>
+        <div class="vs" aria-hidden="true">VS</div>
+        <div class="party b">
+          <input id="nameB" class="name" maxlength="8" placeholder="✎ 상대 이름" aria-label="상대 이름" />
+          <textarea id="claimB" rows="2" maxlength="120" placeholder="상대 주장 (비워 두고 아래 ‘반박 받기’로 보내도 돼요)" aria-label="상대 주장"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" id="judgeBtn">⚖️ 바로 판결</button>
+        <button type="button" class="btn-secondary" id="challengeBtn">📨 상대에게 반박 받기 <small>내 주장만 쓰고 링크 보내기</small></button>
+        <p class="form-error" id="formError" role="alert"></p>
+        <div class="chips" id="presetChips"><span class="chips-label">예시</span></div>
+      </form>
     </section>
 
-    <!-- 모드 선택 -->
-    <nav class="tabs" role="tablist">
-      <button role="tab" class="tab active" data-mode="free" aria-selected="true">🔥 자유 말싸움</button>
-      <button role="tab" class="tab" data-mode="data" aria-selected="false">🏆 데이터 배틀</button>
-    </nav>
+    <!-- 도전장 보냄 -->
+    <section id="sent" class="card sent" hidden>
+      <p class="sent-title">📨 도전장 준비 완료!</p>
+      <p class="sent-preview" id="sentPreview"></p>
+      <p class="hint">상대가 링크를 열어 반박을 적는 순간 판결이 나와요. 결과 링크는 상대가 다시 공유해 줄 거예요.</p>
+      <button type="button" class="btn-primary" id="sentCopy">🔗 도전장 링크 보내기</button>
+      <button type="button" class="link-btn" id="sentBack">← 처음으로</button>
+    </section>
 
-    <form id="caseForm" class="card form" autocomplete="off">
-      <!-- 자유 모드 -->
-      <section class="mode-free">
-        <label class="field">
-          <span>사건명 <em>(선택)</em></span>
-          <input id="topic" maxlength="40" placeholder="예: 부먹 vs 찍먹" />
-        </label>
-        <div class="chips" id="presetChips"></div>
-        <p class="tip">💡 브랜드·메뉴·작품 이름을 쓰면 GenRank 실데이터를 찾아 판결해요 (예: 카스 vs 테라)</p>
-      </section>
-
-      <!-- 데이터 모드 -->
-      <section class="mode-data" hidden>
-        <div class="field">
-          <span>카테고리 <em id="catCount"></em></span>
-          <div class="search-row">
-            <input id="catSearch" type="search" aria-label="카테고리·브랜드 검색" placeholder="카테고리·브랜드 검색 (예: 맥주, 신라면)" enterkeyhint="search" />
-            <button type="button" id="randomMatch" class="btn-random" title="랜덤 매치업">🎲 랜덤</button>
-          </div>
-          <p class="search-msg" id="searchMsg" aria-live="polite"></p>
-          <select id="catSelect" aria-label="카테고리"></select>
-        </div>
-      </section>
-
-      <div class="parties">
-        <div class="party a">
-          <div class="party-head"><b>원고 A</b><input id="nameA" maxlength="10" placeholder="이름 (선택)" aria-label="원고 이름" /></div>
-          <textarea id="claimA" aria-label="원고 주장" class="mode-free" rows="3" maxlength="120" placeholder="주장을 1~3줄로 적어주세요"></textarea>
-          <select id="itemA" class="mode-data" aria-label="원고 대상" hidden></select>
-        </div>
-        <div class="vs">VS</div>
-        <div class="party b">
-          <div class="party-head"><b>피고 B</b><input id="nameB" maxlength="10" placeholder="이름 (선택)" aria-label="피고 이름" /></div>
-          <textarea id="claimB" aria-label="피고 주장" class="mode-free" rows="3" maxlength="120" placeholder="반박을 1~3줄로 적어주세요"></textarea>
-          <select id="itemB" class="mode-data" aria-label="피고 대상" hidden></select>
-        </div>
-      </div>
-
-      <fieldset class="penalty">
-        <legend>패자 벌칙</legend>
-        <label><input type="radio" name="pmode" value="random" checked /> 🎲 랜덤</label>
-        <label><input type="radio" name="pmode" value="custom" /> ✍️ 직접 입력</label>
-        <input id="penaltyCustom" aria-label="벌칙 직접 입력" maxlength="40" placeholder="예: 다음 데이트 밥값 내기" hidden />
-      </fieldset>
-
-      <button type="submit" class="btn-primary" id="judgeBtn">⚖️ 판결 선고</button>
-      <p class="form-error" id="formError" role="alert"></p>
-    </form>
-
-    <!-- 심의 중 -->
-    <section id="deliberation" class="card deliberation" hidden>
-      <div class="spinner" aria-hidden="true">🔨</div>
-      <p id="delibText">배심원 심의 중…</p>
+    <!-- 오늘의 재판 (data/highlights.json: 이번 주 GenRank 순위 역전) -->
+    <section id="today" class="today" hidden>
+      <h2 class="today-title">🔥 오늘의 재판 <em>이번 주 GenRank 순위가 뒤집힌 대결</em></h2>
+      <div id="todayList" class="today-list"></div>
     </section>
 
     <!-- 결과 -->
     <section id="result" hidden>
       <p id="linkNote" class="link-note" hidden></p>
-      <article id="verdictCard" class="verdict">
-        <div class="verdict-top">
-          <span class="caseno" id="caseNo"></span>
-          <span class="court">AI 6인 말싸움 종결 재판소</span>
-        </div>
-        <h2 class="verdict-title" id="caseTitle"></h2>
+      <article id="verdictCard" class="verdict" aria-live="polite">
+        <div class="verdict-top"><span id="caseNo"></span><span>AI 6인 말싸움 종결 재판소</span></div>
         <div class="claims" id="claimsBox"></div>
         <div class="order">
-          <span class="order-label">주 문</span>
-          <p id="verdictText" class="verdict-text"></p>
+          <p class="verdict-sub" id="verdictSub"></p>
+          <h2 class="verdict-text" id="verdictText"></h2>
           <div class="votes" id="voteDots"></div>
+          <p class="loss" id="lossLine"></p>
         </div>
         <div class="stamp" id="stamp">판결</div>
-        <p class="sentence" id="sentence"></p>
+        <div class="penalty-box">
+          <span class="penalty-label">벌칙</span>
+          <p id="sentence"></p>
+          <button type="button" class="link-btn" id="customPenalty" aria-label="벌칙 직접 입력">✍️</button>
+        </div>
       </article>
 
-      <div id="evidence" class="card evidence" hidden></div>
-
-      <h3 class="jury-title">🧑‍⚖️ 배심원 심사평</h3>
-      <p class="jury-note">※ 심사평은 각 AI의 GenRank 인용·언급 데이터로 만든 문장이며, 해당 AI가 직접 한 말이 아닙니다. 따옴표(“ ”) 안만 실제 답변 발췌입니다.</p>
-      <ul id="jury" class="jury"></ul>
-
       <div class="actions">
-        <button class="btn" id="saveImg">🖼️ 이미지 저장</button>
-        <button class="btn" id="shareLink">🔗 링크 공유</button>
-        <button class="btn ghost" id="retry">↩︎ 다시 하기</button>
+        <button class="btn primary" id="shareLink">🔗 판결 공유</button>
+        <button class="btn" id="saveImg">🖼️ 이미지</button>
+        <button class="btn" id="rerollPenalty">🎲 벌칙 다시</button>
+      </div>
+      <div class="fair">이 판결, 공정했나요?
+        <button type="button" id="fairUp">👍 인정</button>
+        <button type="button" id="fairDown">😤 억울</button>
+      </div>
+
+      <h3 class="jury-title">🧑‍⚖️ 배심원 한 줄 평 <small>눌러서 근거 보기</small></h3>
+      <ul id="jury" class="jury"></ul>
+      <p class="jury-note">※ 한 줄 평은 각 AI의 GenRank 인용·언급 데이터로 만든 문장이며, 해당 AI가 직접 한 말이 아니에요. 따옴표(“ ”) 안만 실제 답변 발췌입니다.</p>
+      <details id="evidence" class="card evidence" hidden></details>
+
+      <div class="actions2">
+        <button class="btn" id="rematch">🔁 리매치</button>
+        <button class="btn" id="retrial">⚖️ 재심 청구</button>
       </div>
     </section>
 
     <details class="card profiles" id="profilesBox">
-      <summary>🧬 배심원 성향 프로필 <em>— GenRank 인용 출처 통계 기반</em></summary>
+      <summary>🧬 배심원 6명은 누구? <em>GenRank 인용 출처 통계로 정한 성향</em></summary>
       <div id="profiles"></div>
-      <p class="hint" id="profileHint">각 AI가 답변할 때 인용한 출처를 유형별로 나눈 비중입니다. 자유 모드에선 이 비중이 각 배심원의 판단 기준이 됩니다.</p>
+      <p class="hint" id="profileHint">각 AI가 답변에 인용한 출처를 유형별로 나눈 비중이에요.</p>
     </details>
   </main>
+
+  <!-- 판결 선고 연출 -->
+  <div id="court" class="court" hidden role="dialog" aria-label="판결 선고 중">
+    <div class="court-inner">
+      <p class="court-msg" id="courtMsg"></p>
+      <div class="court-score" id="courtScore" hidden>
+        <span class="cs a"><b id="courtA"></b><strong id="courtSA">0</strong></span>
+        <span class="cs-vs">:</span>
+        <span class="cs b"><strong id="courtSB">0</strong><b id="courtB"></b></span>
+      </div>
+      <div class="court-jury" id="courtJury"></div>
+      <div class="court-stamp" id="courtStamp" hidden></div>
+      <p class="court-skip">화면을 누르면 건너뛰기</p>
+    </div>
+  </div>
 
   <footer class="footer">
     <p>출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · 측정 주: <span id="weekLabel">-</span></p>
