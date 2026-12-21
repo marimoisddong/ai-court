@@ -498,10 +498,17 @@
     if (mode === 'data' && !$('#itemA').options.length) loadCategory($('#catSelect').value);
   }
 
-  async function loadCategory(key) {
+  async function getCategory(key) {
     if (!key) return null;
-    if (!S.catCache[key]) S.catCache[key] = await getJSON(`data/${encodeURIComponent(key)}.json`);
-    const cat = S.catCache[key];
+    if (!S.catCache[key]) S.catCache[key] = getJSON(`data/${encodeURIComponent(key)}.json`).catch((e) => { delete S.catCache[key]; throw e; });
+    return S.catCache[key];
+  }
+
+  let catFillSeq = 0;
+  async function loadCategory(key) {
+    const seq = ++catFillSeq;
+    const cat = await getCategory(key);
+    if (!cat || seq !== catFillSeq) return cat; // 뒤늦게 끝난 이전 요청이 선택을 덮어쓰지 않게
     for (const [id, def] of [['#itemA', 0], ['#itemB', 1]]) {
       const s = $(id); const prev = s.value;
       s.replaceChildren(...cat.items.map((it) => el('option', { value: it.name }, `${it.rank}위 ${it.name}`)));
@@ -539,7 +546,7 @@
       const LA = partyLabel('A', input.nameA), LB = partyLabel('B', input.nameB);
       // 주장에 같은 카테고리의 브랜드가 양쪽에 있으면 GenRank 실데이터로 판결
       const link = await findLink(input.a, input.b).catch(() => null);
-      const cat = link ? await loadCategory(link.key).catch(() => null) : null;
+      const cat = link ? await getCategory(link.key).catch(() => null) : null;
       if (cat) {
         input.catName = cat.name;
         R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
@@ -697,10 +704,10 @@
   }
 
   async function startMatch(key, a, b) {
-    setMode('data');
     $('#catSearch').value = ''; $('#searchMsg').textContent = '';
     renderCatOptions(S.categories);
     $('#catSelect').value = key;
+    setMode('data');
     await loadCategory(key);
     $('#itemA').value = a; $('#itemB').value = b;
     run(readInput());
