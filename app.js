@@ -111,10 +111,17 @@
         trend: share.community * 0.6 + share.video + share.news * 0.5,
         practical: share.commerce + share.blog * 0.3,
       };
-      const archKey = Object.entries(groups).sort((a, b) => b[1] - a[1])[0][0];
-      const ARCH = { official: '공식·백과형', community: '커뮤니티·블로그형', trend: '트렌드·뉴스형', shop: '쇼핑·실속형' };
-      return { ...m, share, groups, raw4, arch: ARCH[archKey], archKey, topDomains: raw[m.id]?.topDomains || [], real: !!raw[m.id] };
+      return { ...m, share, groups, raw4, topDomains: raw[m.id]?.topDomains || [], real: !!raw[m.id] };
     });
+    const ARCH = { official: '공식·백과형', community: '커뮤니티·블로그형', trend: '트렌드·영상형', shop: '쇼핑·실속형' };
+    const gMean = {};
+    for (const k of Object.keys(ARCH)) gMean[k] = base.reduce((a, p) => a + p.groups[k], 0) / base.length;
+    for (const p of base) {
+      // 상대적으로 가장 튀는 출처군 = 그 AI의 '성향' (비중 / 6명 평균)
+      p.strong = Object.fromEntries(Object.keys(ARCH).map((k) => [k, p.groups[k] >= gMean[k]]));
+      p.archKey = Object.keys(ARCH).sort((x, y) => p.groups[y] / (gMean[y] || 1) - p.groups[x] / (gMean[x] || 1))[0];
+      p.arch = ARCH[p.archKey];
+    }
     // 6명 평균 대비 편차를 키워서 개성을 살림 → 가중치
     const keys = ['logic', 'heart', 'trend', 'practical'];
     const mean = Object.fromEntries(keys.map((k) => [k, base.reduce((a, p) => a + p.raw4[k], 0) / base.length]));
@@ -176,51 +183,81 @@
       let best = 'vibe', bestV = 0.06;
       for (const k of keys) { const v = p.w[k] * (win.f[k] - lose.f[k]); if (v > bestV) { best = k; bestV = v; } }
       if (lose.rude && !win.rude) best = 'rude';
-      const kw = (win.hits[best] || [])[0] || (Object.values(win.hits).flat()[0]) || null;
-      return { model: p, side, conf: Math.abs(sa - sb), reason: best, kw };
+      const kws = [...new Set([...(win.hits[best] || []), ...Object.values(win.hits).flat()])];
+      return { model: p, side, conf: Math.abs(sa - sb), reason: best, kws };
     });
-    return finalize(votes, A, B, (v) => freeComment(v, A, B, seedBase));
+    const used = { tpl: new Set(), kw: new Set() }; // 한 판결 안에서 같은 문장·같은 키워드 반복 금지
+    return finalize(votes, A, B, (v) => freeComment(v, A, B, seedBase, used));
   }
 
-  function freeComment(v, A, B, seedBase) {
+  function freeComment(v, A, B, seedBase, used) {
     const p = v.model;
     const W = v.side === 'A' ? A : B, L = v.side === 'A' ? B : A;
     const s = `${p.id}|c|${seedBase}`;
     const op = pickBy(OPENERS[p.id] || ['판결합니다.'], s + 'o');
-    const kw = v.kw ? `'${v.kw}'` : '그 한마디';
+    // 아직 다른 배심원이 안 짚은 키워드를 우선
+    const kwRaw = v.kws.find((k) => !used.kw.has(k)) || v.kws[0] || null;
+    if (kwRaw) used.kw.add(kwRaw);
+    const kw = kwRaw ? `'${kwRaw}'` : '그 한마디';
     const g = p.groups;
+    const top = p.topDomains[0]?.domain;
     const T = {
       logic: [
-        `${L.label} 쪽은 감정은 알겠는데 근거가 안 보여요. 저는 인용의 ${pct(g.official)}를 공식·백과에서 가져오는 AI라서 ${kw}에 한 표.`,
+        `${L.label} 쪽은 감정은 알겠는데 근거가 안 보여요. 인용의 ${pct(g.official)}를 공식·백과에서 가져오는 저는 ${kw}에 한 표.`,
         `${kw}처럼 기준을 세운 쪽이 이깁니다. 출처 ${pct(g.official)}가 공식·백과인 제 눈엔 ${W.label} 논리가 더 단단해요.`,
+        `주장은 근거로 하는 겁니다. ${J(kw, '이', '가')} 들어간 순간 ${W.label} 쪽으로 기울었어요.`,
+        `팩트 체크 결과 ${W.label} 승. ${kw} 하나가 ${L.label} 세 줄보다 무겁습니다.`,
       ],
       heart: [
-        `맞는 말 대잔치보다 마음이 먼저죠. ${kw} 이 부분에서 ${W.label} 손 들어줍니다. (제 출처 ${pct(g.community)}가 커뮤·블로그 후기예요)`,
+        `맞는 말 대잔치보다 마음이 먼저죠. ${kw} 이 부분에서 ${W.label} 손 들어줍니다.`,
         `후기 읽어 보면 결국 ${kw}에서 싸움이 납니다. 그 마음을 짚은 ${W.label} 승.`,
+        `인용의 ${pct(g.community)}가 블로그·커뮤니티 후기인 저는 사람 마음 편이에요. ${kw} → ${W.label}.`,
+        `${L.label} 말이 틀린 건 아닌데, ${kw}에 담긴 서운함이 더 크게 들립니다. ${W.label} 쪽.`,
       ],
       trend: [
-        `요즘 분위기 모르세요? 댓글창 여론은 이미 ${W.label}. ${kw} 이게 국룰입니다.`,
+        `요즘 분위기 모르세요? 댓글창 여론은 이미 ${W.label}. ${kw}, 이게 국룰입니다.`,
         `뉴스·영상 출처 ${pct(g.trend)}인 제가 보기에 ${J(kw, '은', '는')} 지금 대세 키워드. ${W.label} 판정승.`,
+        `유행은 거스르는 게 아니죠. ${kw} 한마디에서 ${W.label}의 시대감각이 보입니다.`,
+        `${L.label}, 그건 작년 감성이에요. 지금은 ${kw}. ${W.label} 승.`,
       ],
       practical: [
         `결국 시간·돈 덜 드는 쪽이 이깁니다. ${kw} 한 단어로 ${W.label} 실속 승.`,
         `쇼핑·리뷰 출처 ${pct(g.shop)}인 실속파로서, ${kw} 따지는 ${W.label} 편.`,
+        `가성비로 계산기 두드려 보면 답 나옵니다. ${kw} 기준 ${W.label} 승.`,
+        `낭만은 ${L.label}, 현실은 ${W.label}. ${kw}에서 갈렸어요.`,
       ],
       norm: [
         `${kw} — 이건 선의 문제예요. 상식선에서 ${J(W.label, '이', '가')} 더 설득력 있습니다.`,
         `관계엔 룰이 있죠. ${J(kw, '을', '를')} 짚은 ${W.label} 승, ${J(L.label, '은', '는')} 한 번만 더 생각해 보세요.`,
+        `역지사지 해 보면 ${kw}에서 답이 나옵니다. ${W.label} 쪽이 매너 있어요.`,
+        `둘이 정한 약속이 우선입니다. ${kw} 기준으로 ${W.label} 승.`,
       ],
       rude: [
         `말이 세지면 지는 겁니다. 표현에서 감점, ${W.label} 승.`,
         `${L.label}, 내용 이전에 말투가 패인입니다. ${W.label} 손.`,
+        `흥분한 쪽이 집니다. 차분하게 말한 ${W.label} 승.`,
       ],
       vibe: [
         `솔직히 둘 다 근거는 비슷한데, 문장 한 줄의 설득력에서 ${W.label} 판정승.`,
         `데이터로 갈리진 않네요. 그래도 제 취향은 ${W.label} 쪽입니다. 반박 시 ${L.label} 말이 맞음.`,
         `박빙입니다. ${p.arch}인 제 감으로는 ${W.label}.`,
+        top ? `제가 제일 많이 인용하는 곳이 ${top}인데, 거기 분위기라면 ${W.label} 편일 거예요.` : `동전 던지기 직전까지 갔지만 ${W.label}.`,
+        `결정적 한 방은 없지만 ${W.label} 쪽 문장이 더 자신감 있어 보여요.`,
+        `${L.label}도 일리 있음. 근데 한 표만 줘야 하니까 ${W.label}.`,
       ],
     };
-    return `${op} ${pickBy(T[v.reason] || T.vibe, s)}`;
+    // 아직 안 쓴 템플릿 중에서 고르고, 다 썼으면 vibe에서, 그것도 다 썼으면 아무거나
+    // 수치를 내세우는 문장(%)은 그 출처군이 이 AI의 강점(6명 평균 이상)일 때만 쓴다
+    const STAT = { logic: 'official', heart: 'community', trend: 'trend', practical: 'shop' };
+    const okStat = (key, t) => !/\d+%/.test(t) || !STAT[key] || p.strong?.[STAT[key]];
+    const pool = (key) => (T[key] || []).map((t, i) => ({ t, id: `${key}${i}` })).filter((x) => !used.tpl.has(x.id) && okStat(key, x.t));
+    let cand = pool(v.reason);
+    if (!cand.length) cand = pool('vibe');
+    if (!cand.length) cand = (T[v.reason] || T.vibe).map((t, i) => ({ t, id: `${v.reason}${i}` })).filter((x) => okStat(v.reason, x.t));
+    if (!cand.length) cand = T.vibe.map((t, i) => ({ t, id: `vibe${i}` }));
+    const pick = cand[hash(s) % cand.length];
+    used.tpl.add(pick.id);
+    return `${op} ${pick.t}`;
   }
 
   // ───────────────────── 데이터 배틀 판결 엔진 ─────────────────────
@@ -236,8 +273,12 @@
       for (const t of toks) { hit = sents.find((x) => x.includes(t)) || null; if (hit) break; }
     }
     if (!hit) return null;
-    const tidy = hit.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\[강조 표시 (?:시작|끝)\]/g, '').replace(/\s+/g, ' ').trim();
-    return clip(tidy, 90);
+    const tidy = hit.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\[강조 표시 (?:시작|끝)\]/g, '').replace(/^[\s*\-•·]+/, '').replace(/\s+/g, ' ').trim();
+    // 대상 이름이 문장 뒤쪽에 있으면 이름 앞 20자부터 보여 줘서 이름이 잘리지 않게
+    const toks = [name, ...String(name).split(/\s+/).filter((t) => t.length >= 2)];
+    const at = Math.max(-1, ...toks.map((t) => tidy.indexOf(t)).filter((i) => i >= 0).slice(0, 1));
+    const start = at > 30 ? at - 20 : 0;
+    return (start ? '…' : '') + clip(tidy.slice(start), 90);
   }
 
   // 전주 대비 순위 변동 표기 (GenRank rankings.previous_rank)
@@ -253,13 +294,23 @@
     const ia = cat.items.find((x) => x.name === A.item), ib = cat.items.find((x) => x.name === B.item);
     const votes = S.profiles.map((p) => {
       const ra = ia.byModel?.[p.id] ?? ia.mentionRate, rb = ib.byModel?.[p.id] ?? ib.mentionRate;
-      const side = ra > rb ? 'A' : rb > ra ? 'B' : (ia.rank <= ib.rank ? 'A' : 'B');
+      // 언급률이 같으면 억지로 순위 높은 쪽에 주지 않고 기권 (예전엔 동률 18%가 전부 상위 순위 표였음)
+      const side = ra > rb ? 'A' : rb > ra ? 'B' : 'X';
       return { model: p, side, conf: Math.abs(ra - rb), ra, rb };
     });
+    const scoreOf = (it) => (typeof it.score === 'number' ? it.score : -it.rank);
     return finalize(votes, A, B, (v) => {
+      const op = pickBy(OPENERS[v.model.id], `${v.model.id}|${cat.key}|${A.item}|${B.item}`);
+      if (v.side === 'X') {
+        const ABST = [
+          `${op} 제 답변에선 ${A.item}·${B.item} 둘 다 언급률 ${pct(v.ra)}로 똑같았어요. 이번 판결은 기권합니다.`,
+          `${op} ${A.item} ${pct(v.ra)} vs ${B.item} ${pct(v.rb)}, 완전 동률이라 한쪽 손을 들 수가 없네요. 기권.`,
+        ];
+        const t = v.ra === 0 ? `${op} 제 답변에는 ${A.item}도 ${B.item}도 한 번도 안 나왔어요. 판단할 근거가 없어 기권합니다.` : pickBy(ABST, `${v.model.id}|x|${cat.key}`);
+        return { text: t, quote: null, cite: null };
+      }
       const W = v.side === 'A' ? A : B;
       const wi = v.side === 'A' ? ia : ib;
-      const op = pickBy(OPENERS[v.model.id], `${v.model.id}|${cat.key}|${A.item}|${B.item}`);
       // 최근 4주 순위 추이 (GenRank /history의 rankTrend: 주별 순위)
       const rt = (wi.rankTrend || []).filter((x) => typeof x === 'number');
       const r0 = rt.length >= 2 ? rt[0] : null, rN = rt.length >= 2 ? rt[rt.length - 1] : null;
@@ -273,25 +324,39 @@
         text: `${op} 최근 4주 답변에서 ${A.item} 언급률 ${pct(v.ra)} vs ${B.item} ${pct(v.rb)} — ${W.item}${josa(W.item, '이', '가')} 앞섭니다 (${trTxt}).`,
         quote: q, cite,
       };
-    }, { ia, ib });
+    }, {
+      ia, ib,
+      // 표가 같으면 GenRank 종합 점수로 결정
+      tiebreak: () => ({ winner: scoreOf(ia) >= scoreOf(ib) ? 'A' : 'B', reason: 'GenRank 종합 점수로' }),
+      // 순위가 낮은 쪽이 이기면 '이변'
+      upset: (w) => (w === 'A' ? ia.rank > ib.rank : ib.rank > ia.rank),
+    });
   }
 
   // ───────────────────── 공통: 집계 ─────────────────────
   function finalize(votes, A, B, commentFn, extra = {}) {
-    const a = votes.filter((v) => v.side === 'A').length, b = 6 - a;
-    let winner, tie = false;
+    const { tiebreak, upset: upsetFn, ...rest } = extra;
+    const a = votes.filter((v) => v.side === 'A').length;
+    const b = votes.filter((v) => v.side === 'B').length;
+    const x = votes.length - a - b; // 기권
+    let winner, tie = false, tieReason = '';
     if (a !== b) winner = a > b ? 'A' : 'B';
     else {
       tie = true;
-      const ca = votes.filter((v) => v.side === 'A').reduce((s, v) => s + v.conf, 0);
-      const cb = votes.filter((v) => v.side === 'B').reduce((s, v) => s + v.conf, 0);
-      winner = ca >= cb ? 'A' : 'B';
+      if (tiebreak) ({ winner, reason: tieReason } = tiebreak());
+      else {
+        const ca = votes.filter((v) => v.side === 'A').reduce((s, v) => s + v.conf, 0);
+        const cb = votes.filter((v) => v.side === 'B').reduce((s, v) => s + v.conf, 0);
+        winner = ca >= cb ? 'A' : 'B';
+        tieReason = '재판장 직권(점수 차)으로';
+      }
     }
     for (const v of votes) {
       const c = commentFn(v);
       Object.assign(v, typeof c === 'string' ? { text: c } : c);
     }
-    return { votes, a, b, winner, tie, A, B, ...extra };
+    const upset = upsetFn ? upsetFn(winner) : false;
+    return { votes, a, b, x, winner, tie, tieReason, upset, A, B, ...rest };
   }
 
   // ───────────────────── 렌더 ─────────────────────
@@ -301,7 +366,7 @@
 
   async function renderResult(R, input) {
     const W = R.winner === 'A' ? R.A : R.B, L = R.winner === 'A' ? R.B : R.A;
-    const wScore = R.winner === 'A' ? R.a : R.b, lScore = 6 - wScore;
+    const wScore = R.winner === 'A' ? R.a : R.b, lScore = R.winner === 'A' ? R.b : R.a;
     const title = input.mode === 'data'
       ? `${input.catName}: ${R.A.item} vs ${R.B.item}`
       : input.topic || `${clip(R.A.text, 14)} vs ${clip(R.B.text, 14)}`;
@@ -311,13 +376,16 @@
     const cb = $('#claimsBox'); cb.replaceChildren(
       el('div', { class: `claim a ${R.winner === 'A' ? 'win' : 'lose'}` }, el('b', {}, R.A.label), el('p', {}, input.mode === 'data' ? R.A.item : R.A.text)),
       el('div', { class: `claim b ${R.winner === 'B' ? 'win' : 'lose'}` }, el('b', {}, R.B.label), el('p', {}, input.mode === 'data' ? R.B.item : R.B.text)));
-    $('#verdictText').textContent = R.tie
-      ? `3 대 3 동률! 확신도 합산으로 ${W.label} 승`
-      : `${wScore} 대 ${lScore}${NUM_RO[lScore]} ${W.label} 승!`;
+    const abst = R.x ? ` (기권 ${R.x})` : '';
+    $('#verdictText').textContent = (R.upset ? '🚨 이변! ' : '') + (R.tie
+      ? (R.a + R.b === 0 ? `전원 기권! ${R.tieReason} ${W.label} 승` : `${R.a} 대 ${R.b} 동률${abst}! ${R.tieReason} ${W.label} 승`)
+      : `${wScore} 대 ${lScore}${NUM_RO[lScore]} ${W.label} 승!${abst}`);
+    const sideCls = (v) => (v.side === 'A' ? 'a' : v.side === 'B' ? 'b' : 'x');
     const dots = $('#voteDots'); dots.replaceChildren(...R.votes.map((v) =>
-      el('span', { class: `dot ${v.side === 'A' ? 'a' : 'b'}`, title: `${v.model.name} → ${v.side}` }, AVATAR[v.model.id])));
+      el('span', { class: `dot ${sideCls(v)}`, title: `${v.model.name} → ${v.side === 'X' ? '기권' : v.side}` }, AVATAR[v.model.id])));
     $('#sentence').textContent = `패자 ${J(L.label, '은', '는')} 「${input.penalty}」 벌칙에 처한다.`;
-    $('#stamp').textContent = wScore >= 5 ? '압승' : R.tie ? '신승' : '판결';
+    $('#stamp').textContent = R.upset ? '이변' : wScore - lScore >= 4 ? '압승' : R.tie ? '신승' : '판결';
+    $('#stamp').classList.toggle('upset', !!R.upset);
 
     // 증거 자료 (데이터 모드)
     const ev = $('#evidence');
@@ -326,8 +394,9 @@
       const win = R.cat.window ? `${R.cat.window.from_week} ~ ${R.cat.window.to_week}` : '';
       ev.replaceChildren(el('h3', {}, '📂 증거 자료'),
         ...[R.ia, R.ib].map((it, i) => el('div', { class: `ev-row ${i ? 'b' : 'a'}` },
-          el('b', {}, it.name),
-          el('span', {}, `전체 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`),
+          el('div', { class: 'ev-info' },
+            el('b', {}, it.name),
+            el('span', {}, `전체 ${it.rank}위${prevRankText(it)} · 4주 언급률 ${pct(it.mentionRate)}`)),
           sparkline(it.trend || []))),
         el('p', { class: 'hint' }, `질문: “${R.cat.question || R.cat.name}” · GenRank 최근 4주(${win}) 순위·점수 추이 · 선 그래프 = 주별 GenRank 점수`));
     } else ev.hidden = true;
@@ -336,10 +405,10 @@
     const jury = $('#jury'); jury.replaceChildren();
     R.votes.forEach((v, i) => {
       const side = v.side === 'A' ? R.A : R.B;
-      const li = el('li', { class: `bubble ${v.side === 'A' ? 'a' : 'b'}`, style: `animation-delay:${i * 0.12}s` },
+      const li = el('li', { class: `bubble ${sideCls(v)}`, style: `animation-delay:${i * 0.12}s` },
         avatar(v.model),
         el('div', { class: 'bubble-body' },
-          el('div', { class: 'bubble-head' }, el('b', {}, v.model.name), el('span', { class: `pick ${v.side === 'A' ? 'a' : 'b'}` }, `${side.label} 지지`)),
+          el('div', { class: 'bubble-head' }, el('b', {}, v.model.name), el('span', { class: `pick ${sideCls(v)}` }, v.side === 'X' ? '기권' : `${side.label} 지지`)),
           el('p', {}, v.text),
           v.quote ? el('blockquote', {}, `“${v.quote}”`) : null,
           v.cite ? el('small', {}, `주요 인용 출처: ${v.cite}`) : null));
@@ -489,7 +558,7 @@
     x.fillStyle = '#d6452b'; y += wrap(x, `${R.B.label}: ${R.B.item || R.B.text}`, 100, y + 20, W - 200, 40, 2) + 40;
     x.fillStyle = '#1b1c24'; x.font = F(900, 52); y += wrap(x, $('#verdictText').textContent, 100, y + 50, W - 200, 64, 2) + 50;
     R.votes.forEach((v, i) => {
-      x.fillStyle = v.side === 'A' ? '#2b5cd6' : '#d6452b';
+      x.fillStyle = v.side === 'A' ? '#2b5cd6' : v.side === 'B' ? '#d6452b' : '#9a9aa6';
       x.beginPath(); x.arc(130 + i * 95, y, 36, 0, Math.PI * 2); x.fill();
       x.fillStyle = '#fff'; x.font = F(800, 22); x.textAlign = 'center'; x.fillText(AVATAR[v.model.id], 130 + i * 95, y + 8); x.textAlign = 'left';
     });
@@ -538,6 +607,8 @@
       S.meta = meta; if (Array.isArray(meta.models) && meta.models.length === 6) S.models = meta.models;
       S.categories = cats.categories || [];
       S.profiles = buildProfiles(sources);
+      const basis = { 'category-citations': `카테고리 ${sources.categories || ''}개 답변의 인용 출처를 도메인 단위로 집계`, 'sources-domains': 'GenRank 전체 인용 상위 도메인을 도메인 단위로 집계' }[sources.basis];
+      if (basis) $('#profileHint').textContent = `각 AI가 답변에 인용한 출처를 유형별로 나눈 비중입니다 (${basis}, 합계 100%, genrank.com 제외). 자유 모드에선 이 비중이 각 배심원의 판단 기준이 됩니다.`;
       $('#weekLabel').textContent = meta.weekLabel || `${meta.weekStart} ~ ${meta.weekEnd}`;
       $('#sampleBanner').hidden = !meta.sample;
       $('#catCount').textContent = `(${S.categories.length}${meta.totalCategories ? ` / 전체 ${meta.totalCategories}` : ''}개)`;

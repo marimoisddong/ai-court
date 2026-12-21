@@ -65,6 +65,8 @@ export const API_TYPE_TO_BUCKET = {
 const DOMAIN_RULES = [
   ['community',    /dcinside|fmkorea|theqoo|ruliweb|clien|ppomppu|instiz|reddit|cafe\.naver|cafe\.daum|kin\.naver|inven|arca\.live|mlbpark|bobaedream|todayhumor|quora|everytime/],
   ['blog',         /blog\.naver|tistory|brunch|velog|medium\.com|blogspot|wordpress|post\.naver|blog\./],
+  // 지도·예약·리뷰 목록(API 'directory'·'portal')은 '블로그·리뷰' 버킷으로
+  ['blog',         /map\.naver|place\.naver|m\.place|map\.kakao|place\.map\.kakao|diningcode|catchtable|mangoplate|siksin|daangn|tripadvisor|yelp|modoodoc|goodoc/],
   ['encyclopedia', /wikipedia|namu\.wiki|terms\.naver|doopedia|encykorea|britannica|wiki/],
   ['video',        /youtube|youtu\.be|tiktok|instagram|tv\.naver|chzzk|twitch/],
   ['commerce',     /coupang|11st|gmarket|auction\.co|danawa|ssg\.com|musinsa|shopping\.naver|smartstore|amazon|oliveyoung|kurly|baemin|yogiyo|29cm/],
@@ -110,4 +112,40 @@ export function lastWeekKST(now = new Date()) {
     weekEnd: f(end),
     weekLabel: `${f(start)} ~ ${f(end)}`,
   };
+}
+
+// 성향 프로필에서 뺄 도메인: 측정 주체 자신(GenRank)은 순환 인용이라 제외
+export const PROFILE_EXCLUDE = /(^|\.)genrank\.(com|io|app)$/;
+
+/**
+ * 인용 행 목록 → 모델별 출처 유형 비중 (인용 수 기준, 합계 = 1)
+ * rows: [{ model: '6개 id 중 하나', domain, type(API 힌트), count }]
+ * 도메인 규칙이 API 유형보다 우선한다 (blog.naver.com이 'portal'로 와도 블로그로 집계).
+ */
+export function profileFromCitations(rows) {
+  const acc = {};
+  for (const r of rows) {
+    const dom = String(r.domain || '').toLowerCase().replace(/^www\./, '');
+    if (!r.model || !dom || PROFILE_EXCLUDE.test(dom)) continue;
+    const cnt = Number(r.count) || 0;
+    if (cnt <= 0) continue;
+    const type = classifySource(dom, r.type);
+    const m = (acc[r.model] ??= { total: 0, byType: {}, domains: new Map() });
+    m.total += cnt;
+    m.byType[type] = (m.byType[type] || 0) + cnt;
+    const d = m.domains.get(dom) || { domain: dom, type, count: 0 };
+    d.count += cnt;
+    m.domains.set(dom, d);
+  }
+  const out = {};
+  for (const [id, m] of Object.entries(acc)) {
+    const share = {};
+    for (const t of SOURCE_TYPES) share[t] = Math.round(((m.byType[t] || 0) / m.total) * 1e4) / 1e4;
+    out[id] = {
+      total: m.total,
+      share,
+      topDomains: [...m.domains.values()].sort((a, b) => b.count - a.count || a.domain.localeCompare(b.domain)).slice(0, 8),
+    };
+  }
+  return out;
 }

@@ -30,7 +30,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  MODELS, SOURCE_TYPES, normModel, classifySource, API_TYPE_TO_BUCKET,
+  MODELS, SOURCE_TYPES, normModel, classifySource, API_TYPE_TO_BUCKET, profileFromCitations,
   genrankWeekEnd,
 } from './models.mjs';
 import { PRIORITY_CATEGORY_KEYS } from './category-priority.mjs';
@@ -223,50 +223,21 @@ function selectCategories(catsRes, limitOverride = LIMIT) {
   return picked.slice(0, LIMIT);
 }
 
-/** /sources 응답 → sources.json (모델별 7유형 비중 + 상위 인용 도메인) */
+/**
+ * /sources 응답 → sources.json (모델별 7유형 비중 + 상위 인용 도메인)
+ * v2: API의 유형별 응답 수(types[].by_model)는 한 응답이 여러 유형에 중복으로 집계되고
+ *     blog.naver.com을 'portal'(→뉴스)로 분류해 성향이 왜곡됐다. 도메인별 인용 수에
+ *     도메인 규칙을 적용해 직접 집계한다 (합계 = 100%, genrank.com 제외).
+ */
 function buildSourceProfile(src) {
-  const answers = {};
-  for (const s of src?.surfaces || []) {
-    const id = normModel(s.model_id);
-    if (id) answers[id] = Number(s.answers) || 0;
-  }
-  const bucketResp = {};
-  for (const t of src?.types || []) {
-    const bucket = API_TYPE_TO_BUCKET[t.type];
-    if (!bucket) continue; // 'other'(미분류)는 7유형 비중에서 제외
-    for (const bm of t.by_model || []) {
-      const id = normModel(bm.model_id);
-      if (!id) continue;
-      bucketResp[id] = bucketResp[id] || {};
-      bucketResp[id][bucket] = (bucketResp[id][bucket] || 0) + (Number(bm.responses) || 0);
-    }
-  }
-  const domainMap = {};
+  const rows = [];
   for (const d of src?.domains || []) {
-    const type = classifySource(d.domain, d.type);
     for (const bm of d.by_model || []) {
-      const id = normModel(bm.model_id);
-      const cnt = Number(bm.responses) || 0;
-      if (!id || cnt <= 0) continue;
-      const m = (domainMap[id] ??= new Map());
-      const cur = m.get(d.domain) || { domain: d.domain, type, count: 0 };
-      cur.count += cnt;
-      m.set(d.domain, cur);
+      rows.push({ model: normModel(bm.model_id), domain: d.domain, type: d.type, count: Number(bm.responses) || 0 });
     }
   }
-  const models = {};
-  for (const m of MODELS) {
-    const ans = answers[m.id] || 0;
-    const share = {};
-    for (const t of SOURCE_TYPES) share[t] = ans > 0 ? round4((bucketResp[m.id]?.[t] || 0) / ans) : 0;
-    const sum = Object.values(share).reduce((a, b) => a + b, 0);
-    if (sum <= 0) continue; // 데이터 없는 모델은 프론트에서 평균으로 대체
-    const topDomains = [...(domainMap[m.id]?.values() || [])]
-      .sort((a, b) => b.count - a.count || a.domain.localeCompare(b.domain))
-      .slice(0, 8);
-    models[m.id] = { total: ans, share, topDomains };
-  }
-  return { models, weekStart: src?.week_start || null, scope: src?.scope || null };
+  const models = profileFromCitations(rows);
+  return { models, weekStart: src?.week_start || null, scope: src?.scope || null, basis: 'sources-domains' };
 }
 
 /** /categories/{key}/citations → { 모델id: [{domain,type,count}] } (상위 5개) */
@@ -410,7 +381,7 @@ async function loadWeeklyMeta(editionWeek) {
   if (!FORCE && existsSync(cacheFile)) {
     try {
       const c = JSON.parse(await readFile(cacheFile, 'utf8'));
-      if (c && c.editionWeek === editionWeek && c.panel && c.sourceProfile) cached = c;
+      if (c && c.editionWeek === editionWeek && c.panel && c.sourceProfile && c.sourceProfile.basis) cached = c;
     } catch {}
   }
   if (cached) {
@@ -422,7 +393,7 @@ async function loadWeeklyMeta(editionWeek) {
     id: normModel(m.model_id), modelId: m.model_id, name: m.name, provider: m.provider, weight: m.weight,
   }));
   applyPanelToModels(panel);
-  const srcRes = await api('/sources', { params: { limit: 100 }, rawName: 'sources' });
+  const srcRes = await api('/sources', { params: { limit: Number(process.env.SOURCES_LIMIT || 100) }, rawName: 'sources' });
   const sourceProfile = buildSourceProfile(srcRes);
   if (!Object.keys(sourceProfile.models || {}).length) throw new Error('/sources 응답에서 모델별 출처 비중을 만들지 못했습니다');
   const out = { editionWeek, panel, sourceProfile, savedAt: new Date().toISOString() };
@@ -465,7 +436,7 @@ async function finalize(selected, catsRes, editionWeek, sourceProfile, panel, fu
   index.sort((a, b) => a.group.localeCompare(b.group, 'ko') || a.name.localeCompare(b.name, 'ko'));
 
   await writeFile(path.join(DATA_DIR, 'categories.json'), JSON.stringify({ categories: index }) + '\n');
-  await writeFile(path.join(DATA_DIR, 'sources.json'), JSON.stringify({ models: sourceProfile.models, weekStart: sourceProfile.weekStart }) + '\n');
+  await writeFile(path.join(DATA_DIR, 'sources.json'), JSON.stringify({ models: sourceProfile.models, weekStart: sourceProfile.weekStart, basis: sourceProfile.basis || null }) + '\n');
 
   const weekEnd = genrankWeekEnd(editionWeek);
   const meta = {

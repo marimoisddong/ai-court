@@ -12,10 +12,10 @@
 원고·피고의 주장만으로 판결합니다. AI 배심원마다 **GenRank.com 한국어 인덱스 `GET /sources`** 가 집계한 **인용 출처 유형 비중**이 다르고, 이 비중이 4가지 판단축 가중치가 됩니다.
 
 - **계산법**
-  1. `/sources?language=ko&limit=100`의 `types[].by_model[].responses`(그 서비스의 답변 중 그 유형 사이트를 인용한 답변 수)를 `surfaces[].answers`(그 서비스의 그 주 답변 수)로 나눠 유형별 비중을 구합니다.
-  2. API의 9개 `type` 중 `other`(미분류)는 비중에서 빼고, 나머지 8개를 화면의 7유형으로 묶습니다: `public`→**공식·공공**, `reference`→**백과·참고**, `media`·`portal`→**뉴스·포털**, `directory`→**블로그·리뷰**, `community`→**커뮤니티**, `social`→**영상·SNS**, `shopping`→**쇼핑**. (7유형 합이 1이 되도록 프론트에서 정규화)
+  1. AI별 **인용 출처 비중**: 각 AI가 답변에 인용한 사이트를 **도메인 단위 인용 수**로 세어 7유형(공식·공공 / 백과·참고 / 뉴스·포털 / 블로그·리뷰 / 커뮤니티 / 영상·SNS / 쇼핑)으로 나눕니다. 합계는 100%입니다. 도메인 규칙(`scripts/models.mjs`)이 API의 `type`보다 우선합니다. 예를 들어 `blog.naver.com`은 API에서 `portal`로 오지만 **블로그·리뷰**로 셉니다. 측정 주체인 `genrank.com`은 순환 인용이라 뺍니다. 주간 수집 때는 `/sources`의 상위 도메인으로, 키 없이 다시 만들 때는 `node scripts/rebuild-sources.mjs`로 카테고리별 `citations`를 합쳐 계산합니다. 현재 `sources.json`은 카테고리 125개의 인용을 집계한 값입니다.
+  2. 배심원 **성향 라벨**은 비중이 가장 큰 유형이 아니라 **6명 평균 대비 가장 두드러진 출처군**으로 정합니다. 그래서 네이버 AI탭은 쇼핑이 평균의 약 4배라 "쇼핑·실속형"이 됩니다. 심사평에서 "출처 41%인 제가…"처럼 수치를 내세우는 문장은 그 출처군이 해당 AI의 강점(6명 평균 이상)일 때만 씁니다.
   3. 배심원별 4축 가중치: 논리(공식+백과+뉴스×0.5), 공감(블로그+커뮤니티×0.5), 트렌드(커뮤니티×0.6+영상+뉴스×0.5), 실속(쇼핑+블로그×0.3). 각 가중치는 6명 평균과의 차이를 4배로 키워 개성을 살립니다(최소 0.05).
-  4. 각 주장은 키워드 사전으로 논리·공감·트렌드·실속·관계규범 점수(0~1)를 받고, 문장 명확성 보너스, 과격 표현·느낌표 남발 감점, 입력 문장으로 고정된 배심원 취향(±0.25)을 더합니다. 배심원은 점수가 높은 쪽에 한 표를 던집니다. 3:3이면 확신도(점수 차) 합이 큰 쪽이 이깁니다.
+  4. 각 주장은 키워드 사전으로 논리·공감·트렌드·실속·관계규범 점수(0~1)를 받고, 문장 명확성 보너스, 과격 표현·느낌표 남발 감점, 입력 문장으로 고정된 배심원 취향(±0.25)을 더합니다. 배심원은 점수가 높은 쪽에 한 표를 던집니다. 3:3이면 점수 차 합이 큰 쪽이 이깁니다(재판장 직권). 한 판결 안에서는 같은 심사평 문장과 같은 키워드를 두 번 쓰지 않습니다.
   5. 같은 입력이면 항상 같은 판결이 나옵니다(FNV-1a 해시 기반 결정적 난수).
 
 ### 🏆 데이터 배틀 모드
@@ -23,7 +23,7 @@
 
 - **계산법 및 출처 데이터**
   - `GET /categories/{key}/rankings?language=ko&limit=20` → 최신 주 순위·GenRank 점수·**전주 대비 순위 변동(`previous_rank`)**.
-  - `GET /categories/{key}/matrix?language=ko&limit=20` → **최근 4주(예: 2026-11-29 ~ 2026-12-20) 서비스별 언급률**: `cells[].mentions / trials`를 그 AI의 언급률(`byModel`)로, `total.mentions / total.trials`를 전체 언급률(`mentionRate`)로 씁니다. 배심원은 자기 서비스의 언급률이 높은 쪽에 투표하고, 같으면 전체 순위가 높은 쪽에 투표합니다.
+  - `GET /categories/{key}/matrix?language=ko&limit=20` → **최근 4주(예: 2026-11-29 ~ 2026-12-20) 서비스별 언급률**: `cells[].mentions / trials`를 그 AI의 언급률(`byModel`)로, `total.mentions / total.trials`를 전체 언급률(`mentionRate`)로 씁니다. 배심원은 자기 서비스의 언급률이 높은 쪽에 투표하고, **같으면 기권**합니다(언급률이 5% 단위라 동률이 잦은데, 예전처럼 순위가 높은 쪽에 몰아주면 상위 순위가 97.7% 이기는 뻔한 게임이 됨). 표가 같으면 GenRank 종합 점수(`score`)로 가리고, **순위가 낮은 쪽이 이기면 "🚨 이변!"** 으로 표시합니다. 현재 데이터로 가능한 23,750개 조합 중 이변은 약 10.7%입니다.
   - `GET /categories/{key}/history?language=ko&weeks=4&top=20` → **최근 4주 주별 순위·점수 추이**(`rankTrend`·`trend`). 심사평에 "최근 4주 2위→1위 ▲1"처럼 표시하고 증거 카드에 점수 추이 선 그래프를 그립니다.
   - `GET /categories/{key}/questions?language=ko&limit=20` → 대표 질문(활성 질문 중 `rank.score` 최고) 선택 → `GET /questions/results?language=ko&slugs=...`로 **AI 6개의 실제 답변 발췌(`response_text`)** 를 심사평에 인용합니다.
   - `GET /categories/{key}/citations?language=ko&limit=15&urls=0` → 이 카테고리에서 그 AI가 가장 많이 인용한 **대표 인용 도메인**을 심사평 하단에 표시합니다.
@@ -52,6 +52,7 @@
 │   ├── fetch-genrank.mjs       # GenRank API v2 수집 (Node 20, 의존성 없음, 이어받기 지원)
 │   ├── models.mjs              # 6개 모델·API model_id 매핑, 출처 유형 매핑, 주 계산
 │   ├── category-priority.mjs   # 미리 수집할 카테고리 125개 우선순위
+│   ├── rebuild-sources.mjs     # API 키 없이 data/<카테고리>.json의 citations로 sources.json 재집계
 │   └── make-sample-data.mjs    # API 키 없이 체험용 샘플 데이터 생성
 ├── .github/workflows/refresh-data.yml   # 매주 월 06:00 KST 자동 갱신 + 수동 실행
 ├── package.json
