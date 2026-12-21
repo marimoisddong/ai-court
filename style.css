@@ -45,7 +45,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* 폼 */
 .field { display: block; margin-bottom: 12px; }
 .field > span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; font-weight: 600; }
-.field em, summary em { font-style: normal; color: #6f7186; font-weight: 400; }
+.field em, summary em { font-style: normal; color: #8f91a6; font-weight: 400; }
 input, select, textarea {
   width: 100%; background: #12131a; border: 1px solid var(--line); border-radius: 12px;
   padding: 11px 12px; font-size: 16px; outline: none; transition: border-color .15s;
@@ -209,3 +209,9 @@ textarea { resize: vertical; min-height: 84px; }
 
 /* ── 실데이터 연결 안내 ── */
 .link-note { background: rgba(126, 226, 168, .1); border: 1px solid rgba(126, 226, 168, .35); color: #b9f0cf; border-radius: 12px; padding: 10px 12px; font-size: 13.5px; margin: 0 0 12px; word-break: keep-all; }
+
+/* ── 접근성: 키보드 포커스 링 ── */
+button:focus-visible, .chip:focus-visible, summary:focus-visible, a:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+/* 측정 모델 표기 / 심사평 고지 */
+.api { font-weight: 500; font-size: 11px; color: var(--muted); }
+.jury-note { font-size: 12px; color: var(--muted); margin: -4px 0 10px; word-break: keep-all; }

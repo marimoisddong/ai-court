@@ -26,6 +26,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <noscript><p class="sample-banner">이 서비스는 자바스크립트가 필요해요. 브라우저 설정에서 켜 주세요.</p></noscript>
   <div id="sampleBanner" class="sample-banner" hidden>🧪 샘플 데이터로 체험 중이에요 — 수치는 실제 GenRank 값이 아닙니다</div>
 
   <header class="hero">
@@ -63,7 +64,7 @@
         <div class="field">
           <span>카테고리 <em id="catCount"></em></span>
           <div class="search-row">
-            <input id="catSearch" type="search" placeholder="카테고리·브랜드 검색 (예: 맥주, 신라면)" enterkeyhint="search" />
+            <input id="catSearch" type="search" aria-label="카테고리·브랜드 검색" placeholder="카테고리·브랜드 검색 (예: 맥주, 신라면)" enterkeyhint="search" />
             <button type="button" id="randomMatch" class="btn-random" title="랜덤 매치업">🎲 랜덤</button>
           </div>
           <p class="search-msg" id="searchMsg" aria-live="polite"></p>
@@ -73,15 +74,15 @@
 
       <div class="parties">
         <div class="party a">
-          <div class="party-head"><b>원고 A</b><input id="nameA" maxlength="10" placeholder="이름 (선택)" /></div>
-          <textarea id="claimA" class="mode-free" rows="3" maxlength="120" placeholder="주장을 1~3줄로 적어주세요"></textarea>
-          <select id="itemA" class="mode-data" hidden></select>
+          <div class="party-head"><b>원고 A</b><input id="nameA" maxlength="10" placeholder="이름 (선택)" aria-label="원고 이름" /></div>
+          <textarea id="claimA" aria-label="원고 주장" class="mode-free" rows="3" maxlength="120" placeholder="주장을 1~3줄로 적어주세요"></textarea>
+          <select id="itemA" class="mode-data" aria-label="원고 대상" hidden></select>
         </div>
         <div class="vs">VS</div>
         <div class="party b">
-          <div class="party-head"><b>피고 B</b><input id="nameB" maxlength="10" placeholder="이름 (선택)" /></div>
-          <textarea id="claimB" class="mode-free" rows="3" maxlength="120" placeholder="반박을 1~3줄로 적어주세요"></textarea>
-          <select id="itemB" class="mode-data" hidden></select>
+          <div class="party-head"><b>피고 B</b><input id="nameB" maxlength="10" placeholder="이름 (선택)" aria-label="피고 이름" /></div>
+          <textarea id="claimB" aria-label="피고 주장" class="mode-free" rows="3" maxlength="120" placeholder="반박을 1~3줄로 적어주세요"></textarea>
+          <select id="itemB" class="mode-data" aria-label="피고 대상" hidden></select>
         </div>
       </div>
 
@@ -89,7 +90,7 @@
         <legend>패자 벌칙</legend>
         <label><input type="radio" name="pmode" value="random" checked /> 🎲 랜덤</label>
         <label><input type="radio" name="pmode" value="custom" /> ✍️ 직접 입력</label>
-        <input id="penaltyCustom" maxlength="40" placeholder="예: 다음 데이트 밥값 내기" hidden />
+        <input id="penaltyCustom" aria-label="벌칙 직접 입력" maxlength="40" placeholder="예: 다음 데이트 밥값 내기" hidden />
       </fieldset>
 
       <button type="submit" class="btn-primary" id="judgeBtn">⚖️ 판결 선고</button>
@@ -124,6 +125,7 @@
       <div id="evidence" class="card evidence" hidden></div>
 
       <h3 class="jury-title">🧑‍⚖️ 배심원 심사평</h3>
+      <p class="jury-note">※ 심사평은 각 AI의 GenRank 인용·언급 데이터로 만든 문장이며, 해당 AI가 직접 한 말이 아닙니다. 따옴표(“ ”) 안만 실제 답변 발췌입니다.</p>
       <ul id="jury" class="jury"></ul>
 
       <div class="actions">

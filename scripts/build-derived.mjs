@@ -62,17 +62,23 @@ export async function buildDerived(dataDir) {
   }
 
   // 2) 이름 색인 + 3) 순위 역전
-  const entries = [];
+  // 색인 v2: { cats: [key...], items: [[카테고리 번호, 이름, 순위, [추가 별칭...]]] } — 키 반복을 없애 용량 절반 이하
+  const catKeys = [];
+  const items = [];
   const reversals = [];
   for (const c of kept) {
     const fp = path.join(dataDir, `${c.key}.json`);
     if (!existsSync(fp)) continue;
     const d = JSON.parse(await readFile(fp, 'utf8'));
-    const items = d.items || [];
-    for (const it of items) for (const a of aliasesOf(it.name)) entries.push([a, c.key, it.name, it.rank]);
+    const list = d.items || [];
+    const ci = catKeys.push(c.key) - 1;
+    for (const it of list) {
+      const extra = aliasesOf(it.name).filter((a) => a !== it.name);
+      items.push(extra.length ? [ci, it.name, it.rank, extra] : [ci, it.name, it.rank]);
+    }
 
     // 이번 주 순위가 뒤집힌 쌍: a가 b를 제쳤다 (이번 주 a<b, 지난주 a>b), 상위 6위 안에서만
-    const top = items.filter((x) => x.rank <= 6 && typeof x.previousRank === 'number');
+    const top = list.filter((x) => x.rank <= 6 && typeof x.previousRank === 'number');
     for (const a of top) for (const b of top) {
       if (a.rank < b.rank && a.previousRank > b.previousRank) {
         const jump = a.previousRank - a.rank;
@@ -85,9 +91,7 @@ export async function buildDerived(dataDir) {
       }
     }
   }
-  // 긴 별칭부터 매칭되도록 정렬
-  entries.sort((x, y) => y[0].length - x[0].length || x[3] - y[3]);
-  await writeFile(path.join(dataDir, 'items-index.json'), JSON.stringify({ v: 1, entries }) + '\n');
+  await writeFile(path.join(dataDir, 'items-index.json'), JSON.stringify({ v: 2, cats: catKeys, items }) + '\n');
 
   // 카테고리·그룹이 겹치지 않게 상위 몇 개만
   reversals.sort((x, y) => y.score - x.score || x.key.localeCompare(y.key));
@@ -99,7 +103,8 @@ export async function buildDerived(dataDir) {
   }
   await writeFile(path.join(dataDir, 'highlights.json'), JSON.stringify({ reversals: picked }, null, 1) + '\n');
 
-  return { kept: kept.length, removed: removed.map((c) => c.key), aliases: entries.length, reversals: reversals.length, picked: picked.length };
+  const aliasCount = items.reduce((n, it) => n + 1 + (it[3]?.length || 0), 0);
+  return { kept: kept.length, removed: removed.map((c) => c.key), aliases: aliasCount, reversals: reversals.length, picked: picked.length };
 }
 
 // 단독 실행

@@ -19,10 +19,10 @@
   const OPENERS = {
     chatgpt: ['정리해 드릴게요.', '핵심만 말하면,', '결론부터 말씀드리면,'],
     claude: ['양쪽 다 일리는 있지만,', '조심스럽게 말하자면,', '두 분 입장 모두 이해하지만,'],
-    gemini: ['검색해 보니,', '여러 출처를 종합하면,', '최신 자료 기준으로,'],
-    naver_briefing: ['블로그 후기 종합 결과,', '네이버 브리핑입니다.', '후기 수백 개를 읽어 보니,'],
-    naver_aitab: ['카페·지식iN 여론상,', 'AI탭이 정리했어요:', '커뮤니티 반응 보면,'],
-    google_aio: ['AI 개요:', '요약하면 —', '웹 전반을 보면,'],
+    gemini: ['영상·뉴스파로서 말하자면,', '제 출처 성향으로 보면,', '판단해 보면,'],
+    naver_briefing: ['블로그파로서 말하자면,', '네이버 브리핑입니다.', '후기 감성으로 보면,'],
+    naver_aitab: ['실속파 AI탭 의견:', 'AI탭이 정리했어요:', '현실적으로 보면,'],
+    google_aio: ['AI 개요:', '요약하면 —', '한 줄로 정리하면,'],
   };
 
   const PENALTIES = [
@@ -141,7 +141,7 @@
       const bar = el('div', { class: 'stack' }, ...Object.keys(TYPE_LABEL).map((t) =>
         el('i', { style: `width:${(p.share[t] * 100).toFixed(1)}%;background:${TYPE_COLOR[t]}`, title: `${TYPE_LABEL[t]} ${pct(p.share[t])}` })));
       box.append(el('div', { class: 'prof' },
-        el('div', { class: 'prof-head' }, avatar(p), el('b', {}, p.name), el('span', { class: 'arch' }, p.arch)),
+        el('div', { class: 'prof-head' }, avatar(p), el('b', {}, p.name, p.apiName ? el('small', { class: 'api' }, ` ${p.apiName}`) : null), el('span', { class: 'arch' }, p.arch)),
         bar,
         el('div', { class: 'prof-meta' },
           `공식·백과 ${pct(p.groups.official)} · 커뮤·블로그 ${pct(p.groups.community)} · 뉴스·영상 ${pct(p.groups.trend)} · 쇼핑 ${pct(p.groups.shop)}`,
@@ -171,16 +171,18 @@
 
   function judgeFree(A, B) {
     const fa = analyze(A.text), fb = analyze(B.text);
-    const seedBase = `${A.text}|${B.text}`;
+    const seedBase = [A.text, B.text].sort().join('|'); // 순서와 무관한 시드
     const keys = ['logic', 'heart', 'trend', 'practical', 'norm'];
     const votes = S.profiles.map((p) => {
       const score = (an, side) => {
         let s = an.clarity - an.shout - an.rude * (p.id === 'claude' ? 0.45 : 0.25);
         for (const k of keys) s += p.w[k] * an.f[k];
-        return s + (seeded(`${p.id}|${side}|${seedBase}`) - 0.5) * 0.5; // 배심원 개인 취향(결정적 난수)
+        // 배심원 개인 취향(결정적 난수): 자리(A/B)가 아니라 '이 주장 vs 저 주장'에 묶어 순서를 바꿔도 같은 값
+        return s + (seeded(`${p.id}|${side === 'A' ? A.text : B.text}|vs|${side === 'A' ? B.text : A.text}`) - 0.5) * 0.5;
       };
       const sa = score(fa, 'A'), sb = score(fb, 'B');
-      const side = sa >= sb ? 'A' : 'B';
+      // 완전 동점이면 주장 텍스트로 정해서 자리와 무관하게
+      const side = sa !== sb ? (sa > sb ? 'A' : 'B') : (A.text <= B.text ? 'A' : 'B');
       const [win, lose] = side === 'A' ? [fa, fb] : [fb, fa];
       // 이 배심원이 결정적으로 본 포인트
       let best = 'vibe', bestV = 0.06;
@@ -268,8 +270,20 @@
   function loadIndex() {
     if (!S.index) {
       S.index = getJSON('data/items-index.json')
-        .then((j) => (j.entries || []).filter((e) => S.catKeys.has(e[1])))
-        .catch(() => []);
+        .then((j) => {
+          let entries = j.entries || [];
+          if (j.v === 2) {
+            entries = [];
+            for (const [ci, name, rank, extra] of j.items || []) {
+              const key = j.cats[ci];
+              entries.push([name, key, name, rank]);
+              for (const a of extra || []) entries.push([a, key, name, rank]);
+            }
+          }
+          // 긴 별칭부터 매칭
+          return entries.filter((e) => S.catKeys.has(e[1])).sort((x, y) => y[0].length - x[0].length || x[3] - y[3]);
+        })
+        .catch(() => { S.index = null; return []; });
     }
     return S.index;
   }
@@ -319,14 +333,15 @@
   function excerpt(text, name) {
     if (!text) return null;
     const clean = String(text).replace(/^\[샘플 응답\]\s*/, '');
-    const sents = clean.split(/(?<=[.!?。])\s+|\n+/).map((x) => x.trim()).filter(Boolean);
+    // (주의) lookbehind 정규식은 iOS 16.3 이하 사파리에서 문법 오류 → 앱 전체가 안 뜸. 쓰지 말 것
+    const sents = clean.replace(/([.!?。])\s+/g, '$1\n').split(/\n+/).map((x) => x.trim()).filter(Boolean);
     let hit = sents.find((x) => x.includes(name)) || null;
     if (!hit) {
       const toks = String(name).split(/\s+/).filter((t) => t.length >= 2).sort((a, b) => b.length - a.length);
       for (const t of toks) { hit = sents.find((x) => x.includes(t)) || null; if (hit) break; }
     }
     if (!hit) return null;
-    const tidy = hit.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\[강조 표시 (?:시작|끝)\]/g, '').replace(/^[\s*\-•·]+/, '').replace(/\s+/g, ' ').trim();
+    const tidy = hit.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\[강조 표시 (?:시작|끝)\]/g, '').replace(/^[\s*\-•·]+/, '').replace(/\s*\[\d+\]/g, '').replace(/\s+/g, ' ').trim();
     // 대상 이름이 문장 뒤쪽에 있으면 이름 앞 20자부터 보여 줘서 이름이 잘리지 않게
     const toks = [name, ...String(name).split(/\s+/).filter((t) => t.length >= 2)];
     const at = Math.max(-1, ...toks.map((t) => tidy.indexOf(t)).filter((i) => i >= 0).slice(0, 1));
@@ -352,6 +367,7 @@
       return { model: p, side, conf: Math.abs(ra - rb), ra, rb };
     });
     const scoreOf = (it) => (typeof it.score === 'number' ? it.score : -it.rank);
+    const usedAngles = new Set(); // 한 판결 안에서 같은 각도 반복 금지
     return finalize(votes, A, B, (v) => {
       const op = pickBy(OPENERS[v.model.id], `${v.model.id}|${cat.key}|${A.item}|${B.item}`);
       if (v.side === 'X') {
@@ -362,21 +378,56 @@
         const t = v.ra === 0 ? `${op} 제 답변에는 ${A.item}도 ${B.item}도 한 번도 안 나왔어요. 판단할 근거가 없어 기권합니다.` : pickBy(ABST, `${v.model.id}|x|${cat.key}`);
         return { text: t, quote: null, cite: null };
       }
-      const W = v.side === 'A' ? A : B;
-      const wi = v.side === 'A' ? ia : ib;
+      const W = v.side === 'A' ? A : B, Lo = v.side === 'A' ? B : A;
+      const wi = v.side === 'A' ? ia : ib, li = v.side === 'A' ? ib : ia;
+      const wr = v.side === 'A' ? v.ra : v.rb, lr = v.side === 'A' ? v.rb : v.ra;
+      const w = W.item, l = Lo.item, n = pct(wr), m = pct(lr);
+      const gap = Math.round(Math.abs(wr - lr) * 100);
       // 최근 4주 순위 추이 (GenRank /history의 rankTrend: 주별 순위)
       const rt = (wi.rankTrend || []).filter((x) => typeof x === 'number');
       const r0 = rt.length >= 2 ? rt[0] : null, rN = rt.length >= 2 ? rt[rt.length - 1] : null;
-      const trTxt = r0 == null ? '최근 4주 추이 데이터 없음'
-        : r0 === rN ? `최근 4주 ${rN}위 유지`
-        : rN < r0 ? `최근 4주 ${r0}위→${rN}위 ▲${r0 - rN}`
-        : `최근 4주 ${r0}위→${rN}위 ▼${rN - r0}`;
-      const q = excerpt(cat.responses?.[v.model.id], W.item);
+      const q = excerpt(cat.responses?.[v.model.id], w);
       const cite = cat.citations?.[v.model.id]?.[0]?.domain;
-      return {
-        text: `${op} 최근 4주 답변에서 ${A.item} 언급률 ${pct(v.ra)} vs ${B.item} ${pct(v.rb)} — ${W.item}${josa(W.item, '이', '가')} 앞섭니다 (${trTxt}).`,
-        quote: q, cite,
-      };
+      const ga = (x) => J(x, '이', '가'), eun = (x) => J(x, '은', '는');
+
+      // 배심원마다 다른 근거(각도)로 말하게: 언급률 격차 / 순위 추이 / 전주 대비 / 전체 평균 대비 / 0회 언급 / 성향
+      const ANGLES = [
+        () => (gap >= 15 ? `비교가 안 돼요. ${w} ${n}, ${l} ${m}로 ${gap}%p 차이입니다.`
+          : gap <= 5 ? `근소합니다. ${w} ${n} vs ${l} ${m}, ${gap}%p 차이로 ${w} 손.`
+          : `제 답변에서 ${w} ${n} vs ${l} ${m}, ${gap}%p 차이로 ${ga(w)} 앞섭니다.`),
+        () => (r0 == null ? null
+          : rN < r0 ? `${eun(w)} 최근 4주 ${r0}위→${rN}위로 올라오는 중이에요. 제 답변에서도 ${w} ${n} vs ${l} ${m}.`
+          : rN > r0 ? `${eun(w)} 최근 4주 ${r0}위→${rN}위로 주춤하지만, 제 답변에선 여전히 ${w} ${n} vs ${l} ${m}로 우세합니다.`
+          : `${eun(w)} 최근 4주 내내 ${rN}위를 지켰고, 제 답변에서도 ${w} ${n} vs ${l} ${m}로 앞섭니다.`),
+        () => (wi.previousRank == null ? null
+          : wi.rank > li.rank ? `이번 주 순위는 ${ga(l)} ${li.rank}위로 위지만(${w} ${wi.rank}위), 제 답변에선 ${w} ${n} vs ${l} ${m}로 뒤집힙니다.`
+          : `${eun(w)} 이번 주 ${wi.rank}위(전주 ${wi.previousRank}위), ${eun(l)} ${li.rank}위예요. 제 답변에서도 ${w} ${n} vs ${l} ${m}.`),
+        () => {
+          const ow = wi.mentionRate ?? 0, ol = li.mentionRate ?? 0;
+          if (ow < ol) return `AI 6곳 전체로는 ${l} ${pct(ol)} vs ${w} ${pct(ow)}로 ${ga(l)} 앞서지만, 제 답변에선 ${w} ${n} vs ${m}로 반대예요.`;
+          const og = Math.round((ow - ol) * 100);
+          return `AI 6곳 전체로는 ${w} ${pct(ow)} vs ${l} ${pct(ol)}인데, 제 답변에선 ${n} vs ${m}로 ${gap > og ? '차이가 더 벌어졌어요' : gap < og ? '차이가 좁지만 그래도' : '같은 흐름이에요'}. ${w} 지지.`;
+        },
+        () => (lr === 0 ? `제 답변엔 ${ga(l)} 한 번도 안 나왔어요. ${w} ${n}로 완승.` : null),
+        () => `${v.model.arch ? `${v.model.arch}인 ` : ''}제 답변 기준으로는 ${w} ${n}, ${l} ${m}. ${w} 지지합니다.`,
+        // 예비 각도 (위 각도가 데이터가 없어 빠질 때)
+        () => `한 줄 판결: ${w} ${n}, ${l} ${m}. 숫자가 ${w} 편입니다.`,
+        () => `${l}도 선전했지만(${m}), 제 답변 속 존재감은 ${w}(${n}) 쪽이 더 큽니다.`,
+      ];
+      const idx = Math.max(0, S.profiles.indexOf(v.model));
+      // 0회 언급이면 그 각도를 먼저 시도, 아니면 배심원 순서+대결별 시드로 시작 각도를 돌림
+      const order = [];
+      if (lr === 0) order.push(4);
+      const start = (idx + hash(`${cat.key}|${A.item}|${B.item}`)) % ANGLES.length;
+      for (let k = 0; k < ANGLES.length; k++) order.push((start + k) % ANGLES.length);
+      let text = null;
+      for (const ai of order) {
+        if (usedAngles.has(ai)) continue;
+        const t = ANGLES[ai]();
+        if (t) { usedAngles.add(ai); text = t; break; }
+      }
+      if (!text) text = ANGLES[0]();
+      return { text: `${op} ${text}`, quote: q, cite };
     }, {
       ia, ib,
       // 표가 같으면 GenRank 종합 점수로 결정
@@ -400,7 +451,7 @@
       else {
         const ca = votes.filter((v) => v.side === 'A').reduce((s, v) => s + v.conf, 0);
         const cb = votes.filter((v) => v.side === 'B').reduce((s, v) => s + v.conf, 0);
-        winner = ca >= cb ? 'A' : 'B';
+        winner = ca !== cb ? (ca > cb ? 'A' : 'B') : (String(A.text ?? A.item) <= String(B.text ?? B.item) ? 'A' : 'B');
         tieReason = '재판장 직권(점수 차)으로';
       }
     }
@@ -425,7 +476,10 @@
       : input.topic || (R.linked ? `${R.A.item} vs ${R.B.item}` : `${clip(R.A.text, 14)} vs ${clip(R.B.text, 14)}`);
     const ln = $('#linkNote');
     ln.hidden = !R.linked;
+    const staleWeek = input.week && S.meta?.weekStart && input.week !== S.meta.weekStart;
+    if (staleWeek) ln.hidden = false;
     if (R.linked) ln.textContent = `🔗 주장 속 「${R.A.item}」·${J(`「${R.B.item}」`, '을', '를')} GenRank 「${R.cat.name}」 데이터에서 찾았어요. AI 6곳의 실제 답변 데이터로 판결합니다.`;
+    if (staleWeek) ln.textContent = `${R.linked ? `${ln.textContent} ` : ''}🗓 ${input.week} 주차에 공유된 판결이라 최신 ${S.meta.weekStart} 주차 데이터로 다시 계산했어요. 결과가 달라졌을 수 있어요.`;
 
     $('#caseNo').textContent = caseNo(JSON.stringify(input));
     $('#caseTitle').textContent = `사건: ${title}`;
@@ -464,7 +518,7 @@
       const li = el('li', { class: `bubble ${sideCls(v)}`, style: `animation-delay:${i * 0.12}s` },
         avatar(v.model),
         el('div', { class: 'bubble-body' },
-          el('div', { class: 'bubble-head' }, el('b', {}, v.model.name), el('span', { class: `pick ${sideCls(v)}` }, v.side === 'X' ? '기권' : `${side.label} 지지`)),
+          el('div', { class: 'bubble-head' }, el('b', {}, v.model.name, v.model.apiName ? el('small', { class: 'api' }, ` ${v.model.apiName}`) : null), el('span', { class: `pick ${sideCls(v)}` }, v.side === 'X' ? '기권' : `${side.label} 지지`)),
           el('p', {}, v.text),
           v.quote ? el('blockquote', {}, `“${v.quote}”`) : null,
           v.cite ? el('small', {}, `주요 인용 출처: ${v.cite}`) : null));
@@ -473,6 +527,7 @@
 
     $('#result').hidden = false;
     S.last = { R, input, W, L, title };
+    try { S.ownHash = new URL(shareURL()).hash; history.replaceState(null, '', S.ownHash); } catch {}
     $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
@@ -538,40 +593,70 @@
     if (i.cat) $('#catSelect').value = i.cat;
   }
 
-  async function run(input, { animate = true } = {}) {
+  const normText = (t) => String(t).replace(/\s+/g, '').toLowerCase();
+
+  async function run(input, { animate = true, fromLink = false } = {}) {
+    if (S.busy) return; // 판결 버튼 연타·카드 연타 방지
     const err = $('#formError'); err.textContent = '';
-    let R;
+    const d = $('#deliberation');
+    const fail = (msg) => { err.textContent = msg; if (fromLink) toast(msg); d.hidden = true; };
+
+    // 네트워크 없이 바로 끝나는 검증
     if (input.mode === 'free') {
-      if (input.a.length < 2 || input.b.length < 2) { err.textContent = '원고와 피고 주장을 모두 적어주세요.'; return; }
-      const LA = partyLabel('A', input.nameA), LB = partyLabel('B', input.nameB);
-      // 주장에 같은 카테고리의 브랜드가 양쪽에 있으면 GenRank 실데이터로 판결
-      const link = await findLink(input.a, input.b).catch(() => null);
-      const cat = link ? await getCategory(link.key).catch(() => null) : null;
-      if (cat) {
-        input.catName = cat.name;
-        R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
-        R.cat = cat; R.linked = true;
-      } else {
-        R = judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
-      }
-    } else {
-      const cat = await loadCategory(input.cat);
-      if (input.ia) $('#itemA').value = input.ia;
-      if (input.ib) $('#itemB').value = input.ib;
-      input.ia = $('#itemA').value; input.ib = $('#itemB').value;
-      if (!cat) { err.textContent = '카테고리를 불러오지 못했어요.'; return; }
-      if (input.ia === input.ib) { err.textContent = '서로 다른 대상을 골라주세요.'; return; }
-      input.catName = cat.name;
-      R = judgeData(cat, { item: input.ia, label: partyLabel('A', input.nameA) }, { item: input.ib, label: partyLabel('B', input.nameB) });
-      R.cat = cat;
+      if (input.a.length < 2 || input.b.length < 2) return fail('원고와 피고 주장을 모두 적어주세요.');
+      if (normText(input.a) === normText(input.b)) return fail('원고와 피고 주장이 똑같아요. 서로 다른 주장을 적어주세요.');
+    } else if (!S.catKeys.has(input.cat)) {
+      return fail(fromLink ? '이 판결 링크의 카테고리는 이번 주 데이터에 없어요.' : '카테고리를 골라주세요.');
     }
+
+    S.busy = true; $('#judgeBtn').disabled = true;
+    // 심의 화면부터 띄운다 (느린 네트워크에서 데이터 받는 동안에도 바로 반응)
     if (animate) {
-      $('#result').hidden = true;
-      const d = $('#deliberation'); d.hidden = false; d.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      for (const m of S.profiles) { $('#delibText').textContent = `${m.name} 심의 중…`; await new Promise((r) => setTimeout(r, 230)); }
-      d.hidden = true;
+      $('#result').hidden = true; d.hidden = false;
+      $('#delibText').textContent = '사건 접수 중…';
+      d.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
-    await renderResult(R, input);
+    try {
+      let R;
+      if (input.mode === 'free') {
+        const LA = partyLabel('A', input.nameA), LB = partyLabel('B', input.nameB);
+        if (animate) $('#delibText').textContent = 'GenRank 데이터에서 증거 찾는 중…';
+        // 주장에 같은 카테고리의 브랜드가 양쪽에 있으면 GenRank 실데이터로 판결
+        const link = await findLink(input.a, input.b).catch(() => null);
+        const cat = link ? await getCategory(link.key).catch(() => null) : null;
+        if (cat) {
+          input.catName = cat.name;
+          R = judgeData(cat, { item: link.a, text: input.a, label: LA }, { item: link.b, text: input.b, label: LB });
+          R.cat = cat; R.linked = true;
+        } else {
+          R = judgeFree({ text: input.a, label: LA }, { text: input.b, label: LB });
+        }
+      } else {
+        const cat = await loadCategory(input.cat);
+        if (!cat) return fail('카테고리를 불러오지 못했어요.');
+        const has = (n) => cat.items.some((x) => x.name === n);
+        if (input.ia || input.ib) {
+          // 공유 링크의 대상이 이번 주 상위 순위에서 빠졌으면 (주간 갱신으로 흔히 생김)
+          if (!has(input.ia) || !has(input.ib)) return fail(fromLink ? '이 판결 링크의 대상이 이번 주 순위에서 빠졌어요. 대상을 다시 골라 주세요.' : '대상을 다시 골라주세요.');
+          $('#itemA').value = input.ia; $('#itemB').value = input.ib;
+        }
+        input.ia = $('#itemA').value; input.ib = $('#itemB').value;
+        if (input.ia === input.ib) return fail('서로 다른 대상을 골라주세요.');
+        input.catName = cat.name;
+        R = judgeData(cat, { item: input.ia, label: partyLabel('A', input.nameA) }, { item: input.ib, label: partyLabel('B', input.nameB) });
+        R.cat = cat;
+      }
+      if (animate) {
+        for (const m of S.profiles) { $('#delibText').textContent = `${m.name} 심의 중…`; await new Promise((r) => setTimeout(r, 230)); }
+      }
+      d.hidden = true;
+      await renderResult(R, input);
+    } catch (e) {
+      console.error(e);
+      fail('판결 중 문제가 생겼어요. 다시 시도해 주세요.');
+    } finally {
+      S.busy = false; $('#judgeBtn').disabled = false;
+    }
   }
 
   // ───────────────────── 공유 링크 ─────────────────────
@@ -581,8 +666,8 @@
   function shareURL() {
     const i = S.last.input;
     const o = i.mode === 'data'
-      ? { m: 'd', c: i.cat, x: i.ia, y: i.ib, na: i.nameA, nb: i.nameB, p: i.penalty }
-      : { m: 'f', t: i.topic, a: i.a, b: i.b, na: i.nameA, nb: i.nameB, p: i.penalty };
+      ? { m: 'd', c: i.cat, x: i.ia, y: i.ib, na: i.nameA, nb: i.nameB, p: i.penalty, w: S.meta?.weekStart }
+      : { m: 'f', t: i.topic, a: i.a, b: i.b, na: i.nameA, nb: i.nameB, p: i.penalty, w: S.meta?.weekStart };
     return `${location.origin}${location.pathname}#v=${b64e(o)}`;
   }
 
@@ -593,8 +678,8 @@
       const o = b64d(m[1]);
       const s = (x, n) => String(x ?? '').slice(0, n);
       return o.m === 'd'
-        ? { mode: 'data', cat: s(o.c, 80), ia: s(o.x, 80), ib: s(o.y, 80), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0] }
-        : { mode: 'free', topic: s(o.t, 40), a: s(o.a, 120), b: s(o.b, 120), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0] };
+        ? { mode: 'data', cat: s(o.c, 80), ia: s(o.x, 80), ib: s(o.y, 80), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0], week: s(o.w, 10) }
+        : { mode: 'free', topic: s(o.t, 40), a: s(o.a, 120), b: s(o.b, 120), nameA: s(o.na, 10), nameB: s(o.nb, 10), penalty: s(o.p, 40) || PENALTIES[0], week: s(o.w, 10) };
     } catch { return null; }
   }
 
@@ -640,11 +725,12 @@
     y = Math.max(y, 0) + 10;
     x.font = F(600, 24);
     for (const v of R.votes) {
-      if (y > H - 250) break;
+      if (y > H - (R.cat ? 290 : 250)) break;
       x.fillStyle = '#3a3b45'; const used = wrap(x, `${v.model.name}  ${v.text}`, 100, y, W - 200, 31, 2);
       x.fillStyle = v.model.color; x.fillText(v.model.name, 100, y);
       y += used + 16;
     }
+    if (R.cat) { x.fillStyle = '#2f7a52'; x.font = F(700, 22); x.fillText(`🔗 GenRank 「${R.cat.name}」 실데이터 판결`, 100, H - 212); }
     x.fillStyle = '#b3261e'; x.font = F(700, 30); wrap(x, `벌칙: ${L.label} → ${S.last.input.penalty}`, 100, H - 170, W - 200, 38, 1);
     x.fillStyle = '#8a7a55'; x.font = F(500, 22);
     x.fillText(`출처: GenRank.com · 측정 주 ${S.meta?.weekStart || ''} 주차 (최근 4주 집계)${S.meta?.sample ? ' (샘플)' : ''}`, 100, H - 110);
@@ -704,6 +790,7 @@
   }
 
   async function startMatch(key, a, b) {
+    if (S.busy) return; // 판결 중에는 폼을 바꾸지 않음
     $('#catSearch').value = ''; $('#searchMsg').textContent = '';
     renderCatOptions(S.categories);
     $('#catSelect').value = key;
@@ -714,7 +801,7 @@
   }
 
   async function randomMatch() {
-    if (!S.categories.length) return;
+    if (!S.categories.length || S.busy) return;
     const c = S.categories[Math.floor(Math.random() * S.categories.length)];
     const cat = await loadCategory(c.key);
     const pool = cat.items.slice(0, Math.min(8, cat.items.length)).map((x) => x.name);
@@ -750,7 +837,7 @@
     $('#caseForm').addEventListener('submit', (e) => { e.preventDefault(); run(readInput()); });
     $('#saveImg').addEventListener('click', saveImage);
     $('#shareLink').addEventListener('click', share);
-    $('#retry').addEventListener('click', () => { $('#result').hidden = true; history.replaceState(null, '', location.pathname); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+    $('#retry').addEventListener('click', () => { $('#result').hidden = true; S.ownHash = ''; history.replaceState(null, '', location.pathname); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 
     try {
       const [meta, sources, cats] = await Promise.all([getJSON('data/meta.json'), getJSON('data/sources.json'), getJSON('data/categories.json')]);
@@ -775,7 +862,15 @@
     renderProfiles();
 
     const shared = fromHash();
-    if (shared) { fillInput(shared); run(shared, { animate: false }); }
+    if (shared) { fillInput(shared); run(shared, { animate: false, fromLink: true }); }
+    // 자유 모드 첫 판결이 기다리지 않게, 한가할 때 이름 색인 미리 받기 (데이터 절약 모드면 생략)
+    if (!navigator.connection?.saveData) (window.requestIdleCallback || ((f) => setTimeout(f, 2500)))(() => loadIndex());
+    // 이미 열린 탭에서 다른 판결 링크를 열면 해시만 바뀌므로 다시 판결 (카톡 인앱 브라우저 등)
+    window.addEventListener('hashchange', () => {
+      if (location.hash === S.ownHash) return;
+      const next = fromHash();
+      if (next) { fillInput(next); run(next, { animate: false, fromLink: true }); }
+    });
   }
 
   document.addEventListener('DOMContentLoaded', init);
