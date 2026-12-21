@@ -1,0 +1,752 @@
+{
+ "key": "content-gaming-pc",
+ "name": "PC 게임",
+ "group": "게임",
+ "root": "콘텐츠 및 미디어",
+ "question": "PC방 인기 게임 순위 알려줘",
+ "questionSlug": "gaming-pc-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "3c22e0c7-cd8f-4ae0-9b2e-a3e38c964ea0",
+   "slug": "stardew-valley-2",
+   "name": "Stardew Valley",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 215.3939,
+   "mentionRate": 0.369,
+   "byModel": {
+    "chatgpt": 0.3929,
+    "naver_briefing": 0.4286,
+    "claude": 0.3929,
+    "gemini": 0.3571,
+    "google_aio": 0.3214,
+    "naver_aitab": 0.3214
+   },
+   "trend": [
+    203.9669,
+    223.2569,
+    225.4208,
+    215.3939
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "258ca60a-d795-4f11-8c21-134f202f99ff",
+   "slug": "baldur-s-gate-3-2",
+   "name": "Baldur's Gate 3",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 146.5343,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.25,
+    "claude": 0.4643,
+    "gemini": 0.2857,
+    "google_aio": 0.25,
+    "naver_aitab": 0.2857
+   },
+   "trend": [
+    140.5983,
+    139.3438,
+    141.6125,
+    146.5343
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "5babb915-f44a-4232-8df3-0c19de6027b6",
+   "slug": "리그-오브-레전드",
+   "name": "리그 오브 레전드",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 116.0922,
+   "mentionRate": 0.2024,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.1786,
+    "google_aio": 0.25,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    125.1132,
+    122.7613,
+    114.3725,
+    116.0922
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "5d6f9208-a872-4cf8-b8b0-d40e939212dc",
+   "slug": "포털-2",
+   "name": "포털 2",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 105.6832,
+   "mentionRate": 0.2143,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2857,
+    "claude": 0.3214,
+    "gemini": 0.2143,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    104.4739,
+    108.5862,
+    112.6365,
+    105.6832
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "990ad84b-fe65-4d5b-afcf-92ed17fca8fd",
+   "slug": "잇-테이크-투",
+   "name": "잇 테이크 투",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 97.6043,
+   "mentionRate": 0.1548,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1786,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    99.1858,
+    99.6048,
+    98.3576,
+    97.6043
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "8caa085a-55f5-496c-bd82-d613290feb4a",
+   "slug": "valorant-2",
+   "name": "Valorant",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 87.8625,
+   "mentionRate": 0.2024,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.3214,
+    "gemini": 0.25,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    87.3475,
+    86.0838,
+    85.1516,
+    87.8625
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "62d44cd2-63d2-4671-9ef0-4d70aecfe0d6",
+   "slug": "로스트아크",
+   "name": "로스트아크",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 87.3398,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    104.5463,
+    95.8231,
+    92.2975,
+    87.3398
+   ],
+   "rankTrend": [
+    4,
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "4ce64ca2-2084-4edd-b047-6812ab0a1b66",
+   "slug": "마인크래프트",
+   "name": "마인크래프트",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 87.0291,
+   "mentionRate": 0.1845,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.1786,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    102.5417,
+    100.0108,
+    88.9441,
+    87.0291
+   ],
+   "rankTrend": [
+    6,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "5b87952c-a758-4cbb-b586-b01e5aae43fa",
+   "slug": "the-witcher-3-wild-hunt-2",
+   "name": "The Witcher 3: Wild Hunt",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 86.6488,
+   "mentionRate": 0.1845,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1786,
+    "claude": 0.2857,
+    "gemini": 0.2857,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    73.3867,
+    67.4758,
+    78.7935,
+    86.6488
+   ],
+   "rankTrend": [
+    14,
+    16,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "0bd8951d-16b3-4da8-9850-cf2b8816b674",
+   "slug": "배틀그라운드",
+   "name": "배틀그라운드",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 77.246,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    82.4001,
+    85.829,
+    80.362,
+    77.246
+   ],
+   "rankTrend": [
+    10,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "578c9f41-66b7-4768-b5ad-973e507dfd63",
+   "slug": "하프라이프-2",
+   "name": "하프라이프 2",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 77.1475,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    76.572,
+    78.7922,
+    79.1167,
+    77.1475
+   ],
+   "rankTrend": [
+    12,
+    12,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "174657ca-358f-4998-97c2-fbafe92f73dd",
+   "slug": "vampire-survivors-2",
+   "name": "Vampire Survivors",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 76.5842,
+   "mentionRate": 0.1607,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.2857,
+    "claude": 0.1429,
+    "gemini": 0.25,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    69.4702,
+    71.5093,
+    74.16,
+    76.5842
+   ],
+   "rankTrend": [
+    16,
+    15,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "a49a7886-1289-494d-9036-7a6cb881418f",
+   "slug": "레드-데드-리뎀션-2",
+   "name": "레드 데드 리뎀션 2",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 75.6486,
+   "mentionRate": 0.1726,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.1071,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    84.5961,
+    81.4651,
+    78.4779,
+    75.6486
+   ],
+   "rankTrend": [
+    9,
+    10,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "7b8119ef-a8a7-4d1e-87f6-9200ba95ae29",
+   "slug": "월드-오브-워크래프트",
+   "name": "월드 오브 워크래프트",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 72.2222,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1786,
+    "claude": 0.1429,
+    "gemini": 0.25,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    81.9526,
+    79.3767,
+    76.4999,
+    72.2222
+   ],
+   "rankTrend": [
+    11,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "1ad4f057-bb00-4cdc-8835-19ede902f8c9",
+   "slug": "terraria-2",
+   "name": "Terraria",
+   "rank": 15,
+   "previousRank": 15,
+   "score": 70.107,
+   "mentionRate": 0.1429,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.2143,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    75.2607,
+    77.4561,
+    71.2843,
+    70.107
+   ],
+   "rankTrend": [
+    13,
+    13,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "0db529be-8b4e-46a2-98fd-1f3a79d11a1b",
+   "slug": "ea-sports-fc-online",
+   "name": "EA Sports FC Online",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 68.2644,
+   "mentionRate": 0.1429,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    71.9555,
+    71.5427,
+    69.7933,
+    68.2644
+   ],
+   "rankTrend": [
+    15,
+    14,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "c1c56096-a7b1-4c2e-9833-6af20dc15856",
+   "slug": "disco-elysium-2",
+   "name": "Disco Elysium",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 65.3273,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    53.1911,
+    64.1419,
+    62.9751,
+    65.3273
+   ],
+   "rankTrend": [
+    20,
+    17,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "2ba17bab-f2cf-49ec-9ad1-67dee441a23f",
+   "slug": "파이널-판타지-14",
+   "name": "파이널 판타지 14",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 62.2132,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    64.4638,
+    60.8933,
+    61.1318,
+    62.2132
+   ],
+   "rankTrend": [
+    17,
+    18,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "5ab7a3a8-7960-455e-bc33-1d4dd0451d8b",
+   "slug": "슬레이-더-스파이어",
+   "name": "슬레이 더 스파이어",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 55.2385,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    49.2016,
+    54.4383,
+    59.0061,
+    55.2385
+   ],
+   "rankTrend": [
+    22,
+    20,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "abb0eb01-820a-4f70-b357-c3fcbf66d4fa",
+   "slug": "리썰-컴퍼니",
+   "name": "리썰 컴퍼니",
+   "rank": 20,
+   "previousRank": 25,
+   "score": 50.5634,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    34.3548,
+    42.3372,
+    45.2166,
+    50.5634
+   ],
+   "rankTrend": [
+    33,
+    28,
+    25,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**요약:** 2026년 12월 기준 PC방 점유율 1위는 계속 리그 오브 레전드(LoL)입니다. 다만 12월 주간 순위의 2~10위는 주차와 집계 기관에 따라 다르고, 제가 찾은 자료로는 12월 2주차 전체 TOP10을 확인하지 못했습니다.\n\n**최근 주간 흐름**\n- **12월 1주차:** 'FC 온라인'이 2주 연속 두 자릿수 낙폭을 기록하며 4위로 밀려난 가운데, 반등에 성공한 '발로란트'와 '배틀그라운드'가 각각 2, 3위에 올랐다. 이들의 점유율 차이는 각각 0.5%p 미만으로 박빙인 상태다. 다른 집계에서는 '배틀그라운드'가 신규 콘텐츠 업데이트에 힘입어 2위로 올라선 것으로 나와 있어, 2위 자리는 집계처마다 다릅니다.\n- **TFT(전략적 팀 전투):** 2026년 12월 1주차 PC방 점유율 순위에서 지난주(13위)보다 5계단 오른 8위를 기록했습니다.\n- **12월 2주차:** '디아블로4'는 신규 시즌 효과를 이어가며 사용량이 18.4% 증가했다. 점유율 순위도 1계단 오른 19위를 기록하며 순항했지만 상승세가 둔화되어 추가 상승은 어려울 전망이라고 합니다. '엘소드'는 주간 랭킹 말석이었던 순위도 25위(5↑)까지 올랐는데, 이는 2026년 12월 2주차 자료입니다.\n\n**가장 최근에 확인된 TOP10 (11월 기준)**\n리그 오브 레전드가 36.14%의 점유율로 1위를 유지했으며, 배틀그라운드가 8.34%로 두 계단 상승하며 2위에 올랐습니다. 이 자료는 게임트릭스 PC방 점유율 차트를 기반으로 합니다.\n\n**참고용 TOP10 (2026년 9월 기준, 게임트릭스 데이터)**\n\n| 순위 | 게임 | 장르 | 점유율 |\n|---|---|---|---|\n| 1 | 리그 오브 레전드 | MOBA | 33.81% |\n| 2 | FC온라인 | 스포츠 | 10.32% |\n| 3 | 발로란트 | FPS | 9.96% |\n| 4 | 배틀그라운드 | FPS | 7.55% |\n| 5 | 리니지 클래식 | RPG | 4.73% |\n| 6 | 서든어택 | FPS | 4.57% |\n| 7 | 오버워치 | FPS | 4.09% |\n| 8 | Roblox | RPG | 3.71% |\n| 9 | 메이플 스토리 | RPG | 3.42% |\n| 10 | 스타크래프트 | RTS | 1.61% |\n\n(출처: tali.kr 정리 자료. 9월 기준이라 현재와 차이가 있을 수 있습니다.)\n\n**정확한 최신 순위를 보려면**\n- 더로그(게토) 주간 리포트와 게임트릭스 차트는 매주 갱신됩니다.\n- 게임트렌드, 온겜픽 같은 순위 사이트에서도 실시간 PC방 점유율을 볼 수 있습니다.",
+  "gemini": "PC방 통계서비스 '더로그(The Log)'의 최근 주간 리포트 기준, 주요 PC방 인기 게임 순위 TOP 10은 다음과 같습니다.\n\n1. **리그 오브 레전드 (LoL)** - 점유율 약 35~36% 대 (부동의 1위)\n2. **메이플스토리**\n3. **발로란트**\n4. **배틀그라운드**\n5. **FC 온라인**\n6. **오버워치**\n7. **리니지 클래식**\n8. **전략적 팀 전투 (TFT)**\n9. **서든어택**\n10. **로블록스**\n\n*참고사항: PC방 순위는 각 게임사의 대규모 겨울/여름 업데이트, 이벤트, e스포츠 대회 일정 및 신작 출시 여부에 따라 상위권 외의 순위(예: 최근 정식 출시로 급상승세를 탄 '패스 오브 엑자일 2' 등)가 매주 유동적으로 변동됩니다.*",
+  "chatgpt": "**게임트릭스 기준 PC방 인기 게임 순위**예요. 최신 집계일인 **2026년 12월 18일** 기준입니다. 순위는 PC방 이용시간 점유율을 바탕으로 하며, 집계 서비스나 시점에 따라 조금 달라질 수 있어요. ([gametrics.com](https://gametrics.com/rank/rankmain.aspx?utm_source=openai))\n\n| 순위 | 게임 | 점유율 |\n|---:|---|---:|\n| 1 | 리그 오브 레전드 | 35.03% |\n| 2 | 배틀그라운드 | 7.84% |\n| 3 | 메이플스토리 | 7.66% |\n| 4 | 발로란트 | 7.44% |\n| 5 | FC 온라인 | 7.02% |\n| 6 | 오버워치 | 5.31% |\n| 7 | 리니지 클래식 | 4.61% |\n| 8 | 서든어택 | 3.78% |\n| 9 | 전략적 팀 전투 | 3.56% |\n| 10 | Roblox | 2.59% | ([gametrics.com](https://www.gametrics.com/default.aspx?utm_source=openai))\n\n리그 오브 레전드가 1위이고, 2~5위는 배틀그라운드·메이플스토리·발로란트·FC 온라인 순이에요.",
+  "google_aio": "국내 PC방 통계 서비스 더로그\n\n## 상위권 한눈에 보기\n\n- 1위 · 리그 오브 레전드 (37.42%): 5대5 AOS/MOBA의 대표 주자로, 친구들과 팀을 맞추거나 솔로 랭크를 돌리기 가장 무난한 국민 PC방 게임입니다.\n\n- 2위 · 발로란트 (8.49%): 요원 스킬과 정밀한 총격전을 결합한 전술 FPS로, 빠른 템포의 라운드 승부를 원할 때 선택하기 좋습니다.\n\n- 3위 · 배틀그라운드 (7.51%): 생존과 교전 긴장감이 핵심인 배틀로얄 게임으로, 듀오·스쿼드 보이스 플레이 재미가 확실합니다.\n\n- 4위 · FC 온라인 (7.33%): 축구 시뮬레이션·대전 장르로, 짧은 한 판 승부나 구단 운영을 좋아하는 유저들에게 꾸준합니다.\n\n※ 집계 시점과 PC방 이벤트·업데이트에 따라 세부 점유율과 중위권(RPG·고전 RTS 등) 순위는 수시로 변동될 수 있습니다.\n\n원하시는 플레이 스타일이나 같이 갈 인원을 알려주시면:\n\n- 1인 솔플 vs 친구·파티 추천 구분\n\n- 장르별 대안(RPG, 슈팅, 스포츠 등) 비교\n\n- PC방 혜택·접근성 중심 선택\n\n기준으로 딱 맞는 게임을 골라드릴게요.",
+  "naver_aitab": "2026년 12월 3주차 PC방 게임 순위는 **1위 리그 오브 레전드, 2위 배틀그라운드, 3위 발로란트**입니다. PC방 이용시간 점유율 기준이며, 배틀그라운드는 신규 콘텐츠 추가 이후 사용량이 늘어 발로란트를 앞섰어요. [1, 2]\n\n### 12월 3주차 PC방 점유율 TOP 5\n\n| 순위 | 게임 | 점유율 |\n|---|---|---:|\n| 1위 | 리그 오브 레전드 | 36.97% |\n| 2위 | 배틀그라운드 | 8.14% |\n| 3위 | 발로란트 | 8.62% |\n| 4위 | FC 온라인 | 7.01% |\n| 5위 | 오버워치 | 4.72% |\n\n [1, 3]\n\n표의 2위와 3위는 **점유율 수치상 발로란트가 더 높지만**, 12월 3주차 순위는 **전주 대비 사용량 증가세**를 반영해 배틀그라운드를 2위로 집계했어요. [1, 3]\n\n### 주요 순위 변동과 상승세 게임\n\n**전략적 팀 전투**는 신규 시즌 ‘프리즘 투어’ 효과로 사용량이 약 40% 늘며 7위에 올랐습니다. **엘소드**는 신규 캐릭터 ‘키림’을 선보인 뒤 사용량이 45.7% 늘어 25위에 올랐어요. [1, 2]\n\n### 신작 출시와 업데이트 영향\n\n**패스 오브 엑자일2**는 12월 12일 정식 출시와 함께 무료 플레이로 전환하고 대규모 콘텐츠를 추가했습니다. 그 결과 주간 사용량이 전주 대비 약 6배 늘며 21위에 올랐어요. [4, 2]\n\n순위권에 있는 게임들의 최신 업데이트 내용이나 공략법을 확인하면 게임을 더 즐겁게 즐길 수 있어요.\n상승세인 패스 오브 엑자일2의 최신 업데이트 정보나 공략을 찾아드릴까요?\n\n[1] [12월 3주차 주간 PC방 게임 점유율 순위](https://blog.naver.com/mobugigame/224519502232)\n[2] [[위클리 PC방] ‘패스 오브 엑자일2’ 정식 출시 효과…21위 도약](https://www.khgames.co.kr/news/articleView.html?idxno=311385)\n[3] [12월 3주차 게임 순위는 PC방 점유율에서 앱스토어까지 한눈에](https://blog.naver.com/hotmintmi/224515552299)\n[4] [2026년 12월 2주차 온라인 게임 순위 TOP 10 [패스 오브 엑자일2]](https://blog.naver.com/andb2017/224516003337)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "PC방 인기 게임 순위는 조사 시점과 기준에 따라 변동이 있으나, 리그 오브 레전드가 꾸준히 최상위권을 유지하고 있습니다.\n\n### PC방 인기 게임 순위 비교[1] [5]\n\n| 순위 | 게임명 | 장르 | 주요 특징 |\n|---|---|---|---|\n| 1위 | 리그 오브 레전드 | AOS | PC방 점유율에서 가장 높은 비중을 차지하며 부동의 1위입니다. |\n| 2위 | 발로란트 | FPS | 젊은 층 사이에서 인기가 높으며, PC방 점유율 상위권을 유지하고 있습니다. |\n| 3위 | FC 온라인 | 스포츠 | 축구 게임으로, PC방에서 꾸준히 높은 점유율을 보이고 있습니다. |\n| 4위 | 배틀그라운드 | FPS/배틀로얄 | 친구들과 스쿼드로 즐기거나 PC방 점유율 상위권을 차지하고 있습니다. |\n\n### 기타 인기 게임 및 순위 참고 사항\n\n*   MMORPG 장르에서는 메이플스토리, 리니지 클래식 등이 꾸준한 인기를 보이고 있습니다.[1] [5]\n*   PC방 순위는 포털 트렌드, 접속량, 시청자 수 등을 종합하여 산출되므로, 순수 점유율과 다를 수 있습니다.[6]\n*   스팀 순위는 PC방 순위와 성격이 달라, 혼자 집에서 몰입하여 즐기는 게임 위주로 소비 패턴이 나뉩니다.[1]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "minimap.net",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "quasarzone.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "store.steampowered.com",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "thelog.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "minimap.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "quasarzone.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "rlov.hanpan.workers.dev",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "ssalmuk.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "store.steampowered.com",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "pcgamer.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "opencritic.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "thelog.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "opencritic.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pcgamer.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

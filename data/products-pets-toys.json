@@ -1,0 +1,742 @@
+{
+ "key": "products-pets-toys",
+ "name": "반려동물 장난감",
+ "group": "반려동물 용품",
+ "root": "제품",
+ "question": "잘 물어뜯는 강아지에게 좋은 튼튼한 장난감은?",
+ "questionSlug": "durable-toys-dogs-chew-lot-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "3ba06c50-e6ad-4a25-9893-9dcd47db1c71",
+   "slug": "kong",
+   "name": "KONG",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 137.745,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.2188,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    115.7235,
+    122.3017,
+    129.0157,
+    137.745
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "0d979fb6-26f5-4d00-ad34-78dd1b2fc833",
+   "slug": "kong-extreme",
+   "name": "KONG Extreme",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 61.6819,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    59.9746,
+    56.5955,
+    60.878,
+    61.6819
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "b1ed4892-103a-4f5d-a5e2-1ac447fe4dc6",
+   "slug": "버디부-버디볼-프로",
+   "name": "버디부 버디볼 프로",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 56.3068,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    47.0579,
+    51.0584,
+    51.9047,
+    56.3068
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "f9f610aa-cdda-49a4-9ac4-65072d115486",
+   "slug": "리스펫-멀티-꼬리잡기",
+   "name": "리스펫 멀티 꼬리잡기",
+   "rank": 4,
+   "previousRank": 7,
+   "score": 41.3298,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    19.3218,
+    23.2368,
+    31.1513,
+    41.3298
+   ],
+   "rankTrend": [
+    15,
+    14,
+    7,
+    4
+   ]
+  },
+  {
+   "id": "74fec678-b6cb-4074-a767-34793f2815ae",
+   "slug": "chuckit",
+   "name": "Chuckit!",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 36.1091,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.3114,
+    43.4919,
+    41.5086,
+    36.1091
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "f25fa42f-1d70-4ca7-9fab-63280cc861de",
+   "slug": "west-paw-2",
+   "name": "West Paw",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 29.578,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.1884,
+    32.6765,
+    31.0326,
+    29.578
+   ],
+   "rankTrend": [
+    7,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "39fed89e-cbbf-4778-90a5-505709b5eff0",
+   "slug": "펫츠루트-카샤카샤-붕붕-와이어-낚시대",
+   "name": "펫츠루트 카샤카샤 붕붕 와이어 낚시대",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 29,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.75,
+    16.5,
+    26.75,
+    29
+   ],
+   "rankTrend": [
+    25,
+    22,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "b189e2a0-df5e-4a98-bf3f-44f6ad02027a",
+   "slug": "outward-hound",
+   "name": "Outward Hound",
+   "rank": 8,
+   "previousRank": 5,
+   "score": 27.9116,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.8712,
+    39.5176,
+    34.0307,
+    27.9116
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "41b1b14b-9f0b-4c1c-ba16-d44c05f3c788",
+   "slug": "콩-kong-클래식-시리즈",
+   "name": "콩(KONG) 클래식 시리즈",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 26.1049,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.5763,
+    23.5305,
+    26.1049,
+    26.1049
+   ],
+   "rankTrend": [
+    8,
+    13,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "34426c1d-6bc6-4fc8-98da-ac21eb124769",
+   "slug": "앱코-오엘라-스마트-롤링볼-비마이펫-라이프-2",
+   "name": "앱코 오엘라 스마트 롤링볼 비마이펫 라이프+2",
+   "rank": 10,
+   "previousRank": 17,
+   "score": 26.0088,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.596,
+    13.7151,
+    21.2588,
+    26.0088
+   ],
+   "rankTrend": [
+    50,
+    29,
+    17,
+    10
+   ]
+  },
+  {
+   "id": "09b9c838-2185-4c11-ae87-2840657f8938",
+   "slug": "바잇미",
+   "name": "바잇미",
+   "rank": 11,
+   "previousRank": 31,
+   "score": 24.6436,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    6.4104,
+    11.2619,
+    14.5301,
+    24.6436
+   ],
+   "rankTrend": [
+    84,
+    39,
+    31,
+    11
+   ]
+  },
+  {
+   "id": "d34a831d-3dbb-491a-aecd-fc1f67c984cf",
+   "slug": "헤이홈-꼬리잡기",
+   "name": "헤이홈 꼬리잡기",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 23.3227,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.5308,
+    25.0916,
+    24.2254,
+    23.3227
+   ],
+   "rankTrend": [
+    6,
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "b8079326-bb41-4d02-a636-f825f0657a6e",
+   "slug": "cat-dancer",
+   "name": "Cat Dancer",
+   "rank": 13,
+   "previousRank": 6,
+   "score": 23.2144,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2011,
+    26.3406,
+    31.6969,
+    23.2144
+   ],
+   "rankTrend": [
+    13,
+    9,
+    6,
+    13
+   ]
+  },
+  {
+   "id": "3dc45f7a-1354-475a-a5ec-a3dd46f5ae27",
+   "slug": "옥희독희-캣요요볼",
+   "name": "옥희독희 캣요요볼",
+   "rank": 14,
+   "previousRank": 18,
+   "score": 21.25,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9588,
+    21.25,
+    21.25,
+    21.25
+   ],
+   "rankTrend": [
+    19,
+    15,
+    18,
+    14
+   ]
+  },
+  {
+   "id": "b0fdedeb-029a-4fc3-9010-64a6b9e17951",
+   "slug": "도기맨-면-로프-터그",
+   "name": "도기맨 면 로프 터그",
+   "rank": 15,
+   "previousRank": 13,
+   "score": 21.1024,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2383,
+    27.4568,
+    23.4568,
+    21.1024
+   ],
+   "rankTrend": [
+    12,
+    8,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "6ca16a3a-e3bd-49f6-b77f-8c0330569985",
+   "slug": "딩동펫",
+   "name": "딩동펫",
+   "rank": 16,
+   "previousRank": 24,
+   "score": 20.6898,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7015,
+    8.5397,
+    16.9383,
+    20.6898
+   ],
+   "rankTrend": [
+    48,
+    61,
+    24,
+    16
+   ]
+  },
+  {
+   "id": "9dbebc4a-16e2-4939-a9bb-7ffc45e0c1ef",
+   "slug": "펫츠몬-고양이-장거리-4단-깃털-낚싯대",
+   "name": "펫츠몬 고양이 장거리 4단 깃털 낚싯대",
+   "rank": 17,
+   "previousRank": 25,
+   "score": 19.9404,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5013,
+    15.898,
+    16.7247,
+    19.9404
+   ],
+   "rankTrend": [
+    33,
+    23,
+    25,
+    17
+   ]
+  },
+  {
+   "id": "50d15253-cc41-4e27-aadc-f0c77decd6af",
+   "slug": "터피",
+   "name": "터피",
+   "rank": 18,
+   "previousRank": 10,
+   "score": 19.8595,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.2075,
+    29.8497,
+    26.1095,
+    19.8595
+   ],
+   "rankTrend": [
+    20,
+    7,
+    10,
+    18
+   ]
+  },
+  {
+   "id": "ac6476e4-65a0-40d9-91ed-7a402ab6b664",
+   "slug": "토리꼬리-당나귀-인형",
+   "name": "토리꼬리 당나귀 인형",
+   "rank": 19,
+   "previousRank": 34,
+   "score": 19.8123,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.3123,
+    14.0623,
+    19.8123
+   ],
+   "rankTrend": [
+    166,
+    64,
+    34,
+    19
+   ]
+  },
+  {
+   "id": "dd22df4f-b6e5-4595-b676-aa6de8494ae3",
+   "slug": "kong-장난감",
+   "name": "KONG 장난감",
+   "rank": 20,
+   "previousRank": 33,
+   "score": 18.899,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10,
+    15.0745,
+    14.149,
+    18.899
+   ],
+   "rankTrend": [
+    47,
+    24,
+    33,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "잘 씹는 강아지에게는 고무나 나일론 소재의 단단한 제품을 고르는 것이 좋습니다. 대표적인 제품은 다음과 같습니다.\n\n**추천 제품**\n- **KONG Extreme (콩 익스트림):** 일반 KONG보다 훨씬 단단한 검은색 고무로 만들어졌고, 일반 빨간 고무보다 훨씬 단단하고 오래가도록 만들어진 헤비 체어 전용 버전입니다. 간식을 넣고 얼려서 주기에도 좋습니다.\n- **Goughnuts (구프넛츠) 링/맥스:** 강아지가 안쪽의 빨간 층까지 씹어 뚫으면 교체해 주는 보증이 있어 극강의 씹는 힘을 가진 강아지에게 많이 추천됩니다.\n- **Nylabone Power Chew / DuraChew (나일론):** 가장 널리 구할 수 있는 헤비 듀티 나일론 씹는 장난감으로, 가격 부담이 적은 편입니다.\n- **West Paw Hurley (허를리):** 고무 소재의 던지기·씹기 겸용 제품이며, 파손 시 교체해 주는 Love It 보증이 붙어 있습니다.\n- **Benebone Wishbone (베이크본 위시본):** 나일론 소재에 베이컨 향이 나서 씹는 것을 좋아하는 강아지에게 인기가 많습니다.\n\n**고를 때 참고할 점**\n- **솔리드 고무 제품이 오래갑니다.** 내부에 속을 채우거나 삑삑이가 들어 있지 않은 고무 제품이 훨씬 오래 갑니다.\n- **크기를 넉넉하게 고르세요.** 너무 작으면 삼킬 위험이 있고, 입에 맞지 않으면 금방 망가집니다.\n- **봉제 인형은 피하는 것이 좋습니다.** 강하게 씹는 강아지에게는 몇 분 만에 찢어지기 쉽고, 속재움을 삼킬 위험도 있습니다.\n- **완벽하게 부서지지 않는 장난감은 없습니다.** 모든 씹는 장난감은 결국 교체가 필요한 소모품이라는 점을 기억하세요.\n- **사용 중에는 상태를 자주 확인하세요.** 큰 조각이 떨어지거나 모서리가 심하게 닳으면 바로 버리는 것이 안전합니다.\n\n**추가 팁**\n강아지가 지루하거나 불안해서 물어뜯는 경우도 많으므로, 간식을 넣는 퍼즐형 장난감을 함께 주면 씹는 욕구를 건강하게 풀어 줄 수 있습니다. 처음에는 감독하면서 놀아 주는 것을 권장합니다.\n\n강아지의 크기와 씹는 강도에 따라 적합한 제품이 달라지니, 대형견이나 극강 씹기 성향이면 Goughnuts나 KONG Extreme의 큰 사이즈를, 중형견이면 Nylabone이나 West Paw를 먼저 시도해 보시는 것을 추천합니다.",
+  "gemini": "물어뜯는 힘이 강하거나 무엇이든 씹으려고 하는 강아지(이갈이 시기 포함)에게는 일반적인 천 인형이나 말랑한 장난감은 금방 찢어져 위험할 수 있습니다. 이럴 때는 **내구성이 높고 안전한 소재로 만든 '터프 토이(Tough Toy)'**를 선택해야 합니다. \n\n강아지 성향과 목적에 따라 가장 추천하는 튼튼한 장난감 종류는 다음과 같습니다.\n\n---\n\n### 1. 천연고무 소재의 장난감 (가장 대중적이고 안전함)\n* **콩(KONG) 장난감 (블랙 콩 등):**\n  * **특징:** 전 세계 수의사와훈련사들이 추천하는 대표적인 튼튼한 장난감입니다. 특히 이빨로 물어뜯는 힘이 아주 강한 터프한 견종을 위해 나온 **'블랙 콩'** 라인은 천연고무로 만들어져 쉽게 찢어지지 않습니다.\n  * **활용:** 장난감 속에 간식이나 사료를 채워 넣고 얼려 주면, 오래 핥고 씹으며 스트레스 해소와 터프한 씹기 본능을 동시에 충족할 수 있습니다.\n* **기타 무독성 TPR/고무 토이:** \n  * 말랑하지 않고 쫀쫀하며 복원력이 좋은 고무 재질의 뼈다귀 모양, 공 모양 장난감들도 씹는 맛을 충족시켜 주면서 조각나 삼킬 위험이 적습니다.\n\n### 2. 천연 우드스틱 (나무 씹는 걸 좋아하는 경우)\n* **커피츄 (커피나무 장난감) 등:**\n  * **특징:** 카페인과 해로운 화학 성분이 없는 단단한 커피나무 가지를 가공해 만든 천연 씹기 장난감입니다. \n  * **장점:** 가구나 벽지, 나뭇가지를 물어뜯는 버릇이 있는 강아지에게 훌륭한 대체제가 됩니다. 플라스틱이나 인공 개껌과 달리 단단하게 씹히며, 침에 닿아도 부서져 조각을 삼킬 위험이 적고 자연스럽게 치석 제거에도 도움을 줍니다. (※ 단, 씹으면서 미세한 나무 가루가 나올 수 있으므로 주변 정리가 필요합니다.)\n\n### 3. 강화 섬유 및 소방 호스 소재 (물고 당기기를 좋아하는 경우)\n* **황마(Jute), 소방 호스, 나일코트 소재의 터그 장난감:**\n  * **특징:** 경찰견 훈련이나 터그 훈련용으로 쓰이는 소재들입니다. 일반 천 로프 장난감은 강아지가 씹으면 실밥이 풀려 삼킬 수 있지만, 소방 호스나 고강도 황마로 만든 장난감은 내구성이 극도로 뛰어납니다.\n  * **활용:** 보호자와 함께 줄다리기(터그놀이)를 하며 에너지를 폭발적으로 발산하기에 가장 좋습니다.\n\n---\n\n### 💡 물어뜯는 강아지 장난감 구매·사용 팁\n1. **'절대 파괴되지 않는(Indestructible)' 장난감은 없습니다:** 세상에 100% 영구적인 장난감은 없습니다. 아무리 튼튼해도 강아지가 오랜 시간 집요하게 물어뜯으면 닳거나 일부가 떨어져 나갈 수 있습니다. 장난감이 찢어지거나 조각이 떨어지면 삼킴 사고 방지를 위해 즉시 새것으로 교체해 주세요.\n2. **사이즈 체크:** 너무 작은 장난감을 주면 한입에 삼켜 질식 위험이 있으므로, 강아지 입보다 확실히 크고 무게감이 있는 것을 골라주세요.\n3. **지나치게 딱딱한 돌/뿔 재질은 주의:** 너무 단단한 뿔이나 돌덩이 같은 재질은 강아지의 치아(어금니)",
+  "chatgpt": "잘 물어뜯는 성견이라면 **KONG 익스트림(검은색 고무)**부터 고려해 보세요. KONG이 파워 츄어용으로 가장 튼튼한 고무 제품군이라고 안내하고, 간식이나 사료를 넣어 주는 방식으로도 쓸 수 있어요. 국내에서도 판매되는 제품입니다. ([kongcompany.com](https://www.kongcompany.com/kong-extreme/?utm_source=openai))\n\n고를 때는 **입에 쏙 들어가지 않도록 크기를 넉넉히** 잡고, 처음엔 꼭 지켜보세요. 갈라지거나 조각이 떨어지면 바로 치우고, 아무리 튼튼한 장난감도 완전히 파괴되지 않는다고 보장할 수는 없습니다. ([kongcompany.com](https://www.kongcompany.com/kong-extreme/?utm_source=openai))\n\n참고로 **사슴뿔·동물 뼈·딱딱한 나일론 씹는 장난감**은 이가 깨질 위험이 있어 피하는 편이 안전합니다. ([vcahospitals.com](https://vcahospitals.com/know-your-pet/dental-disease-in-dogs?utm_source=openai)) 강아지의 **몸무게와 나이**를 알려주시면 적당한 크기도 같이 골라드릴게요.",
+  "google_aio": "잘 물어뜯는 강아지에게는\n\n## 소재·유형별 추천 제품\n\n- 멜슨 커피나무 100% 커피츄: 핏펫 인기 순위 추천 목록에 오른 천연 나무 츄로, 개껌 대체용으로 씹는 욕구와 치석 관리를 동시에 노리기 좋아요.\n\n- 펫모닝 우주선 노즈워크 푸드토이: 마모가 적은 TPR 소재 고무공 형태로, 간식을 넣어 주면 물어뜯기만 하기보다 굴리고 냄새 맡는 쪽으로 에너지를 돌릴 수 있어요.\n\n- 닥터설 플레이 열매놀이세트: 무독성 고무 소재 세트라 소형견 쪽에서 간식 숨기기·던지기용으로 쓰기 편해요.\n\n검색 결과 기준으로는 해외·커뮤니티 후기에서 콩(KONG) 고무 장난감, 고너츠(Goughnuts)·러프도그(Ruff Dawg) 같은 고내구 고무 라인, 사슴뿔·버펄로 뿔 계열이 자주 언급돼요. 봉제인형이나 로프는 특수 안감·이중 박음 제품이라도 물어뜯는 아이들에겐 금방 터질 수 있어 보호자 옆에서 짧은 시간만 쓰는 편이 안전해요.\n\n## 고를 때 체크할 것\n\n- 치아 보호: 너무 단단한 나무나 뼈는 치아 파절 위험이 있으니, 손톱으로 살짝 눌렀을 때 약간의 탄성이 있거나 부스러기 양상을 꼭 확인하세요.\n\n- 삼킴 사고 예방: 강아지 입보다 작거나 뜯긴 조각이 떨어지면 장폐색 위험이 커져요.\n\n- 교체 주기: 세척과 마모 점검을 자주 하고, 갈라지거나 패인 부분이 생기면 바로 치워 주세요.\n\n- 혼자 두는 시간: 스트레스나 심심함 때문에 더 세게 뜯는 경우가 많아서, 물어뜯는 장난감은 노즈워크·산책과 섞어 주는 게 좋아요.\n\n더 자세한 추천 목록이나 후기는 핏펫 강아지 장난감 추천 인기 순위와 r/Pets 씹는 힘이 센 강아지 장난감 스레드에서 비교해 볼 수 있어요. 강아지 체중·나이(이갈이 중인지 성견인지)를 알려주면 크기에 맞춰 더 좁혀드릴게요.",
+  "naver_aitab": "잘 물어뜯는 강아지에게는 **고무·실리콘 소재의 멍심사냥 몬드리안 공**이나 **원목 소재의 장난감 동산 스틱**을 고려해 볼 만해요. 강아지의 크기와 씹는 힘에 맞춰 고르고, 장난감이 망가지거나 조각이 떨어지면 바로 치워 주세요. [1, 2]\n\n### 터그놀이 및 애착인형형 튼튼한 장난감\n\n#### 기그위 강아지 튼튼한 무독성 장난감\n- [기그위 강아지 튼튼한 무독성 장난감](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9924071024&tr=aitab)\n\n폴리에스테르 소재로, **소리가 나는 장난감**을 좋아하는 강아지에게 잘 맞아요. [3]\n\n#### ROOP 발리 토이\n- [강아지 이갈이 장난감, 튼튼한 중대형견 터그놀이 ROOP 발리 토이](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9525230214&tr=aitab)\n\n합성섬유 소재로, **물에 뜨는 터그놀이 장난감**을 찾는 중대형견에게 고려할 만해요. [4]\n\n#### 해리스힐 터그 놀이 장난감\n- [튼튼한 강아지 대형견 중형견 터그 놀이 장난감 치발기 이갈이 리트리버 (지름20cm)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5192765136&tr=aitab)\n\n실과 끈으로 만든 **지름 20cm 터그놀이 장난감**이에요. 중대형견용으로 소개돼 있어, 작은 강아지에게는 크기를 먼저 확인하는 편이 좋아요. [5]\n\n#### 차밍펫 미국 ASTM 인증 애착인형\n- [[차밍펫] 미국 ASTM 인증 튼튼한 반려견 애착인형 대형견장난감](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=3483752783&tr=aitab)\n\n니트 소재의 **소리 나는 애착인형**이에요. 대형견용으로 소개돼 있지만, 니트 소재를 잘 뜯는 강아지라면 실밥이 풀리는지 자주 살펴보는 편이 좋아요. [6]\n\n#### 큰강아지 터그놀이 이갈이 장난감\n- [대형견 장난감 강아지 터그놀이 이갈이 치발기 튼튼](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4901718290&tr=aitab)\n\n실과 끈으로 만든 **대형견용 터그놀이 장난감**이에요. 이갈이용으로도 소개돼 있어, 큰 강아지가 씹고 당기는 놀이를 할 때 고려할 만합니다. [7]\n\n### 공 및 스틱형 튼튼한 장난감\n\n#### 멍심사냥 몬드리안 공\n- [튼튼한 강아지 공 장난감 몬드리안 4.5CM](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5985252370&tr=aitab)\n\n**지름 4.5cm의 고무·실리콘 공**이에요. 물에 뜨는 소재라 공놀이를 할 때 고려할 만합니다. [1]\n\n#### 장난감 동산 씹는 스틱 장난감\n- [반려동물 강아지 스틱 물어뜯는 강아지 씹는 장난감 튼튼한",
+  "naver_briefing": "잘 물어뜯는 강아지에게는 내구성이 좋은 고무 소재나 터프한 장난감이 적합하며, 치아 건강을 고려하여 너무 딱딱하지 않은 제품을 선택하는 것이 중요합니다.[1] [3]\n\n### 튼튼한 장난감 선택 시 고려 사항\n*   안전 기준: 장난감이 입에 통째로 들어가지 않는 크기여야 하며, 리본이나 단추 같은 떨어지는 부속품이 없어야 합니다.[1] [3]\n*   재질 및 탄성: 손톱으로 눌렀을 때 살짝 자국이 남거나 약간의 탄성이 느껴지는 정도가 적당하며, 너무 딱딱한 장난감은 치아 손상을 유발할 수 있습니다.[1] [3]\n*   추천 유형: 성견의 경우 두꺼운 로프나 탄탄한 고무 소재, 또는 간식을 활용하는 퍼즐/노즈워크 장난감이 정신적 자극과 에너지 해소에 도움이 됩니다.[1] [7]\n\n### 장난감 교체 시점\n장난감이 찢어져 속 솜이나 삑삑이가 드러나거나, 로프의 실이 심하게 풀리거나, 고무 장난감이 갈라지는 등의 상태가 보이면 즉시 교체해야 합니다.[1] [3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 7
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "petsalim.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "biteme.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "coupang.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "buddyboo.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "petsalim.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "kongcompany.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "buddyboo.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

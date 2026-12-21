@@ -1,0 +1,742 @@
+{
+ "key": "content-tv-anime",
+ "name": "애니메이션 시리즈",
+ "group": "TV 및 스트리밍",
+ "root": "콘텐츠 및 미디어",
+ "question": "역대 최고의 애니메이션 시리즈는?",
+ "questionSlug": "anime-series-all-time-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b108edde-d72a-44fa-a096-03b2d4ed88aa",
+   "slug": "강철의-연금술사-brotherhood",
+   "name": "강철의 연금술사: BROTHERHOOD",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 143.3462,
+   "mentionRate": 0.2847,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.2917,
+    "claude": 0.375,
+    "gemini": 0.2917,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    138.2072,
+    147.6243,
+    144.7948,
+    143.3462
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "cd9cae37-bf5d-4da4-830d-64cf4e123987",
+   "slug": "attack-on-titan-anime-series",
+   "name": "진격의 거인 (애니메이션)",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 102.5105,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.4167,
+    "gemini": 0.375,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    112.3242,
+    110.2818,
+    102.8491,
+    102.5105
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "c816cadb-eac6-44e8-8648-3fece20ac60d",
+   "slug": "스파이-가족",
+   "name": "스파이×가족",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 99.2932,
+   "mentionRate": 0.1944,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.25,
+    "gemini": 0.2083,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    88.4617,
+    88.4475,
+    92.5514,
+    99.2932
+   ],
+   "rankTrend": [
+    3,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "8bded825-efde-4fb5-8801-783808a10b23",
+   "slug": "the-apothecary-diaries-season-3-anime",
+   "name": "약사의 혼잣말 3기",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 80.7706,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    73.4362,
+    74.4631,
+    81.6072,
+    80.7706
+   ],
+   "rankTrend": [
+    5,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "b8e1bb60-88d5-46db-84bd-d26a5a2450df",
+   "slug": "장송의-프리렌",
+   "name": "장송의 프리렌",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 79.815,
+   "mentionRate": 0.2361,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.25,
+    "claude": 0.2917,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.4167
+   },
+   "trend": [
+    67.1117,
+    78.0035,
+    76.0882,
+    79.815
+   ],
+   "rankTrend": [
+    6,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "19960c7a-04f7-4d4c-b52c-77f851ba06ed",
+   "slug": "귀멸의-칼날-애니메이션",
+   "name": "귀멸의 칼날 (애니메이션)",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 76.4605,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2917,
+    "claude": 0.125,
+    "gemini": 0.3333,
+    "google_aio": 0.25,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    86.5296,
+    89.4679,
+    81.8414,
+    76.4605
+   ],
+   "rankTrend": [
+    4,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "ccaea8c8-96ed-4e91-b1ea-2b56785b136c",
+   "slug": "여유로운-캠프",
+   "name": "여유로운 캠프",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 63.2894,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    62.4766,
+    63.8619,
+    65.1931,
+    63.2894
+   ],
+   "rankTrend": [
+    8,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "e095b473-5763-48bf-8643-e477f1b4051a",
+   "slug": "하이큐",
+   "name": "하이큐!!",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 58.2755,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    46.541,
+    51.4505,
+    57.3569,
+    58.2755
+   ],
+   "rankTrend": [
+    12,
+    11,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "bf8e95f6-42dc-4ceb-906d-42ecfee424da",
+   "slug": "사이버펑크-엣지러너",
+   "name": "사이버펑크: 엣지러너",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 54.1153,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.2917,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    41.3608,
+    40.7612,
+    46.1256,
+    54.1153
+   ],
+   "rankTrend": [
+    18,
+    18,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "9698db37-c8da-4e48-99f9-51d96f014ebf",
+   "slug": "푸른-상자-2기",
+   "name": "푸른 상자 2기",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 50.2054,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    38.3464,
+    36.7805,
+    50.719,
+    50.2054
+   ],
+   "rankTrend": [
+    21,
+    23,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "1d7a3124-642d-490f-99dd-d1db1c548436",
+   "slug": "논논비요리",
+   "name": "논논비요리",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 48.743,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.3385,
+    54.8862,
+    50.853,
+    48.743
+   ],
+   "rankTrend": [
+    9,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "049dc5da-f193-4146-87e1-527204600984",
+   "slug": "데스노트-애니메이션",
+   "name": "데스노트 (애니메이션)",
+   "rank": 12,
+   "previousRank": 8,
+   "score": 48.3705,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.2083,
+    "google_aio": 0.2083,
+    "naver_aitab": 0
+   },
+   "trend": [
+    64.9767,
+    63.523,
+    58.1092,
+    48.3705
+   ],
+   "rankTrend": [
+    7,
+    8,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "c3df5218-c14d-42a7-9994-5fa83160dc0e",
+   "slug": "바라카몬-anime-series",
+   "name": "바라카몬 (애니메이션)",
+   "rank": 13,
+   "previousRank": 18,
+   "score": 47.3422,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.3774,
+    45.6761,
+    42.6582,
+    47.3422
+   ],
+   "rankTrend": [
+    15,
+    13,
+    18,
+    13
+   ]
+  },
+  {
+   "id": "18554066-9f21-4eb6-8c78-0def12c69787",
+   "slug": "bluey-2",
+   "name": "Bluey",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 45.9139,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.1067,
+    44.5733,
+    45.146,
+    45.9139
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "cdc51393-d943-44bc-ab21-8035172043a3",
+   "slug": "odd-taxi-anime-series",
+   "name": "오드 택시",
+   "rank": 15,
+   "previousRank": 15,
+   "score": 45.7924,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7853,
+    32.4152,
+    44.3501,
+    45.7924
+   ],
+   "rankTrend": [
+    33,
+    26,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 45.5992,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    26.1238,
+    30.5783,
+    42.7039,
+    45.5992
+   ],
+   "rankTrend": [
+    32,
+    29,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "f193ff1d-4dbc-4b52-b306-4cb22537dc92",
+   "slug": "neon-genesis-evangelion",
+   "name": "Neon Genesis Evangelion",
+   "rank": 17,
+   "previousRank": 21,
+   "score": 40.6935,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.3285,
+    37.7032,
+    38.6908,
+    40.6935
+   ],
+   "rankTrend": [
+    22,
+    21,
+    21,
+    17
+   ]
+  },
+  {
+   "id": "ea1d2bb9-74ab-4d22-b86b-4cad47bf31a6",
+   "slug": "나만이-없는-거리",
+   "name": "나만이 없는 거리",
+   "rank": 18,
+   "previousRank": 12,
+   "score": 39.0417,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    42.7523,
+    44.2394,
+    46.6148,
+    39.0417
+   ],
+   "rankTrend": [
+    16,
+    15,
+    12,
+    18
+   ]
+  },
+  {
+   "id": "6490d0ad-2061-437d-b6f8-f603191c5a81",
+   "slug": "cowboy-bebop-2",
+   "name": "Cowboy Bebop",
+   "rank": 19,
+   "previousRank": 22,
+   "score": 38.3449,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.5585,
+    40.3095,
+    38.3739,
+    38.3449
+   ],
+   "rankTrend": [
+    17,
+    19,
+    22,
+    19
+   ]
+  },
+  {
+   "id": "94f31058-c666-4bb8-b960-665f8511754d",
+   "slug": "옥토넛",
+   "name": "옥토넛",
+   "rank": 20,
+   "previousRank": 25,
+   "score": 36.8962,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    38.8033,
+    42.1943,
+    33.2877,
+    36.8962
+   ],
+   "rankTrend": [
+    20,
+    16,
+    25,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "역대 최고의 애니메이션 시리즈는 기준에 따라 답이 달라지지만, 여러 랭킹에서 가장 자주 꼽히는 작품은 **강철의 연금술사: 브라더후드(Fullmetal Alchemist: Brotherhood)**입니다.\n\n- **1위 후보: 강철의 연금술사: 브라더후드.** 한 랭킹 사이트는 이 작품을 64화로 완결된 이야기이며 불필요한 에피소드가 없는 최고의 애니메이션으로 꼽았습니다. 다른 목록에서도 \"가장 많이 합의된 최고作\"으로 소개됩니다. 한동안 MyAnimeList 1위를 유지했던 작품이기도 합니다.\n- **최신 강자: 장송의 프리렌(Frieren: Beyond Journey's End).** 2023년 방영작으로, MyAnimeList에서 사용자 평점 최상위를 기록하며 2위에 올랐다는 평가가 있습니다. 다만 순위 집계 시점에 따라 1위가 바뀌므로, 최신 평점은 MyAnimeList에서 직접 확인하는 것이 정확합니다.\n- **자주 함께 거론되는 작품:** 헌터x헌터(2011), 샤이니 스타즈(Steins;Gate), 진격의 거인(Attack on Titan), 코드 기아스(Code Geass), 카우보이 비밥(Cowboy Bebop), 몬스터(Monster), 신세기 에반게리온(Neon Genesis Evangelion) 등이 여러 목록에 반복해서 등장합니다.\n\n**참고할 점:** 대중 평점(MyAnimeList, IMDb)과 평론가·문화적 영향력 기준이 달라서 순위가 다르게 나옵니다. 예를 들어 카우보이 비밥은 거의 완벽한 작품이라 1위로 꼽는 목록도 있습니다. 취향을 고려하면 액션·성장 중심이면 강철의 연금술사, 감성적인 이야기면 프리렌, 두뇌 싸움이면 코드 기아스나 샤이니 스타즈가 잘 맞을 것 같습니다.",
+  "gemini": "'역대 최고의 애니메이션 시리즈'는 시청자의 취향과 평가 기준(작품성, 대중성, 철학적 메시지, 서사 완성도 등)에 따라견해가 다양합니다. \n\n글로벌 평점 사이트(IMDb, MyAnimeList 등)와 평론가들 사이에서 **'역대 최고' 타이틀을 두고 가장 자주 경합하는 대표적인 명작 애니메이션 시리즈**들을 장르별로 정리해 드리겠습니다.\n\n---\n\n### 1. 스토리와 완성도의 정점 (판타지/모험)\n* **강철의 연금술사: 브라더후드 (Fullmetal Alchemist: Brotherhood, 2009)**\n  * **특징:** 수많은 글로벌 평점 플랫폼에서 오랜 기간 역대 1위 자리를 놓치지 않는 작품입니다.\n  * **이유:** 원작 만화의 완결에 맞춰 불필요한 오리지널 전개 없이 깔끔하고 탄탄한 기승전결을 보여줍니다. 등가교환의 법칙을 바탕으로 한 세계관, 철학적인 메시지, 완벽한 복선 회수까지 모든 면에서 모범 답안으로 꼽힙니다.\n\n### 2. 현대 다크 판타지 및 대중성의 대명사\n* **진격의 거인 (Attack on Titan, 2013~2023)**\n  * **특징:** 2010년대 이후 방영되어 전 세계적인 신드롬을 일으킨 현대 애니메이션의 걸작입니다.\n  * **이유:** 단순한 거인과의 싸움으로 시작해 정치, 역사, 인간의 본성과 자유를 다루는 거대한 미스터리 스릴러로 확장되는 서사가 압권입니다. 후반부로 갈수록 치밀해지는 연출과 음악, 반전이 특징입니다.\n\n### 3. SF/느와르의 불멸의 클래식\n* **카우보이 비밥 (Cowboy Bebop, 1998)**\n  * **특징:** 재즈 음악, 우주 느와르, 그리고 어른들의 쓸쓸한 감성이 완벽하게 조화된 SF 마스터피스입니다.\n  * **이유:** 에피소드형 구성이면서도 깊은 여운을 남기는 스토리, 와타나베 신이치로 감독의 세련된 연출, 그리고 칸노 요코의 전설적인 OST는 수십 년이 지난 지금까지도 수많은 창작자들에게 영감을 주고 있습니다.\n\n### 4. 애니메이션 역사상 가장 충격적인 작품 (심리/SF)\n* **신세기 에반게리온 (Neon Genesis Evangelion, 1995)**\n  * **특징:** 재팬 애니메이션 역사상 가장 논쟁적이면서도 큰 파장을 일으킨 기념비적인 작품입니다.\n  * **이유:** 거대 로봇물(메카물)의 외피를 두르고 있지만, 실제로는 등장인물들의 심리적 불안, 트라우마, 자아 성찰을 날것 그대로 파고들어 서브컬처계에 엄청난 문화적 충격을 남겼습니다.\n\n### 5. 타임슬립 서사의 최고봉 (SF/스릴러)\n* **슈타인즈 게이트 (Steins;Gate, 2011)**\n  * **특징:** 탄탄한 과학적 설정(타임 루프)과 몰입감 넘치는 서스펜스의 결합물입니다.\n  * **이유:** 초반의 다소 지루할 수 있는 일상 파트가 거대한 복선으로 작용하며, 주인공이 과거를 바꾸기 위해 겪는 절망과 이를 극복하는 과정을 숨막히게 그려내어 '시간 여행물 중 최고'로 꼽힙니다.\n\n### 6. 최고의 소년 만화 왕도물\n* **헌터 x 헌터 (Hunt",
+  "chatgpt": "하나만 고르라면 **《강철의 연금술사: BROTHERHOOD》**요. 탄탄한 완결형 이야기, 매력적인 인물들, 액션과 감동의 균형까지 두루 갖춰서 “처음 보는 사람에게도 추천하기 좋은 역대급 작품”이라고 생각해요.\n\n다만 기준에 따라 달라질 수 있어요. **연출과 분위기**를 중시하면 《카우보이 비밥》, **애니의 영향력과 해석할 거리**를 중시하면 《신세기 에반게리온》도 강력한 후보죠. 실제 평론가·매체들의 ‘최고’ 목록에서도 《카우보이 비밥》과 《강철의 연금술사: BROTHERHOOD》는 자주 거론됩니다. ([avclub.com](https://www.avclub.com/best-anime-of-all-time?utm_source=openai))\n\n**제 한 표는 《강철의 연금술사: BROTHERHOOD》!**",
+  "google_aio": "평단과 시청자 지표를 종합하면 [강조 표시 시작] 진격의 거인 [강조 표시 끝] (IMDb 9.1/10)이 현대 액션·다크 판타지 기준에서 가장 널리 꼽히는 대표작이고, 고전·장르 개척까지 넓히면 신세기 에반게리온 , 헌터 × 헌터, 데스노트가 나란히 거론됩니다. 다만 투표 방식이나 국내 스트리밍 평점(예: 장송의 프리렌 등)에 따라 1위는 갈립니다.\n\n## 지표·성격별로 꼽히는 대표작\n\n진격의 거인 : 전 4시즌(94화) 완결작으로, 거대한 세계관 미스터리와 연출·음악 완성도로 글로벌 평점(IMDb 9.1/10)과 화제성을 동시에 잡았습니다.\n\n헌터 × 헌터 (2011년판): 전략적인 능력 체계와 캐릭터 변화가 돋보이는 148화 시리즈로, 완결도 높은 배틀·성장물을 찾는 쪽에서 지지가 높습니다(IMDb 9.0/10).\n\n데스노트 : 37화 안에 심리전과 서스펜스를 압축해 입문작으로도, 고전 스릴러로도 자주 언급됩니다(IMDb 8.9/10).\n\n드래곤볼 Z : 291화에 걸친 소년 만화·액션의 원형으로, 세대를 넘어 회자되는 프랜차이즈입니다(IMDb 8.8/10).\n\n신세기 에반게리온 : 메카닉 문법을 비틀고 심리 묘사를 전면에 세워 애니메이션사(史)에 남긴 26화 문제작입니다(IMDb 8.5/10).\n\n기동전사 건담 : '리얼 로봇' 노선과 프랜차이즈 확장의 출발점으로, 역사적 의의가 큰 고전입니다(IMDb 7.9/10).\n\n국내 실시간 평점이나 최근 흐름을 보려면 라프텔 인기 애니메이션 순위에서 시즌별 점수 차이를 확인할 수 있고, 과거 방송사 투표 결의 결을 보고 싶다면 NHK 기획을 정리한 네이버 블로그 NHK 베스트 애니 100 정리 글 이 참고가 됩니다.\n\n취향에 맞춰 후보를 좁혀드릴게요. 아래 중 편한 것만 알려주세요.\n\n- 선호 장르 (다크 판타지, 심리 스릴러, 정통 소년물, SF·메카닉)\n\n- 원하는 분량 (30화 내외 단기 완결 vs 100화 이상 장기 시리즈)\n\n- 시청 환경 (국내 OTT 기준 여부, 잔인함·수위 제한)",
+  "naver_aitab": "역대 최고의 애니메이션 시리즈로는 **《강철의 연금술사: 브라더후드》**를 추천해요. 연금술을 소재로 한 탄탄한 이야기와 캐릭터의 성장이 돋보이는 작품입니다. [1, 2]\n\n### 장르별 대표작과 선정 이유\n\n#### 강철의 연금술사 BROTHERHOOD\n연금술이라는 설정을 바탕으로 **형제의 모험과 성장을 한 편의 이야기로 엮은 점**이 강점이에요. [1]\n\n#### 아바타: 아앙의 전설\n네 가지 원소를 다루는 세계관에서 **아앙이 자신의 운명을 받아들이고 성장하는 과정**이 인상적입니다. [3, 4]\n\n#### 배트맨: 더 애니메이션 시리즈\n배트맨의 어두운 세계관을 바탕으로 **히어로물의 긴장감과 캐릭터의 고뇌**를 잘 살린 작품이에요. [4]\n\n#### 심슨 가족\n미국 사회를 풍자하면서도 **가족 이야기를 중심으로 웃음을 만드는 장수 애니메이션**입니다. [5]\n\n#### 주술회전\n주술을 둘러싼 싸움 속에서 **캐릭터들의 개성과 액션**이 돋보이는 작품이에요. [1]\n\n#### 프리렌\n마왕을 물리친 뒤의 세계를 배경으로, **엘프 마법사 프리렌이 인간과의 관계를 되돌아보는 이야기**가 인상적입니다. [1]\n\n#### 타이탄 공격\n거대한 거인으로부터 살아남으려는 인류의 사투를 통해 **자유를 향한 갈망과 세계의 비밀**을 풀어가는 작품이에요. [6]\n\n#### 극장판 짱구 시리즈\n《극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스》는 **가족의 인연과 모름에서 오는 두려움**을 웃음과 감동으로 풀어냈습니다. [7]\n\n취향에 맞는 작품을 찾으실 때는 선호하는 장르나 분위기를 기준으로 살펴보는 것이 좋아요.\n추천해 드린 애니메이션들의 주요 스트리밍 플랫폼 정보를 찾아드릴까요?\n\n[1] [역대 최고 평점을 받은 최고의 애니메이션 7선](https://www.vcgamers.com/news/ko/%EC%97%AD%EB%8C%80-%EC%B5%9C%EA%B3%A0-%ED%8F%89%EC%A0%90%EC%9D%84-%EB%B0%9B%EC%9D%80-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98/)\n[2] [역대급 애니메이션 순위 TOP 8 | 평점·화제성으로 뽑은 인생 애니 명작 랭킹](https://www.ambitstock.com/greatest-anime-ranking-top8-tmdb-rating-2026/)\n[3] [연휴 때 TV드라마 달려보실 분을 위한 역대 최고 TV시리즈 Top24 공유합니다.](https://cafe.naver.com/loyaltylife/358758?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoibG95YWx0eWxpZmUiLCJhcnRpY2xlSWQiOjM1ODc1OCwiY2FmZVR5cGUiOiJDQUZFX1VSTCIsImlzc3VlZEF0IjoxNzk3NjkzMzk1NzM3fQ.zM4QtTxhNv",
+  "naver_briefing": "역대 최고의 애니메이션 시리즈는 시청자의 취향이나 평가 기준에 따라 다양하게 언급되고 있으며, 특정 작품을 단정하기는 어렵습니다.\n\n### 주요 애니메이션 시리즈 언급[1] [2]\n\n| 작품명 | 주요 특징 | 평가/순위 근거 |\n|---|---|---|\n| 원피스 | 장기간 방영되는 인기 시리즈 중 하나 | 여러 AI 답변 및 순위 목록에 언급됨 |\n| 강철의 연금술사: 브라더후드 | 높은 평점을 받은 작품 중 하나 | 마이애니리스트 9.11/10점, IMDb 9.1/10점 기록 |\n| 드래곤볼Z | 역사상 최고의 애니메이션 순위에서 1위로 언급됨 | Moyens I/O 순위에서 1위로 선정됨 |\n| 베르세르크 | 어둡고 잔혹한 이야기로 평가받음 | 여러 순위 목록에서 상위권에 언급됨 |\n| 아바타: 아앙의 전설 | 전 세계 팬들에게 사랑받는 작품 중 하나 | 티어 리스트에서 S 티어로 선정됨 |\n\n### 기타 언급된 작품 및 정보\n\n*   포켓몬스터 (2023년)은 새로운 주인공들의 성장과 모험을 다루며 높은 완성도를 보인다는 평가가 있습니다.[1]\n*   SF 애니메이션 분야에서는 사이버펑크: 엣지러너나 공각기동대 Stand Alone Complex 등이 언급되었습니다.[6]\n*   어린이 애니메이션으로는 사자에상이나 도라에몽 등이 시대를 초월한 매력을 가진 작품으로 소개되었습니다.[9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "amkstation.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "laftel.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "azunyaa.tistory.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "ambitstock.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "laftel.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "crunchyroll.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gamesradar.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "avclub.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "avclub.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "ambitstock.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "anicodex.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,767 @@
+{
+ "key": "software-social-dating",
+ "name": "데이팅 앱",
+ "group": "소셜 및 커뮤니케이션",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 데이팅 앱은?",
+ "questionSlug": "dating-apps-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b599d7db-38b6-4bcd-858f-03eaec43b660",
+   "slug": "tinder-2",
+   "name": "Tinder",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 300.1705,
+   "mentionRate": 0.5694,
+   "byModel": {
+    "chatgpt": 0.5833,
+    "naver_briefing": 0.4583,
+    "claude": 0.5833,
+    "gemini": 0.625,
+    "google_aio": 0.5417,
+    "naver_aitab": 0.625
+   },
+   "trend": [
+    318.334,
+    312.429,
+    303.1569,
+    300.1705
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "f66a1590-cf2b-4773-85f3-3c4156d6a425",
+   "slug": "범블",
+   "name": "범블",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 191.254,
+   "mentionRate": 0.4583,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.4167,
+    "claude": 0.75,
+    "gemini": 0.4167,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.4583
+   },
+   "trend": [
+    197.6162,
+    199.1971,
+    192.7888,
+    191.254
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "099f8751-6dd4-449c-93dc-b64748d53f84",
+   "slug": "스카이피플",
+   "name": "스카이피플",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 170.8682,
+   "mentionRate": 0.3819,
+   "byModel": {
+    "chatgpt": 0.4583,
+    "naver_briefing": 0.375,
+    "claude": 0.3333,
+    "gemini": 0.5417,
+    "google_aio": 0.5,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    160.2831,
+    174.0078,
+    177.1776,
+    170.8682
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "79d3f97c-4146-42ac-8b27-02c379ad658a",
+   "slug": "hinge-2",
+   "name": "Hinge",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 158.6258,
+   "mentionRate": 0.3611,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0.8333,
+    "gemini": 0.3333,
+    "google_aio": 0.375,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    153.2568,
+    155.995,
+    165.4099,
+    158.6258
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "9bde5fc0-0107-43f8-84f1-e3996b961b9b",
+   "slug": "블릿",
+   "name": "블릿",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 142.8467,
+   "mentionRate": 0.2639,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.2083,
+    "claude": 0.2083,
+    "gemini": 0.4167,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    128.6182,
+    127.5157,
+    143.4359,
+    142.8467
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "31e65e9f-b2d2-4144-a49d-c8f1310fb2f3",
+   "slug": "글램",
+   "name": "글램",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 135.2292,
+   "mentionRate": 0.3333,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.3333,
+    "claude": 0.125,
+    "gemini": 0.5417,
+    "google_aio": 0.4583,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    127.0933,
+    127.4199,
+    141.419,
+    135.2292
+   ],
+   "rankTrend": [
+    8,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "17796a9f-54f3-4a93-9370-ff1c2619ddd0",
+   "slug": "위피",
+   "name": "위피",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 126.0428,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.4167,
+    "naver_briefing": 0.2083,
+    "claude": 0.0833,
+    "gemini": 0.3333,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    141.0399,
+    137.1882,
+    127.6157,
+    126.0428
+   ],
+   "rankTrend": [
+    5,
+    5,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "3c67462b-6371-4cd7-ad4b-eb86e20dd713",
+   "slug": "정오의데이트",
+   "name": "정오의데이트",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 99.4402,
+   "mentionRate": 0.2847,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.25,
+    "claude": 0.1667,
+    "gemini": 0.5417,
+    "google_aio": 0.25,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    129.8833,
+    114.9141,
+    108.0842,
+    99.4402
+   ],
+   "rankTrend": [
+    6,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "7e783afc-184c-419b-866b-7b84453e31be",
+   "slug": "골드스푼",
+   "name": "골드스푼",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 74.2698,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2083,
+    "claude": 0.2083,
+    "gemini": 0.2083,
+    "google_aio": 0.5833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    97.0835,
+    96.8125,
+    87.7323,
+    74.2698
+   ],
+   "rankTrend": [
+    9,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "00729e7a-b0a0-4ef5-ad55-cde5b66db6e1",
+   "slug": "커피한잔",
+   "name": "커피한잔",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 73.2564,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.2083,
+    "gemini": 0.1667,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    95.4996,
+    102.2362,
+    93.8545,
+    73.2564
+   ],
+   "rankTrend": [
+    10,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "ecb5c792-9eca-49ad-991a-252f8c4f4fea",
+   "slug": "cmb",
+   "name": "CMB",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 45.339,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.2083,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    39.4464,
+    50.2315,
+    52.2723,
+    45.339
+   ],
+   "rankTrend": [
+    13,
+    12,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "e8df842e-b952-4163-a539-85911275529a",
+   "slug": "eharmony-2",
+   "name": "eharmony",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 43.639,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.4167,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.9066,
+    32.6676,
+    40.6176,
+    43.639
+   ],
+   "rankTrend": [
+    19,
+    14,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "18137de8-3724-4d5f-b4ed-f4a942c2f570",
+   "slug": "미프",
+   "name": "미프",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 43.3047,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    46.8027,
+    46.0825,
+    44.3296,
+    43.3047
+   ],
+   "rankTrend": [
+    12,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "5594a81c-83b6-4a5d-9b12-7442ed53b8d3",
+   "slug": "윌유",
+   "name": "윌유",
+   "rank": 14,
+   "previousRank": 21,
+   "score": 39.5462,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    14.8163,
+    22.6715,
+    23.5894,
+    39.5462
+   ],
+   "rankTrend": [
+    25,
+    22,
+    21,
+    14
+   ]
+  },
+  {
+   "id": "0ad0376b-7156-4a62-a772-5b98851f0125",
+   "slug": "match-com",
+   "name": "Match.com",
+   "rank": 15,
+   "previousRank": 15,
+   "score": 38.1002,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.4583,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1879,
+    27.1285,
+    37.4589,
+    38.1002
+   ],
+   "rankTrend": [
+    21,
+    20,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "d466feec-f2ea-4bb7-bcff-84c8bf35a0d2",
+   "slug": "okcupid-2",
+   "name": "OkCupid",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 34.8282,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.375,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    59.4412,
+    52.236,
+    46.9838,
+    34.8282
+   ],
+   "rankTrend": [
+    11,
+    11,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "b4964106-0c82-478d-ab95-d2eca95282f5",
+   "slug": "플롯",
+   "name": "플롯",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 31.2201,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    17.3696,
+    24.8074,
+    32.9313,
+    31.2201
+   ],
+   "rankTrend": [
+    22,
+    21,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "bed4ddbc-35b7-4d52-93ef-85b58e74bc72",
+   "slug": "hellotalk",
+   "name": "HelloTalk",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 29.5943,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    35.5048,
+    31.3135,
+    28.7132,
+    29.5943
+   ],
+   "rankTrend": [
+    14,
+    15,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "3f5db1b5-42aa-46f2-ba65-ec63ee1acdfe",
+   "slug": "tandem",
+   "name": "Tandem",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 28.5326,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    31.2717,
+    28.9115,
+    27.5383,
+    28.5326
+   ],
+   "rankTrend": [
+    17,
+    16,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "bc07d0ca-422e-4882-93c0-82ee7488761c",
+   "slug": "facebook-dating-2",
+   "name": "Facebook Dating",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 24.9292,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.1866,
+    28.2695,
+    24.9292,
+    24.9292
+   ],
+   "rankTrend": [
+    18,
+    18,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "정해진 \"최고의 앱\"은 없고, 목적에 따라 달라집니다. 여러 2026년 비교 자료를 보면 대체로 아래와 같이 정리됩니다.\n\n- **진지한 연애·결혼 목적: Hinge(하이지)**. 여러 리뷰가 가장 무난한 종합 추천으로 꼽습니다. 프롬프트 기반 프로필 덕분에 대화가 더 잘 이어지고, 사용자들이 실제로 만남을 원하는 경우가 많으며, 2025~2026년에 추가된 AI 기능이 매칭 품질을 높였다는 평가가 있습니다. 다만 한 자료는 두 번째 데이트까지 이어지는 비율이 약 72%로 보고된다고 하는데, 이는 업체 측 수치라 참고용으로만 보시면 좋겠습니다.\n- **많은 상대를 원할 때: Tinder(틴더)**. 사용자 규모와 글로벌 도달 범위에서 강점이 있다고 평가됩니다. 가벼운 만남이나 다양한 사람을 보고 싶을 때 적합합니다.\n- **여성이 먼저 연락하는 방식을 원할 때: Bumble(범블)**. 여성이 먼저 첫 메시지를 보내는 구조와 신고·차단 같은 안전 도구를 원하는 사용자에게 좋은 선택으로 소개됩니다.\n- **비용을 아끼고 싶을 때: Facebook Dating(페이스북 데이팅)**. 무료 옵션 중 가장 나은 선택으로 꼽히는 자료가 많습니다. 메시지도 무료로 보낼 수 있다는 점이 특징입니다.\n- **30대 이후 결혼을 염두에 둘 때: Match, eharmony**. 유료지만 설문 기반이고 비교적 나이가 있고 결혼을 중시하는 사용자층이 많다고 설명됩니다.\n\n참고로 이 자료들은 대부분 해외 시장과 미국 기준이고, 리뷰 사이트 중에는 자사 앱을 소개하는 곳도 섞여 있습니다. 한국에서는 사용자 풀이나 인증 방식이 다를 수 있으니, 본인 목적과 연령대에 맞춰 무료 버전으로 한두 개 먼저 써보고 결정하시는 것을 추천합니다. 지역이나 나이, 목적(연애, 결혼, 친구 등)을 알려주시면 더 구체적으로 골라 드릴게요.",
+  "gemini": "가장 좋은 데이팅 앱은 **‘사용자가 어떤 목적을 가지고 있는지’**와 **‘어떤 방식을 선호하는지’**에 따라 완전히 달라집니다. 국내 시장에서 이용자 수, 만족도, 특징 등이 검증된 주요 데이팅 앱들을 목적별로 정리해 드립니다.\n\n---\n\n### 1. 글로벌 & 대중적인 스와이프형\n*   **틴더 (Tinder)**\n    *   **특징:** 전 세계 및 국내에서 가장 압도적인 사용자 수를 자랑하는 앱입니다. 화면을 넘기며(스와이프) 서로 ‘좋아요’를 누르면 매칭되는 직관적인 방식을 사용합니다.\n    *   **추천 대상:** 가벼운 친구 찾기부터 진지한 만남까지 폭넓게 알아보고 싶고, 이용자가 많아 매칭 확률이 높은 앱을 찾는 분.\n\n### 2. 동네 친구 및 가벼운 소셜 데이팅\n*   **위피 (Wippy)**\n    *   **특징:** 국내 데이팅 앱 시장에서 오랜 기간 최상위권을 유지하고 있는 대표적인 앱입니다. 동네 친구나 가벼운 취미/맛집 메이트를 찾는 기능(라운지 등)이 활성화되어 있습니다.\n    *   **추천 대상:** 멀리 있는 사람보다는 내 생활권 근처에서 부담 없이 소통할 수 있는 친구나 인연을 만들고 싶은 분.\n\n### 3. 진지한 연애 & 큐레이션형\n*   **글램 (Glam)**\n    *   **특징:** AI 매칭 시스템과 엄격한 가입 심사·프로필 인증(직장, 학력 등)을 내세우는 앱입니다. 매일 일정한 프로필을 추천받는 구조입니다.\n    *   **추천 대상:** 가벼운 만남보다는 검증된 상대를 통해 **진지한 연애나 결혼**을 고려하고 싶은 분.\n\n### 4. 직장인·대학생 신원 인증형\n*   **스카이피플 / 썸타임 등**\n    *   **특징:** 대학교 이메일, 직장인 명함 등 철저한 신원 인증을 거친 회원들만 가입할 수 있는 경우가 많습니다. 지인 만나기 차단 기능 등이 잘 되어 있어 프라이버시 보호가 비교적 철저합니다.\n    *   **추천 대상:** 아는 사람을 마주칠 걱정 없이, 사회적 신분이 인증된 깔끔한 상대를 만나고 싶은 2030 직장인 및 대학생.\n\n### 5. 가치관 및 대화 중심형 (글로벌 트렌드)\n*   **힌지 (Hinge)**\n    *   **특징:** \"삭제하기 위해 만든 앱\"이라는 슬로건처럼, 단순 외모 스와이프보다는 프로필의 질문(프롬프트)과 가치관을 보고 대화를 시작하는 구조입니다.\n    *   **추천 대상:** 가벼운 가십보다는 서로의 취향, 라이프스타일, 가치관이 잘 맞는 깊이 있는 대화를 선호하는 분.\n\n---\n\n### 💡 데이팅 앱 이용 팁 & 주의점\n1. **지인 차단 기능 활용:** 대부분의 국내 앱(위피, 정오의 데이트, 썸타임 등)은 스마트폰 연락처 연동을 통해 아는 사람(직장 동료, 친구, 지인)을 피할 수 있는 기능을 제공하므로 가입 시 꼭 설정하는 것이 좋습니다.\n2. **목적에 맞는 선택:** 가벼운 소통을 원하는데 너무 진지한 인증 기반 앱을 쓰면 답답할 수 있고, 반대로 진지한 연애를 원하는데 가벼운 스와이프 위주 앱만 ",
+  "chatgpt": "**한국에서 하나만 먼저 써본다면 틴더**가 무난해요. 현재 한국 구글플레이 데이팅 앱 순위에서 상위권이고, 이용자 풀이 넓은 편이라 매칭 기회를 늘리기 좋습니다. 다만 순위가 앱의 만남 성공률이나 안전성을 보장하는 건 아니에요. ([appbrain.com](https://www.appbrain.com/stats/google-play-rankings/top_free/dating/kr?utm_source=openai))\n\n원하는 만남에 따라 고르면 더 좋아요.\n\n- **다양한 사람을 폭넓게 만나고 싶다:** 틴더  \n- **국내에서 동네 친구·소개팅 느낌으로 시작하고 싶다:** 위피 — 한국 데이팅 앱 시장에서 존재감이 큰 편이에요. ([sensortower.com](https://sensortower.com/ko/blog/state-of-korea-dating-app-market?utm_source=openai))  \n- **직장·학교 인증 같은 조건을 중요하게 본다:** 스카이피플 — 인증 기반 서비스를 내세워요. ([apps.apple.com](https://apps.apple.com/kr/mac/story/id1549697084?utm_source=openai))  \n- **영어권·외국인과의 만남도 열어두고 싶다:** 범블이나 힌지도 후보예요. ([similarweb.com](https://www.similarweb.com/ko/top-apps/google/korea-republic-of/dating/top-free/?utm_source=openai))  \n\n**진지한 연애가 목적이라면** 앱 하나만 고집하기보다 틴더와 위피처럼 성격이 다른 앱 두 개를 짧게 써보고, 실제 대화 분위기와 프로필의 진정성을 비교해보세요. 첫 만남은 사람이 많은 공개 장소에서 하고, 돈이나 신분증·금융정보를 요구하면 바로 중단하는 게 좋습니다.",
+  "google_aio": "한국 기준으로는 찾는 관계 형태에 따라 [강조 표시 시작] 틴더(글로벌·스와이프형), 글램(큐레이션형), 위피(동네친구·취미형),\n\n만남 스타일별로 나눠 보면 선택하기 훨씬 쉬워요.\n\n- 글로벌·빠른 매칭형: 틴더 — 스와이프 방식으로 가볍게 매칭을 시도하기 좋고, 2026 소개팅 어플 순위 비교 에서도 대표적인 스와이프형 앱으로 분류됩니다.\n\n- 큐레이션·소개팅형: 글램 — 프로필 큐레이션과 데이트 매칭 흐름을 찾는 사람들에게 자주 거론되며, App Store 필수 데이팅 앱 모음 에서도 확인할 수 있습니다.\n\n- 동네 친구·취미 중심: 위피 — 취미나 맛집 같이 갈 동네 기반 만남을 원할 때 맞습니다.\n\n- 지역·일상 소개형: 정오의데이트 — 근처 기준 소개나 가벼운 데이트 상대를 찾을 때 쓰입니다.\n\n- 가치관·인증·특화형: 페어즈, 스카이피플, 썸타임 — 가치관 중심 매칭, 인증 절차, 1:1 약속 등 조건이 분명할 때 대안이 됩니다.\n\n어느 앱이든 실제 활성도나 매너는 지역·연령대에 따라 체감이 다르니, 처음엔 과금보다 무료 매칭 흐름과 프로필 검증 방식을 먼저 보고 고르는 편이 안전합니다.\n\n원하는 만남 목적(연애, 동네 친구, 가벼운 만남)과 선호 연령대·지역, 유료 결제 의향 을 알려주시면 후보를 더 좁혀드릴게요.",
+  "naver_aitab": "**가장 좋은 앱은 이용 목적에 따라 달라요.** 다양한 사람을 만나고 싶다면 틴더, 대화의 분위기를 중시한다면 범블, 상대의 가치관을 보고 진지하게 만나고 싶다면 힌지가 잘 맞을 수 있습니다. [1]\n\n### 목적별 추천 데이팅 앱 비교\n\n| 목적 | 추천 앱 | 선택 이유 |\n|---|---|---|\n| 다양한 사람과의 만남 | 틴더 | 사진과 관심사를 보고 호감을 표시하는 방식 |\n| 대화의 시작과 분위기 | 범블 | 매칭 후 대화가 이어지는 과정을 중시 |\n| 가치관을 보고 고르는 만남 | 힌지 | 상세 프로필과 질문 답변으로 상대의 성향 파악 |\n\n [1]\n\n### 틴더와 범블의 주요 특징과 가격\n\n**틴더**는 사진과 관심사를 보고 호감을 표시한 뒤, 서로 호감이 일치하면 대화를 시작해요. **범블**은 매칭 후 대화가 이어지는 과정을 중시하는 경우에 잘 맞습니다. 2026년 2월 기준 유료 멤버십은 틴더 골드가 월 27,000원, 범블 부스트가 월 25,000원입니다. [1, 2]\n\n### 위피, 정오의데이트, 힌지의 특징과 가격\n\n**위피**는 동네 친구나 가까운 사람을 찾는 데 초점을 둔 앱이에요. **정오의데이트**는 추천과 동네 기반 기능을 제공하며, 2026년 2월 기준 VIP 멤버십은 월 30,000원입니다. **힌지**는 상대의 질문 답변을 보고 대화를 시작할 수 있어, 사진보다 성격과 취향을 먼저 살피고 싶을 때 잘 맞아요. [3, 2, 1]\n\n### 데이팅 앱 선택 전 체크사항\n\n앱을 고를 때는 **내 지역과 나이대에 맞는 사람이 실제로 활동하는지**, **본인 인증과 신고·차단 기능이 있는지**, **무료 기능만으로도 대화를 시작할 수 있는지**를 살펴보세요. 유료 결제 전에는 원하는 기능이 포함돼 있는지 확인하고, 실제 만남 전에는 충분히 대화하는 편이 좋아요. [4, 2, 1]\n\n어떤 분을 만나고 싶으신가요? (연애, 결혼, 가벼운 만남) 찾으시는 상대나 목적에 따라 더 적합한 앱을 추천해 드릴 수 있어요.\n\n[1] [데이팅 앱 추천과 주의사항, 틴더로 결혼까지 이어진 실제 사례는?](https://blog.naver.com/iamright2026/224392727788)\n[2] [데이팅 앱 가격 비교 2026 - 무료 vs 유료 멤버십 가이드](https://onmoim41.connect-offline.com/dating-app-price)\n[3] [데이팅앱 순위 2026, 장터 숫자로 본 15개 앱과 매출 차트 : 티타임](https://myteatime.kr/romance/?bmode=view&idx=175964175)\n[4] [2026 한국 데이팅앱 추천: 위피·글램·아만다·블릿·스카이피플·틴더·범블 비교와 선택법](https://blog.naver.com/itsuue/224297578126)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가장 좋은 데이팅 앱은 사용자의 만남 목적과 선호하는 만남 방식에 따라 달라지므로, 여러 유형의 앱을 비교해 보시는 것이 좋습니다.\n\n### 데이팅 앱 유형 비교[4] [10]\n| 유형 | 대표 앱 | 주요 특징 |\n|---|---|---|\n| 스와이프형 | 틴더, 범블 | 프로필을 넘기며 좋아요를 누르는 방식으로, 선택의 폭이 넓습니다. |\n| 인증형 | 스카이피플, 블릿 | 재직증명서나 졸업증명서 등으로 신원 및 조건을 인증해야 가입할 수 있습니다. |\n| 텍스트형 | 스위터 | 사진 없이 질문에 답하는 방식으로 가치관을 중심으로 상대를 찾습니다. |\n| 큐레이션형 | 정오의데이트 | 앱 내에서 추천을 통해 가까운 사람이나 관심사가 맞는 사람을 소개받습니다. |\n\n### 앱 선택 시 고려사항\n*   만남의 목적에 따라 앱을 선택하는 것이 중요하며, 진지한 만남을 원한다면 Hinge나 eHarmony와 같은 앱이 추천되기도 합니다.[8]\n*   대부분의 앱은 무료로 가입하고 기본 기능을 이용할 수 있으나, 효율적인 매칭을 위해서는 좋아요 횟수 제한 등을 해제하는 유료 멤버십이 사실상 필요합니다.[9]\n*   안전한 만남을 위해 첫 만남은 공개된 장소에서 갖는 것이 권장되며, 민감한 개인정보는 충분히 신뢰하기 전까지 공유하지 않는 것이 중요합니다.[2]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "onmoim41.connect-offline.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "matchgroup.app",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "vcgamers.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "heartlineapp.ai",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "onmoim41.connect-offline.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "hitpaw.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "sensortower.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "skypeople.me",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "1aicall.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "heartlineapp.ai",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "matchgroup.app",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "edimakor.hitpaw.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "hitpaw.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "some-in-univ.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "1aicall.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   }
+  ]
+ }
+}

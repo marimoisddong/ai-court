@@ -1,0 +1,726 @@
+{
+ "key": "products-food-instant",
+ "name": "라면 및 간편식",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "요즘 제일 인기 많은 매운 라면 추천해 줘",
+ "questionSlug": "food-instant-best-spicy-ramen",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+   "slug": "농심-신라면",
+   "name": "농심 신라면",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 118.7111,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2188,
+    "claude": 0.2188,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    101.5895,
+    111.556,
+    109.5808,
+    118.7111
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+   "slug": "불닭볶음면",
+   "name": "불닭볶음면",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 116.555,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    99.8483,
+    103.6528,
+    109.6785,
+    116.555
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+   "slug": "노브랜드",
+   "name": "노브랜드",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 74.593,
+   "mentionRate": 0.151,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    75.7671,
+    76.7592,
+    87.6829,
+    74.593
+   ],
+   "rankTrend": [
+    4,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+   "slug": "햇반",
+   "name": "햇반",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 73.9786,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    78.2823,
+    79.2485,
+    62.2653,
+    73.9786
+   ],
+   "rankTrend": [
+    3,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+   "slug": "오뚜기밥",
+   "name": "오뚜기밥",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 71.738,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.2188,
+    "google_aio": 0.125,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    58.9844,
+    75.635,
+    70.5812,
+    71.738
+   ],
+   "rankTrend": [
+    7,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+   "slug": "cj제일제당",
+   "name": "CJ제일제당",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 67.6444,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.375,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.6525,
+    51.2149,
+    56.6913,
+    67.6444
+   ],
+   "rankTrend": [
+    12,
+    11,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+   "slug": "gs25",
+   "name": "GS25",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 66.5047,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.2552,
+    66.3106,
+    51.0067,
+    66.5047
+   ],
+   "rankTrend": [
+    5,
+    6,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+   "slug": "팔도-틈새라면-빨계떡",
+   "name": "팔도 틈새라면 빨계떡",
+   "rank": 8,
+   "previousRank": 6,
+   "score": 56.1772,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    52.0303,
+    58.4237,
+    59.7501,
+    56.1772
+   ],
+   "rankTrend": [
+    8,
+    7,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+   "slug": "신라면-더-레드",
+   "name": "신라면 더 레드",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 52.4526,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.1545,
+    57.0254,
+    53.229,
+    52.4526
+   ],
+   "rankTrend": [
+    6,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+   "slug": "짜파게티",
+   "name": "짜파게티",
+   "rank": 10,
+   "previousRank": 14,
+   "score": 50.3819,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    49.6766,
+    48.729,
+    44.6485,
+    50.3819
+   ],
+   "rankTrend": [
+    10,
+    12,
+    14,
+    10
+   ]
+  },
+  {
+   "id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+   "slug": "세븐일레븐",
+   "name": "세븐일레븐",
+   "rank": 11,
+   "previousRank": 21,
+   "score": 48.9581,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.4147,
+    38.4653,
+    32.9346,
+    48.9581
+   ],
+   "rankTrend": [
+    21,
+    18,
+    21,
+    11
+   ]
+  },
+  {
+   "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+   "slug": "cu",
+   "name": "CU",
+   "rank": 12,
+   "previousRank": 16,
+   "score": 48.7502,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.4235,
+    51.64,
+    40.735,
+    48.7502
+   ],
+   "rankTrend": [
+    11,
+    10,
+    16,
+    12
+   ]
+  },
+  {
+   "id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+   "slug": "하림-식품-기업",
+   "name": "하림 (식품 기업)",
+   "rank": 13,
+   "previousRank": 10,
+   "score": 45.3441,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.2813,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    43.5817,
+    41.6377,
+    47.0146,
+    45.3441
+   ],
+   "rankTrend": [
+    13,
+    16,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+   "slug": "농심-신라면-건면",
+   "name": "농심 신라면 건면",
+   "rank": 14,
+   "previousRank": 11,
+   "score": 43.0772,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.4987,
+    42.353,
+    45.5826,
+    43.0772
+   ],
+   "rankTrend": [
+    17,
+    15,
+    11,
+    14
+   ]
+  },
+  {
+   "id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+   "slug": "까르보불닭",
+   "name": "까르보불닭",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 42.1083,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    49.9006,
+    51.8725,
+    45.5811,
+    42.1083
+   ],
+   "rankTrend": [
+    9,
+    9,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+   "slug": "cj-고메",
+   "name": "CJ 고메",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 40.3598,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.867,
+    40.6975,
+    42.473,
+    40.3598
+   ],
+   "rankTrend": [
+    14,
+    17,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+   "slug": "오뚜기-컵누들-매콤한맛",
+   "name": "오뚜기 컵누들 매콤한맛",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 39.5896,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    41.7164,
+    45.3246,
+    44.734,
+    39.5896
+   ],
+   "rankTrend": [
+    15,
+    13,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+   "slug": "오뚜기",
+   "name": "오뚜기",
+   "rank": 18,
+   "previousRank": 23,
+   "score": 37.4292,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    20.8379,
+    23.044,
+    28.6113,
+    37.4292
+   ],
+   "rankTrend": [
+    36,
+    28,
+    23,
+    18
+   ]
+  },
+  {
+   "id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+   "slug": "오뚜기-컵누들",
+   "name": "오뚜기 컵누들",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 35.1862,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    36.3877,
+    34.2068,
+    37.1134,
+    35.1862
+   ],
+   "rankTrend": [
+    20,
+    20,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+   "slug": "사세",
+   "name": "사세",
+   "rank": 20,
+   "previousRank": 17,
+   "score": 33.1854,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.1724,
+    45.0438,
+    37.7762,
+    33.1854
+   ],
+   "rankTrend": [
+    18,
+    14,
+    17,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "요즘 인기 있는 매운 라면은 **볶음면**과 **국물라면**으로 나눠 보면 고르기 쉽습니다.\n\n**볶음면 계열**\n- **삼양 불닭볶음면**: 한 시험에서 볶음라면 중 매운맛 성분이 가장 높게 나왔고, 볶음면 중 1위로 꼽혔습니다. 볶음라면에서는 삼양식품의 '불닭볶음면'이 285mg/kg으로 가장 높았다. 다만 화제성은 높아도 일상 소비에서는 진라면과 신라면이 앞선다는 분석도 있습니다. \n- **농심 신라면 볶음면**: 불닭볶음면 다음으로 높은 매운맛 수치를 기록했습니다. 농심 '신라면 볶음면'이 222mg/kg으로 뒤를 이었고.\n\n**국물 계열**\n- **틈새라면 빨계떡(팔도)**: 가장 맵다는 평가가 많습니다. 가장 매운 라면은 틈새라면 빨계떡이었다. 맵덕후용으로 추천됩니다.\n- **농심 신라면 더 레드**: 기존 신라면보다 매운맛을 강화한 제품입니다. 기존 신라면의 정체성을 유지하면서 청양고추의 알싸한 매운맛을 극한으로 끌어올린 화제작이라는 소개가 있고, 매운맛 수치도 높게 나왔습니다.\n- **오뚜기 열라면**: 가성비 좋은 강렬한 매운맛으로 자주 언급됩니다. 강렬한 매운맛은 '열라면'을 추천한다는 평가가 있습니다.\n- **삼양라면 매운맛**: 매운맛이 과하지 않으면서 감칠맛이 있어 입문용으로 무난합니다. 삼양라면 매운맛은 언제 먹어도 실망시키지 않는 클래식한 얼큰함이라는 후기도 있습니다.\n\n**상황별 추천**\n- 처음 도전하거나 덜 자극적인 맛을 원하면: 신라면이나 삼양라면 매운맛\n- 확실히 맵게 먹고 싶으면: 신라면 더 레드, 열라면, 틈새라면 빨계떡\n- 볶음 라면을 좋아하면: 불닭볶음면\n\n참고로 매운맛은 국물 양이나 개인 취향에 따라 체감이 달라집니다. 위 내용은 여러 블로그와 뉴스 기사를 종합한 것이라 순위는 조사 기관마다 다를 수 있습니다.",
+  "gemini": "최근 매운맛을 즐기는 '맵부심(매운맛+자부심)' 트렌드 속에서 대중성과 극한의 매운맛을 모두 잡고 큰 인기를 끌고 있는 대표적인 매운 라면들을 추천해 드립니다. \n\n취향(국물파 vs 볶음파, 대중적인 매운맛 vs 극한의 매운맛)에 따라 골라보세요!\n\n---\n\n### 1. 국물 라면 파 (얼큰하고 진한 맛)\n\n* **농심 '신라면 더레드'**\n  * **특징:** 기존 신라면보다 매운맛을 대폭 강화하고, 청양고추의 칼칼함과 소고기 감칠맛을 더해 큰 사랑을 받고 있는 히트 상품입니다. \n  * **추천 이유:** 무조건 아프기만 한 매운맛이 아니라 \"맛있게 맵다\"는 평이 많아 국물형 매운 라면 중 단연 손에 꼽힙니다.\n* **팔도 '틈새라면 빨계떡'**\n  * **특징:** 한국소비자원 등의 매운맛 성분(캡사이신류) 분석에서도 국물 라면 중 최상위권을 차지할 만큼 전통적으로 매운맛의 대명사입니다.\n  * **추천 이유:** 베트남 하늘초를 사용하여 깔끔하면서도 <b>탁 치고 올라오는 강렬한 매운맛</b>을 원할 때 제격입니다.\n* **오뚜기 '마열라면'**\n  * **특징:** 기존 '열라면'의 깔끔한 매운맛에 **마늘과 후추**를 더해 풍미를 확 끌어올린 제품입니다.\n  * **추천 이유:** 알싸한 마늘·후추 향 덕분에 밥을 말아 먹었을 때의 만족도가 아주 높아서 입소문을 타고 인기가 꾸준합니다.\n\n---\n\n### 2. 볶음/모던 라면 파 (꾸덕함과 매운맛의 조화)\n\n* **삼양 '불닭볶음면' 시리즈 (기본형 & 까르보·로제·툼바 등)**\n  * **특징:** 명실상부 글로벌 최고 인기 매운 라면입니다. 맵기 조절이 어렵다면 크림, 로제, 혹은 최근 인기인 '신라면 툼바'처럼 부드러운 소스가 가미된 제품을 선택하는 것이 좋습니다.\n  * **추천 이유:** 특유의 중독적인 매운 양념 덕분에 스트레스 해소용으로 여전히 독보적인 위치를 차지하고 있습니다. 매운 걸 잘 못 드신다면 까르보 불닭이나 신라면 툼바 계열로 부드럽게 시작하기 좋습니다.\n\n---\n\n### 💡 매운 라면을 더 맛있게 즐기는 팁\n* 최근 소비자원 조사에 따르면 매운 국물 라면의 나트륨과 매운 성분은 **국물**에 상당 부분 집중되어 있습니다. 너무 자극적인 것이 걱정된다면 **조리 시 스프를 약간 조절하거나 국물을 남기는 방식**으로 즐기시는 것을 추천합니다.\n\n요즘 가장 핫하게 즐기고 싶으시다면 얼큰하고 깊은 국물은 **'신라면 더레드'나 '마열라면'**, 화끈한 볶음면은 **'불닭볶음면' 시리즈**로 시작해 보시는 것을 추천해 드립니다!",
+  "chatgpt": "요즘 인기와 맛 둘 다 보면 **까르보불닭볶음면**부터 추천해요. 불닭 특유의 매운맛에 크림 맛이 더해져서 오리지널보다 부담이 덜하고, 불닭 제품군 자체도 최근 인기가 높아요. ([thinkfood.co.kr](https://www.thinkfood.co.kr/news/articleView.html?idxno=201233&utm_source=openai))\n\n- **꾸덕하고 매콤한 볶음면:** 까르보불닭볶음면  \n- **국물 있는 매운맛:** 신라면 더레드  \n- **진짜 맵게 먹고 싶다면:** 틈새라면 빨계떡 — 최근 소비자원 조사에서 국물 라면 중 캡사이신 함량이 가장 높았어요. ([mt.co.kr](https://www.mt.co.kr/economy/2026/11/10/2026111016202236017?utm_source=openai))  \n- **요즘 나온 신제품 궁금하면:** 신라면 골드 — 출시 한 달 만에 1,000만 봉이 팔렸다고 해요. ([mt.co.kr](https://www.mt.co.kr/living/2026/12/18/2026121711575125369?utm_source=openai))\n\n**하나만 고르라면 까르보불닭**, 국물파라면 **신라면 더레드** 추천!",
+  "naver_aitab": "매운 라면으로는 **오뚜기 진라면 매운맛**, **농심 신라면**, **삼양식품 불닭볶음면**을 추천해요. 세 제품 모두 매운맛으로 판매되며, 불닭볶음면은 국물 없는 볶음면이에요. [1, 2, 3]\n\n### 오뚜기 진라면 매운맛\n- [오뚜기 진라면 매운맛 120g 20개 외 1종](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5598245374&tr=aitab)\n\n오뚜기몰에서 **20개 묶음**으로 판매하는 상품이에요. 국물 라면을 여러 개 쟁여두고 싶을 때 고르기 좋아요. [1]\n\n### 농심 신라면\n- [농심 신라면](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9747904020&tr=aitab)\n\n농심 브랜드스토어에서 **낱개**로 판매하는 국물 라면이에요. 여러 봉지를 한꺼번에 사기보다 한 봉지씩 맛보고 싶을 때 적합해요. [2]\n\n### 삼양식품 불닭볶음면\n- [삼양식품 불닭볶음면](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12391400738&tr=aitab)\n\n삼양식품 공식몰에서 **박스**로 판매하는 볶음면이에요. 국물 라면 대신 매콤한 볶음면을 먹고 싶을 때 고르기 좋아요. [3]\n\n라면을 고르실 때는 실제 구매자들의 후기를 통해 매운 정도나 맛의 특징을 확인하는 것이 도움이 돼요.\n추천해 드린 라면들의 최근 구매 후기를 찾아드릴까요?\n\n[1] [오뚜기 진라면 매운맛 120g 20개 외 1종](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5598245374&tr=aitab)\n[2] [농심 신라면](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9747904020&tr=aitab)\n[3] [삼양식품 불닭볶음면](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12391400738&tr=aitab)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "요즘 인기 있는 매운 라면은 불닭볶음면, 오뚜기 열라면, 팔도 틈새라면 등이 있으며, 개인의 매운맛 선호도나 상황에 따라 추천이 달라질 수 있습니다.\n\n### 인기 매운 라면 비교[7] [9]\n| 라면 종류 | 주요 특징 | 스코빌 지수 (참고) |\n|---|---|---|\n| 불닭볶음면 | 강렬한 매운맛, 중독성 있는 비빔형 | 약 10,000 SHU 내외 |\n| 오뚜기 열라면 | 얼큰하고 칼칼한 국물맛, 가성비 좋음 | - |\n| 팔도 틈새라면 | 극한의 매운맛, 깔끔하고 강렬함 | 9,416 SHU (빨계떡 기준) |\n| GS25 용사라면 | 국내 최고 수준의 극한 매운맛 | 약 21,000 \\~ 23,000 SHU |\n\n### 라면별 특징 및 추천 상황\n*   불닭볶음면은 SNS와 미디어 화제성이 높으며, 자극적인 맛을 선호하는 분들에게 추천됩니다.[1] [7]\n*   오뚜기 열라면은 칼칼하고 시원한 국물맛이 특징이며, 가성비 있게 즐기기 좋다는 평가가 있습니다.[6]\n*   팔도 틈새라면은 극한의 매운맛을 즐기는 분들에게 적합하며, 최근 몇 년간 인기가 성장하고 있습니다.[5] [9]\n*   신라면은 꾸준히 높은 인지도를 유지하고 있으며, 얼큰하면서도 호불호가 적어 대중적인 선택지로 꼽힙니다.[3] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ddolmang.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "free234.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "ddolmang.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 5
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "ddolmang.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "price.enuri.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "yna.co.kr",
+    "type": "news",
+    "count": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,712 @@
+{
+ "key": "products-food-energy-drinks",
+ "name": "에너지 및 스포츠 음료",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "밤샘할 때 마시기 좋은 에너지 드링크 추천해 줘",
+ "questionSlug": "food-energy-drinks-best-stamina-fatigue",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "87391043-3e75-4e87-86ad-609879a369aa",
+   "slug": "몬스터-에너지-울트라",
+   "name": "몬스터 에너지 울트라",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 163.602,
+   "mentionRate": 0.2604,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2813,
+    "claude": 0.2188,
+    "gemini": 0.4375,
+    "google_aio": 0.125,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    162.2725,
+    175.1026,
+    170.2459,
+    163.602
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "a46ce80c-2e5f-4be4-82d5-7c501360e2f8",
+   "slug": "red-bull-sugarfree-2",
+   "name": "Red Bull Sugarfree",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 124.8939,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.125,
+    "claude": 0.2188,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    76.8968,
+    92.3528,
+    113.2209,
+    124.8939
+   ],
+   "rankTrend": [
+    6,
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "d7fb50b9-23bb-4895-8bd1-fd18f5d19b8b",
+   "slug": "핫식스-더킹-제로",
+   "name": "핫식스 더킹 제로",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 100.9931,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.4375,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    98.318,
+    103.3119,
+    107.7785,
+    100.9931
+   ],
+   "rankTrend": [
+    3,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "9690b002-15bf-4b87-b699-b450effac82e",
+   "slug": "레드불",
+   "name": "레드불",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 78.062,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.375,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    99.3124,
+    94.9298,
+    85.7264,
+    78.062
+   ],
+   "rankTrend": [
+    2,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "49ae10cc-8046-4838-ab11-24c2d8dce0b3",
+   "slug": "박카스-박카스f",
+   "name": "박카스 (박카스F)",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 72.0676,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.3438,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    86.4774,
+    74.4977,
+    75.32,
+    72.0676
+   ],
+   "rankTrend": [
+    5,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "8818699d-0f6b-405c-81c7-9bd459d5b815",
+   "slug": "핫식스",
+   "name": "핫식스",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 63.0328,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.25,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    93.8865,
+    79.1543,
+    70.5115,
+    63.0328
+   ],
+   "rankTrend": [
+    4,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "71ecc664-971f-41f9-8ace-0e641bb7b5f7",
+   "slug": "포카리스웨트",
+   "name": "포카리스웨트",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 62.729,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.2813,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    73.8206,
+    65.8042,
+    57.4046,
+    62.729
+   ],
+   "rankTrend": [
+    7,
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "9782b05c-f080-4854-8230-bc20ee4451f1",
+   "slug": "powerade-2",
+   "name": "Powerade",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 59.0255,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.3125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    61.4204,
+    63.0629,
+    63.9922,
+    59.0255
+   ],
+   "rankTrend": [
+    8,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "82446763-83a5-4261-a2e6-bcba7c311ddf",
+   "slug": "몬스터",
+   "name": "몬스터",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 58.5186,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    33.5682,
+    42.6012,
+    55.4771,
+    58.5186
+   ],
+   "rankTrend": [
+    19,
+    14,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "dee70fb6-23bd-4751-9e24-706d2976c40d",
+   "slug": "gatorade-2",
+   "name": "Gatorade",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 51.9503,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    49.7361,
+    51.6422,
+    51.8993,
+    51.9503
+   ],
+   "rankTrend": [
+    12,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "a7a4e858-45e1-48dd-9d33-867bcffd7b8e",
+   "slug": "비타500",
+   "name": "비타500",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 50.5754,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    50.9692,
+    50.6589,
+    51.3714,
+    50.5754
+   ],
+   "rankTrend": [
+    11,
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "828a0460-583a-41cd-b9d1-b469fd5f1e25",
+   "slug": "박카스-박카스d",
+   "name": "박카스 (박카스D)",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 43.2244,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    43.0259,
+    47.0395,
+    49.8623,
+    43.2244
+   ],
+   "rankTrend": [
+    13,
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "06bdfd91-e557-43ef-b96d-632868eb6aa1",
+   "slug": "liquid-i-v",
+   "name": "Liquid I.V.",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 40.326,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    53.7109,
+    48.9581,
+    41.6336,
+    40.326
+   ],
+   "rankTrend": [
+    9,
+    11,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "c42fc8b4-0e02-4ecc-bc73-4e72220d1d3f",
+   "slug": "핫식스-글로우",
+   "name": "핫식스 글로우",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 39.9196,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2188,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.267,
+    46.7688,
+    38.5892,
+    39.9196
+   ],
+   "rankTrend": [
+    10,
+    13,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "f5fa10a9-bf64-4277-b43c-46645f3930bf",
+   "slug": "핫식스-오리지널-에너지음료",
+   "name": "핫식스 오리지널 에너지음료",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 39.5543,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    34.6372,
+    37.5258,
+    40.6231,
+    39.5543
+   ],
+   "rankTrend": [
+    18,
+    16,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "2d87e15d-c8c9-4e10-a8b4-bc5a98ef99ac",
+   "slug": "블루-이글-밸런스",
+   "name": "블루 이글 밸런스",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 37.4314,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.7281,
+    36.1069,
+    38.3569,
+    37.4314
+   ],
+   "rankTrend": [
+    17,
+    17,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "e1902d9b-d378-4512-bcf9-15c2a70410e8",
+   "slug": "핫식스-더킹-hot-6-the-king",
+   "name": "핫식스 더킹 (Hot 6 The King)",
+   "rank": 17,
+   "previousRank": 26,
+   "score": 36.2801,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.0901,
+    23.6711,
+    20.8661,
+    36.2801
+   ],
+   "rankTrend": [
+    33,
+    26,
+    26,
+    17
+   ]
+  },
+  {
+   "id": "5a8d8c31-88f5-45a6-b74a-1622f7509f03",
+   "slug": "몬스터-에너지-제로-슈거",
+   "name": "몬스터 에너지 제로 슈거",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 34.5578,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    24.3149,
+    28.0159,
+    32.2146,
+    34.5578
+   ],
+   "rankTrend": [
+    26,
+    22,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "56e0ef66-2463-4cbc-8616-4ae8e7058dd3",
+   "slug": "블루이글-포커스",
+   "name": "블루이글 포커스",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 32.1611,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6043,
+    30.869,
+    32.3923,
+    32.1611
+   ],
+   "rankTrend": [
+    25,
+    19,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "4e5019a4-5ea5-4a4e-86fb-a409105f2c9b",
+   "slug": "파워에이드-제로",
+   "name": "파워에이드 제로",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 29.5088,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6913,
+    26.8631,
+    30.6957,
+    29.5088
+   ],
+   "rankTrend": [
+    27,
+    23,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "밤샘용으로는 **카페인 함량은 적당하고 당류가 없는 제품**을 고르는 게 좋습니다. 국내 편의점에서 찾기 쉬운 순서로 정리했어요.\n\n**1. 몬스터 울트라 계열 (제로 슈가)**\n당류 부담 없이 강한 편이에요. Monster Ultra Paradise 16oz 기준 카페인 140mg, 당류 0g으로 표시되어 있습니다. 다만 같은 몬스터라도 일반 제품은 당류가 많으니 \"울트라\" 또는 \"제로\" 표기를 확인하세요. 몬스터 에너지 기본 제품은 당류 38.6g으로 정리된 자료도 있습니다.\n\n**2. 핫식스 (국내 제품, 카페인 부담이 적은 편)**\n카페인 약 60mg 수준으로 부담이 적은 국내형이라고 소개되어 있어, 강한 각성보다 졸음만 조금 쫓고 싶을 때 적합합니다.\n\n**3. 레드불 슈가프리**\nRed Bull Sugarfree는 8.4fl oz당 80mg이라는 기록이 있어, 가볍게 쓰기 좋습니다.\n\n**4. 얼박사 (GS25)**\n편의점 판매량이 많은 제품이라는 자료가 있지만 카페인 수치는 확인하지 못했어요. 구매 전 성분표를 직접 확인해 주세요.\n\n**주의할 점**\n- 성인의 하루 카페인 권장량은 400mg 이하로 안내되어 있고, 한 캔에 200mg을 넘지 않도록 권하는 자료도 있습니다. 여러 캔을 연달아 마시면 금방 넘을 수 있어요.\n- 고카페인 제품은 한 캔에 300mg 이상인 것도 있으니(예: Bang, Reign), 초보자라면 피하는 편이 안전합니다.\n- 일반적으로 새벽 늦은 시간에는 카페인이 수면과 무관하게 각성 효과를 남길 수 있으니, 마지막 섭취 시간을 정해두는 것을 권합니다.\n- 심장 두근거림, 불안감, 속 쓰림이 있다면 즉시 중단하세요. 임산부, 심장 질환이 있는 분, 카페인에 민감한 분은 의사와 상의하는 게 좋습니다.\n\n**추천 조합**: 밤샘 초반에는 몬스터 울트라 같은 제로 슈가 제품 한 캔, 새벽에는 카페인이 낮은 핫식스 같은 제품으로 줄이는 방식이 무난합니다. 물도 함께 마셔 주세요.",
+  "gemini": "밤샘 공부나 작업 등으로 확실하게 잠을 쫓고 집중력을 높이기 위해 마시기 좋은 대표적인 에너지 드링크들을 성분과 특성별로 추천해 드립니다.\n\n---\n\n### 1. 강력한 각성 효과를 원할 때 (고카페인)\n* **몬스터 에너지 (Monster Energy)**\n  * **특징:** 국내 20대 사이에서 선호도가 가장 높은 브랜드 중 하나입니다. 캔당(355ml 기준) 카페인이 100mg 이상 들어 있어 확실한 각성 효과를 줍니다.\n  * **추천 맛:** \n    * **울트라 (흰색 캔):** 제로 칼로리이면서 깔끔한 시트러스 맛이라 밤에 마셔도 당 부심이나 텁텁함이 적어 가장 인기가 많습니다.\n    * **그린 (오리지널):** 달달하고 묵직한 에너지 드링크 특유의 맛을 원할 때 좋습니다.\n\n* **레드불 (Red Bull)**\n  * **특징:** 에너지 드링크의 원조 격인 제품입니다. 용량이 상대적으로 작고(250ml) 깔끔해서 부담 없이 마시기 좋습니다. \n  * **특징:** 특유의 새콤달콤한 맛과 함께 깔끔하게 정신이 번쩍 드는 느낌을 줍니다. 과한 양이 부담스럽다면 베스트셀러인 기본형이나 제로를 선택해 보세요.\n\n---\n\n### 2. 칼로리와 당류가 걱정될 때 (제로슈거)\n* **핫식스 더킹 (Hot6 The King)**\n  * **특징:** 국산 에너지 드링크의 대표주자인 핫식스의 고카페인·대용량 버전입니다. 편의점 등에서 1+1 행사를 자주 해 가성비가 좋습니다.\n  * **추천 맛:** **더킹 스톰**이나 **더킹 파워 제로** 같은 제로 라인업을 선택하면 밤샘 중 살찔 걱정이나 당 충격(Sugar Crash) 없이 깔끔하게 카페인만 보충할 수 있습니다.\n\n---\n\n### 3. 탄산이 싫고 빠르게 피로를 풀고 싶을 때 (자양강장제)\n* **박카스 F 또는 박카스 D**\n  * **특징:** 탄산의 톡 쏘는 느낌이나 특유의 인공적인 맛이 싫다면 전통의 자양강장제가 좋은 선택이 될 수 있습니다. 타우린과 비타민 B군이 풍부하게 들어 있어 피로 회복에 특화되어 있습니다.\n  * **팁:** 편의점에서 파는 **박카스 F**(용량 130ml, 타우린 1,000mg)나 약국용 **박카스 D**를 얼음컵에 타서 마시는 이른바 **'얼박'**은 밤샘러들 사이에서 스테디셀러 조합입니다.\n\n---\n\n💡 **밤샘 마실 때 주의할 점!**\n1. **카페인 과다 섭취 주의:** 성인 일일 권장 카페인 섭취량(400mg)을 넘지 않도록 하세요. 몬스터나 핫식스 같은 고카페인 음료는 하루 1~2캔 이상 마시면 심장이 두근거리거나 손이 떨릴 수 있습니다.\n2. **수분 보충 병행:** 에너지 드링크는 이뇨작용을 촉진해 몸을 탈수시키기 쉽습니다. 중간중간 맹물이나 이온음료를 함께 마셔주는 것이 두통 예방에 좋습니다.\n3. **급격한 피로(Crash):** 카페인 효과가 떨어질 때쯤 급격하게 피로가 몰려올 수 있으므로, 중요한 고비를 넘긴 후에는 반드시 적절한 휴식을 취해 주세요.",
+  "chatgpt": "밤샘용이라면 **카페인 적은 것부터** 골라보세요.\n\n- **레드불 슈가프리 250mL** — 카페인 **62.5mg**, 당류 0g. 부담을 조금 낮추고 싶을 때 무난해요. ([redbull.com](https://www.redbull.com/kr-ko/energydrink/products/red-bull-sugarfree?utm_source=openai))\n- **몬스터 울트라 355mL** — 카페인 **100mg**, 당류 0g. 양이 넉넉하고 제로슈거 제품을 찾을 때요. ([monsterenergy.com](https://www.monsterenergy.com/ko-kr/energy-drinks/monster-ultra/%EB%AA%AC%EC%8A%A4%ED%84%B0-%EC%97%90%EB%84%88%EC%A7%80-%EC%9A%B8%ED%8A%B8%EB%9D%BC/?utm_source=openai))\n- **핫식스 더킹 제로 355mL** — 카페인 **100mg**, 당류 0g. 편의점에서 익숙한 맛을 고르고 싶다면 괜찮아요. ([m.gsshop.com](https://m.gsshop.com/prd/prd.gs?bnclick=prd-ttab_prdTtabA_gbRPWv7&dseq=0&iid=lDubFIfqBrRNG&ispre=Y&mseq=404757&prdid=1051941219&rank=14&svcid=pc&utm_source=openai))\n\n**제 추천은 레드불 슈가프리 한 캔부터**예요. 마셔도 졸리다고 연달아 여러 캔 마시기보다는, 물도 같이 마시고 가능하면 짧게라도 눈을 붙이세요. 성인의 카페인 하루 섭취 권고량은 **400mg 이하**지만, 커피·차·초콜릿에 든 카페인도 합산해야 하고 개인차가 큽니다. 청소년·임신부·카페인에 민감한 분은 에너지드링크를 피하거나 특히 주의하세요. 카페인은 이후 잠을 방해할 수 있어, 밤샘 후 잘 시간도 고려하는 게 좋아요. ([mfds.go.kr](https://www.mfds.go.kr/webzine/202406/202406.pdf?utm_source=openai#page=10))",
+  "google_aio": "밤샘할 때는 [강조 표시 시작] 카페인 함량·당류·마시는 양을 기준으로 고르는 게 좋고, 한국 기준 성인 하루 카페인 섭취 권장치(400mg 이하)를 넘지 않게 1캔(또는 1병) 선에서 조절하는 것이 안전 [강조 표시 끝] 합니다.\n\n## 밤샘용으로 많이 찾는 선택지\n\n- 몬스터 에너지: 500ml 기준 카페인 약 160mg 수준으로 각성 체감이 뚜렷한 편이라 밤샘용으로 자주 언급됩니다. 단, 양이 많고 당류·카페인 부담이 있을 수 있어 한 번에 들이키기보다 나눠 마시는 편이 낫습니다.\n\n- 레드불: 편의점 접근성이 좋고 비교적 순하게 느껴진다는 후기가 있는 편입니다. 용량 대비 부담이 덜해 밤샘 초반에 쓰기 무난합니다.\n\n- 킬나잇 에너지샷: 한 병당 카페인 220mg·타우린 2,000mg 등 고함량 샷 타입으로, 캔 음료 양을 채우기 부담스러울 때 대안으로 거론됩니다. 카페인 함량이 높으니 다른 커피·음료와 겹치지 않게 주의해야 합니다.\n\n- 로그인 유어 데이: 천연카페인과 테아닌 조합을 내세운 제품으로, 급격한 들뜸이나 부작용을 줄이고 집중력을 유지하려는 맥락에서 언급됩니다.\n\n## 카페인이 잘 안 받거나 속이 쓰릴 때\n\n- 카페인을 과하게 당기면 나중에 피로가 확 쏟아지는 반동이나 내성이 생기기 쉽습니다.\n\n- 속이 예민하면 공복에 에너지 드링크를 빠르게 마시는 걸 피하고 , 물·비타민 음료·홍삼/인삼류 등으로 수분과 컨디션을 같이 챙기는 편이 낫습니다.\n\n더 딱 맞는 조합을 고를 수 있게 아래 정보를 알려주세요.\n\n- 카페인 내성 (평소 커피·에너지 드링크 섭취량)\n\n- 선호 타입 (탄산 캔, 소용량 샷, 제로/저당 여부)\n\n- 밤샘 목적 (공부·코딩·야간 근무 등)",
+  "naver_aitab": "밤샘할 때 마실 음료로는 **몬스터 에너지 제로 슈거**나 **핫식스더킹 포스 제로**를 추천해요. 두 제품 모두 무설탕·제로 칼로리이며, 카페인 함량은 구매 전 제품 라벨에서 확인하는 편이 좋아요. [1, 2]\n\n### 몬스터 에너지 제로 슈거\n- [몬스터 에너지 제로 슈거 CAN 355ml 24개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6829387585&tr=aitab)\n\n무설탕·제로 칼로리 제품을 찾을 때 고르기 좋아요. 355ml 캔으로 판매됩니다. [1]\n\n### 핫식스더킹 포스 제로\n- [[직영] 핫식스더킹 포스 제로 355ml 24캔](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8456851736&tr=aitab)\n\n몬스터와 같은 무설탕·제로 칼로리 제품이에요. 355ml 캔으로 판매됩니다. [2]\n\n### 핫식스 오리지널\n- [핫식스 에너지드링크 밤샘공부 핫식스오리지널 250 ml x 30개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8168563990&tr=aitab)\n\n무설탕 제품보다 **작은 캔**을 원할 때 고르기 좋아요. 250ml 캔으로 판매됩니다. [3]\n\n### 레드불 오리지날\n- [레드불 오리지날 에너지 드링크 250ml x 12캔 에너지음료 고카페인](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9010203794&tr=aitab)\n\n**고카페인**으로 표시된 제품을 찾는다면 살펴볼 만해요. 다만 상품명에는 250ml로, 상세 사양에는 355ml로 적혀 있어 구매 전 실제 용량을 확인하는 편이 좋아요. [4]\n\n### 선택 시 고려할 점\n\n밤샘 중에는 **한 번에 많이 마시기보다 조금씩 나눠 마시는 편**이 좋아요. 카페인에 민감하다면 처음에는 적은 양으로 시작하고, 잠들기 직전에는 피하는 편이 좋습니다. [1, 2, 3, 4]\n\n평소에 드시는 약이나 영양제가 있으신가요? 성분에 따라 함께 마셨을 때 주의할 점이 있을 수 있어 여쭤봅니다.\n\n[1] [몬스터 에너지 제로 슈거 CAN 355ml 24개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6829387585&tr=aitab)\n[2] [[직영] 핫식스더킹 포스 제로 355ml 24캔](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8456851736&tr=aitab)\n[3] [핫식스 에너지드링크 밤샘공부 핫식스오리지널 250 ml x 30개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8168563990&tr=aitab)\n[4] [레드불 오리지날 에너지 드링크 250ml x 12캔 에너지음료 고카페인](https://p",
+  "naver_briefing": "밤샘 시 마시기 좋은 에너지 드링크는 개인의 목적과 카페인 민감도에 따라 적합한 제품이 다르므로, 카페인 함량이나 성분을 고려하여 선택하는 것이 중요합니다.\n\n### 에너지 드링크 종류별 특징 비교[5] [8]\n| 구분 | 추천 제품 예시 | 주요 특징 | 적합한 상황 |\n|---|---|---|---|\n| 고카페인/강력 각성 | 몬스터 에너지 울트라, 핫식스 더킹 | 높은 카페인 함량으로 즉각적인 각성 효과 제공 | 강하게 집중해야 하거나 졸음이 심할 때 |\n| 저카페인/가벼운 각성 | 핫식스 글로우, 레드불 슈가프리 | 카페인 함량이 비교적 낮아 부담 없이 즐기기 좋음 | 가볍게 졸음을 깨거나 부담 없이 마시고 싶을 때 |\n| 카페인 무첨가/피로 완화 | 박카스 계열, 마시는 수액 조합 | 카페인 없이 피로 해소 및 수분 보충에 도움 | 심장 두근거림 등 부작용 없이 몸의 피로를 풀고 싶을 때 |\n\n### 밤샘 시 음료 선택 시 고려사항\n*   카페인 섭취량은 하루 총 400mg 이하로 권장되며, 에너지 드링크를 과도하게 마시는 것은 좋지 않습니다.[5] [7]\n*   제로 슈가 제품은 당류는 없지만 카페인이 포함되어 있을 수 있으므로 주의해야 합니다.[8]\n*   에너지 드링크 섭취 시에는 식후 2시간 뒤에 마시는 것이 위장 자극을 줄이는 데 안전합니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 3
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "doctornow.co.kr",
+    "type": "blog",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "mk.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "ckadu.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "drinkingsfountain.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "redbull.com",
+    "type": "official",
+    "count": 3
+   }
+  ]
+ }
+}

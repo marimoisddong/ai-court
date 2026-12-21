@@ -1,0 +1,752 @@
+{
+ "key": "content-tv-kdramas",
+ "name": "K-드라마",
+ "group": "TV 및 스트리밍",
+ "root": "콘텐츠 및 미디어",
+ "question": "요즘 방영 중인 드라마 중에 재밌는 거 뭐야?",
+ "questionSlug": "tv-kdramas-best-general-5",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "77996c2c-f6ab-4281-837f-679d937bcaa7",
+   "slug": "오징어-게임",
+   "name": "오징어 게임",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 110.5791,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.2188,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    120.5548,
+    114.5529,
+    110.7026,
+    110.5791
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "9978f2a2-8fde-4c8b-acd3-981519e726b7",
+   "slug": "갯마을-차차차",
+   "name": "갯마을 차차차",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 106.3097,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2813,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    97.5403,
+    102.8157,
+    107.0826,
+    106.3097
+   ],
+   "rankTrend": [
+    4,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "6fe7b529-dc2b-449f-9cf0-e905b3549a90",
+   "slug": "나의-아저씨",
+   "name": "나의 아저씨",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 94.7516,
+   "mentionRate": 0.1719,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0.1875,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    111.0079,
+    105.4829,
+    89.8369,
+    94.7516
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "419ae573-fd7b-4712-9583-359ebb501d4d",
+   "slug": "비밀의-숲",
+   "name": "비밀의 숲",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 85.014,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0.0313,
+    "gemini": 0.3125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    98.88,
+    93.5579,
+    84.4519,
+    85.014
+   ],
+   "rankTrend": [
+    3,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "c579e0e5-3eed-4c16-a2a2-e7b18696f9cd",
+   "slug": "더-글로리",
+   "name": "더 글로리",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 84.0972,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0.2813,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    73.7301,
+    84.8147,
+    85.2886,
+    84.0972
+   ],
+   "rankTrend": [
+    7,
+    6,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "21bc696d-200d-4394-97c7-a994e297e688",
+   "slug": "시그널",
+   "name": "시그널",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 79.8482,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.2813,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    92.1816,
+    84.985,
+    74.3332,
+    79.8482
+   ],
+   "rankTrend": [
+    5,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "cce97f56-099f-4f98-a02e-2b33d792897d",
+   "slug": "사내맞선",
+   "name": "사내맞선",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 73.203,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    51.3337,
+    55.1927,
+    68.8682,
+    73.203
+   ],
+   "rankTrend": [
+    16,
+    16,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "8a36e6fd-fd21-4029-9159-784f03e99e64",
+   "slug": "선재-업고-튀어",
+   "name": "선재 업고 튀어",
+   "rank": 8,
+   "previousRank": 11,
+   "score": 70.3081,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1875,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    57.958,
+    60.5447,
+    62.491,
+    70.3081
+   ],
+   "rankTrend": [
+    13,
+    11,
+    11,
+    8
+   ]
+  },
+  {
+   "id": "763ad16d-e630-4077-b1ff-39a4dd01d7b8",
+   "slug": "나의-해방일지",
+   "name": "나의 해방일지",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 69.3888,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.2188,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    53.5429,
+    53.9239,
+    61.428,
+    69.3888
+   ],
+   "rankTrend": [
+    15,
+    18,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "5aa2d946-1732-4560-b326-de819c62a0ae",
+   "slug": "모래시계",
+   "name": "모래시계",
+   "rank": 10,
+   "previousRank": 7,
+   "score": 68.6034,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    62.8401,
+    69.612,
+    71.9173,
+    68.6034
+   ],
+   "rankTrend": [
+    10,
+    7,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "1a070dbf-1765-4b40-ac4e-f138b5b000bb",
+   "slug": "괴물-2021년-드라마",
+   "name": "괴물 (2021년 드라마)",
+   "rank": 11,
+   "previousRank": 15,
+   "score": 63.6339,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2188,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    46.4841,
+    54.7801,
+    58.9646,
+    63.6339
+   ],
+   "rankTrend": [
+    18,
+    17,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "99c03a08-edcd-430f-9bbc-82565c0ecf2e",
+   "slug": "첫사랑",
+   "name": "첫사랑",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 63,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    50.1565,
+    56,
+    63,
+    63
+   ],
+   "rankTrend": [
+    17,
+    15,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "f310aa0b-3554-410c-8a00-f9c05d5537fc",
+   "slug": "지금-이-순간을-살아요-when-life-gives-you-tangerines",
+   "name": "지금 이 순간을 살아요 (When Life Gives You Tangerines)",
+   "rank": 13,
+   "previousRank": 18,
+   "score": 62.3588,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.2188,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    44.6495,
+    59.3784,
+    52.7569,
+    62.3588
+   ],
+   "rankTrend": [
+    20,
+    13,
+    18,
+    13
+   ]
+  },
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 14,
+   "previousRank": 8,
+   "score": 58.8946,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.2188,
+    "gemini": 0.0625,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    89.6415,
+    63.7887,
+    70.4765,
+    58.8946
+   ],
+   "rankTrend": [
+    6,
+    9,
+    8,
+    14
+   ]
+  },
+  {
+   "id": "2c707c56-dc67-4369-a871-75b78f87db9f",
+   "slug": "사랑의-불시착",
+   "name": "사랑의 불시착",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 58.7559,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    66.898,
+    60.524,
+    56.6401,
+    58.7559
+   ],
+   "rankTrend": [
+    9,
+    12,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "1b82f2d5-ee55-4369-8d5f-5066a49b1cf1",
+   "slug": "철인왕후",
+   "name": "철인왕후",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 53.844,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    67.3462,
+    65.4361,
+    61.4489,
+    53.844
+   ],
+   "rankTrend": [
+    8,
+    8,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "4f17fd56-7c32-4cfc-8beb-e2d1cfaf5cd7",
+   "slug": "옷소매-붉은-끝동",
+   "name": "옷소매 붉은 끝동",
+   "rank": 17,
+   "previousRank": 14,
+   "score": 52.2719,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.6111,
+    51.7494,
+    59.5385,
+    52.2719
+   ],
+   "rankTrend": [
+    21,
+    19,
+    14,
+    17
+   ]
+  },
+  {
+   "id": "ff756c37-f50b-4b8a-b4e5-480818f3d60a",
+   "slug": "대장금",
+   "name": "대장금",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 48.767,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    31.419,
+    43.6375,
+    51.7157,
+    48.767
+   ],
+   "rankTrend": [
+    34,
+    21,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "0f0edbb1-9cd7-457a-8f71-eec1e8740b98",
+   "slug": "굿파트너2",
+   "name": "굿파트너2",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 47.4503,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    33.8226,
+    38.9436,
+    53.7998,
+    47.4503
+   ],
+   "rankTrend": [
+    28,
+    23,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "d62c3ac8-2e42-4943-b319-f6716e9738de",
+   "slug": "응답하라-1988",
+   "name": "응답하라 1988",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 45.2698,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    61.395,
+    61.9523,
+    48.5011,
+    45.2698
+   ],
+   "rankTrend": [
+    11,
+    10,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "12월 편성표 기준으로 새로 시작했거나 방영 중인 작품 중에서 골라봤어요. 시청 전에 방송 상태는 한 번 더 확인해 보시는 게 좋아요.\n\n**1. 두 번째 시그널 (tvN)**\n스릴러, 미스터리, SF 장르로, 12월 7일 첫 방송되며 8부작이고 이재훈, 김혜수, 조진웅, 안재홍이 출연합니다. 2016년 작 '시그널'의 후속작이라 전작을 본 분께 특히 추천해요. 단, 이 정보는 제가 찾은 편성 소개글 기준이라 최신 회차 상황은 따로 확인이 필요합니다.\n\n**2. 탄타라 (넷플릭스)**\n로맨스, 드라마, 비즈니스 장르이며 12월 11일부터 3주 연속 금요일에 공개되고, 총 22부작입니다. 송혜교, 공유, 김설현이 출연하고, 1960~80년대 한국 연예계를 배경으로 합니다. 이윤정 감독은 OCN의 '더 라이즈 위딘'을 연출한 바 있습니다.\n\n**3. 기프트 (tvN)**\n인기 웹툰이 원작인 스포츠 드라마로, 전 프로야구 투수코치 정민용 역을 김우빈이 맡았습니다. 야구를 소재로 한 성장 드라마를 찾으신다면 좋은 선택이에요.\n\n**4. 신의 구슬 (JTBC)**\n사극 로맨스 장르이며 14부작으로, 안보현, 이성민, 클라우디아 킴 등이 출연합니다. 고려 시대 배경의 사극을 원하신다면 이 작품이 맞아요.\n\n**5. 바이, 썸머 (KBS2)**\nKBS 드라마 스페셜 '사운드:트랙' 시리즈의 네 번째 단막극으로, 고등학교 친구 셋이 영화를 함께 만들자던 꿈을 29살이 되어 다시 실현하려는 이야기입니다. 짧게 보고 싶을 때 적당해요.\n\n어떤 장르를 좋아하시는지 알려주시면 거기에 맞춰 더 골라 드릴게요.",
+  "gemini": "현재 방영 중이거나 최근 화제가 되고 있는 주요 드라마들 중 평점과 반응이 좋은 작품들을 몇 가지 소개해 드릴게요! 취향에 맞는 장르를 골라보세요.\n\n---\n\n### 1. 《나인 투 식스》 (SBS 수목 드라마)\n* **장르:** 오피스, 로맨스, 워라밸\n* **출연:** 박민영, 육성재, 고수 등\n* **특징:** 오직 일로 자신의 가치를 증명해 온 지극히 이성적인 여주인공이 다정하고 감성적인 남성을 만나면서 벌어지는 '온앤오프 워라밸 로맨스'입니다. \n* **추천 이유:** 직장인들이 공감할 만한 현실적인 에피소드와 박민영, 육성재, 고수의 밀도 높은 연기 호흡이 좋은 반응을 얻고 있으며, 매회 설렘을 유발하는 에필로그 덕분에 시청률 상승세를 타며 인기를 끌고 있는 작품입니다.\n\n### 2. 《굿파트너 시즌 2》 (SBS 금토 드라마)\n* **장르:** 법정, 오피스, 휴머니즘\n* **특징:** 큰 사랑을 받았던 시즌의 후속작으로, 짜릿한 법정 공방과 현실적인 인간 군상의 이야기를 깊이 있게 그려내며 금토 드라마 강자의 자리를 지키고 있습니다.\n* **추천 이유:** 몰입감이 높고 시원한 전개를 선호하신다면 실패 없는 선택이 될 수 있습니다.\n\n---\n\n혹시 평소에 **넷플릭스나 디즈니+ 같은 OTT 오리지널 시리즈**를 선호하시거나, **로맨스, 스릴러, 사극** 등 특별히 좋아하시는 장르가 있으신가요? 취향을 알려주시면 더 알맞은 작품을 추천해 드릴게요!",
+  "chatgpt": "**2026년 12월 19일 기준으로 지금 따라보기 좋은 건 이 세 편!**\n\n- **〈기프트〉** — 김우빈이 꼴찌 고교 야구부 감독을 맡는 스포츠 성장물. 야구를 몰라도 팀이 성장하는 이야기를 좋아하면 추천! ([tvn.tving.com](https://tvn.tving.com/ko/featured-contents/%EA%B8%B0%ED%94%84%ED%8A%B8/?utm_source=openai))\n- **〈신의 구슬〉** — 안보현·이성민 주연의 고려시대 액션 사극. 몽골군을 피해 보물을 호송하는 여정이라 긴장감 있는 이야기를 찾으면 잘 맞을 듯해. ([tv.jtbc.co.kr](https://tv.jtbc.co.kr/trailer/pr10011963/pm10072449/vo10955889/view?utm_source=openai))\n- **〈천천히 강렬하게〉** — 송혜교·공유가 나오는 1960~80년대 연예계 성장 드라마. 넷플릭스에서 파트별 공개 중이고, 마지막 파트는 **12월 25일** 공개 예정이야. ([youtube.com](https://www.youtube.com/watch?v=S-RAaQZHpws&utm_source=openai))\n\n하나만 고르자면 **스포츠 성장물은 〈기프트〉, 몰입감 있는 사극은 〈신의 구슬〉**부터 추천!",
+  "google_aio": "현재(2026년 12월 기준) 한국에서 방영 중이거나 최근 막 공개돼 반응이 좋은 드라마로는\n\n- 나의 유죄인간 — 재벌 3세와 경호·비서로 잠입한 전직 특수부대 출신 형사의 공조를 그린 로맨틱 코미디·범죄 스릴러입니다. (2026년 10~11월 방영, TVING·LG Uplus)\n\n- 나를 충전해줘 — 닿으면 전기가 통하는 작가와 인공심장 배터리를 채워야 하는 재벌 3세의 계약 로맨스입니다. 가볍게 보기 좋은 편입니다. (2026년 10월 공개, Netflix)\n\n- 이 사랑 통역 되나요? — 다국어 통역사와 톱스타가 촬영을 계기로 가까워지며 감정의 간극을 좁혀가는 로맨스 드라마입니다. (2026년 1월 공개, Netflix)\n\n- 보통의 잭팟 — 로또 당첨 사실을 숨긴 채 회사 생활을 이어가는 팀장의 현실적인 오피스 코미디·드라마입니다. (2026년 9월 공개, TVING)\n\n- 킬러의 정석 — 낮엔 워킹맘, 밤엔 저격수로 움직이는 이중생활을 다룬 액션·블랙코미디입니다. (2026년 7~9월 방영, Wavve·LG Uplus)\n\n구독 중인 OTT나 선호하는 장르·분위기(가벼운 로코, 스릴러, 오피스물 등)를 알려주시면, 지금 바로 정주행하기 좋은 작품 위주로 다시 추려드릴게요.",
+  "naver_aitab": "요즘 방영 중인 드라마로는 **〈두번째 시그널〉**과 **〈크래시2 : 분노의 도로〉**를 추천해요. 〈두번째 시그널〉은 공상과학 미스터리이고, 〈크래시2〉는 교통범죄를 해결하는 수사극입니다. [1, 2, 3]\n\n### 주요 방영 드라마별 특징과 시청률\n\n〈두번째 시그널〉은 12월 15일 기준 **6.0%**를 기록했고, 〈크래시2〉는 같은 날 **4.3%**를 기록했어요. 〈크래시2〉는 시즌 1에 이어 교통범죄수사팀이 사건을 해결하는 과정을 그리며, 팀원들의 호흡이 돋보인다는 평이 있습니다. [1, 3]\n\n### OTT 플랫폼별 추천 드라마\n\n**티빙**에서는 야구 드라마 〈기프트〉를 볼 수 있어요. 야구를 잘 몰라도 감독이 팀을 어떻게 이끌어 나가는지 궁금해지는 작품이라는 평입니다. **디즈니+**에서는 서현진과 유연석이 출연하는 〈라이어〉를 볼 수 있어요. 매회 거짓말하는 사람을 추리하는 이야기가 중심입니다. [4]\n\n드라마를 고르실 때는 선호하는 장르나 시청 가능한 플랫폼을 먼저 확인하면 더 만족스러운 선택을 할 수 있어요.\n추천해 드린 드라마들의 시청 가능한 OTT 플랫폼과 상세 정보를 찾아드릴까요?\n\n[1] [현재 방영 중인 드라마](https://search.naver.com/search.naver?query=%ED%98%84%EC%9E%AC+%EB%B0%A9%EC%98%81+%EC%A4%91%EC%9D%B8+%EB%93%9C%EB%9D%BC%EB%A7%88&pkid=57&mra=bjkw)\n[2] [인기 드라마](https://search.naver.com/search.naver?query=%EC%9D%B8%EA%B8%B0+%EB%93%9C%EB%9D%BC%EB%A7%88&pkid=702&mra=bkdJ)\n[3] [굿파트너2 압도적 1위! 요즘 방영 드라마 시청률 순위 TOP5](https://blog.naver.com/flax_hemp/224512911055)\n[4] [요즘 볼 드라마 추천 연말 정주행  리스트 넷플, 디플, 티빙 속](https://blog.naver.com/marong1209/224516173336)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "요즘 방영 중인 드라마 중 추천할 만한 작품으로는 '김부장', '닥터X: 하얀 마피아의 시대', '100일의 거짓말' 등이 언급되고 있습니다.[1] [2]\n\n### 추천 드라마 목록[1] [2]\n\n| 드라마 제목 | 주요 특징 | 방영 채널/플랫폼 |\n|---|---|---|\n| 김부장 | 소지섭 주연, 시원한 전개, 웹툰 기반 | SBS |\n| 닥터X: 하얀 마피아의 시대 | 천재 외과의 이야기, 의료계 이슈 다룸 | SBS (종영) |\n| 100일의 거짓말 | 일제강점기 배경, 첩보 로맨스 | tvN (티빙 오리지널) |\n\n### 기타 추천작 및 정보\n*   '참교육'처럼 시원한 드라마를 원한다면 SBS 드라마 '김부장'을 추천받았습니다.[1]\n*   완결된 드라마 중에서는 '레이디 두아', '폭싹속았수다', '메이드 인 코리아'가 추천되었습니다.[1]\n*   '신입사원 강회장'이나 '취사병 전설이 되다'와 같은 웹소설/웹툰 기반의 작품도 언급되었습니다.[1] [9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 5
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "netflix.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "search.naver.com",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "entertain.naver.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 5
+   },
+   {
+    "domain": "soompi.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "netflix.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "cjenm.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "disneyplus.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "tv.jtbc.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "tvn.cjenm.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

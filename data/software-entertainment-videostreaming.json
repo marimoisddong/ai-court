@@ -1,0 +1,742 @@
+{
+ "key": "software-entertainment-videostreaming",
+ "name": "영상 스트리밍 앱",
+ "group": "엔터테인먼트 및 미디어 앱",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 영상 스트리밍 앱은?",
+ "questionSlug": "video-streaming-apps-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 437.012,
+   "mentionRate": 0.7798,
+   "byModel": {
+    "chatgpt": 0.6786,
+    "naver_briefing": 0.8214,
+    "claude": 0.7857,
+    "gemini": 0.8214,
+    "google_aio": 0.8571,
+    "naver_aitab": 0.7143
+   },
+   "trend": [
+    452.28,
+    452.3482,
+    442.9251,
+    437.012
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+   "slug": "tving",
+   "name": "TVING",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 393.3903,
+   "mentionRate": 0.7619,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.6786,
+    "claude": 0.8929,
+    "gemini": 0.7857,
+    "google_aio": 0.9286,
+    "naver_aitab": 0.7857
+   },
+   "trend": [
+    400.5445,
+    402.814,
+    407.1914,
+    393.3903
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+   "slug": "쿠팡플레이",
+   "name": "쿠팡플레이",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 346.1314,
+   "mentionRate": 0.6726,
+   "byModel": {
+    "chatgpt": 0.75,
+    "naver_briefing": 0.5,
+    "claude": 0.7143,
+    "gemini": 0.75,
+    "google_aio": 0.6429,
+    "naver_aitab": 0.6786
+   },
+   "trend": [
+    323.7731,
+    335.5715,
+    340.5622,
+    346.1314
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+   "slug": "디즈니",
+   "name": "디즈니+",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 265.951,
+   "mentionRate": 0.5357,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.6429,
+    "claude": 0.6429,
+    "gemini": 0.4643,
+    "google_aio": 0.5714,
+    "naver_aitab": 0.5357
+   },
+   "trend": [
+    261.4992,
+    263.2893,
+    267.2602,
+    265.951
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+   "slug": "wavve",
+   "name": "Wavve",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 213.9581,
+   "mentionRate": 0.4881,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.25,
+    "claude": 0.75,
+    "gemini": 0.5,
+    "google_aio": 0.6786,
+    "naver_aitab": 0.3929
+   },
+   "trend": [
+    226.9222,
+    220.6833,
+    218.734,
+    213.9581
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "21c21ce5-8e95-4cb0-a441-a715be1dbffd",
+   "slug": "왓챠",
+   "name": "왓챠",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 102.7642,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.3214,
+    "gemini": 0.25,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    98.3832,
+    96.8658,
+    96.742,
+    102.7642
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "04426303-becb-45be-99bc-48918ddead43",
+   "slug": "라프텔",
+   "name": "라프텔",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 102.2495,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    114.2262,
+    109.0148,
+    107.8376,
+    102.2495
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "4f645c21-70d5-480d-afa0-f4cbbd4705b3",
+   "slug": "spotv-now",
+   "name": "SPOTV NOW",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 63.7006,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    62.0674,
+    66.7885,
+    67.5537,
+    63.7006
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+   "slug": "youtube-2",
+   "name": "YouTube",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 56.1485,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.2857,
+    "gemini": 0.0714,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    30.0838,
+    49.3947,
+    45.6588,
+    56.1485
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "3ac0c5ca-f5e0-4a42-835b-ec0b5f32f402",
+   "slug": "유튜브-키즈",
+   "name": "유튜브 키즈",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 55.221,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.25,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    58.1231,
+    61.1599,
+    59.9052,
+    55.221
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "5ae296bd-1904-4701-a10f-b37db00b55f3",
+   "slug": "네이버-플러스",
+   "name": "네이버 플러스",
+   "rank": 11,
+   "previousRank": 12,
+   "score": 29.0753,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    20.547,
+    20.8113,
+    26.9187,
+    29.0753
+   ],
+   "rankTrend": [
+    14,
+    14,
+    12,
+    11
+   ]
+  },
+  {
+   "id": "3e19d57a-6c50-4aad-9331-bc2c4d151f68",
+   "slug": "pluto-tv-2",
+   "name": "Pluto TV",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 25.1834,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    18.8721,
+    22.4107,
+    20.5946,
+    25.1834
+   ],
+   "rankTrend": [
+    17,
+    13,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "a989218e-60b8-4fd3-80e4-531be9d107cc",
+   "slug": "pbs-kids-2",
+   "name": "PBS Kids",
+   "rank": 13,
+   "previousRank": 11,
+   "score": 23.7083,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.1197,
+    29.0011,
+    27.3435,
+    23.7083
+   ],
+   "rankTrend": [
+    11,
+    11,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "3b2d8b09-a60d-42b3-8e94-00a01e23658c",
+   "slug": "크런치롤",
+   "name": "크런치롤",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 23.195,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.926,
+    18.3363,
+    18.0975,
+    23.195
+   ],
+   "rankTrend": [
+    13,
+    16,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "26284cfd-150f-448c-a064-20268fa21f94",
+   "slug": "쿠팡-와우",
+   "name": "쿠팡 와우",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 22.4367,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    9.0016,
+    15.5701,
+    18.7858,
+    22.4367
+   ],
+   "rankTrend": [
+    30,
+    18,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "606cf192-15dc-4117-98f4-a120eef6d3d6",
+   "slug": "tubi-2",
+   "name": "Tubi",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 19.7889,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.0541,
+    17.7391,
+    14.2292,
+    19.7889
+   ],
+   "rankTrend": [
+    16,
+    17,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "2d62d357-8c6d-49eb-9801-d60919c2af29",
+   "slug": "애니플러스",
+   "name": "애니플러스",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 17.5676,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    3.4689,
+    9.1051,
+    13.8684,
+    17.5676
+   ],
+   "rankTrend": [
+    51,
+    29,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "bb2b472e-7a68-4fc3-984a-3b73295d6532",
+   "slug": "vlc-media-player-2",
+   "name": "VLC Media Player",
+   "rank": 18,
+   "previousRank": 29,
+   "score": 16.8326,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.024,
+    8.2262,
+    9.5506,
+    16.8326
+   ],
+   "rankTrend": [
+    48,
+    31,
+    29,
+    18
+   ]
+  },
+  {
+   "id": "38d0021f-c395-4f9b-a0d1-fc2382982a93",
+   "slug": "apple-tv",
+   "name": "Apple TV+",
+   "rank": 19,
+   "previousRank": 20,
+   "score": 13.3867,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.096,
+    9.186,
+    13.5039,
+    13.3867
+   ],
+   "rankTrend": [
+    15,
+    28,
+    20,
+    19
+   ]
+  },
+  {
+   "id": "3fa0ccdf-751f-44d8-b603-3266e8f1456b",
+   "slug": "kidoodle-tv-2",
+   "name": "Kidoodle.TV",
+   "rank": 20,
+   "previousRank": 30,
+   "score": 12.8866,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    11.1383,
+    12.0434,
+    9.445,
+    12.8866
+   ],
+   "rankTrend": [
+    24,
+    24,
+    30,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가장 좋은 앱은 **무엇을 주로 보느냐**에 따라 달라집니다. 2026년 여러 비교 자료를 종합하면 아래와 같습니다. 참고로 자료들은 대부분 미국 기준이라 가격과 제공 여부는 한국에서 다를 수 있습니다.\n\n**용도별 추천**\n- **종합 1순위: Netflix.** 가장 깊고 안정적인 오리지널, 영화, 인기 시리즈 조합을 갖춰 대부분의 사람에게 무난한 선택으로 꼽힙니다.\n- **가성비: Prime Video.** Amazon 쇼핑을 이미 쓰는 경우 Prime 멤버십 안에 포함되어 사실상 추가 비용이 없다는 장점이 있습니다.\n- **가족용: Disney+.** Disney, Pixar, Marvel, Star Wars 콘텐츠를 한 곳에서 볼 수 있습니다.\n- **프리미엄 드라마·영화: Max.** HBO의 드라마 제작 역량과 Max 오리지널, 영화 라인업이 강점입니다.\n- **최신 방송 시리즈: Hulu.** 방송 다음 날 에피소드가 올라오는 현재 시즌 드라마에 강합니다. 다만 Disney가 독립 Hulu 앱을 Disney+에 통합하는 중이라는 보도도 있습니다.\n- **실시간 TV·스포츠: YouTube TV.** 100개 이상의 채널과 무제한 DVR을 제공하는 케이블 대체 서비스로 평가받습니다.\n- **무료: Tubi, Pluto TV, The Roku Channel, YouTube.** 구독료 없이 충분한 콘텐츠를 제공합니다.\n\n**선택 팁**\n- 자료들은 대부분 대부분의 가정은 2~3개 서비스가 필요하다고 보고, 한 번에 여러 개를 구독하기보다 보고 싶은 작품이 있을 때 구독했다가 해지하고 나중에 다시 가입하는 방식을 권합니다.\n\n한국에서 주로 쓰신다면 국내 서비스(티빙, 웨이브, 쿠팡플레이, 왓챠 등)와 가격·라인업을 비교해 보시는 것도 좋습니다. 어떤 장르(드라마, 영화, 예능, 스포츠, 애니 등)를 주로 보시는지 알려주시면 더 구체적으로 골라 드리겠습니다.",
+  "gemini": "\"가장 좋은\" 영상 스트리밍 앱은 **사용자가 어떤 콘텐츠(영화, 드라마, 예능, 크리에이터 영상 등)를 주로 즐기는지, 그리고 어떤 부가 혜택을 원치에 따라** 달라집니다. \n\n현재 국내외 시장에서 가장 평가가 좋고 인기 있는 주요 스트리밍 앱들을 목적별로 정리해 드립니다.\n\n---\n\n### 1. 전 세계/국내 압도적 1위 종합 스트리밍: **넷플릭스 (Netflix)**\n* **특징:** 오리지널 콘텐츠(드라마, 영화, 예능)의 퀄리티와 다양성 면에서 독보적인 위치를 차지하고 있습니다.\n* **추천 대상:** 완성도 높은 글로벌 대작, 한국 오리지널 시리즈(예: 《오징어 게임》 등), 트렌디한 장르물을 선호하는 분.\n* **장점:** 안정적인 앱 인터페이스, 자막 및 오디오 지원 기능 우수, 거의 모든 기기 호환.\n\n### 2. 가성비와 빠른 배송 혜택을 동시에: **쿠팡플레이 (Coupang Play)**\n* **특징:** 쿠팡 와우 멤버십에 가입되어 있다면 추가 비용 없이 이용할 수 있는 OTT입니다. 독점 스포츠 중계(축구 등)와 오리지널 코미디·드라마로 큰 인기를 끌고 있습니다.\n* **추천 대상:** 쿠팡 로켓배송을 자주 쓰며, 스포츠 직관(K리그, 해외 축구 등)과 가벼운 예능·시트콤을 즐겨 보는 분.\n* **장점:** 구독료 부담이 사실상 거의 없거나 매우 저렴하게 느껴짐.\n\n### 3. 국내 예능·드라마(tvN, 지상파) 마니아: **티빙 (TVING) & 웨이브 (Wavve)**\n* **티빙:** tvN, Mnet, JTBC 등의 트렌디한 예능 및 드라마, 환승연애 같은 연애 리얼리티 프로그램의 강자입니다.\n* **웨이브:** 지상파(KBS, MBC, SBS)의 최신 방송과 옛날 명작 드라마, 뉴스 다시보기에 최적화되어 있습니다.\n* **추천 대상:** 본방 사수보다는 실시간 TV 방송이나 국내 예능·연애 프로그램을 몰아보기 좋아하는 분.\n\n### 4. 디즈니, 마블, 픽사, 스타워즈 팬: **디즈니+ (Disney+)**\n* **특징:** 디즈니 애니메이션, 마블(MCU) 히어로물, 스타워즈 시리즈를 비롯해 오리지널 한국 웰메이드 장르물(예: 《무빙》 등)을 독점 공급합니다.\n* **추천 대상:** 디즈니 감성을 좋아하거나 마블 유니버스의 팬인 분, 온 가족이 함께 볼 수 있는 애니메이션을 찾는 분.\n\n### 5. 세상의 모든 영상 (숏폼~롱폼): **유튜브 (YouTube)**\n* **특징:** 엄밀히 말해 전통적인 OTT는 아니지만, 가장 많은 시간을 소비하는 영상 플랫폼입니다. \n* **추천 대상:** 크리에이터들의 다양한 영상, 음악, 지식 정보, 알고리즘 기반의 취향 저격 영상을 끊임없이 즐기고 싶은 모든 분. (유튜브 프리미엄 이용 시 광고 없는 시청 및 백그라운드 재생 가능)\n\n---\n\n### 요약 가이드\n* **오리지널 드라마/영화 파이프라인이 중요하다면:** 넷플릭스\n* **가성비(쿠팡 멤버십 혜택)와 스포츠 중계를 원한다면:** 쿠팡플레이\n* **국내 예능과 트렌디한 방송 콘텐츠가 중요하다면:** ",
+  "chatgpt": "**하나만 고른다면 넷플릭스**가 가장 무난해요. 볼거리 종류가 다양하고, 한국에서도 이용자가 가장 많은 OTT라 취향을 덜 타는 편입니다. ([yna.co.kr](https://www.yna.co.kr/view/AKR20260623054500017?input=1215m&utm_source=openai))\n\n취향별로 고르면:\n- **국내 예능·방송 콘텐츠**: 티빙\n- **마블·스타워즈·디즈니 작품**: 디즈니+\n- **이미 쿠팡 와우를 이용 중이라면**: 쿠팡플레이도 가성비 좋은 선택\n\n결국 **다양한 작품을 두루 보고 싶으면 넷플릭스**, 좋아하는 콘텐츠가 뚜렷하면 그 콘텐츠가 많은 앱이 더 좋아요. 넷플릭스 요금은 한국 기준 월 7,000원부터예요. ([netflix.com](https://www.netflix.com/kr-en/browse/genre/2496491?utm_source=openai))",
+  "google_aio": "무엇을 보느냐에 따라 다르지만, 한국 기준 일상적인 소비와 접근성을 따지면 [강조 표시 시작] 유튜브와 넷플릭스 [강조 표시 끝] 가 가장 무난한 선택이고, 내 파일이나 NAS를 스트리밍하는 용도라면 VLC 미디어 플레이어\n\n## 목적별 대표 선택지\n\n- 크리에이터 영상·정보·숏폼 중심: — 규모와 업데이트 속도가 압도적이고 무료 이용이 가능하지만, 광고 회피를 위해선 유료 구독이 필요할 수 있습니다.\n\n- 드라마·영화·오리지널 중심: — 월정액 기반 큐레이션과 오리지널 라인업이 강점이며, 한국에서도 대중적인 OTT 선택지 중 하나입니다.\n\n- 개인 파일·로컬/네트워크 스트리밍 중심:\n\n  - VLC 미디어 플레이어 — 다양한 코덱·포맷 호환성과 크로스플랫폼 지원이 장점입니다.\n\n  - MX 플레이어 — 모바일 재생 편의성과 자막·조작 옵션이 익숙한 편입니다.\n\n  - Kodi — 미디어 라이브러리·네트워크 재생을 깊게 세팅하고 싶을 때 맞습니다 .\n\nGoogle Play 동영상 플레이어 큐레이션 _UZ8ma4f4NZW5mtkP8cGmyQc_33 에서 안드로이드 기준 재생 앱 목록과 평점·리뷰를 바로 비교할 수 있습니다.\n\n상황에 더 맞는 앱을 좁히려면 아래를 알려주세요:\n\n- 시청 형태 (OTT 구독작, 유튜브/라이브, NAS·로컬 파일 스트리밍)\n\n- 사용 기기 (안드로이드, iOS, 스마트 TV, PC)\n\n- 예산 기준 (무료/광고 허용, 월 구독료 감당 범위)",
+  "naver_aitab": "**넷플릭스**를 추천해요. 해외 시리즈와 영화 등 콘텐츠 선택지가 넓고, 2026년 12월 GenRank 브랜드 점수에서도 1위를 차지했습니다. 다만 국내 드라마와 예능을 주로 본다면 티빙, 디즈니·마블 작품을 좋아한다면 디즈니플러스도 좋은 선택이에요. [1, 2]\n\n### 콘텐츠별 추천 OTT와 주요 특징\n\n#### 넷플릭스\n해외 시리즈와 영화를 폭넓게 보고 싶을 때 잘 맞아요. 국내 드라마와 예능도 있지만, **국내 방송 중심**이라면 티빙이나 웨이브와 비교해 보세요. [1]\n\n#### 티빙\n**tvN·JTBC 드라마와 예능**, 프로야구 중계를 즐긴다면 티빙이 잘 맞아요. 국내 콘텐츠를 중심으로 고른다면 넷플릭스보다 취향에 맞을 수 있습니다. [1]\n\n#### 디즈니+\n**디즈니·마블·픽사·스타워즈** 작품을 좋아한다면 디즈니+가 잘 맞아요. 한국 오리지널 작품도 제공합니다. [1]\n\n#### 웨이브\n**지상파 드라마와 예능, 지난 방송**을 다시 보고 싶을 때 잘 맞아요. TV로 시청한다면 베이직 요금제의 스마트TV 앱 지원 여부를 먼저 확인하는 편이 좋아요. [1]\n\n#### 쿠팡플레이\n**쿠팡 회원이면서 스포츠 중계도 보고 싶다면** 쿠팡플레이가 잘 맞아요. 쿠팡 회원은 일부 콘텐츠를 제외하고 광고와 함께 무료로 볼 수 있습니다. [3, 1]\n\n#### 왓챠\n**독립영화나 고전영화**를 좋아한다면 왓챠가 잘 맞아요. 일본·중국 드라마도 즐길 수 있습니다. [1]\n\n### OTT 요금제 비교\n\n| 서비스 | 광고형 월 요금 | 광고 없는 최저 월 요금 |\n|---|---:|---:|\n| 넷플릭스 | 7,000원 | 13,500원 |\n| 티빙 | 5,500원 | 7,900원 |\n| 디즈니+ | — | 9,900원 |\n| 웨이브 | 5,500원 | 7,900원 |\n| 쿠팡플레이 | 쿠팡 회원 무료(일부 제외) | 쿠팡 회원 무료(일부 제외) |\n| 왓챠 | — | 7,900원 |\n\n [3, 1]\n\n2026년 10월 19일 기준 **웹 결제 요금**입니다. 광고 없이 보는 게 중요하다면 디즈니+는 스탠다드, 넷플릭스는 스탠다드 요금제를 기준으로 비교하는 편이 좋아요. [3]\n\n주로 어떤 영상을 보시나요? (OTT 드라마, 유튜브 쇼츠, 고화질 영화) 선호하시는 콘텐츠에 따라 가장 적합한 앱을 추천해 드릴게요.\n\n[1] [2026 OTT 요금제 비교 총정리｜넷플릭스·디즈니플러스·티빙·웨이브·쿠팡플레이 할인 및 결합상품](https://blog.naver.com/nayanaya7_1/224520367896)\n[2] [영상 스트리밍 앱 GenRank.com 순위](https://www.genrank.com/ko-kr/c/software-entertainment-videostreaming)\n[3] [OTT 구독료 비교 2026: 넷플릭스·티빙·디즈니플러스·웨이브 요금제](https://www.ddokgu.com/ott-price/)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가장 좋은 영상 스트리밍 앱은 사용 목적과 선호하는 콘텐츠에 따라 추천이 달라지며, 범용적인 플랫폼부터 특정 장르에 특화된 앱까지 다양하게 존재합니다.\n\n### 범용 및 인기 스트리밍 플랫폼\n*   넷플릭스, TVING, 쿠팡플레이, 디즈니+ 등은 GenRank.com 순위에서 높은 점수를 받으며 인기 있는 영상 스트리밍 앱으로 언급됩니다.[2]\n*   YouTube는 2026년에도 4K 뮤직비디오와 라이브 공연을 제공하는 플랫폼 중 하나입니다.[1]\n*   어린이 콘텐츠 시청을 위해서는 YouTube Kids, Netflix, 디즈니+ 등이 가족 친화적인 옵션으로 고려될 수 있습니다.[5]\n\n### 음악 및 뮤직비디오 특화 앱\n*   뮤직비디오 시청을 목적으로 한다면 YouTube, Spotify Music, Tidal 등이 언급되며, Tidal은 고해상도 무손실 오디오와 오프라인 비디오 저장을 지원합니다.[1]\n*   Spotify Music은 일부 지역의 Premium 사용자에게 풀 길이 뮤직비디오를 제공하며, 오디오와 비디오 간 원탭 전환이 가능합니다.[1]\n*   무료 음악 감상 앱을 비교할 때, 유튜브뮤직은 광고와 함께 정식 음원 및 라이브 영상을 무료로 제공하지만 백그라운드 재생과 오프라인 저장이 제한됩니다.[3]\n\n### 특정 목적 및 대안 앱\n*   무료 영화 및 TV 프로그램을 찾을 때는 Pluto TV나 Tubi.TV와 같은 앱이 구독료 없이 콘텐츠를 제공하는 대안으로 제시됩니다.[9]\n*   Android 환경에서 YouTube의 대안을 찾는다면 TikTok, Rumble, SOOP(숲) 등이 숏폼이나 라이브 스트리밍을 제공하는 플랫폼으로 언급됩니다.[10]\n*   iOS 기기에서 비디오 플레이어 기능을 중시한다면 VLC, PlayerXtreme Media Player 등이 다양한 파일 형식 지원 및 스트리밍 기능을 제공합니다.[7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "kr.wsxdn.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "caresser.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "netflix.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pickle.plus",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "123doctor.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "123doctor.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "adsenser.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "pickle.plus",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "pickle.plus",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "lguplus.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "rentre.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "netflix.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "news.coupang.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "tving.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "help.disneyplus.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ]
+ }
+}

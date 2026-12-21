@@ -1,0 +1,742 @@
+{
+ "key": "products-beauty-suncare",
+ "name": "선케어 및 자외선 차단제",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "가장 좋은 선크림은?",
+ "questionSlug": "sunscreens-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "ce0e2059-e73c-408f-b4c7-47d6b9733425",
+   "slug": "라운드랩-자작나무-수분-선크림",
+   "name": "라운드랩 자작나무 수분 선크림",
+   "rank": 1,
+   "previousRank": 3,
+   "score": 143.166,
+   "mentionRate": 0.2396,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0.4375,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    131.1388,
+    118.5932,
+    119.2925,
+    143.166
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "50a882bc-d9af-4568-81d7-bed07b27ac87",
+   "slug": "구달-맑은-어성초-진정-수분-선크림",
+   "name": "구달 맑은 어성초 진정 수분 선크림",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 141.3895,
+   "mentionRate": 0.2448,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.4063,
+    "gemini": 0.5625,
+    "google_aio": 0.3438,
+    "naver_aitab": 0
+   },
+   "trend": [
+    115.7808,
+    118.4168,
+    123.5258,
+    141.3895
+   ],
+   "rankTrend": [
+    3,
+    4,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "a3ed2d5b-b218-4d45-850f-fb2c5d3df28f",
+   "slug": "닥터지-그린-마일드-업-선-플러스",
+   "name": "닥터지 그린 마일드 업 선 플러스",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 133.1938,
+   "mentionRate": 0.2552,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.0625,
+    "claude": 0.375,
+    "gemini": 0.375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    132.5684,
+    129.1651,
+    123.5179,
+    133.1938
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "350dd9ce-d491-4570-9122-4895f557ea91",
+   "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+   "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 119.9958,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1563,
+    "claude": 0.2188,
+    "gemini": 0.2813,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    115.7435,
+    118.6477,
+    113.5276,
+    119.9958
+   ],
+   "rankTrend": [
+    4,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "c4ec16d4-3d1a-4836-b33d-3d42c9c2634b",
+   "slug": "부쉬맨-워터프루프-프로-선크림",
+   "name": "부쉬맨 워터프루프 프로 선크림",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 76.3258,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.3438
+   },
+   "trend": [
+    77.0318,
+    77.0396,
+    85.3792,
+    76.3258
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "36676b19-b6dc-40d9-90ea-3c3df868a331",
+   "slug": "식물나라-워터프루프-선크림",
+   "name": "식물나라 워터프루프 선크림",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 70.0994,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    72.0006,
+    67.4998,
+    67.1456,
+    70.0994
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "2da35e57-9aa2-40fa-bcbf-2fb74b870002",
+   "slug": "달바-워터풀-톤업-선크림",
+   "name": "달바 워터풀 톤업 선크림",
+   "rank": 7,
+   "previousRank": 10,
+   "score": 51.9859,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    50.9454,
+    47.2332,
+    37.0276,
+    51.9859
+   ],
+   "rankTrend": [
+    8,
+    8,
+    10,
+    7
+   ]
+  },
+  {
+   "id": "ae7f12d0-1ffd-47e2-9963-1693f198009f",
+   "slug": "ahc-마스터즈-에어리치-선스틱",
+   "name": "AHC 마스터즈 에어리치 선스틱",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 41.9582,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    44.4553,
+    45.959,
+    45.6925,
+    41.9582
+   ],
+   "rankTrend": [
+    9,
+    9,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "64c5f54b-ae81-4c55-9919-299ef3dd8f51",
+   "slug": "아떼-비건-릴리프-무기자차-선크림",
+   "name": "아떼 비건 릴리프 무기자차 선크림",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 39.82,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    56.4722,
+    51.1606,
+    42.0119,
+    39.82
+   ],
+   "rankTrend": [
+    7,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "b8c38e16-de34-4f14-b455-ee311994257c",
+   "slug": "제로이드-데일리-선크림",
+   "name": "제로이드 데일리 선크림",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 36.1232,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.3382,
+    32.0735,
+    38.9703,
+    36.1232
+   ],
+   "rankTrend": [
+    17,
+    11,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "23c5f918-f8ef-4bf7-913e-174e7de63b78",
+   "slug": "이니스프리-톤업-노세범-선스크린",
+   "name": "이니스프리 톤업 노세범 선스크린",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 32.4221,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    32.7902,
+    32.8837,
+    29.8849,
+    32.4221
+   ],
+   "rankTrend": [
+    10,
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "40c1c867-25fa-4c27-b3c2-589e142a0169",
+   "slug": "닥터자르트-에브리-선-데이-워터프루프-선-밀크",
+   "name": "닥터자르트 에브리 선 데이 워터프루프 선 밀크",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 30.9822,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.8825,
+    28.0646,
+    26.8044,
+    30.9822
+   ],
+   "rankTrend": [
+    16,
+    13,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "7be8d499-436b-4009-bb17-3aff4bf7611a",
+   "slug": "바닐라코-uv-디펜스-워터프루프-선크림",
+   "name": "바닐라코 UV 디펜스 워터프루프 선크림",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 26.9282,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6397,
+    21.6633,
+    25.2202,
+    26.9282
+   ],
+   "rankTrend": [
+    34,
+    18,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "ffd2bae4-5a95-4125-a796-8b3c33fd5e02",
+   "slug": "beauty-of-joseon-relief-sun-쌀-프로바이오틱스",
+   "name": "Beauty of Joseon Relief Sun (쌀+프로바이오틱스)",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 26.8154,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.671,
+    29.338,
+    27.3149,
+    26.8154
+   ],
+   "rankTrend": [
+    13,
+    12,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "7009549d-611e-4c64-a8cf-e1ed6c2bb859",
+   "slug": "라운드랩-자작나무-수분-톤업-선크림",
+   "name": "라운드랩 자작나무 수분 톤업 선크림",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 25.5947,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5592,
+    23.5341,
+    23.9144,
+    25.5947
+   ],
+   "rankTrend": [
+    21,
+    17,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "96eeffbb-61bf-44f1-af06-10b143a3bf9f",
+   "slug": "닥터지-브라이트닝-업-선-플러스",
+   "name": "닥터지 브라이트닝 업 선 플러스",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 25.2331,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    28.7276,
+    26.6287,
+    22.7427,
+    25.2331
+   ],
+   "rankTrend": [
+    12,
+    14,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "04e5fda3-255c-4b87-bf02-0d870f8270ba",
+   "slug": "이니스프리-인텐시브-레져-선스틱",
+   "name": "이니스프리 인텐시브 레져 선스틱",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 25,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6117,
+    18.75,
+    25,
+    25
+   ],
+   "rankTrend": [
+    26,
+    23,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "f8cd45a0-47ae-4eb7-99b8-665c1070644a",
+   "slug": "땡큐파머-선프로젝트-스킨-릴리프-선크림",
+   "name": "땡큐파머 선프로젝트 스킨 릴리프 선크림",
+   "rank": 18,
+   "previousRank": 21,
+   "score": 24.7318,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    9.6427,
+    21.1427,
+    24.7318
+   ],
+   "rankTrend": [
+    null,
+    64,
+    21,
+    18
+   ]
+  },
+  {
+   "id": "ddf2e29a-d0ff-4d87-86a2-7ab01a2a5cab",
+   "slug": "아토팜-야외놀이-선스틱",
+   "name": "아토팜 야외놀이 선스틱",
+   "rank": 19,
+   "previousRank": 16,
+   "score": 24.3706,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.6957,
+    25.8513,
+    23.9273,
+    24.3706
+   ],
+   "rankTrend": [
+    11,
+    15,
+    16,
+    19
+   ]
+  },
+  {
+   "id": "77317b15-d0f0-40b1-9942-5ef5a7b450da",
+   "slug": "클라뷰-픽싱-크림",
+   "name": "클라뷰 픽싱 크림",
+   "rank": 20,
+   "previousRank": 23,
+   "score": 22.5572,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2317,
+    19.6645,
+    19.8859,
+    22.5572
+   ],
+   "rankTrend": [
+    22,
+    21,
+    23,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "\"가장 좋은 선크림\"은 피부 타입과 사용 목적에 따라 달라서 하나로 정하기 어렵습니다. 2026년 검색 결과 기준으로 상황별 추천을 정리해 드릴게요.\n\n**해외 테스트 기준 추천**\n- **종합 1순위 후보:** 피부과 기준으로는 EltaMD UV Clear가 여러 매체에서 꼽혔습니다. Fortune은 EltaMD UV Clear Sunscreen을 종합 최고로 선정했고, AestheticAdvice는 미네랄 선크림 최고 제품으로 EltaMD UV Clear SPF 46을 골랐습니다.\n- **매일 쓰기 좋은 제품:** Supergoop! PLAY Everyday는 물과 땀에 강하고 비코메도제닉이며 테스터 평가가 좋아 일상용으로 꼽혔습니다.\n- **스프레이 제품:** CNN 테스트에서는 Hawaiian Tropic Everyday Active Sunscreen Spray SPF 30이 거의 모든 항목에서 높은 점수를 받았습니다.\n- **주의할 점:** Consumer Reports는 일부 제품이 16~18점(100점 만점)이라는 매우 낮은 점수를 받았다고 밝혔으니, 가격보다 검증 결과를 확인하는 편이 좋습니다.\n\n**한국 제품 기준 추천**\n- **매일 가볍게 쓰기:** 글로우픽 순위에서 비오레 UV 아쿠아 리치 워터리 에센스가 가볍고 발림성이 좋으며 백탁이 적다는 점에서 추천되었습니다.\n- **민감성·트러블 피부:** 민감 피부의 데일리용으로는 에스트라 더마UV365 무기자차가 소개되었고, 닥터지 그린 마일드 업 플러스도 민감·트러블 피부에 맞는 제품으로 분류되었습니다.\n- **건성·수분 부족:** 라운드랩 자작나무 수분 선크림과 웰라쥬 리얼 히알루로닉 블루 선크림이 건성 피부에 우선 추천되었습니다.\n- **톤업 선크림:** 화해 기준으로는 닥터지 그린 마일드 업 플러스가 상위권이고, 가성비로는 퓨어멜로우 데일리 톤업이 언급되었습니다.\n\n**고르는 방법**\n- 피부가 예민하면 무기자차(미네랄) 제품이 자극이 적은 편이고, 백탁이 싫다면 화학적 자외선 차단제가 대체로 덜 하얗게 올라갑니다.\n- 야외 활동이 많으면 SPF 50+, PA++++ 제품에 땀·물에 강한지 확인하세요.\n- 얼굴과 몸 모두 쓸 거라면 제형이 가벼운 제품이 꾸준히 바르기 편합니다.\n\n피부 타입(지성·건성·민감성 등), 사용 장소(일상·야외), 예산을 알려주시면 그에 맞춰 2~3개로 좁혀 드릴게요.",
+  "gemini": "세상에 ‘단 하나의 절대적인 최고의 선크림’은 없습니다. 선크림은 **피부 타입(지성, 건성, 민감성)**과 **선호하는 사용감(촉촉함, 보송함, 톤업 여부)**에 따라 ‘나에게 맞는 최선의 선크림’이 달라지기 때문입니다. \n\n현재 국내 뷰티 플랫폼(올리브영, 글로우픽) 및 뷰티 크리에이터(디렉터파이 등) 사이에서 **제품력과 성분, 대중성 면에서 검증받은 대표적인 선크림들**을 피부 타입별로 정리해 드립니다.\n\n---\n\n### 1. 촉촉한 수분 타입 (건성·수부지 추천)\n*   **라운드랩 자작나무 수분 선크림**\n    *   *특징:* 에센스를 바른 것처럼 촉촉하고 부드럽게 발리며 백탁이 없습니다. 대중적으로 가장 인기가 많은 국민 선크림 중 하나입니다.\n*   **에스네이처 아쿠아 365 유브이 선크림**\n    *   *특징:* 수분 세럼처럼 가볍고 산뜻하게 밀착되어 끈적임이나 번들거림을 싫어하는 건성·복합성 피부에 평이 좋습니다.\n*   **구달 맑은 어성초 진정 수분 선크림**\n    *   *특징:* 진정 성분이 포함되어 있어 자극받은 피부에 촉촉하게 스며들며, 메이크업 전 밀림 없이 쓰기 좋습니다.\n\n### 2. 산뜻·보송한 타입 (지성·남성 추천)\n*   **닥터지 그린 마일드 업 선 플러스 (무기자차)**\n    *   *특징:* 물리적 차단제(무기자차)로 피부에 순하고, 번들거림 없이 보송하게 마무리되어 지성 피부나 트러블 피부가 쓰기 좋습니다.\n*   **셀리맥스 브라이트닝 모공 잡티 선크림** 또는 유분기 적은 지성용 제품들\n    *   *특징:* 겉은 보송하면서도 속건조를 잡아주어 피지 분비가 많은 피부에 적합합니다.\n\n### 3. 자연스러운 피부 보정 (파데프리·톤업 선크림)\n*   **라운드랩 자작나무 수분 톤업 선크림 / 달바 워터풀 핑크 톤업 선크림**\n    *   *특징:* 텁텁한 백탁 대신 핑크빛이나 수분광을 더해주어, 파운데이션을 바르지 않는 날(파데프리용) 자연스러운 생기를 부여합니다.\n*   **닥터지 브라이트닝 업 선 플러스**\n    *   *특징:* 화사한 톤업과 함께 보송하게 밀착되어 메이크업 베이스 대용으로 쓰기 좋습니다.\n\n---\n\n### 💡 실패 없는 선크림 고르는 팁\n1.  **눈 시림이 심하다면?** \n    *   화학적 차단제(유기자차) 성분이 눈에 들어가면 시릴 수 있으므로, 성분이 순한 **무기자차(예: 닥터지 그린 마일드 업 등)**를 선택하는 것이 좋습니다.\n2.  **세안이 중요해요**\n    *   워터프루프 기능이 강한 선크림은 외출 후 **클렌징 오일이나 폼으로 꼼꼼히 이중 세안**해야 트러블을 예방할 수 있습니다.\n\n평소 본인의 피부가 **지성(보송한 것 선호)**인지, **건성(촉촉한 것 선호)**인지, 혹은 **민감성(눈 시림·자극에 예민)**인지에 따라 위 리스트 중 선택하시면 실패 확률을 크게 줄일 수 있습니다.",
+  "chatgpt": "**하나만 고르라면 라운드랩 자작나무 수분 선크림**을 먼저 권할게요. SPF50+/PA++++ 제품이고, 현재 올리브영 선케어 랭킹과 소비자 리뷰에서도 자주 보이는 데일리용 선택지예요. 다만 ‘최고’는 피부 타입과 사용 환경에 따라 달라요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/main/getBestList.do?dispCatNo=900000100100001&fltDispCatNo=10000010011&pageIdx=1&rowsPerPage=8&utm_source=openai))\n\n- **민감해서 유기자차가 따갑다면:** 에스트라 더마UV365 장벽수분 무기자차를 고려해 보세요. 무기자차라 백탁이나 발림감은 직접 테스트해 보는 게 좋아요. ([aestura.com](https://www.aestura.com/web/product/view.do?prdSeq=1107&searchText=%EB%AC%B4%EA%B8%B0%EC%9E%90%EC%B0%A8&utm_source=openai))\n- **땀 많이 흘리거나 야외활동할 때:** 제품에 **내수성** 표시가 있는지 확인하세요. 선크림은 SPF 30 이상, 광범위 차단 제품을 고르고 야외에서는 덧바르는 게 중요합니다. ([aad.org](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen?visit_session_id=c748929e-32c7-453a-a72a-2c4dbe326ddf&utm_source=openai))\n\n피부가 **건성·지성·민감성** 중 어디에 가까운지 알려주면 더 딱 맞게 골라드릴게요.",
+  "google_aio": "무난하게 실패 확률이 적은 선택은 SPF50+ / PA++++ 기준의 데일리 수분 선크림(예: 라운드랩 자작나무 수분 선크림 계열)이지만, 실제로 \"가장 좋은\" 선크림은 [강조 표시 시작] 피부 타입과 백탁·마무리감 선호도에 따라 달라집니다 [강조 표시 끝]\n\n## 상황별 많이 찾는 선크림\n\n- 라운드랩 자작나무 수분 선크림: 데일리 수분 타입으로 무난하게 쓰기 좋고 백탁 부담이 적은 편으로 꼽힙니다.\n\n- 조선미녀 맑은 쌀 선크림: 백탁이 적은 쪽을 찾는 소비자들 사이에서 자주 언급됩니다.\n\n- 닥터지 그린 마일드 업 선 플러스: 징크 기반 무기자차·진정 성분을 찾는 민감성 피부용으로 거론됩니다.\n\n- 에스트라 더마UV365 장벽수분 무기자차 선크림: 무기자차 계열 중 백탁과 유분 부담을 줄인 선택지로 언급됩니다.\n\n- 구달 맑은 어성초 진정 수분 선크림: 진정·수분 포인트를 볼 때 순위권에서 자주 보입니다.\n\n최신 소비자 랭킹은 글로우픽 선크림 TOP20 _JqUma53NLrKnptQPqpGA8A0_31 에서 바로 확인할 수 있습니다.\n\n## 고를 때 체크할 점\n\n- 자외선 차단 지수: 일상·야외 구분 없이 SPF50+ / PA++++ 여부를 먼저 확인하세요.\n\n- 유기자차 vs 무기자차: 발림성·백탁 없음 위주면 유기자차/혼합형, 자극·눈시림 우려가 크면 무기자차를 검토하는 편이 일반적입니다.\n\n- 덧바름 편의성: 야외 활동이나 수정 화장이 잦다면 선스틱·플루이드 제형도 함께 고려해 보세요.\n\n원하시는 피부 타입 (건성·지성·복합성·민감성), 선호 마무리감 (수분광·보송·톤업), 예산대 를 알려주시면 후보를 더 좁혀드릴게요.",
+  "naver_aitab": "**가장 좋은 선크림은 피부 타입과 용도에 따라 달라요.** 촉촉한 사용감과 피부톤 보정을 원한다면 달바 비건 워터풀 핑크 톤업 선크림, 번들거림을 줄이고 싶다면 이니스프리 데일리 UV 톤업 노세범 선크림, 물놀이나 야외 활동용이라면 부쉬맨 워터프루프 프로 선크림을 추천해요. [1, 2, 3]\n\n### 달바 비건 워터풀 핑크 톤업 선크림\n- [[1+1] 달바 비건 워터풀 핑크 톤업 선크림 50mlX2개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5750426971&tr=aitab)\n\n**촉촉한 발림성과 윤기**를 원할 때 잘 맞아요. 피부톤 보정과 메이크업 베이스 겸용을 내세운 제품입니다. [1]\n\n### 이니스프리 데일리 UV 톤업 노세범 선크림\n- [이니스프리 데일리 UV 톤업 노세범 선크림 SPF50+ PA4+ (핑크)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13110066524&tr=aitab)\n\n**무기자차**로, 피부톤을 보정하면서도 번들거림을 줄이고 싶을 때 살펴볼 만해요. 물과 땀에 강한 제품으로도 소개됩니다. [2]\n\n### 부쉬맨 워터프루프 프로 선크림\n- [부쉬맨 워터프루프 프로 선크림 SPF50+ PA++++](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5747254358&tr=aitab)\n\n**얼굴과 몸에 함께** 쓸 제품을 찾는다면 잘 맞아요. 물과 땀에 강한 레포츠용으로 소개되며, 하얗게 뜨는 현상을 줄이는 데 초점을 둔 제품입니다. [3]\n\n### 일리윤 세라마이드 아토 선로션\n- [일리윤 세라마이드 아토 선로션 180ml](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13527136926&tr=aitab)\n\n**얼굴과 몸에 넓게** 바를 로션형 제품을 찾는다면 살펴볼 만해요. 민감성 피부용으로도 표시되어 있고, 촉촉한 사용감과 백탁 현상 완화를 내세웁니다. [4]\n\n### 동화약품 후시다인 더마트러블 징크카밍\n- [동화약품 후시다인 더마트러블 징크카밍 (SPF50+)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10363052436&tr=aitab)\n\n**트러블이 고민인 피부**에 쓸 무기자차를 찾는다면 후보예요. 촉촉한 사용감과 밀착력을 내세우며, 제품 설명에는 쿨링감도 표시돼 있습니다. [5]\n\n### 달바 비건 워터풀 에센스 선크림\n- [[1+1] 달바 비건 워터풀 에센스 선크림 50mlX2개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2702908734&tr=aitab)\n\n**얼굴과 몸, 목까지** 한 제품으로 바르고 싶다면 살펴볼 만해요. 촉촉한 사용감과 백탁 현상 완화를 내세우며, 알코올 프리 제품으로 소개됩니다. [6]",
+  "naver_briefing": "가장 좋은 선크림은 개인의 피부 타입, 사용 목적, 선호하는 사용감에 따라 달라지므로, 자신에게 맞는 제품을 선택하는 것이 중요합니다.\n\n### 선크림 선택 시 고려 사항\n*   피부 타입에 따라 적합한 성분(무기자차 또는 유기자차)을 고려할 수 있으며, 민감성 피부라면 무기자차 제품을 살펴보는 것이 좋습니다.[3]\n*   SPF 지수는 자외선 B 차단율을 나타내며, SPF50+ PA++++ 제품은 자외선 A와 B에 대해 높은 보호 효과를 제공합니다.[2]\n*   사용 목적에 따라 촉촉한 사용감을 선호하는지, 보송한 마무리감을 선호하는지 결정하는 것이 중요합니다.[1] [8]\n*   야외 활동이 잦거나 장시간 노출될 경우 SPF50+ PA++++ 제품을 고려하고, 2시간마다 덧바르는 습관을 들이는 것이 권장됩니다.[2]\n\n### 주요 선크림 유형 비교[8] [10]\n| 구분 | 특징 | 추천 대상 |\n| :--- | :--- | :--- |\n| 라운드랩 자작나무 수분 선크림 | 보습 및 진정 성분 함유, 촉촉한 사용감 | 속건조가 있는 수부지, 건성 피부 |\n| 셀퓨전씨 어드밴스드 클리어 썬스크린 100 | 보송한 마무리감, 프라이머 역할 | 유분 많은 지성, 보송한 마무리 선호자 |\n| 메이크프렘 수딩 핑크 톤업 선크림 | 핑크빛 톤업 기능, 무기자차 | 칙칙한 피부, 쌩얼에 톤업을 원하는 분 |\n| AHC 마스터즈 아쿠아리치 선크림 | 촉촉하면서도 무겁지 않은 제형, 백탁/끈적임 적음 | 사용감에 민감하며 촉촉함과 산뜻함을 원하는 분 |\n\n선크림을 고를 때는 단순히 가격이나 SPF 수치만 볼 것이 아니라, 자신의 생활 패턴과 피부 상태에 맞춰 꾸준히 사용할 수 있는 제품을 찾는 것이 가장 중요합니다.[2] [3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "claude": [
+   {
+    "domain": "sallaemallae.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "blog.klavuu.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "beauticslab.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "byuppo.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "byuppo.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "beauticslab.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 5
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "aad.org",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "aestura.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   },
+   {
+    "domain": "content.shopping.naver.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ]
+ }
+}

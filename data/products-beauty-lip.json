@@ -1,0 +1,742 @@
+{
+ "key": "products-beauty-lip",
+ "name": "립 메이크업",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "지속력 좋은 립틴트 추천해 줘",
+ "questionSlug": "beauty-lip-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b5cdf759-113b-4464-a1a4-a3485920f0e5",
+   "slug": "토니모리-퍼펙트립스-쇼킹립",
+   "name": "토니모리 - 퍼펙트립스 쇼킹립",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 94.6114,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.3,
+    "google_aio": 0.1,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    67.4779,
+    82.6875,
+    96.3986,
+    94.6114
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "c3fe85ad-38d5-44ca-a1cb-ef4812c96ace",
+   "slug": "맥",
+   "name": "맥",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 76.3249,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.2,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    66.0236,
+    76.1585,
+    78.0611,
+    76.3249
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "039910a8-0844-45ca-bf4c-69ad38e4c1ed",
+   "slug": "페리페라-잉크-무드-글로이-틴트",
+   "name": "페리페라 잉크 무드 글로이 틴트",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 65.8611,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.05,
+    "gemini": 0.25,
+    "google_aio": 0.05,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    50.314,
+    53.2193,
+    63.9048,
+    65.8611
+   ],
+   "rankTrend": [
+    5,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "95f1f616-1e2e-4563-855c-8e44a890923b",
+   "slug": "에뛰드-픽싱-틴트",
+   "name": "에뛰드 픽싱 틴트",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 63.2486,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.35,
+    "google_aio": 0.1,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    58.813,
+    60.5736,
+    66.1347,
+    63.2486
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "55d36026-8034-4100-943f-785c1bec62b5",
+   "slug": "romand",
+   "name": "Romand",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 61.5348,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.15,
+    "gemini": 0.25,
+    "google_aio": 0.2,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    44.5177,
+    50.8958,
+    50.9816,
+    61.5348
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "44c66546-7e83-46cf-ba86-d7aa9fd04ca0",
+   "slug": "3ce",
+   "name": "3CE",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 60.2172,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    47.2349,
+    55.1631,
+    55.7457,
+    60.2172
+   ],
+   "rankTrend": [
+    6,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "4b5eb682-ea8a-4728-b04e-5f83d055d345",
+   "slug": "롬앤-더-쥬시-래스팅-틴트",
+   "name": "롬앤 더 쥬시 래스팅 틴트",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 38.142,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    25.0846,
+    32.1605,
+    41.1771,
+    38.142
+   ],
+   "rankTrend": [
+    12,
+    9,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "53cc7def-9fcc-49f0-bd05-bb37c7c92cd4",
+   "slug": "hera",
+   "name": "헤라",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 37.7974,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    23.8522,
+    28.1397,
+    32.9458,
+    37.7974
+   ],
+   "rankTrend": [
+    13,
+    13,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "021430a8-a524-424c-8428-bcf672f46bb1",
+   "slug": "컬러그램-누디-블러-틴트",
+   "name": "컬러그램 누디 블러 틴트",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 37.4186,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.2,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.9467,
+    46.7875,
+    37.6253,
+    37.4186
+   ],
+   "rankTrend": [
+    8,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "ccf1526d-bfd6-4988-b9f1-03220ee0e2c9",
+   "slug": "토리든-솔리드인-세라마이드-립-에센스",
+   "name": "토리든 솔리드인 세라마이드 립 에센스",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 33.0351,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.7947,
+    31.027,
+    35.8309,
+    33.0351
+   ],
+   "rankTrend": [
+    9,
+    12,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "3fa1673e-957e-4580-abd1-8c52abd81b98",
+   "slug": "라네즈-립슬리핑마스크ex",
+   "name": "라네즈 립슬리핑마스크EX",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 30.2541,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    30.284,
+    31.0837,
+    27.3582,
+    30.2541
+   ],
+   "rankTrend": [
+    10,
+    11,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "bf549cac-32a0-49f5-8deb-cc2847572092",
+   "slug": "바이오더마-아토덤-립스틱-립밤",
+   "name": "바이오더마 아토덤 립스틱 립밤",
+   "rank": 12,
+   "previousRank": 15,
+   "score": 29.2383,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    15.1843,
+    17.8598,
+    25.6118,
+    29.2383
+   ],
+   "rankTrend": [
+    29,
+    22,
+    15,
+    12
+   ]
+  },
+  {
+   "id": "a36edb7e-7882-4071-b9b7-945ae0fc16f2",
+   "slug": "롬앤-블러-퍼지-틴트-07-쿨-로즈-업",
+   "name": "롬앤 블러 퍼지 틴트 07 쿨 로즈 업",
+   "rank": 13,
+   "previousRank": 19,
+   "score": 23.6954,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.8763,
+    21.1835,
+    17.4454,
+    23.6954
+   ],
+   "rankTrend": [
+    15,
+    16,
+    19,
+    13
+   ]
+  },
+  {
+   "id": "5485397e-15df-4904-a06c-e14998fe2e91",
+   "slug": "유리아쥬-스틱레브르-오리지널",
+   "name": "유리아쥬 스틱레브르 오리지널",
+   "rank": 14,
+   "previousRank": 16,
+   "score": 23.4068,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.9342,
+    18.4621,
+    21.6622,
+    23.4068
+   ],
+   "rankTrend": [
+    16,
+    21,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "de4c236c-d220-47a8-b646-dfe7ea072fb8",
+   "slug": "롬앤-쥬시-래스팅-틴트",
+   "name": "롬앤 쥬시 래스팅 틴트",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 23.1033,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.9151,
+    38.8753,
+    27.1905,
+    23.1033
+   ],
+   "rankTrend": [
+    4,
+    8,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "11af0de5-4372-494e-acbc-e12cf188e5b9",
+   "slug": "잉크-무드-글로이-틴트-005-어쩔체리",
+   "name": "잉크 무드 글로이 틴트 005 어쩔체리",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 21.1881,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8938,
+    17.7796,
+    28.1273,
+    21.1881
+   ],
+   "rankTrend": [
+    30,
+    23,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "dcce31ce-9d4c-411d-8075-ef113fd7b74f",
+   "slug": "에스쁘아",
+   "name": "에스쁘아",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 20.3677,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.8965,
+    25.2153,
+    20.4091,
+    20.3677
+   ],
+   "rankTrend": [
+    21,
+    14,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "69e06aea-6565-4c82-a832-5236633f9ab2",
+   "slug": "페리페라-잉크-더-벨벳",
+   "name": "페리페라 잉크 더 벨벳",
+   "rank": 18,
+   "previousRank": 11,
+   "score": 19.1854,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.8249,
+    32.0256,
+    31.6033,
+    19.1854
+   ],
+   "rankTrend": [
+    11,
+    10,
+    11,
+    18
+   ]
+  },
+  {
+   "id": "b7861547-f405-4e1f-a40e-d7d72fb27ba0",
+   "slug": "에뛰드-진저슈가-오버나이트-립-마스크",
+   "name": "에뛰드 진저슈가 오버나이트 립 마스크",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 18.3338,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    16.739,
+    21.812,
+    19.6552,
+    18.3338
+   ],
+   "rankTrend": [
+    22,
+    15,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "dd6c5b69-fe62-4bac-9df0-b3d85db3b0de",
+   "slug": "본셉-워터-베일-틴트",
+   "name": "본셉 워터 베일 틴트",
+   "rank": 20,
+   "previousRank": 26,
+   "score": 17.8404,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9284,
+    15.5403,
+    15.6648,
+    17.8404
+   ],
+   "rankTrend": [
+    34,
+    29,
+    26,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "지속력을 기준으로 고르면 **착색(스테인·타투) 타입**이 가장 오래가고, 워터·글로우 타입은 덧바르는 편이 낫습니다. 검색에서 나온 추천을 정리하면 다음과 같습니다.\n\n**1. 지속력 최우선: 오아드 립티크**\n기사에서는 지속력을 가장 중요하게 본다면 오아드의 착색 립틴트를 꼽았습니다. 입술 위에 두껍게 올린 뒤 말린 다음 필름을 떼어내는 타투 방식이라, 입술 안쪽 위주로 바르고 립라이너로 정리하면 자연스러운 그러데이션 립이 됩니다. ([harpersbazaar](https://www.harpersbazaar.co.kr/article/1906062))\n\n**2. 지속력이 강한 편인 제품들**\n- **맥 러스터글래스 스테인글래스 립 틴트**: 기사에서는 색이 최대 12시간 간다고 소개했고, 12가지 컬러와 도톰해 보이는 효과도 언급했습니다. ([harpersbazaar](https://www.harpersbazaar.co.kr/article/1906062))\n- **토니모리 퍼펙트 립스 쇼킹 립**: 착색력이 강해 물놀이나 페스티벌처럼 리터치하기 어려운 날에 좋다고 소개됐습니다. 다만 각질 정리를 먼저 해야 합니다. ([harpersbazaar](https://www.harpersbazaar.co.kr/article/1906062))\n- **무지개맨션 오브제 스테인 틴트 (메이플라이징)**: 올리브영 신상 지속력 순위 영상에서 1위로 꼽혔고, 클렌징 티슈로도 잘 지워지지 않는다는 평가였습니다. 가을 웜톤에 어울린다고 합니다. ([TikTok](https://www.tiktok.com/@lalalyn4you/video/7630091081081818375))\n- **릴리바이레드 앙큼 라이어 코팅 틴트**: 같은 영상에서 지속력이 강한 편으로 소개됐고, 리뷰에서도 지속력이 괜찮다는 의견이 있었습니다. 다만 다른 리뷰에서는 \"지속력은 좋진 않다\"는 평도 있어 의견이 엇갈립니다. ([TikTok](https://www.tiktok.com/@lalalyn4you/video/7630091081081818375), [Glowpick](https://www.glowpick.com/categories/15?tab=review&ids=50))\n\n**3. 가성비 옵션: 다이소 베리썸 워터시럽 타투 틴트**\n다이소 제품 리뷰에서는 가격 대비 지속력이 좋다는 평이 많았습니다. 다만 컬러가 진하면 지속력이 더 길다는 후기도 있습니다. ([Glowpick](https://www.glowpick.com/stores/42?cate1Id=3&cate2Id=15))\n\n**참고할 점**\n- 워터틴트는 가볍고 촉촉하지만, 옅은 컬러일수록 지속력이 짧다는 후기가 많습니다. ([Glowpick](https://www.glowpick.com/stores/42?cate1Id=3&cate2Id=15))\n- 글로우 제품(예: 광이 나는 틴트)은 광은 예쁘지만 지속력은 보통이라는 평이 있습니다. ([Glowpick](https://www.glowpick.com/categories/15?t",
+  "gemini": "입술 수정화장을 자주 하기 귀찮으신 분들을 위해, 뷰티 커뮤니티와 실사용자들 사이에서 **'지속력 끝판왕'**으로 소문난 립틴트들을 제형별로 정리해 추천해 드립니다.\n\n---\n\n### 1. 강력한 착색 & 워터 타입 (지존의 지속력)\n\n*   **토니모리 퍼펙트 립스 쇼킹립**\n    *   **특징:** 명실상부 국내 틴트 중 지속력 순위 최상위권을 놓치지 않는 제품입니다. 물처럼 맑게 스며들면서 입술에 완벽하게 타투처럼 밀착됩니다.\n    *   **장점:** 무엇을 먹어도 지워지지 않는 강력함을 자랑하며, 처음 바른 컬러 그대로 착색되어 핑크빛으로 변하는 현상이 적습니다.\n*   **포렌코즈 속타투 립틴트**\n    *   **특징:** 입술 겉에 겉도는 느낌 없이 속부터 물드는 타입입니다.\n    *   **장점:** 밀착력이 매우 높아 묻어남이 적고, 오랜 시간 동안 지워지지 않는 지속력을 보여줍니다.\n\n---\n\n### 2. 촉촉함 & 광택 + 뛰어난 지속력 (글로우파 추천)\n\n*   **에뛰드 글로우 픽싱 틴트**\n    *   **특징:** 촉촉한 글로우 틴트임에도 불구하고 착색력이 매우 우수해 인기가 많은 제품입니다.\n    *   **장점:** 탱글한 광택감이 먼저 올라온 뒤, 틴트 본연의 색감이 입술에 촘촘하게 착색되어 촉촉립 중에서는 드물게 오래가는 지속력을 선사합니다.\n*   **삐아 로 틴트**\n    *   **특징:** 맑고 투명한 수분 물빛 광택이 특징인 틴트입니다.\n    *   **장점:** 끈적임 없이 가볍게 발리면서도 시간이 지나도 컬러가 칙칙해지지 않고 예쁘게 남아 가성비 좋은 지속력 틴트로 자주 언급됩니다.\n\n---\n\n### 3. 보송함 & 블러 타입 (묻어남 적고 오래가는 립)\n\n*   **컬러그램 누디 블러 틴트 / 페리페라 오버 블러 틴트**\n    *   **특징:** 입술 주름을 보들보들하게 메워주는 포슬포슬한 벨벳/블러 제형입니다.\n    *   **장점:** 입술 표면에 보송하게 밀착되기 때문에 컵 등에 묻어남이 적고, 블러 틴트 특유의 밀착력 덕분에 수정 화장이 어려울 때 오랜 시간 깔끔한 상태를 유지해 줍니다.\n\n---\n\n💡 **지속력을 더 극대화하는 꿀팁!**\n1. 틴트를 바른 후 **1~2분 정도 완전히 픽싱(건조)**될 시간을 주세요. (그동안 음파 금지!)\n2. 티슈로 입술 표면에 겉도는 유분광이나 남은 내용물을 **가볍게 톡톡 눌러 닦아낸 뒤**, 한 번 더 얇게 레이어드해서 발라주면 지워짐 없이 훨씬 오래 갑니다.",
+  "chatgpt": "지속력 우선이면 **토니모리 퍼펙트 립스 쇼킹 립**을 먼저 추천해요. 착색이 강하게 남는 타입이라 수정 화장을 자주 하기 싫을 때 좋아요. 다만 착색이 또렷한 만큼 입술이 건조하거나 색이 진하게 남는 게 부담스러울 수 있어요. 올리브영에 판매 중이고 리뷰도 많은 제품이에요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000200060003&goodsNo=A000000205485&t_click=%EB%A6%BD%ED%8B%B4%ED%8A%B8_%EC%A0%84%EC%B2%B4__%EC%83%81%ED%92%88%EC%83%81%EC%84%B8&t_number=18&t_page=%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80&utm_source=openai))\n\n좀 더 편안한 **보송한 매트 타입**을 원하면 **에뛰드 픽싱 틴트**도 괜찮아요. 공식몰에서 여러 색상으로 판매 중이고, 풀립이나 그라데이션으로 바르기 좋아요. ([etude.com](https://www.etude.com/shop/category/lip/%ED%94%BD%EC%8B%B1-%ED%8B%B4%ED%8A%B8-4g/?utm_source=openai))\n\n**한 줄 추천:** 오래 남는 착색이 최우선이면 토니모리, 데일리로 바르기 편한 매트 틴트면 에뛰드요. 얇게 한 겹 바르고 잠깐 말린 뒤 덧바르면 지속력에 도움이 돼요. 웜톤/쿨톤이나 원하는 마무리감 알려주면 색상까지 골라드릴게요!",
+  "google_aio": "지속력과 착색력이 뛰어난 립틴트는 [강조 표시 시작] 제형(필오프 타투, 워터 젤, 벨벳 블러, 글로우) [강조 표시 끝] 에 따라 발림성과 유지되는 느낌이 다릅니다.\n\n원하시는 피부 표현과 립 무드에 맞춰 선택할 수 있도록 인기 제품을 정리했습니다.\n\n- 에뛰드 디어 달링 필 오프 립 스테인 5g: 입술에 바르고 10분 이상 건조한 뒤 떼어내는 필오프 타입으로, 강력한 타투 착색을 원할 때 가장 적합합니다.\n\n- 헤라 센슈얼 샤인 틴트 5g 8 Colors: 맑고 선명한 광택감과 함께 입술에 착 붙는 높은 지속력을 동시에 갖추어 수정 화장이 어려운 날 쓰기 좋습니다.\n\n- 롬앤 블러 퍼지 틴트: 스머징하기 좋은 보송한 벨벳 제형으로, 묻어남이 적고 입술 주름 사이를 매끄럽게 메워주며 색감이 오래 유지됩니다.\n\n- 정샘물 립프레션 글로우래스팅 틴트: 촉촉한 수분 보습감과 은은한 광택을 남기면서도 컬러가 본연의 색감대로 오래 지속되는 글로우 틴트입니다.\n\n- 페리페라 무드 블러 틴트 10 Colors: 가볍게 밀착되는 블러 텍스처로 답답함 없이 데일리로 바르기 좋으며 가성비가 뛰어납니다.\n\n선택 팁: 식사 후에도 컬러가 그대로 남아있길 원한다면 필오프나 젤 틴트 계열을, 건조함 없이 윤기와 착색을 함께 챙기고 싶다면 글로우 틴트 계열을 고르는 것이 좋습니다.\n\n선호하시는 조건을 알려주시면 딱 맞는 제품과 호수까지 골라드릴게요.\n\n- 원하시는 제형 (촉촉한 글로우, 보송한 벨벳, 가벼운 워터 등)\n\n- 퍼스널 컬러 또는 평소 즐겨 바르는 색상 계열 (코랄, 로즈, 레드, 누드 등)",
+  "naver_aitab": "지속력 좋은 립틴트로 **토니모리 퍼펙트립스 쇼킹립 틴트**, **3CE 레이지 팝 립 스테인**, **패션캣 트위스트 벨벳틴트**를 추천해요. 쇼킹립은 레드·핑크·코랄·오렌지 색상이 있고, 레이지 팝은 촉촉하고 부드럽게 발리며 레드·오렌지·브라운 색상이 있어요. 트위스트 벨벳틴트는 매트한 마무리와 고발색이 특징입니다. [1, 2, 3]\n\n### 발색과 제형별 지속력 립틴트 추천\n\n#### 토니모리 퍼펙트립스 쇼킹립 틴트\n- [토니모리 퍼펙트립스 쇼킹립 틴트 4g / 지속력 좋은 착색 틴트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5682840432&tr=aitab)\n\n**워터프루프**로 표시된 제품이라 물에 닿는 상황을 고려할 때 살펴볼 만해요. [1]\n\n#### 3CE 레이지 팝 립 스테인\n- [3CE 레이지 팝 립 스테인 4.5g 지속력 좋은 착색 픽싱 틴트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10332719084&tr=aitab)\n\n**촉촉한 마무리**를 원한다면 이 제품이 잘 맞아요. 브러시형이라 입술에 펴 바르기 편합니다. [2]\n\n#### 패션캣 트위스트 벨벳틴트\n- [[2개] 패션캣 트위스트 벨벳틴트 3.5g 지속력좋은 립틴트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=727488734&tr=aitab)\n\n**매트한 마무리**를 선호한다면 이 제품이 잘 맞아요. 스틱형이라 입술에 펴 바르기 편하고, 밀착력과 워터프루프가 특징입니다. [4]\n\n#### 에뛰드 픽싱틴트\n- [[에뛰드] 픽싱틴트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5478528195&tr=aitab)\n\n**매트하면서도 촉촉한 느낌**을 원할 때 살펴볼 만해요. 브러시형이고, 01 아날로그 로즈는 웜톤용으로 안내돼 있습니다. [5]\n\n#### 머지 블러핏 틴트\n- [[머지] 지속력 좋은 블러핏 틴트 8종(매트 벨벳 블러 틴트)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4797055080&tr=aitab)\n\n**매트한 액상 틴트**를 찾는다면 이 제품이 잘 맞아요. 핑크·코랄·멀티플 색상이 있고, 부드럽게 발리는 제형입니다. [6]\n\n#### 페리페라 잉크 더 에어리 벨벳\n- [페리페라 잉크 더 에어리 벨벳 4g 소프트 매트 지속력좋은 데일리립](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9205508933&tr=aitab)\n\n**스포이드형 액상 틴트**로, 매트하면서도 부드럽게 발리는 제품이에요. [7]\n\n#### 힌스 로 글로우 젤 틴트\n- [[네이버PICK 어워즈] 힌스 로 글로우 젤 틴트 4ml (+미니 섀도우 키링 증정)](https://product.shopp",
+  "naver_briefing": "지속력이 좋은 립틴트로는 착색력이 강한 제품부터 촉촉하게 오래 유지되는 제품까지 다양한 선택지가 있습니다.\n\n### 지속력 및 특징 비교[1] [2]\n\n| 제품명 | 주요 특징 | 지속력/착색력 | 제형/마무리감 |\n|---|---|---|---|\n| 토니모리 퍼펙트 립스 쇼킹립 | 착색력과 지속력이 강력함 | 매우 좋음 | 촉촉한 글로시 |\n| 토니모리 더 쇼킹 립 블러 | 선명한 발색과 강력한 지속력 | 매우 좋음 | 보송한 블러 매트 |\n| 얼리언스 수채화 립타투 | 24시간 롱래스팅 지속력 | 매우 좋음 | 타투처럼 진하게 착색 |\n| 3CE 레이지 팝 립 스테인 | 빠른 픽싱으로 묻어남 최소화 | 좋음 | 워터핏 피니쉬 |\n| 베로자 듀얼립 피렌체 어스브라운 | 틴트와 글로스 결합 | 좋음 | 매트부터 글로우까지 연출 가능 |\n\n### 제품별 상세 정보\n\n*   토니모리 퍼펙트 립스 쇼킹립은 착색력과 지속력이 강하지만, 물 틴트 제형이라 건조함이나 각질 부각이 있을 수 있습니다.[1]\n*   3CE 레이지 팝 립 스테인은 로지 프로미스(뉴트럴 핑크)와 러즈틱(웜 레드) 등 다양한 컬러가 있으며, 빠른 픽싱으로 묻어남을 최소화합니다.[2] [5]\n*   얼리언스 수채화 립타투는 24시간 롱래스팅 지속력과 고발색이 특징이며, 맑은 레드 컬러가 있습니다.[3]\n*   베로자 듀얼립은 틴트와 글로스가 결합되어 묻어남이 적고, 건조한 계절에 사용하기 좋습니다.[4]\n*   앙쥬 블랙 타투 립틴트 글로우는 맑은 광택이 도는 글로우 틴트 타입으로, 12시간 이상 착색이 남아있는 것으로 확인되었습니다.[7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "chatgpt": [
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "aad.org",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "aestura.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "ambrain.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "harpersbazaar.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "unpa.me",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "08liter.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "harpersbazaar.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "harpersbazaar.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 5
+   }
+  ]
+ }
+}

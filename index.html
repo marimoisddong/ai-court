@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AI 6인 말싸움 종결 재판소</title>
+  <meta name="description" content="말싸움 붙었을 때, AI 6인(ChatGPT·Claude·Gemini·네이버 AI 브리핑·네이버 AI탭·구글 AI 개요)이 GenRank 데이터로 승패를 판결해 드립니다." />
+  <meta property="og:title" content="AI 6인 말싸움 종결 재판소 ⚖️" />
+  <meta property="og:description" content="원고 vs 피고, AI 배심원 6명이 판결합니다. 패자는 벌칙!" />
+  <meta name="theme-color" content="#14151d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="sampleBanner" class="sample-banner" hidden>🧪 샘플 데이터로 체험 중이에요 — 수치는 실제 GenRank 값이 아닙니다</div>
+
+  <header class="hero">
+    <div class="gavel" aria-hidden="true">⚖️</div>
+    <h1>AI 6인 말싸움<br /><span>종결 재판소</span></h1>
+    <p class="sub">원고 vs 피고, 한 줄씩 적으면<br />AI 배심원 6명이 판결합니다. 패자는 벌칙.</p>
+  </header>
+
+  <main>
+    <!-- 모드 선택 -->
+    <nav class="tabs" role="tablist">
+      <button role="tab" class="tab active" data-mode="free" aria-selected="true">🔥 자유 말싸움</button>
+      <button role="tab" class="tab" data-mode="data" aria-selected="false">🏆 데이터 배틀</button>
+    </nav>
+
+    <form id="caseForm" class="card form" autocomplete="off">
+      <!-- 자유 모드 -->
+      <section class="mode-free">
+        <label class="field">
+          <span>사건명 <em>(선택)</em></span>
+          <input id="topic" maxlength="40" placeholder="예: 부먹 vs 찍먹" />
+        </label>
+        <div class="chips" id="presetChips"></div>
+      </section>
+
+      <!-- 데이터 모드 -->
+      <section class="mode-data" hidden>
+        <label class="field">
+          <span>카테고리 <em id="catCount"></em></span>
+          <select id="catSelect"></select>
+        </label>
+      </section>
+
+      <div class="parties">
+        <div class="party a">
+          <div class="party-head"><b>원고 A</b><input id="nameA" maxlength="10" placeholder="이름 (선택)" /></div>
+          <textarea id="claimA" class="mode-free" rows="3" maxlength="120" placeholder="주장을 1~3줄로 적어주세요"></textarea>
+          <select id="itemA" class="mode-data" hidden></select>
+        </div>
+        <div class="vs">VS</div>
+        <div class="party b">
+          <div class="party-head"><b>피고 B</b><input id="nameB" maxlength="10" placeholder="이름 (선택)" /></div>
+          <textarea id="claimB" class="mode-free" rows="3" maxlength="120" placeholder="반박을 1~3줄로 적어주세요"></textarea>
+          <select id="itemB" class="mode-data" hidden></select>
+        </div>
+      </div>
+
+      <fieldset class="penalty">
+        <legend>패자 벌칙</legend>
+        <label><input type="radio" name="pmode" value="random" checked /> 🎲 랜덤</label>
+        <label><input type="radio" name="pmode" value="custom" /> ✍️ 직접 입력</label>
+        <input id="penaltyCustom" maxlength="40" placeholder="예: 다음 데이트 밥값 내기" hidden />
+      </fieldset>
+
+      <button type="submit" class="btn-primary" id="judgeBtn">⚖️ 판결 선고</button>
+      <p class="form-error" id="formError" role="alert"></p>
+    </form>
+
+    <!-- 심의 중 -->
+    <section id="deliberation" class="card deliberation" hidden>
+      <div class="spinner" aria-hidden="true">🔨</div>
+      <p id="delibText">배심원 심의 중…</p>
+    </section>
+
+    <!-- 결과 -->
+    <section id="result" hidden>
+      <article id="verdictCard" class="verdict">
+        <div class="verdict-top">
+          <span class="caseno" id="caseNo"></span>
+          <span class="court">AI 6인 말싸움 종결 재판소</span>
+        </div>
+        <h2 class="verdict-title" id="caseTitle"></h2>
+        <div class="claims" id="claimsBox"></div>
+        <div class="order">
+          <span class="order-label">주 문</span>
+          <p id="verdictText" class="verdict-text"></p>
+          <div class="votes" id="voteDots"></div>
+        </div>
+        <div class="stamp" id="stamp">판결</div>
+        <p class="sentence" id="sentence"></p>
+      </article>
+
+      <div id="evidence" class="card evidence" hidden></div>
+
+      <h3 class="jury-title">🧑‍⚖️ 배심원 심사평</h3>
+      <ul id="jury" class="jury"></ul>
+
+      <div class="actions">
+        <button class="btn" id="saveImg">🖼️ 이미지 저장</button>
+        <button class="btn" id="shareLink">🔗 링크 공유</button>
+        <button class="btn ghost" id="retry">↩︎ 다시 하기</button>
+      </div>
+    </section>
+
+    <details class="card profiles" id="profilesBox">
+      <summary>🧬 배심원 성향 프로필 <em>— GenRank 인용 출처 통계 기반</em></summary>
+      <div id="profiles"></div>
+      <p class="hint">각 AI가 답변할 때 인용한 출처를 유형별로 나눈 비중입니다. 자유 모드에선 이 비중이 각 배심원의 판단 기준이 됩니다.</p>
+    </details>
+  </main>
+
+  <footer class="footer">
+    <p>출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · 측정 주: <span id="weekLabel">-</span></p>
+    <p class="disclaimer">AI가 추천한 순위는 품질이나 판매 순위가 아닙니다.</p>
+    <p class="disclaimer">판결은 재미를 위한 것이며, 실제 관계·법적 판단과 무관합니다.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,732 @@
+{
+ "key": "products-sports-golf",
+ "name": "골프 장비",
+ "group": "스포츠 및 아웃도어 장비",
+ "root": "제품",
+ "question": "골프 거리측정기 추천해 줘",
+ "questionSlug": "sports-golf-best-general-3",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "44007a79-a726-4477-a08a-cf2a6f6cf567",
+   "slug": "ping-2",
+   "name": "Ping",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 82.0142,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.2143,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    82.5546,
+    85.5437,
+    86.8217,
+    82.0142
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "f24a6eb5-7e1d-48fc-9acf-52c73fab1ab1",
+   "slug": "taylormade-2",
+   "name": "TaylorMade",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 79.6281,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.2143,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    66.7332,
+    65.8195,
+    75.7872,
+    79.6281
+   ],
+   "rankTrend": [
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "4dcae765-93ff-482d-9e73-bddf873bc820",
+   "slug": "callaway-2",
+   "name": "Callaway",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 71.2597,
+   "mentionRate": 0.1429,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.2143,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    73.1486,
+    68.5954,
+    72.4305,
+    71.2597
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "a2586f70-2690-4de7-852c-2be0d88cfc0b",
+   "slug": "타이틀리스트-pro-v1",
+   "name": "타이틀리스트 Pro V1",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 63.5256,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    50.4878,
+    48.3886,
+    52.8976,
+    63.5256
+   ],
+   "rankTrend": [
+    7,
+    7,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "ad12ff30-069f-4607-a596-7596f9f17ef7",
+   "slug": "titleist",
+   "name": "Titleist",
+   "rank": 5,
+   "previousRank": 8,
+   "score": 55.9136,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    38.1197,
+    43.5999,
+    47.2537,
+    55.9136
+   ],
+   "rankTrend": [
+    11,
+    9,
+    8,
+    5
+   ]
+  },
+  {
+   "id": "cb9796cb-16c1-4144-a339-859fd28f20bf",
+   "slug": "테일러메이드-qi4d",
+   "name": "테일러메이드 Qi4D",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 53.8266,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    57.7389,
+    54.5105,
+    49.4025,
+    53.8266
+   ],
+   "rankTrend": [
+    4,
+    4,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "fcb907d4-cd67-4751-ae10-f76e8de52e97",
+   "slug": "mizuno-2",
+   "name": "MIZUNO",
+   "rank": 7,
+   "previousRank": 12,
+   "score": 46.3032,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.1786,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.1085,
+    37.248,
+    41.4534,
+    46.3032
+   ],
+   "rankTrend": [
+    13,
+    12,
+    12,
+    7
+   ]
+  },
+  {
+   "id": "db1842ae-0ee6-45f5-b76c-22c01a41a53b",
+   "slug": "xxio",
+   "name": "XXIO",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 45.5712,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.2857,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    55.0166,
+    50.4367,
+    45.3421,
+    45.5712
+   ],
+   "rankTrend": [
+    5,
+    6,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "3045788e-0f1d-4a89-ad76-45b14611e255",
+   "slug": "핑-g440-k",
+   "name": "핑 G440 K",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 43.5789,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.891,
+    40.3803,
+    47.7962,
+    43.5789
+   ],
+   "rankTrend": [
+    15,
+    10,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "d02cb92c-5d1c-47c8-854f-f4ecd4b1e7f3",
+   "slug": "캘러웨이-스트라타",
+   "name": "캘러웨이 스트라타",
+   "rank": 10,
+   "previousRank": 5,
+   "score": 42.4545,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.7735,
+    52.1988,
+    52.1988,
+    42.4545
+   ],
+   "rankTrend": [
+    6,
+    5,
+    5,
+    10
+   ]
+  },
+  {
+   "id": "bcb0ab11-a6b8-45dc-8090-eccaa2f0736d",
+   "slug": "캘러웨이-supersoft",
+   "name": "캘러웨이 Supersoft",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 39.4618,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.8707,
+    45.4482,
+    44.5794,
+    39.4618
+   ],
+   "rankTrend": [
+    9,
+    8,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "3ab3eab4-7583-4565-ba56-823aeb171dbc",
+   "slug": "callaway-quantum-max-2",
+   "name": "Callaway Quantum Max",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 35.833,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.7967,
+    34.2568,
+    40.0965,
+    35.833
+   ],
+   "rankTrend": [
+    8,
+    14,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "8e1c716c-f838-4752-8b98-d697d8c5310e",
+   "slug": "젝시오-14-레이디스",
+   "name": "젝시오 14 레이디스",
+   "rank": 13,
+   "previousRank": 16,
+   "score": 35.5663,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    7.634,
+    18.7812,
+    29.1742,
+    35.5663
+   ],
+   "rankTrend": [
+    82,
+    28,
+    16,
+    13
+   ]
+  },
+  {
+   "id": "a55886c0-7a1d-4373-945d-1e2852ed8396",
+   "slug": "pro-v1x",
+   "name": "Pro V1x",
+   "rank": 14,
+   "previousRank": 17,
+   "score": 34.6249,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.0989,
+    27.1852,
+    29.0747,
+    34.6249
+   ],
+   "rankTrend": [
+    17,
+    20,
+    17,
+    14
+   ]
+  },
+  {
+   "id": "513de029-7e48-4cf2-a1bd-cfe255925ff9",
+   "slug": "callaway-reva",
+   "name": "Callaway REVA",
+   "rank": 15,
+   "previousRank": 9,
+   "score": 34.2059,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    39.3889,
+    35.8002,
+    45.518,
+    34.2059
+   ],
+   "rankTrend": [
+    10,
+    13,
+    9,
+    15
+   ]
+  },
+  {
+   "id": "ee26e242-f07f-47ec-8cd4-6877d7337eff",
+   "slug": "캐디톡-미니온2",
+   "name": "캐디톡 미니온2",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 32.3351,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    29.9172,
+    38.3193,
+    32.6655,
+    32.3351
+   ],
+   "rankTrend": [
+    16,
+    11,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "7da94054-43e2-4265-a39b-93a9235d4042",
+   "slug": "젝시오13",
+   "name": "젝시오13",
+   "rank": 17,
+   "previousRank": 25,
+   "score": 31.4638,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    11.884,
+    11.2022,
+    23.6935,
+    31.4638
+   ],
+   "rankTrend": [
+    48,
+    52,
+    25,
+    17
+   ]
+  },
+  {
+   "id": "863afe9e-5811-4de6-ab37-2db68bdb170b",
+   "slug": "부쉬넬-tour-v7-shift",
+   "name": "부쉬넬 Tour V7 Shift",
+   "rank": 18,
+   "previousRank": 21,
+   "score": 31.4242,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.0485,
+    31.7168,
+    25.8735,
+    31.4242
+   ],
+   "rankTrend": [
+    14,
+    16,
+    21,
+    18
+   ]
+  },
+  {
+   "id": "57e7c46b-1f61-40e6-baba-3bb612f7f87f",
+   "slug": "보이스캐디-laser-fit-2",
+   "name": "보이스캐디 LASER FIT 2",
+   "rank": 19,
+   "previousRank": 27,
+   "score": 29.6353,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.277,
+    11.2244,
+    22.2244,
+    29.6353
+   ],
+   "rankTrend": [
+    67,
+    51,
+    27,
+    19
+   ]
+  },
+  {
+   "id": "e37dc3dd-69ec-4468-9d3b-bd00a47b94be",
+   "slug": "미즈노-에필",
+   "name": "미즈노 에필",
+   "rank": 20,
+   "previousRank": 15,
+   "score": 28.4149,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2267,
+    28.8873,
+    29.9521,
+    28.4149
+   ],
+   "rankTrend": [
+    22,
+    19,
+    15,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "골프 거리측정기는 **예산**과 **사용 방식**(레이저형인지 GPS 시계형인지)에 따라 고르는 게 좋습니다. 국내외 2026년 리뷰를 종합하면 다음과 같습니다.\n\n**1. 가성비 (10만 원대 ~ 20만 원대)**\n- **보이스캐디 LASER FIT 2**: 한국 리뷰에서 자주 언급되는 모델입니다. 조작이 단순해서 초보자가 쓰기 편하다는 평가를 받습니다. 130g의 소형 몸체에 6배율 렌즈와 슬로프 기능을 갖췄습니다.\n- **파인캐디 UPL9 미니**: 삼각측정 기능을 갖추고 무게는 103g입니다. 입문용으로 많이 추천됩니다.\n- **Callaway 300 Pro (해외 기준)**: 해외 리뷰에서 약 150달러 선에서 정확도와 자석 마운트, 신뢰성이 좋은 제품으로 평가됩니다.\n\n**2. 중급 (30만 ~ 60만 원대)**\n- **부쉬넬 Tour V7 Shift (또는 V6 Shift)**: 해외 여러 리뷰에서 대표적인 중급 모델로 꼽힙니다. V7 Shift는 V6를 대체한 2026년형으로 듀얼 컬러 OLED와 LINK 기술을 갖췄습니다. 한국 판매 순위에서도 상위권입니다.\n- **보이스캐디 SL mini THE BLACK**: 국내 판매 순위 1위로 소개된 모델이며, 핀락 안정성과 시인성이 강점이라는 평가가 있습니다.\n- **니콘 Coolshot Pro II/Pro III Stabilized**: 손떨림을 보정하는 기능이 있어 손떨림 보정의 체감이 큰 모델로 소개됩니다.\n\n**3. 프리미엄 (60만 원 이상)**\n- **부쉬넬 Pro X3+ LINK**: 해외 리뷰에서 7배율 광학, 온도와 고도까지 반영하는 슬로프 기능, 풍향 측정, 대회 모드용 슬로프 스위치를 갖춘 최상급 모델로 평가됩니다.\n- **가민 Approach Z82**: 레이저와 GPS를 함께 쓰는 하이브리드형입니다. 정보량이 풍부한 프리미엄 모델로 소개됩니다.\n\n**4. 시계형(GPS)을 원하는 경우**\n- 레이저 거리측정기는 핀이나 벙커처럼 특정 목표물까지의 거리를 정밀하게 재는 데 강하고, GPS 시계형은 손목에 차고 코스 전체 뷰와 그린 정보를 빠르게 확인하는 용도에 맞습니다. 레이저와 GPS를 같이 쓰고 싶다면 보이스캐디 T 시리즈나 가민 Approach 시리즈를 보시면 됩니다.\n\n**선택 가이드**\n- 처음 구매하시면 **보이스캐디 LASER FIT 2** 또는 **파인캐디 UPL9 미니**가 무난합니다.\n- 정확도와 안정성을 중시하면 **부쉬넬 Tour V7 Shift** 계열이 가장 많이 추천됩니다.\n- 손떨림이 있으면 **니콘 Coolshot 스태빌라이즈드** 모델을 고려해 보세요.\n\n참고로 위 자료 중 국내 블로그 순위는 매체마다 순위가 달라서, 특정 제품 하나를 절대적인 1위로 보기는 어렵습니다. 해외 리뷰는 미국·영국 시장 기준이라 국내 가격과 출시 여부는 다를 수 있으니, 구매 전 최신 가격과 재고를 직접 확인해 보시는 것이 좋습니다. 예산이나 주로 치는 코스(카트 위주인지, 캐디 없이 걷는지)를 알려 주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "골프 거리측정기는 크게 **목표물을 직접 찍어 측정하는 ‘레이저형’**과 **시계나 음성으로 코스 잔여 거리를 확인하는 ‘GPS(워치)형’**으로 나뉩니다. 예산, 본인의 플레이 스타일에 따라 가장 인기 있는 제품들을 카테고리별로 추천해 드립니다.\n\n---\n\n### 1. 프리미엄 & 끝판왕 레이저형 (정밀함과 브랜드 신뢰도)\n* **니콘 쿨샷 프로3 스태빌라이즈드 (Nikon Coolshot Pro3 Stabilized)**\n  * **특징:** 강력한 **손떨림 보정(Stablized)** 기능으로 유명한 니콘의 대표 모델입니다. 핀을 잡을 때 손이 흔들려도 화면이 안정적으로 고정되어 빠르고 정확하게 핀을 락온(Pin-lock)할 수 있습니다. \n  * **추천 대상:** 손 떨림이 걱정되거나, 오차 없는 가장 확실한 성능의 프리미엄 측정기를 찾는 분.\n* **부쉬넬 투어 V7 시프트 (Bushnell Tour V7 Shift)**\n  * **특징:** 전 세계 프로 투어 사용률 1위 브랜드인 부쉬넬의 최신 라인업입니다. 압도적인 측정 속도와 내구성을 자랑하며, 슬로프(경사 보정) 기능과 졸트(진동 알림) 기능이 매우 직관적입니다.\n  * **추천 대상:** 투어 프로들이 가장 많이 쓰는 신뢰도 높은 정품 기기를 원하시는 분.\n\n---\n\n### 2. 가성비 & 콤팩트 레이저형 (가볍고 실속 있는 선택)\n* **알투지 메이트 미니 (R2G MATE MINI)**\n  * **특징:** 최근 골퍼들 사이에서 평점과 인기가 매우 높은 초소형·경량 레이저 측정기입니다. 작고 가벼우면서도 **삼각측정 기능** 등 알찬 스펙과 빠른 측정 속도를 갖추고 있어 가성비와 성능을 모두 잡았다는 평을 받습니다.\n* **보이스캐디 레이저 핏 (Voice Caddie Laser Fit)**\n  * **특징:** 국내 골프 커뮤니티와 시장에서 인기가 높은 보이스캐디의 슬림형 레이저 기기입니다. 주머니에 쏙 들어가는 미니 사이즈에 핀 포인팅 기능이 우수합니다.\n* **파인디지털 파인캐디 UPL2000 미니 / UPL9 미니**\n  * **특징:** 선명한 시야각과 빠른 반응 속도, 그리고 비교적 합리적인 가격대로 국내에서 꾸준히 사랑받는 스테디셀러입니다.\n\n---\n\n### 3. 편의성 최고 GPS 워치형 (버튼 하나로 끝, 시계/음성 타입)\n* **보이스캐디 T13 프로 / T12 프로 (Voice Caddie T 시리즈)**\n  * **특징:** 골프 워치형 거리측정기의 독보적인 베스트셀러입니다. 오토 핀 로케이션(AFL) 기능으로 그날의 핀 위치를 실시간으로 잡아주며, 그린의 언듈레이션(경사도)까지 시계 화면에 생생하게 구현해 줍니다. \n  * **추천 대상:** 레이저를 눈에 대고 찍는 번거로움 없이, 손목을 보는 것만으로 코스 전체 뷰와 남은 거리를 편하게 파악하고 싶은 분.\n* **가민 어프로치 S72 (Garmin Approach S72)**\n  * **특징:** 뛰어난 배터리 지속 시간과 선명한 아몰레드 디스플레이를 탑재한 프리미엄 골프 스마트워치입니",
+  "chatgpt": "특별한 조건이 없다면 **보이스캐디 LASER FIT 2**를 먼저 추천해요. 가볍고(130g), 경사 보정·핀 추적·공에서 핀까지 거리 측정 기능이 있어 부담 없이 쓰기 좋습니다. 최근 판매가는 대략 **20만~28만 원대**예요. 다만 판매처에 따라 파우치가 별매일 수 있으니 구성품을 확인하세요. ([voicecaddie.co.kr](https://www.voicecaddie.co.kr/jp/product/detail/132615483?utm_source=openai))\n\n다른 선택지는 이렇게요.\n\n- **프리미엄·카트에 자석으로 붙여 쓰고 싶다면:** 부쉬넬 **TOUR V7 SHIFT**. OLED 화면, 진동·시각 핀 포착 알림, 경사 보정 ON/OFF가 강점이고, 가격은 약 **62만~70만 원대**입니다. ([bushnellgolfkorea.co.kr](https://www.bushnellgolfkorea.co.kr/product/shop_view.asp?ProductNo=1131&utm_source=openai))\n- **손이 떨려 핀 조준이 어렵다면:** 니콘 **COOLSHOT PROIII STABILIZED**. 손떨림 보정과 핀 포착 표시·진동 기능이 특징입니다. ([nikc.nikon.com](https://www.nikc.nikon.com/product/rangefinder/COOLSHOT%20PROIII%20STABILIZED?utm_source=openai))\n\n**제 한 줄 추천:** 가성비와 휴대성이 우선이면 **LASER FIT 2**, 손떨림 보정이 꼭 필요하면 **니콘**, 예산을 넉넉히 잡고 프리미엄 제품을 원하면 **부쉬넬 V7**이에요. 예산을 알려주시면 그 안에서 한 모델로 좁혀드릴게요.",
+  "google_aio": "골프 거리측정기는 [강조 표시 시작] 정확한 핀 거리 측정이 목적이면 레이저형, 동선·그린 지형 파악과 편의성이 중요하면 GPS 워치형 [강조 표시 끝] 을 고르는 것이 가장 무난합니다. 한국 시장 기준으로 최근 인기·추천이 많은 모델들을 유형별로 정리했습니다.\n\n## 레이저형 추천\n\n- 부쉬넬 투어 V6 SHIFT: 핀 포착 신뢰도와 시인성이 강점으로 꼽히는 대표 레이저 모델입니다. 다만 체급이 있는 편이고 상위 라인업(예: V7 계열 등)과 비교해 신형 체감이 갈릴 수 있습니다.\n\n- 니콘 쿨샷 프로2 스태빌라이즈드: 손떨림 보정(STABILIZED) 체감이 좋아 뷰파인더 안에서 깃대를 맞추기 수월한 편입니다. 가격대가 높고 브랜드·모델별 조작감 호불호가 있습니다.\n\n- 파인캐디 UPL5 미니: 휴대성과 가성비를 중시할 때 거론되는 소형 레이저 모델로, 주머니에 넣기 편합니다. 초소형일수록 그립감이나 배터리·측정 환경(역광·안개)을 직접 확인하는 게 좋습니다.\n\n## GPS 워치형 추천\n\n- 보이스캐디 T울트라: 국내 코스 대응과 그린 언듈레이션 등 라운드 편의 기능으로 인기가 높았던 GPS 워치 라인업입니다. 레이저처럼 핀 앞뒤 벙커·해저드까지의 정밀 직선 거리를 콕 집어내기는 한계가 있습니다.\n\n- 가민 어프로치 S70 : 스마트워치 활용도와 코스 데이터 완성도를 함께 챙기고 싶을 때 자주 비교되는 모델입니다. 가격 부담이 있고, 국내 코스 세부 UI는 국산 특화 모델과 취향이 갈릴 수 있습니다.\n\n## 구매 전 체크포인트\n\n- 슬로프(고저차 보정) 온/오프: 대회나 공식 라운드 규정까지 고려한다면 슬로프 기능 차단·표시 방식을 확인하세요.\n\n- 배터리·충전 방식: CR2 교체형은 방전 시 교체가 빠르고, USB 충전형은 관리가 편하지만 라운드 전 충전 습관이 필요합니다.\n\n- A/S 및 정품 등록: 국내 정식 유통 여부와 수리 정책을 먼저 확인하는 것이 좋습니다.\n\n선택 기준과 유형별 비교는 골프거리측정기 고르는 법: 레이저 vs GPS, 추천 기준 7가지 _baMma7m7EZyI9u8Pqvej0As_19 에서 한눈에 볼 수 있습니다.\n\n더 딱 맞는 모델로 좁히려면 아래를 알려주세요:\n\n- 예산대 (예: 20만 원대 가성비 vs 프리미엄)\n\n- 선호 형태 (레이저형, GPS 워치형, 무관)\n\n- 중요 요소 (초소형·경량, 손떨림 보정, 일상 스마트워치 겸용)",
+  "naver_aitab": "가볍게 들고 다닐 레이저형으로는 **캐디톡 미니온2**를 추천해요. 손떨림 보정이 필요하다면 **알투지 메이트 프로**, 골프장 지도와 거리 보정 기능을 원한다면 **마이에이밍 굿보이스**가 적합합니다. [1, 2, 3]\n\n### 레이저형 거리측정기 추천\n\n#### 캐디톡 미니온2\n- [2026 캐디톡 미니온2 골프 거리측정기 72g 초슬림 삼각측정 캐디모드 탑재](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13076104656&tr=aitab)\n\n**72g의 가벼운 무게**가 장점이에요. 6배율 렌즈와 거리 보정 기능을 갖췄고, 근거리 우선 핀 찾기 기능도 있어 핀을 자주 겨냥하는 분에게 잘 맞습니다. [1]\n\n#### 알투지 메이트 프로\n- [알투지 메이트 프로 26년형 삼각측정 레이저 골프 거리측정기 R2G MATE PRO](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8210800246&tr=aitab)\n\n**손떨림 보정**이 필요한 분에게 맞는 선택이에요. 6배율 렌즈와 진동 알림 기능을 갖췄고, 측정 거리는 1,000m로 안내돼 있습니다. [2]\n\n#### 니콘 쿨샷 프로2\n- [니콘 쿨샷 프로2 골프거리측정기 화이트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10680144664&tr=aitab)\n\n**손떨림 보정과 방수**를 함께 원하는 분에게 어울려요. 6배율 렌즈를 갖췄고, 측정 거리는 1,090m로 안내돼 있습니다. [4]\n\n### GPS 및 워치형 거리측정기 추천\n\n#### 마이에이밍 굿보이스\n- [[본사] 에이밍을 품은 GPS 골프 거리측정기 마이에이밍 굿보이스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8833416466&tr=aitab)\n\n**골프장 지도 저장과 코스 자동 인식**이 필요한 분에게 잘 맞아요. 거리 보정 기능과 그린 뷰도 갖췄고, 무료 업데이트를 지원합니다. [3]\n\n#### 보이스캐디 T9\n- [[홀리데이+세일] 보이스캐디 T9 시계형 골프거리측정기 + 시계 파우치 Gift](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6135243927&tr=aitab)\n\n**스코어 관리**까지 하고 싶다면 T9이 적합해요. 골프장 지도 저장과 코스 자동 인식, 거리 우선 모드를 지원하며, 백라이트가 있어 화면을 보기 편합니다. [5]\n\n### 모델별 주요 기능 및 가격 비교\n\n| 모델 | 유형 | 주요 기능 | 검색 가격 |\n|---|---|---|---:|\n| 캐디톡 미니온2 | 레이저형 | 근거리 우선 핀 찾기, 거리 보정 | 199,000원 |\n| 알투지 메이트 프로 | 레이저형 | 손떨림 보정, 진동 알림 | 369,000원 |\n| 니콘 쿨샷 프로2 | 레이저형 | 손떨림 보정, 방수 | 3",
+  "naver_briefing": "골프 거리측정기는 레이저 방식과 GPS 시계 방식 등 다양한 종류가 있으며, 사용 목적과 선호하는 기능에 따라 추천 제품이 달라질 수 있습니다.\n\n### 거리측정기 종류별 특징 비교[1] [6]\n\n| 구분 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 레이저 거리측정기 | 목표물을 직접 조준하여 정확한 거리 측정 가능 | 정밀한 거리 측정이 필요한 골퍼 |\n| GPS 시계형 | 깃대가 보이지 않는 곳에서도 코스 데이터를 이용해 거리 파악 가능 | 코스 전체 정보를 손목에서 관리하고 싶은 골퍼 |\n\n### 추천 제품별 주요 기능 및 특징\n\n*   보이스캐디 T13 PRO는 전 세계 약 4만 개 골프 코스를 지원하며, 화면이 편하고 공략 정보를 확인할 수 있는 상위 모델로 언급됩니다.[1]\n*   캐디톡 미니온2는 약 72g의 초경량 및 초슬림 디자인을 가지며, 삼각 측정 캐디 모드와 슬로프 보정 기능을 제공합니다.[3]\n*   파인캐디 UPL2000은 에이밍 모드를 통해 볼과 핀이 90도가 되는 지점을 찾아주며, 스마트 클럽 추천 기능이 있습니다.[5]\n*   마이캐디 MG3는 신용카드 사이즈의 초소형 크기이며, 3D VPOINT 기능을 통해 높이까지 입체적으로 측정할 수 있습니다.[10]\n\n### 구매 시 고려 사항\n\n*   레이저형은 정확한 조준이 필요하지만, 손떨림에 민감할 수 있어 핀시커 모드 등이 있는 제품을 고려할 수 있습니다.[9]\n*   거리측정기 사용 시, 공식 골프 대회 규정상 고저차 보정이나 클럽 추천 기능 사용은 제한될 수 있으므로 경기 규정을 확인해야 합니다.[1] [6]\n*   휴대성을 중시한다면 가볍고 작은 크기의 제품을 선택하는 것이 좋으며, 일부 제품은 전용 파우치 구성품을 제공합니다.[2] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "golf.roundr.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kimcaddie.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "kimcaddie.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "contents.premium.naver.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "golfissue.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "dealpang.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "plan.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "premiumgolf.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "ping.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "chosun.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "golf.roundr.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "golfissue.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "acfc.org",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "independentgolfreviews.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "premiumgolf.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

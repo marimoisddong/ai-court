@@ -1,0 +1,737 @@
+{
+ "key": "products-fashion-watches",
+ "name": "시계",
+ "group": "패션 및 의류",
+ "root": "제품",
+ "question": "명품 시계 브랜드 순위 알려줘",
+ "questionSlug": "fashion-watches-best-luxury-watches-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "68bd1a73-8549-4dc9-9ef8-c6baed251660",
+   "slug": "세이코",
+   "name": "세이코",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 238.3915,
+   "mentionRate": 0.4063,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.5,
+    "claude": 0.3438,
+    "gemini": 0.6563,
+    "google_aio": 0.4063,
+    "naver_aitab": 0.2813
+   },
+   "trend": [
+    270.7219,
+    251.1884,
+    259.392,
+    238.3915
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "cc594350-54f6-495e-a314-7397210755f2",
+   "slug": "longines",
+   "name": "Longines",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 176.4058,
+   "mentionRate": 0.3594,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.4688,
+    "claude": 0.3125,
+    "gemini": 0.5,
+    "google_aio": 0.4688,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    188.4864,
+    188.3615,
+    179.8542,
+    176.4058
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "87f0edc7-6b7f-41a3-8e3b-1e9d52b2e25d",
+   "slug": "티쏘",
+   "name": "티쏘",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 176.3934,
+   "mentionRate": 0.3698,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.2813,
+    "claude": 0.3438,
+    "gemini": 0.6563,
+    "google_aio": 0.4688,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    174.6313,
+    175.0014,
+    183.2166,
+    176.3934
+   ],
+   "rankTrend": [
+    3,
+    3,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "a2bf5988-232d-4117-8df4-3578252103a8",
+   "slug": "롤렉스",
+   "name": "롤렉스",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 155.4706,
+   "mentionRate": 0.276,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.3125,
+    "claude": 0.3438,
+    "gemini": 0.4063,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    153.4473,
+    156.9191,
+    159.8155,
+    155.4706
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "ddaaeb84-f151-468a-9f28-03a5385a97da",
+   "slug": "cartier-2",
+   "name": "Cartier",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 140.3731,
+   "mentionRate": 0.276,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.3125,
+    "claude": 0.25,
+    "gemini": 0.3438,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    138.4381,
+    135.5624,
+    136.7735,
+    140.3731
+   ],
+   "rankTrend": [
+    6,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "fef60f47-bb99-4389-b96f-5729d9744958",
+   "slug": "omega",
+   "name": "Omega",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 139.0751,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.3438,
+    "claude": 0.4688,
+    "gemini": 0.3125,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    140.1571,
+    132.8571,
+    139.6998,
+    139.0751
+   ],
+   "rankTrend": [
+    5,
+    6,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "f480d757-793c-4ae5-9a60-12919ff64c8e",
+   "slug": "시티즌",
+   "name": "시티즌",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 117.4004,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1563,
+    "claude": 0.375,
+    "gemini": 0.5,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    132.865,
+    119.8034,
+    117.4163,
+    117.4004
+   ],
+   "rankTrend": [
+    7,
+    7,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "b0e9c023-fbf3-4b4f-b113-aa9adee99c70",
+   "slug": "카시오",
+   "name": "카시오",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 114.8948,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.1875,
+    "claude": 0.0938,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    114.1919,
+    114.827,
+    133.5257,
+    114.8948
+   ],
+   "rankTrend": [
+    9,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "58ac4061-ba80-404d-a888-743528688ce7",
+   "slug": "해밀턴",
+   "name": "해밀턴",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 111.9395,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.2188,
+    "claude": 0.2813,
+    "gemini": 0.5,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    118.0271,
+    112.4015,
+    120.0157,
+    111.9395
+   ],
+   "rankTrend": [
+    8,
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "2504f4f2-0876-4a68-9a91-3f3e37100080",
+   "slug": "patek-philippe",
+   "name": "Patek Philippe",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 98.0101,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.2188,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    92.8732,
+    91.4502,
+    92.5344,
+    98.0101
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "56c63204-54bb-40a6-9229-3c7dae548023",
+   "slug": "orient",
+   "name": "Orient",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 83.0504,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.3438,
+    "gemini": 0.2188,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    90.1269,
+    91.3418,
+    85.2036,
+    83.0504
+   ],
+   "rankTrend": [
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "b5d5cb6c-674e-44b2-8ffd-201d6dc92aa3",
+   "slug": "tudor",
+   "name": "Tudor",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 74.6136,
+   "mentionRate": 0.1719,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.2813,
+    "claude": 0.25,
+    "gemini": 0.2188,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    81.5047,
+    71.3021,
+    64.2073,
+    74.6136
+   ],
+   "rankTrend": [
+    12,
+    12,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "6b547f43-d447-41ef-a418-a8cd0dd58cc4",
+   "slug": "audemars-piguet",
+   "name": "Audemars Piguet",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 71.2488,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    68.9783,
+    70.419,
+    69.5054,
+    71.2488
+   ],
+   "rankTrend": [
+    13,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "fe654ff4-7ffc-4576-a97b-bab3d6a774bd",
+   "slug": "vacheron-constantin",
+   "name": "Vacheron Constantin",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 68.1699,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    66.518,
+    68.4952,
+    67.3186,
+    68.1699
+   ],
+   "rankTrend": [
+    14,
+    14,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "3bcf2a27-e68e-4158-a9f2-b7350ed4b51e",
+   "slug": "미도",
+   "name": "미도",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 66.344,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2188,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    52.5151,
+    56.5107,
+    62.7964,
+    66.344
+   ],
+   "rankTrend": [
+    18,
+    18,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "e69adf14-3f3f-477c-950f-8a0e86b90ffb",
+   "slug": "jaeger-lecoultre",
+   "name": "Jaeger-LeCoultre",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 65.5124,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.25,
+    "claude": 0.0313,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    66.1925,
+    64.9566,
+    63.6394,
+    65.5124
+   ],
+   "rankTrend": [
+    15,
+    15,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "da47431f-ec39-4631-881c-bf9e06d8e1f8",
+   "slug": "태그호이어",
+   "name": "태그호이어",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 62.9718,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.25,
+    "claude": 0.2188,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    62.471,
+    60.8946,
+    64.0026,
+    62.9718
+   ],
+   "rankTrend": [
+    17,
+    16,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "5971e97f-aa93-4b14-a0a2-998edb9a45e3",
+   "slug": "oris-2",
+   "name": "Oris",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 57.5686,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    63.6682,
+    58.4765,
+    54.4633,
+    57.5686
+   ],
+   "rankTrend": [
+    16,
+    17,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "8190289b-3e19-43e1-8119-4898b2959278",
+   "slug": "프레드릭-콘스탄트",
+   "name": "프레드릭 콘스탄트",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 56.2766,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    42.0433,
+    45.981,
+    49.8466,
+    56.2766
+   ],
+   "rankTrend": [
+    23,
+    21,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "bc13cc4b-edc5-4a0e-be4f-fe744327896b",
+   "slug": "blancpain",
+   "name": "Blancpain",
+   "rank": 20,
+   "previousRank": 22,
+   "score": 49.6117,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.1563,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.9804,
+    49.6958,
+    41.6141,
+    49.6117
+   ],
+   "rankTrend": [
+    20,
+    19,
+    22,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "기준에 따라 순위가 달라지니, 주요 기준별로 정리해 드릴게요.\n\n**1. 판매액 기준 (모건스탠리·LuxeConsult 2026)**\n2026년 가장 많이 팔린 명품 시계 브랜드는 롤렉스로, 소매 판매액 기준 135억 달러입니다. 2위 브랜드보다 3배 이상 큽니다. 상위 20위는 롤렉스, 까르띠에, 오메가, 오데마 피게, 파텍 필립, 리차드 밀, 바쉐론 콘스탄틴 순으로 이어집니다.\n\n**2. 종합 평판 기준 (여러 전문 매체의 공통 의견)**\n- **1위 롤렉스**: 대부분의 순위에서 1위로 꼽힙니다. 인지도, 신뢰성, 재판매 가치에서 강점이 있습니다.\n- **2~3위 파텍 필립, 오데마 피게**: 순수 고급 시계 제작(하이 호로지리) 측면에서는 파텍 필립과 오데마 피게가 최고로 여겨집니다.\n- **그다음 그룹**: 바쉐론 콘스탄틴, 까르띠에, 오메가가 자주 거론됩니다. 까르띠에는 제품 전반에 걸쳐 수요가 강한 편입니다.\n- **가성비 진입 브랜드**: 튜더가 대표적입니다. 롤렉스 수준의 품질을 훨씬 낮은 가격에 얻을 수 있다는 평가입니다.\n\n**3. 중고 시세(가치 보존) 기준 (2026년 상반기 데이터)**\n파텍 필립 +75.4%, 오데마 피게 +35.7%, 롤렉스 +6.1%, 까르띠에 -13.6%, 튜더 -14.0%, 바쉐론 콘스탄틴 -19.3%, 오메가 -20.5% 순입니다. 이 수치는 정가 대비 중고 거래가 차이를 나타냅니다. 파텍 필립은 평균 프리미엄이 가장 높고, 롤렉스는 정가 이상에 거래되는 모델 비율이 가장 높습니다.\n\n**참고 사항**\n- 출처가 대부분 시계 전문 블로그와 리뷰 사이트라서 기준과 집계 방식이 조금씩 다릅니다.\n- 투자 목적이라면 중고 시세 변동이 크므로 모델별 시세를 따로 확인하시는 게 좋습니다.\n- 어떤 기준(판매량, 품질, 중고 가치, 가성비)을 중시하는지 알려주시면 그에 맞춰 더 좁혀 드릴 수 있어요.",
+  "gemini": "명품 시계 브랜드는 단순히 가격순뿐만 아니라 **역사적 전통, 무브먼트 제작 기술(하도 오롤로지), 예술성, 브랜드 인지도, 그리고 시장에서의 자산 가치(리세일 밸류)** 등을 종합하여 등급(Tier)으로 나누어 평가합니다. \n\n시계 애호가들과 업계에서 통용되는 대표적인 브랜드 순위와 등급을 나누어 설명해 드리겠습니다.\n\n---\n\n### 1단계: 하이엔드 오트 오롤로지 (Haute Horlogerie / 최상위 명품)\n시계 역사상 최고의 기술력과 예술적 가치를 지닌 최상위 브랜드들입니다. 소량 수제작되며, 시계가 곧 예술품이자 자산으로 대우받습니다.\n\n*   **파텍 필립 (Patek Philippe):** '시계의 왕'이자 모든 시계 브랜드의 정점. 물려줄 수 있는 유산으로 불립니다.\n*   **오데마 피게 (Audemars Piguet - AP):** 럭셔리 스포츠 워치의 혁신을 이끈 브랜드. 대표 모델인 '로열 오크'가 유명합니다.\n*   **바쉐론 콘스탄틴 (Vacheron Constantin):** 가장 오랜 역사(1755년 창립)를 지닌 스위스 하이엔드 브랜드.\n*   *이 세 브랜드를 통틀어 시계계의 **'성삼위일체(Holy Trinity)'**라고 부릅니다.*\n*   **A. 랑에 운트 죄네 (A. Lange & Söhne):** 독일 명품 시계의 자존심으로, 스위스 하이엔드와 어깨를 나란히 하는 최상급 브랜드.\n*   **리차드 밀 (Richard Mille):** 가벼운 신소재와 파격적인 디자인, 억소리 나는 초고가 정책으로 신흥 부호들에게 폭발적인 인기를끄는 하이엔드 브랜드.\n\n---\n\n### 2단계: 최상급 럭셔리 / 독립 하이엔드 (Ultra-Prestige & Haute Horlogerie)\n성삼위일체와 기술력이나 마감 면에서 대등하거나 그 이상의 마니아층을 거느린 최정상급 브랜드들입니다.\n\n*   **F.P. 주른 (F.P. Journe):** 독립 시계 제작자의 정점으로 극소량만 생산되는 희귀 브랜드.\n*   **브레게 (Breguet):** 투르비옹 등 현대 기계식 시계 기술의 대부분을 발명한 천재 시계 장인 아브라함 루이 브레게의 헤리티지를 잇는 브랜드.\n*   **예거 르쿨트르 (Jaeger-LeCoultre):** '시계 장인의 장인'으로 불리며 타 브랜드에 무브먼트를 납품할 정도로 기술력이 뛰어난 브랜드. '리베르소'가 대표적입니다.\n*   **블랑팡 (Blancpain), 글라슈테 오리지날 (Glashütte Original), H. 모서 & 씨 (H. Moser & Cie) 등**\n\n---\n\n### 3단계: 대중적 럭셔리 / 프리미엄 (Aspirational Luxury)\n전 세계적으로 가장 인지도와 판매량이 높으며, 뛰어난 내구성과 환금성(리세일 밸류)을 자랑하는 주류 명품 브랜드입니다.\n\n*   **롤렉스 (Rolex):** 대중적인 인지도, 독보적인 브랜드 파워, 뛰어난 자산 가치(방어력)를 모두 가진 명품 시계의 대명사. (서브마리너, 데이토나 등)\n*   **오메가 (Omega):** 달",
+  "chatgpt": "명품 시계는 **무엇을 기준으로 보느냐에 따라 순위가 달라요.** 아래는 시계 제작 기술·전통·브랜드 위상·대중 인지도를 함께 고려한 **대략적인 티어**입니다.\n\n### 최상위 하이엔드\n- **파텍 필립(Patek Philippe)** — 전통과 복잡시계 기술의 대표 주자\n- **오데마 피게(Audemars Piguet)** — ‘로열 오크’로 유명한 하이엔드 브랜드\n- **바쉐론 콘스탄틴(Vacheron Constantin)** — 유서 깊은 전통과 정교한 마감\n- **A. 랑에 운트 죄네(A. Lange & Söhne)** — 독일 최고급 시계 제조사\n- **리차드 밀(Richard Mille)** — 현대적 디자인과 초고가·희소성으로 유명\n\n### 고급 명품 대표 브랜드\n- **롤렉스(Rolex)** — 인지도·상징성·인지도 높은 중고 수요까지 강점\n- **까르띠에(Cartier)** — 디자인과 주얼리 하우스의 역사\n- **오메가(Omega)** — 기술력과 대중적인 인지도, 폭넓은 컬렉션\n- **예거 르쿨트르(Jaeger-LeCoultre)** — 시계 애호가들에게 기술력을 인정받는 브랜드\n- **브레게(Breguet), 블랑팡(Blancpain), 그랜드 세이코(Grand Seiko)**\n\n### 럭셔리 입문·실용성까지 고려할 브랜드\n- **IWC, 브라이틀링, 제니스, 파네라이, 태그호이어, 위블로, 튜더, 론진**\n\n**한 줄로 요약하면:** 대중적 인지도와 상징성은 **롤렉스**, 전통적 하이엔드 위상은 **파텍 필립·오데마 피게·바쉐론 콘스탄틴**, 디자인을 중시하면 **까르띠에**가 대표적으로 꼽혀요. 크리스티의 컬렉터 가이드도 파텍 필립·바쉐론 콘스탄틴·롤렉스·오데마 피게 등을 주요 명품 시계 제조사로 다룹니다. ([christies.com](https://www.christies.com/en/stories/top-luxury-watch-brands-guide-d570d0b7e3fc4bcf8c0957e4ae058a7b?pid=ct:still%7Clt:glbl%7Cpr:xmas%7Cll:yes%7Cde:edt%7Cfc:story_lead))\n\n참고로 **판매 규모 순위는 명성 순위와 다릅니다.** Morgan Stanley·LuxeConsult의 2025년 스위스 시계 시장 추정치에서는 매출 기준으로 롤렉스가 1위였고, 까르띠에·오데마 피게·파텍 필립 등이 뒤를 이었습니다. 이는 브랜드가 공개한 확정 실적이 아닌 추정치예요. ([monochrome-watches.com](https://monochrome-watches.com/industry-new-morgan-stanley-top-50-watch-brands-for-2025-rolex-still-leading-the-pack-strong-polarization-of-the-market/))\n\n예산대와 원하는 스타일(드레스·스포츠·예물·데일리)을 알려주시면 **구매 후보 브랜드 순위**로 다시 좁혀드릴게요.",
+  "google_aio": "명품 시계 브랜드 순위는 공식 차트가 있는 게 아니라 [강조 표시 시작] 역사·기술력(하이엔드), 인지도·환금성(인기/럭셔리), 가격대에 따라 등급(티어)으로 나누는 게 일반적 [강조 표시 끝] 입니다.\n\n## 1. 시계 3대 명품 (오트 올롤로지)\n\n가장 전통적으로 꼽히는 최상위 스위스 하이엔드 3인방입니다.\n\n- 파텍 필립 (Patek Philippe): 컴플리케이션과 브랜드 위상 면에서 기준점으로 꼽힙니다.\n\n- 바쉐론 콘스탄틴 (Vacheron Constantin): 오랜 역사와 드레스·하이엔드 라인업이 강점입니다.\n\n- 오데마 피게 (Audemars Piguet): 로열 오크로 대표되는 럭셔리 스포츠 워치와 기술력이 유명합니다.\n\n## 2. 최상위·독립 하이엔드 (3대장과 어깨를 나란히 하거나 초고가 노선)\n\n- A. 랑에 운트 죄네 (A. Lange & Söhne): 독일 하이엔드의 대표 주자로 무브먼트 마감과 피니싱이 높게 평가됩니다.\n\n- 브레게 (Breguet): 워치메이킹 역사에서 빠지지 않는 클래식 명가입니다.\n\n- 리차드 밀 (Richard Mille): 초경량 소재와 파격적 디자인, 초고가 포지션으로 존재감이 큽니다.\n\n- 블랑팡, 피아제 등: 전통·주얼리·다이버 등 각자 영역에서 최상위권으로 분류됩니다.\n\n## 3. 대중적 인지도·환금성 최상위 (럭셔리/프리미엄)\n\n순수 기술 서열과 별개로 실제 착용 수요나 리세일·인지도에서 가장 강한 그룹입니다.\n\n- 롤렉스 (Rolex): 내구성·인지도·수요 면에서 독보적입니다.\n\n- 까르띠에 (Cartier): 주얼리 하우스 기반의 아이코닉한 디자인과 유니섹스 매력이 강점입니다.\n\n- 오메가 (Omega): 스피드마스터·씨마스터 등 헤리티지와 접근성을 겸비한 대표 브랜드입니다.\n\n- 예거 르쿨트르, IWC , 브라이틀링, 파네라이 등: 파일럿·다이버·드레스 각 분야에서 탄탄한 팬층을 가집니다.\n\n## 4. 엔트리 럭셔리 ~ 패션/스포티 라인\n\n브랜드 성격에 따라 입문용으로 꼽히는 태그호이어, 튜더, 론진 같은 라인과, 시계 전문성보다는 브랜드 이미지 중심인 패션 하우스 시계들이 그 아래에 놓입니다.\n\n원하시는 방향에 맞춰 더 좁혀드릴 수 있어요.\n\n- 예산대 (예: 500만 원대, 1천만 원대, 억대 이상)\n\n- 선호 스타일 (드레스, 다이버, 크로노그래프, 럭셔리 스포츠)\n\n- 목적 (예물, 데일리, 수집·리세일)",
+  "naver_aitab": "명품 시계 브랜드에는 **공식 순위가 없어요.** 시계 제작 기술과 브랜드 위상을 기준으로 파텍필립, 오데마 피게, 바쉐론 콘스탄틴을 최상위로 꼽고, 롤렉스, 오메가, 까르띠에 등을 주요 브랜드로 분류합니다. [1, 2]\n\n### 시계 계급도별 브랜드 분류와 대표 모델\n\n**최상위 하이엔드**에는 파텍필립의 노틸러스, 오데마 피게의 로열 오크, 바쉐론 콘스탄틴의 오버시즈가 대표적이에요. **중상위 럭셔리**에는 롤렉스의 데이저스트와 서브마리너, 오메가의 스피드마스터와 씨마스터, 까르띠에의 산토스와 탱크가 자주 언급됩니다. [1, 3]\n\n### 2025년 기준 매출 및 판매량 순위\n\n2026년 2월 발표된 Swiss Watcher 보고서의 **2025년 추정 매출 순위**에서는 롤렉스가 1위, 까르띠에가 2위, 오데마 피게가 3위였습니다. 이는 브랜드 전체 시계 매출을 기준으로 한 추정치이며, 판매량 순위와는 달라요. [3]\n\n브랜드의 위상뿐만 아니라 실제 구매를 고려하신다면 모델별 특징과 가격대를 확인하는 것이 도움이 돼요.\n언급된 브랜드 중 관심 있는 모델의 상세 스펙이나 가격 정보를 찾아드릴까요?\n\n[1] [명품 시계 계급도 브랜드 순위 남자 여자 손목시계 가격대별 추천 총정리](https://blog.naver.com/berronica1000/224517187164)\n[2] [시계계급도 2026 1티어 파텍필립부터 5티어 카시오까지 남자명품시계순위](https://blog.naver.com/sudden4082/224510113470)\n[3] [남자 시계 명품 브랜드 순위 TOP 10, 롤렉스보다 비싸다고?](https://blog.naver.com/suzy_0620/224496239531)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "명품 시계 브랜드의 순위는 평가 기준(브랜드 가치, 기술력, 대중적 인기 등)에 따라 매우 다양하게 나타나므로, 단일한 순위를 확정하기는 어렵습니다.\n\n### 시계 브랜드 순위 비교[1] [2]\n\n| 등급/기준 | 대표 브랜드 | 주요 특징 |\n|---|---|---|\n| 세계 최상위권 (S+) | 파텍필립, 바쉐론 콘스탄틴, 오데마 피게, 아랑에 운트 죄네 | 정교한 마감과 복잡한 기계식 기술을 보유하며, 오랜 제작 전통과 높은 수집 가치를 가집니다. |\n| 하이엔드 (S) | 브레게, 블랑팡, 예거 르쿨트르 | 유명세보다는 시계 제작 전통과 기술력이 강점이며, 시계에 관심이 깊어질수록 주목받는 브랜드입니다. |\n| 명품 시계 (A+) | 롤렉스, 까르띠에, 오메가, IWC, 제니스, 그랜드세이코, 브라이틀링 | 명품 시계 구매 시 자주 비교되는 구간으로, 브랜드마다 인지도, 기술, 디자인의 강점이 다릅니다. |\n| 입문/중급 (A) | 튜더, 태그호이어, 론진 | 브랜드 역사와 일상 활용성을 함께 고려할 수 있으며, 첫 명품 시계로 접근하기 좋은 선택지입니다. |\n\n### 브랜드별 특징 요약\n\n*   롤렉스는 명품 시계의 상징적인 이름으로 대중 인지도와 리셀 시장 유동성이 압도적입니다.[4] [10]\n*   까르띠에는 탱크나 산토스 같은 클래식한 디자인이 특징이며, 여성 구매자들에게 높은 선호도를 보입니다.[3] [10]\n*   오메가는 스피드마스터나 씨마스터와 같은 스포츠 시계로 유명하며, 달 착륙 역사와 관련된 스토리를 가지고 있습니다.[1] [5]\n*   파텍필립은 여러 세대를 이어온 시간을 상징하며, 시계 계급도에서 가장 높은 위치에 언급됩니다.[8] [9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "goseecloud.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "arenakorea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "chicpap.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "mustit.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "goseecloud.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "tissotwatches.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "seikowatches.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "longines.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "casio.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "what-time.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "chicpap.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "mustit.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ]
+ }
+}

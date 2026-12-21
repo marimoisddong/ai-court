@@ -1,0 +1,722 @@
+{
+ "key": "products-beauty-skincare",
+ "name": "스킨케어",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "가성비 좋은 스킨케어 제품은?",
+ "questionSlug": "skincare-products-deliver-results-budget-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "148a7750-abed-4420-bd32-954e25df5e2e",
+   "slug": "aestura-2",
+   "name": "Aestura",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 125.6602,
+   "mentionRate": 0.3167,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.3,
+    "claude": 0.25,
+    "gemini": 0.4,
+    "google_aio": 0.35,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    110.048,
+    118.4184,
+    123.3778,
+    125.6602
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "f08974e4-ede2-4afa-aae5-dd077554c5d6",
+   "slug": "토리든",
+   "name": "토리든",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 116.2256,
+   "mentionRate": 0.2833,
+   "byModel": {
+    "chatgpt": 0.3,
+    "naver_briefing": 0.35,
+    "claude": 0.2,
+    "gemini": 0.4,
+    "google_aio": 0.35,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    98.3686,
+    118.1374,
+    123.0422,
+    116.2256
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "3449edf0-552b-497a-9d43-655b228961d1",
+   "slug": "라운드랩",
+   "name": "라운드랩",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 110.6629,
+   "mentionRate": 0.2833,
+   "byModel": {
+    "chatgpt": 0.4,
+    "naver_briefing": 0.35,
+    "claude": 0.2,
+    "gemini": 0.4,
+    "google_aio": 0.3,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    92.4769,
+    98.7465,
+    108.161,
+    110.6629
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "13418e0c-347b-4a5e-8f34-f07ad8d9e95a",
+   "slug": "dr-g",
+   "name": "Dr.G",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 70.5762,
+   "mentionRate": 0.2333,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.3,
+    "gemini": 0.3,
+    "google_aio": 0.1,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    51.8236,
+    60.2679,
+    62.8311,
+    70.5762
+   ],
+   "rankTrend": [
+    6,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "db04674e-efeb-404d-b650-9932ddaf7da9",
+   "slug": "설화수",
+   "name": "설화수",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 70.4977,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.15,
+    "claude": 0.3,
+    "gemini": 0.25,
+    "google_aio": 0.1,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    52.3415,
+    56.7372,
+    67.2676,
+    70.4977
+   ],
+   "rankTrend": [
+    5,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "ef1ea1a6-56a5-4cec-a29b-f321b8cb0494",
+   "slug": "iope",
+   "name": "IOPE",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 63.4151,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.05,
+    "gemini": 0.3,
+    "google_aio": 0.1,
+    "naver_aitab": 0.35
+   },
+   "trend": [
+    46.0019,
+    50.6943,
+    57.4951,
+    63.4151
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "10729737-1992-40fe-b5b4-af973861e261",
+   "slug": "aestura-atobarrier-365-cream-2",
+   "name": "Aestura Atobarrier 365 Cream",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 58.5627,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.35,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    52.6773,
+    51.4331,
+    58.952,
+    58.5627
+   ],
+   "rankTrend": [
+    4,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "848366a5-346c-448d-b526-9c8a3a6992e3",
+   "slug": "아누아",
+   "name": "아누아",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 56.3553,
+   "mentionRate": 0.2,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.25,
+    "claude": 0.3,
+    "gemini": 0.25,
+    "google_aio": 0.15,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    32.6059,
+    34.5591,
+    46.0326,
+    56.3553
+   ],
+   "rankTrend": [
+    10,
+    10,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "ad0e54fb-0349-4edd-9d27-6c382394b2fb",
+   "slug": "la-roche-posay-2",
+   "name": "La Roche-Posay",
+   "rank": 9,
+   "previousRank": 12,
+   "score": 38.7878,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.45,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    27.2485,
+    31.4373,
+    33.4527,
+    38.7878
+   ],
+   "rankTrend": [
+    13,
+    12,
+    12,
+    9
+   ]
+  },
+  {
+   "id": "d63961a1-5bf8-4b7f-bc7b-41ce02f967f8",
+   "slug": "일리윤-세라마이드-아토-로션",
+   "name": "일리윤 세라마이드 아토 로션",
+   "rank": 10,
+   "previousRank": 13,
+   "score": 36.2831,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.25,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6669,
+    16.5761,
+    29.2524,
+    36.2831
+   ],
+   "rankTrend": [
+    53,
+    24,
+    13,
+    10
+   ]
+  },
+  {
+   "id": "403c72e9-9f39-4f5c-8654-1ebbe6f167ad",
+   "slug": "일리윤-세라마이드-아토-집중-크림",
+   "name": "일리윤 세라마이드 아토 집중 크림",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 36.0035,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.3,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.4376,
+    34.8652,
+    35.2652,
+    36.0035
+   ],
+   "rankTrend": [
+    12,
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "89911ec3-d8d4-4eb2-bd9f-4bc60c8c19c5",
+   "slug": "독도-토너-라운드랩",
+   "name": "독도 토너 (라운드랩)",
+   "rank": 12,
+   "previousRank": 9,
+   "score": 34.9898,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.7529,
+    40.3727,
+    42.9792,
+    34.9898
+   ],
+   "rankTrend": [
+    8,
+    8,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "e622954e-ef87-46c8-98f0-081b6dca0f70",
+   "slug": "일리윤",
+   "name": "일리윤",
+   "rank": 13,
+   "previousRank": 10,
+   "score": 33.1332,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    32.5268,
+    34.2406,
+    36.498,
+    33.1332
+   ],
+   "rankTrend": [
+    11,
+    11,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "926b99a1-230d-4698-b896-edbaf0584fd5",
+   "slug": "mediheal",
+   "name": "Mediheal",
+   "rank": 14,
+   "previousRank": 18,
+   "score": 31.4818,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.35,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.0845,
+    19.1898,
+    25.9828,
+    31.4818
+   ],
+   "rankTrend": [
+    17,
+    21,
+    18,
+    14
+   ]
+  },
+  {
+   "id": "46683792-a181-409c-8e47-a7439a659d29",
+   "slug": "토리든-다이브인-저분자-히알루론산-세럼",
+   "name": "토리든 다이브인 저분자 히알루론산 세럼",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 30.7571,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.2141,
+    25.1163,
+    26.8787,
+    30.7571
+   ],
+   "rankTrend": [
+    16,
+    15,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "90abdf28-0776-42ce-92e8-792dd5281016",
+   "slug": "라네즈-laneige",
+   "name": "라네즈 (Laneige)",
+   "rank": 16,
+   "previousRank": 24,
+   "score": 27.1148,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.35,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7223,
+    18.121,
+    17.6278,
+    27.1148
+   ],
+   "rankTrend": [
+    20,
+    23,
+    24,
+    16
+   ]
+  },
+  {
+   "id": "6c76f819-742d-405a-a06a-fc5d1bdb38ff",
+   "slug": "cosrx-2",
+   "name": "COSRX",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 24.9279,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.35,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.2703,
+    27.5507,
+    22.5426,
+    24.9279
+   ],
+   "rankTrend": [
+    14,
+    14,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "b805b8e4-532a-40f0-9adc-9b80f4aac59e",
+   "slug": "웰라쥬",
+   "name": "웰라쥬",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 24.1437,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.3,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.0034,
+    24.1351,
+    27.7988,
+    24.1437
+   ],
+   "rankTrend": [
+    19,
+    16,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "4d701a55-36a3-41ca-aaaf-af3bc8ca9061",
+   "slug": "에스네이처-아쿠아-스쿠알란-수분크림",
+   "name": "에스네이처 아쿠아 스쿠알란 수분크림",
+   "rank": 19,
+   "previousRank": 21,
+   "score": 23.9649,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.35,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1829,
+    19.5081,
+    19.6659,
+    23.9649
+   ],
+   "rankTrend": [
+    18,
+    20,
+    21,
+    19
+   ]
+  },
+  {
+   "id": "a45fcc66-2569-4a1a-a536-f4ad8ae285a7",
+   "slug": "이니스프리",
+   "name": "이니스프리",
+   "rank": 20,
+   "previousRank": 15,
+   "score": 22.6899,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.4,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.6697,
+    30.4565,
+    27.871,
+    22.6899
+   ],
+   "rankTrend": [
+    9,
+    13,
+    15,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가성비 좋은 스킨케어는 카테고리별로 나눠 보면 고르기 쉽습니다. 아래는 2026년 기준 여러 리뷰·랭킹 글에서 자주 언급된 제품입니다. 가격은 시기와 판매처에 따라 달라질 수 있습니다.\n\n**기초 보습 (로션·크림)**\n- 일리윤 히알루론 모이스춰 수분크림이 가성비 목록에 자주 올라옵니다. 최저가 21,880원 수준으로 소개됩니다.\n- 민감하고 건조한 피부라면 세타필 모이스춰라이징 로션이나 일리윤 세라마이드 아토 로션이 보습력이 좋다고 평가받습니다. 일리윤 세라마이드 아토 로션은 무향 제품이 저자극 보습용으로 소개됩니다.\n\n**토너·스킨**\n- 라운드랩 독도 토너는 최저가 17,800원대로 소개되며, 수분감이 풍부하다는 평이 많습니다.\n- 건성이라면 안나홀츠 에센스 스킨 로션 토너 콧물 제형처럼 고보습 제형을, 지성이라면 끈적임 없이 산뜻하게 흡수되는 워터리 타입을 고르라고 안내합니다.\n- 여드름이 고민이라면 토니모리 원더 티트리 토너(약 9,000원대), 아크네스 세범 스킨 같은 제품이 가성비 목록에 있습니다.\n\n**선크림·세안**\n- 닥터지 그린 마일드 업 선 플러스(SPF50 PA+++)는 자극이 적은 데일리 선크림으로 소개됩니다.\n- 클렌징은 티스 딥 오프 클렌징 오일이 모든 피부 타입에 적합하다는 평가와 함께 자주 언급됩니다.\n\n**마스크팩**\n- 메디필 물광 랩핑 마스크는 다이소에서 한 장에 약 500~1,000원 수준으로 판매되어 가성비 목록에 자주 등장합니다.\n- 메디힐 데일리 솔루션 마스크팩 3종 세트(30매)는 최저가 23,500원 정도입니다.\n\n**다이소 등 저가 라인**\n- 다이소에서는 80매 대용량 쿨링 티슈를 1000~2000원대에 살 수 있다는 후기가 많습니다.\n- 드롭비의 사과식초 앰플처럼 5,000원 이하로 각질·모공 관리를 시도해볼 수 있는 제품도 있습니다.\n\n**고르는 팁**\n- 가성비는 \"싼 제품\"보다 \"내 피부에 맞고 꾸준히 쓸 수 있는 제품\"이 기준입니다. 처음이라면 보습제, 선크림, 클렌저처럼 기본 3종부터 바꿔 보시는 것을 권합니다.\n- 리뷰 사이트나 쇼핑몰 추천 글 중에는 제휴 링크가 포함된 경우가 많으니, 성분과 실사용 후기를 함께 확인하세요.\n- 피부 자극이나 트러블이 생기면 사용을 멈추고 전문가와 상담하는 것이 좋습니다.\n\n피부 타입(건성/지성/민감성)이나 예산을 알려주시면 그에 맞춰 더 좁혀서 추천해 드릴게요.",
+  "gemini": "가성비 좋은 스킨케어 제품을 고를 때는 **피부 타입(건성·지성·민감성)**과 **내 예산**, 그리고 **자주 구매하는 유통 채널(올리브영, 대형마트, 로드숍 등)**에 따라 선택 폭이 넓어집니다. \n\n현재 국내외 소비자들에게 제품력과 가격 모두 우수하다고 평가받는 대표적인 가성비 스킨케어 브랜드 및 제품들을 정리해 드립니다.\n\n---\n\n### 1. 클렌징 (세안제)\n* **비플레인 녹두 약산성 클렌징폼**\n  * **특징:** 피부에 자극이 적은 약산성 클렌징 폼으로, 세안 후에도 얼굴이 땡기지 않고 촉촉하게 마무리됩니다. 마일드하면서도 세정력이 좋아 꾸준히 사랑받는 베스트셀러입니다.\n* **라운드랩 1025 독도 클렌저**\n  * **특징:** 민감성 피부도 안심하고 쓸 수 있는 대표 가성비 약산성 폼 클렌저입니다. 거품이 부드럽고 잔여감 없이 말끔히 씻겨 나갑니다.\n\n### 2. 토너 / 패드 (닦토 및 진정)\n* **토리든 다이브인 저분자 히알루론산 토너**\n  * **특징:** 끈적임 없이 물처럼 가볍게 흡수되면서도 속건조를 잘 잡아주는 수분 토너입니다. \n* **라운드랩 자작나무 수분 토너**\n  * **특징:** 수분감이 가득 느껴지는 제형으로, 화장솜에 적셔 팩처럼 쓰거나 닦토(닦아내는 토너)용으로 대용량 가성비를 자랑합니다.\n\n### 3. 세럼 / 에센스 (보습 및 흔적 케어)\n* **토리든 다이브인 저분자 히알루론산 세럼**\n  * **특징:** 올리브영 등에서 수년째 상위권을 유지하는 국민 수분 세럼입니다. 산뜻하게 스며들면서 속보습을 채워주어 지성·복합성·건성 모두 무난하게 쓰기 좋습니다.\n* **메디힐 마데카소사이드 더마 세럼**\n  * **특징:** 흔적(잡티) 및 진정 케어에 탁월한 세럼입니다. 올리브영 기획 세트나 1+1 행사를 이용하면 매우 합리적인 가격에 구매할 수 있습니다.\n* **스킨1004 마다가스카르 센텔라 앰플**\n  * **특징:** 병풀 추출물 100%로 만들어져 예민하고 성난 피부를 진정시키는 데 특화되어 있습니다. 성분이 심플하고 대용량 제품도 가격이 저렴해 가성비가 매우 높습니다.\n\n### 4. 크림 (보습 및 장벽 강화)\n* **에스네이처 아쿠아 스쿠알란 수분크림**\n  * **특징:** 끈적임이나 답답함 없이 수분만 꽉 채워주는 젤 크림 제형으로, 수많은 뷰티 어워드에서 가성비·작품성으로 극찬을 받은 제품입니다. \n* **에스트라 아토베리어365 크림**\n  * **특징:** 가격대가 아주 저렴한 편은 아니지만, 뛰어난 피부 장벽 개선 능력과 보습 지속력 덕분에 \"돈이 아깝지 않은 제품\"으로 꼽힙니다. 건성 피부의 겨울철 필수템으로 통합니다.\n* **세타필 / 피지오겔 / 바이오더마 (대용량 크림·로션류)**\n  * **특징:** 얼굴뿐만 아니라 바디까지 듬뿍 바를 수 있는 극강의 가성비 제품들입니다. 특히 민감성·극건성 피부에 실패 없는 보습을 제공합니다.\n\n---\n\n💡 **알뜰하게 구매하는 팁:**\n* 스킨케어 제품은 **올리브영 세일 기간(올영세일)**이나 브랜드별 **대용량",
+  "chatgpt": "피부 타입을 모르면 **세럼보다 보습제와 선크림부터** 챙기는 게 가성비 좋아요. 올리브영에서 확인한 가격 기준으로는:\n\n- **가벼운 보습:** 에스네이처 아쿠아 스쿠알란 수분크림 60ml 더블 기획 — **21,500원**. 수분크림을 넉넉하게 쓰고 싶은 분에게 무난한 선택이에요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000100150001&goodsNo=A000001003698&t_age_type=%EC%A0%84%EC%B2%B4+%EB%82%A8%EC%84%B1&t_click=%EA%B5%AC%EB%A7%A4%EC%A1%B0%ED%9A%8CBEST_%EC%83%81%ED%92%88%ED%81%B4%EB%A6%AD&t_number=4&t_page=%EB%A7%A8%EC%A6%88%EC%97%90%EB%94%A7%EA%B4%80&t_rank_type=%EC%A1%B0%ED%9A%8C%EC%88%9C&trackingCd=choice&utm_source=openai))\n- **건조하거나 보습막이 필요한 피부:** 일리윤 세라마이드 아토 집중 크림 75ml — **5,900원**. 다만 얼굴에는 무겁게 느껴질 수 있어 소량부터 써보세요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000233237&utm_source=openai))\n- **선크림:** 라운드랩 자작나무 수분 선크림 기획 — **17,500원**. 선크림은 피부에 잘 맞아서 매일 충분히 바를 수 있는 제품이 제일 실속 있어요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?_CAD=googleshopping&chlDtlNo=201&chlNo=6&goodsNo=A000000149135))\n- **선택 사항—수분 세럼:** 토리든 다이브인 세럼 50ml — **16,500원**. 피부가 당기면 추가하고, 아니면 생략해도 괜찮아요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=1000001000100140001&goodsNo=A000000258298&trackingCd=Result_61_all))\n\n**최소 구성은 보습제 + 선크림**이면 충분해요. 할인가는 바뀔 수 있고, 피부 타입·고민(여드름, 민감성, 건조함 등)을 알려주시면 더 딱 맞게 골라드릴게요.",
+  "google_aio": "한국 기준 가성비 스킨케어는 [강조 표시 시작] 대용량 기초 제품과 다이소·올리브영 베스트셀러 [강조 표시 끝] 위주로 고르면 실패 확률이 낮습니다.\n\n## 대용량·기초 루틴 가성비\n\n- 이즈앤트리 히알루론산 토너 400ml: 대용량 수분 토너로 후기·재구매 언급이 많은 편입니다.\n\n- 마녀공장 비피다 바이옴 앰플 로션 300ml 이 제품의 상세 페이지로 이동합니다.: 앰플·로션 라인의 넉넉한 용량으로 데일리 보습용으로 거론됩니다.\n\n- 비욘드 엔젤 아쿠아 수분크림 150ml: 부담 덜한 가격대의 대용량 수분크림으로 꼽힙니다.\n\n- 토니모리 얼티밋블렌드 블랙 프로폴리스 3.3 물광 토너·에멀전 세트 : 프로폴리스 기반 세트 구성으로 수분 부족 지성·복합성 영양 보습용으로 소개됩니다.\n\n## 초저가·실속 라인 (다이소몰 2026 결산 기준)\n\n- 더랩바이블랑두 클리어히알속광 부스팅로션 100ml: 5,000원대 수분 부스팅 로션 항목으로 올라와 있습니다.\n\n- 마미케어 바다포도 모공세럼 30ml : 5,000원대 모공 케어 세럼으로 소개됩니다.\n\n- 클리덤 리포좀 비타민C 잡티광 앰플 30ml : 5,000원대 잡티·톤 케어용 앰플입니다.\n\n## 선케어 가성비·인기 (올리브영 어워즈 2026 기준)\n\n- 라운드랩 자작나무 수분 선크림: 선케어 부문 1위로 꼽힌 데일리 수분 선크림입니다.\n\n- 스킨1004 마다가스카르 센텔라 히알루-시카 워터핏 선세럼 : 가벼운 발림성을 찾는 쪽에서 자주 비교되는 선세럼입니다.\n\n※ 온라인·매장 프로모션에 따라 실제 체감가와 재고가 달라질 수 있으니, 구성(단품/기획세트)과 용량을 먼저 확인해 보세요.\n\n피부 타입과 예산을 알려주시면 루틴 조합과 우선 구매 품목을 더 좁혀드릴게요:\n\n- 피부 타입 (건성, 지성, 복합성, 민감성)\n\n- 예산대 (예: 1만 원대 초저가, 3~5만 원대 세트)\n\n- 집중 고민 (속건조, 모공·피지, 잡티, 선케어)",
+  "naver_aitab": "가성비 제품으로는 **VT 시카 스킨**과 **시카 에멀전**을 추천해요. 각각 510ml와 500ml 대용량으로, 수분 공급과 피부 진정을 내세운 제품입니다. [1, 2]\n\n### 추천 가성비 스킨케어 제품\n\n#### 가히 멀티 밤 리필 키트\n- [가히 멀티 밤 리필 키트 9g 1개 + 1개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8414984910&tr=aitab)\n\n스틱형 밤으로, **미백과 주름 개선에 도움을 주는 기능성 제품**을 찾는다면 살펴볼 만해요. [3]\n\n#### 동국제약 센텔리안24 더 마데카크림\n- [동국제약 센텔리안24 더 마데카크림 주름개선 보습 크림 45ml 6개+15ml 4개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6816501252&tr=aitab)\n\n**주름 개선과 보습**을 함께 고려한다면 이 구성이 적합해요. 튜브형 크림으로, 피부 탄력과 윤기 관리도 내세웁니다. [4]\n\n#### 닥터지 레드 블레미쉬 클리어 수딩 크림\n- [[슈퍼적립][듀오] 닥터지 레드 블레미쉬 클리어 수딩 크림 50mL 듀오 기프트 세트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5536287766&tr=aitab)\n\n**피부 진정**을 우선한다면 이 수딩 크림을 살펴볼 만해요. 모든 피부용으로 안내되며, 부드러운 발림성이 특징입니다. [5]\n\n#### 토리든 다이브인 저분자 히알루론산 수딩 크림\n- [NEW 토리든 다이브인 저분자 히알루론산 수딩 크림 (튜브형)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13503158111&tr=aitab)\n\n**히알루론산과 판테놀**을 함유한 튜브형 크림이에요. 낮과 밤 모두 사용할 수 있고, 유수분 균형과 피부 진정을 내세웁니다. [6]\n\n#### 이니스프리 그린티 씨드 히알루론산 보습 속건조 수분크림\n- [이니스프리 그린티 씨드 히알루론산 보습 속건조 수분크림](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8044688343&tr=aitab)\n\n**향이 있는 수분크림**을 찾는다면 이 제품이 맞아요. 히알루론산을 함유하고, 한국비건인증원의 비건 인증을 받은 제품입니다. [7]\n\n### VT 대용량 시카 스킨 및 에멀전\n\n#### VT 대용량 시카 스킨 510ml\n- [VT 대용량 시카 스킨 510ml # 가성비 저자극 토너 민감성](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6395598005&tr=aitab)\n\n**원터치형 액상 토너**로, 피부결 정돈과 상쾌한 사용감을 내세워요. [1]\n\n#### VT 대용량 시카 에멀전 500ml\n- [VT 대용량 시카 에멀전 500ml #가성비 저자극 로션 민감성](",
+  "naver_briefing": "가성비 좋은 스킨케어 제품은 다이소, 올리브영, PX/군마트 등 다양한 곳에서 성분과 가격을 고려하여 선택할 수 있습니다.\n\n### 가성비 스킨케어 제품 추천[1] [2]\n\n| 구분 | 추천 제품 예시 | 주요 특징 | 구매처 |\n|---|---|---|---|\n| 클렌징/기본 | VT PDRN 톤온 젤클렌저 | 3,000원대의 착한 가격 | 다이소 |\n| 보습/진정 | 일리윤 세라마이드 아토 로션 | 대용량으로 온 가족 사용 가능, 순함 | 올리브영, 온라인 |\n| 마스크팩 | 아비브 약산성 pH 시트 마스크 | PX에서 올리브영 대비 저렴하게 구매 가능 | PX/군마트 |\n| 고기능성 | 더마팩토리 PDRN 4% 앰플 | 광고비 없이 성분 고함량으로 가성비 우수 | 온라인 전용 |\n\n### 가성비 제품 선택 시 고려사항\n\n*   다이소 제품은 가격 부담 없이 꾸준히 사용하기 좋으며, 개인의 피부에 잘 맞는 제품을 찾는 것이 중요합니다.[1]\n*   올리브영에서는 PDRN, 세라마이드 등 대세 성분을 포함한 가성비 제품을 기획 세트로 구매하는 것이 유리할 수 있습니다.[3]\n*   일리윤 세라마이드 아토 로션과 같이 대용량 제품은 온 가족이 부담 없이 사용할 수 있는 장점이 있습니다.[4]\n*   성분 중심의 가성비 브랜드를 선택할 경우, 광고비 절감으로 인해 고함량의 유효 성분을 합리적인 가격에 접할 수 있습니다.[9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "aestura.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "torriden.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 5
+   }
+  ],
+  "claude": [
+   {
+    "domain": "unpa.me",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "beautylog.oopy.io",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "wkorea.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

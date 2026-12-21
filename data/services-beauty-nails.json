@@ -1,0 +1,732 @@
+{
+ "key": "services-beauty-nails",
+ "name": "네일샵",
+ "group": "뷰티 및 미용 서비스",
+ "root": "서비스",
+ "question": "네일아트 디자인 예쁜 네일샵 추천해 줘",
+ "questionSlug": "beauty-nails-best-nail-art",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b8743417-09c8-4a37-8ce2-41fc44a31712",
+   "slug": "포쉬네일",
+   "name": "포쉬네일",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 165.9614,
+   "mentionRate": 0.2135,
+   "byModel": {
+    "chatgpt": 0.4063,
+    "naver_briefing": 0.3438,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    122.7707,
+    136.595,
+    158.8694,
+    165.9614
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "11b3e3c4-a1a4-43b5-80bc-4084f9da9434",
+   "slug": "반디인하우스",
+   "name": "반디인하우스",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 158.7722,
+   "mentionRate": 0.2135,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.3438,
+    "claude": 0,
+    "gemini": 0.4063,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    109.0352,
+    131.1254,
+    145.6269,
+    158.7722
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "9a86f075-ffbc-4c41-9553-4928b2d0ecd6",
+   "slug": "unistella",
+   "name": "Unistella",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 72.2497,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    66.757,
+    65.0719,
+    77.9451,
+    72.2497
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "cf0f53eb-d141-420a-8e26-ef8232871d9a",
+   "slug": "네일유메",
+   "name": "네일유메",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 66.5491,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.8315,
+    55.8073,
+    63.1951,
+    66.5491
+   ],
+   "rankTrend": [
+    5,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "88aad563-c410-4576-8a37-82d3ac7b0784",
+   "slug": "골든네일",
+   "name": "골든네일",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 60.5332,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    60.7755,
+    64.9204,
+    59.6966,
+    60.5332
+   ],
+   "rankTrend": [
+    4,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "462e345b-f9a1-42a7-ae2c-f247c10b03aa",
+   "slug": "드네일",
+   "name": "드네일",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 46.7759,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    37.7191,
+    36.0771,
+    38.7321,
+    46.7759
+   ],
+   "rankTrend": [
+    8,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "d422d627-afae-4528-bd5f-9035b7307775",
+   "slug": "신꼼꼼-네일",
+   "name": "신꼼꼼 네일",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 37.5528,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7491,
+    31.8645,
+    37.7035,
+    37.5528
+   ],
+   "rankTrend": [
+    14,
+    11,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "80451f95-889c-4c25-8f34-313adc232f8b",
+   "slug": "레푸스",
+   "name": "레푸스",
+   "rank": 8,
+   "previousRank": 11,
+   "score": 37.2245,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.8139,
+    39.0601,
+    30.9858,
+    37.2245
+   ],
+   "rankTrend": [
+    7,
+    7,
+    11,
+    8
+   ]
+  },
+  {
+   "id": "0b7644bf-406c-4548-b662-296ab8b72943",
+   "slug": "시그니초네일",
+   "name": "시그니초네일",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 36.4538,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    30.7579,
+    35.0287,
+    34.3598,
+    36.4538
+   ],
+   "rankTrend": [
+    11,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "22e7a540-aca0-474f-85f3-3da20f06f843",
+   "slug": "공간네일",
+   "name": "공간네일",
+   "rank": 10,
+   "previousRank": 6,
+   "score": 33.9333,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.3408,
+    50.4253,
+    44.2888,
+    33.9333
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "995c35fe-51b7-4530-8d43-2eefe3648462",
+   "slug": "브레쓰네일즈",
+   "name": "브레쓰네일즈",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 31.6758,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.5246,
+    31.2851,
+    33.3215,
+    31.6758
+   ],
+   "rankTrend": [
+    9,
+    12,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "d625b9d0-187e-4da5-8972-3889dc3639a1",
+   "slug": "반디",
+   "name": "반디",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 27.3482,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.6619,
+    26.001,
+    26.564,
+    27.3482
+   ],
+   "rankTrend": [
+    22,
+    13,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "3a811936-dffa-441f-9372-5034d864c05f",
+   "slug": "네일탐이나",
+   "name": "네일탐이나",
+   "rank": 13,
+   "previousRank": 17,
+   "score": 26.9749,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.9489,
+    31.8975,
+    22.9538,
+    26.9749
+   ],
+   "rankTrend": [
+    10,
+    10,
+    17,
+    13
+   ]
+  },
+  {
+   "id": "a350961d-373f-4a05-ae62-4c30942d25f1",
+   "slug": "하이푸스",
+   "name": "하이푸스",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 26.2205,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.2327,
+    22.9483,
+    26.2571,
+    26.2205
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "922159a2-b1b3-49ba-9120-cc785b1d20be",
+   "slug": "투떰즈업네일",
+   "name": "투떰즈업네일",
+   "rank": 15,
+   "previousRank": 22,
+   "score": 25.8484,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1435,
+    19.7676,
+    20.0711,
+    25.8484
+   ],
+   "rankTrend": [
+    28,
+    18,
+    22,
+    15
+   ]
+  },
+  {
+   "id": "fdeef96b-6119-4cf5-b8e6-d26b8d2b28ae",
+   "slug": "네이버-예약",
+   "name": "네이버 예약",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 23.3018,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    10.996,
+    14.1134,
+    24.073,
+    23.3018
+   ],
+   "rankTrend": [
+    37,
+    29,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "1f98d17b-d514-463b-9b05-e7142523171f",
+   "slug": "공간네일-강남점",
+   "name": "공간네일 강남점",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 22.1544,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.7009,
+    14.1544,
+    22.1544,
+    22.1544
+   ],
+   "rankTrend": [
+    73,
+    28,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "5b78cfd5-a4c4-42e1-9dff-164863d9c9af",
+   "slug": "유후네일-네일샵",
+   "name": "유후네일 네일샵",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 20.6511,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4022,
+    21.4752,
+    21.4753,
+    20.6511
+   ],
+   "rankTrend": [
+    12,
+    15,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "3b10d4a3-a3d5-43d4-9569-713cf74dae0c",
+   "slug": "더-네일-바",
+   "name": "더 네일 바",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 19,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.3027,
+    19,
+    19,
+    19
+   ],
+   "rankTrend": [
+    15,
+    20,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "a82baefa-c422-46da-84e9-1bdd1ee60a3d",
+   "slug": "아포브-네일",
+   "name": "아포브 네일",
+   "rank": 20,
+   "previousRank": 24,
+   "score": 18.6783,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    20.8391,
+    18.6783,
+    18.6783
+   ],
+   "rankTrend": [
+    21,
+    16,
+    24,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "검색 결과에는 구체적인 매장 이름이 나오지 않아서, 특정 네일샵을 추천해 드리기는 어렵습니다. 대신 올해 인기 디자인과 샵을 고르는 방법을 정리해 드릴게요.\n\n**2026년 여름 인기 디자인**\n- **화이트 시럽 네일:** 우유 한 방울 떨어뜨린 듯 맑고 투명한 화이트 컬러가 특징이고, 손을 깨끗하고 밝아 보이게 해 줍니다.\n- **마이크로 프렌치 네일:** 예전처럼 두껍게 라인을 넣지 않고 손톱 끝에 아주 얇게 포인트를 주는 디자인이 인기입니다.\n- **버터 옐로우 네일:** 쨍한 노란색이 아닌 부드럽고 크리미한 옐로우 컬러라서 부담이 적습니다.\n- **실버 크롬 네일:** 진주빛이 감도는 실버 크롬이 대세이고, 휴양지나 바캉스 시즌에 잘 어울립니다.\n\n**좋은 네일샵 고르는 방법**\n- **인스타그램 해시태그 검색:** 원하는 디자인 키워드(예: 마이크로 프렌치, 화이트 시럽)로 검색하면 실제 시술 사진을 많이 볼 수 있습니다.\n- **네이버 지도 리뷰 확인:** 사진 리뷰가 많고 디자인 사진과 실제 완성 결과가 비슷한지 살펴보세요.\n- **포트폴리오 확인 후 상담:** 원하는 디자인이 샵의 주력 스타일인지 예약 전에 문의하면 실패를 줄일 수 있습니다.\n- **예약 전 가격 확인:** 아트 추가 비용이 따로 드는 경우가 많으니 미리 물어보세요.\n\n지역(예: 강남, 홍대, 성수 등)을 알려 주시면, 그 지역에서 찾을 수 있는 방법이나 원하는 스타일(미니멀, 화려함, 젤 등)에 맞춘 검색 키워드를 더 구체적으로 제안해 드릴게요.",
+  "gemini": "예쁜 네일아트 디자인으로 유명한 네일샵을 찾으실 때는 **원하시는 스타일(화려한 파츠/여리여리한 시럽·치크/유니크한 키치·뉘앙스 아트 등)**에 따라 선택하시는 것이 좋습니다. \n\n현재 트렌디한 디자인과 섬세한 시술로 SNS 및 뷰티 업계에서 입소문이 난 대표적인 네일 샵 스타일과 유명 곳들을 정리해 드립니다.\n\n---\n\n### 1. 화려하고 럭셔리한 파츠·웨딩 네일 스타일\n* **추천 성향:** 반짝이는 파츠, 스톤, 화려한 글리터, 웨딩 네일을 선호하시는 분\n* **대표 샵 예시:**\n  * **네일탐이나 (압구정·신사 일대):** 유명 연예인들과 인플루언서들이 자주 찾는 곳으로 유명하며, 화려한 풀파츠나 파티 네일의 정석을 보여줍니다. 화려하면서도 마감이 깔끔해 유지력이 좋은 것으로 유명합니다.\n  * **네일유메 (압구정로데오 인근):** 럭셔리하고 감각적인 프리미엄 디자인이 강점이며, 꼼꼼한 1:1 케어와 고급 재료를 사용하여 손톱 손상을 최소화하는 곳입니다.\n\n### 2. 트렌디하고 감각적인 뉘앙스·드로잉 아트 스타일\n* **추천 성향:** 몽환적인 뉘앙스 네일, 생화 네일, 치크 네일, 손으로 그린 듯한 유니크한 드로잉을 좋아하시는 분\n* **팁:** 인스타그램에 `#한남동네일`, `#성수동네일`, `#홍대네일` 등으로 검색했을 때 감성 카페처럼 예쁜 결과물을 올려두는 1인 숍들이 주로 이 감성을 잘 살립니다. 특히 최근 유행하는 리본/로제트 디자인이나 투명한 시럽 컬러 기반의 '꾸안꾸' 치크 네일을 잘하는 곳을 찾아가시면 실패가 없습니다.\n\n### 3. 손톱 연장 및 키치·하이틴 스타일\n* **추천 성향:** 바비인형 같은 쉐입(발레리나 쉐입 등)의 손톱 연장과 알록달록하고 귀여운 파츠 아트를 원하시는 분\n* **대표 샵 예시:**\n  * **컨셉트네일 (마포 등):** 손톱 연장과 미니멀 드로잉, 수제 파츠를 활용한 하이틴·키치한 네일로 유명한 곳입니다.\n\n---\n\n💡 **실패 없는 네일샵 고르는 팁:**\n1. 네이버 플레이스나 인스타그램에서 거주하시는 지역(예: 강남, 홍대, 건대 등)과 **'이달의 아트'**를 검색해 보세요. 샵마다 매달 내놓는 이달의 아트 디자인을 보면 그 숍의 트렌드 감각을 가장 잘 파악할 수 있습니다.\n2. 손톱 손상이 걱정된다면 기본 케어를 꼼꼼히 하고 드릴 쏙오프(손상 없는 제거)를 전문으로 하는 곳인지 후기를 꼭 확인해 보세요! \n\n혹시 **특정 지역(예: 서울 강남구, 홍대, 혹은 지방 특정 도시 등)**이나 **선호하는 디자인 분위기(청순, 시크, 화려 등)**를 알려주시면 더 알맞은 곳을 추천해 드릴게요!",
+  "chatgpt": "어느 지역에서 찾으세요? **시·구나 동네**를 알려주시면, 예쁜 디자인으로 평이 좋은 네일샵을 몇 곳 추천해 드릴게요. 원하시는 스타일(미니멀·프렌치·캐릭터·화려한 아트)이나 예산도 알려주시면 더 잘 골라볼게요.",
+  "google_aio": "서울 기준으로 디자인 퀄리티와 후기가 좋은 네일샵 몇 곳을 골라봤어요. 홍대·연남과 강남·압구정 권역 위주라 스타일이나 동선에 맞춰 비교해 보세요.\n\n- 홍대 네일 헤이오브제 (마포구 어울마당로 136-24 2층, 평점 4.9/5): 시즌별·아카이브 디자인 컬렉션이 다양하고 컬러 변경이 편한 편이에요. 홈페이지에서 디자인 카탈로그를 미리 볼 수 있어 고르기 쉽습니다.\n\n- 오유네일 (마포구 와우산로29바길 10, 평점 4.9/5): 연장 네일과 화려한 아트·캐릭터 디자인 쪽으로 리뷰가 많아요. 컬러와 디자인 선택지가 넓고 유지력 언급이 잦습니다.\n\n- Nous Nail (강남구 선릉로155길 5 인트라다 by 한지오 3층, 평점 5/5): 1:1 예약제로 운영되며 핸드페인팅 드로잉, 뉘앙스, 3D 아트 등 디테일 후기가 좋은 편이에요. (2026년 12월 25일·2027년 1월 1일 휴무 안내가 있어요.)\n\n- 송이네일 (강남구 역삼동 708-33 102호, 평점 5/5): 유니크한 디자인을 잘 살린다는 평가가 많아요.\n\n- 아트랩네일 신사점 (강남구 신사동 522 18번지 1층, 평점 4.9/5): 세밀한 아트 마무리 위주로 찾는 분들께 무난한 선택지예요.\n\n예약 전 체크할 것\n\n- 인기 샵은 예약제 비중이 크고, 젤 오프·연장·파츠 추가에 따라 최종 금액이 크게 달라질 수 있어요.\n\n- 원하는 참고 사진이 있다면 예약할 때 미리 보내서 가능 여부와 소요 시간을 확인하는 게 안전합니다 .\n\n원하시는 지역이나 역, 선호 스타일(심플·이달의아트·파츠/연장), 예산대를 알려주시면 동선과 취향에 더 맞는 곳으로 추려드릴게요.",
+  "naver_aitab": "어느 지역에서 찾으시나요? 지역을 알려주시면 그 근처의 예쁜 네일샵으로 좁혀 볼게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "예쁜 네일샵을 추천해 드리기 위해서는 원하시는 네일 디자인의 스타일(예: 화려함, 심플함, 특정 테마 등)과 선호하는 지역 정보가 필요합니다. 제공된 검색 결과에는 다양한 디자인 추천과 함께 여러 네일샵의 후기가 포함되어 있습니다.\n\n### 네일 디자인 스타일별 추천[1] [2]\n\n| 디자인 스타일 | 특징 | 추천 참고 사항 |\n|---|---|---|\n| 겨울/크리스마스 네일 | 리본, 눈꽃, 트리, 루돌프 등 연말 분위기 연출 | 화려한 글리터나 심플한 화이트/실버 조합이 있습니다. |\n| 자석젤 네일 | 빛의 각도에 따라 반짝이는 입자가 움직이는 듯한 입체적인 광택 | 깔끔하거나 은은한 반짝임을 선호할 때 적합하며, 다양한 샵에서 추천됩니다. |\n| 픽셀아트 네일 | 힙하고 트렌디한 느낌을 주는 작은 픽셀 무늬 활용 | 강동 지역의 썸띵바웃네일에서 시술 후기가 있습니다. |\n| 우아/여리여리 네일 | 핑크빛 자석젤에 투명한 장미 파츠 등을 활용하여 고급스럽고 여성스러운 분위기 연출 | 꼼꼼한 쉐입 정리와 파츠 조합이 중요합니다. |\n\n### 네일샵 선택 시 고려할 사항\n\n*   실제 시술 사진을 통해 샵이 선호하는 스타일(자연스러운지, 화려한지 등)을 확인하는 것이 중요합니다.[3]\n*   손톱 쉐입을 예쁘게 다듬는지, 젤 네일을 너무 두껍지 않게 얇고 깔끔하게 마무리하는지를 확인하는 것이 만족도에 영향을 줍니다.[3]\n*   많은 샵에서 이달의 아트나 시즌별 디자인을 제공하므로, 원하는 디자인이 없을 경우 상담을 통해 취향에 맞는 조합을 추천받을 수 있습니다.[2] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "hotel-iu.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "cosinkorea.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "cosinkorea.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "fcmedia.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "talk36681.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "woman.donga.com",
+    "type": "news",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "daangn.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "forsyhifuss.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 1
+   },
+   {
+    "domain": "threads.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "easylaw.go.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "daangn.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "korean.visitseoul.net",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

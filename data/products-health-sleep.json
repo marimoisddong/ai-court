@@ -1,0 +1,717 @@
+{
+ "key": "products-health-sleep",
+ "name": "수면 용품",
+ "group": "건강 및 웰빙 제품",
+ "root": "제품",
+ "question": "숙면에 도움이 되는 수면 용품 브랜드는?",
+ "questionSlug": "sleep-product-brands-better-sleep",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "dcedcc3c-339d-4e88-abfb-bfb856e9cc34",
+   "slug": "컴포럽-프리미엄-암막-수면안대",
+   "name": "컴포럽 프리미엄 암막 수면안대",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 51.216,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.3241,
+    44.9548,
+    42.5007,
+    51.216
+   ],
+   "rankTrend": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "1873bdbc-ef43-4890-b00c-fb6771771982",
+   "slug": "템퍼",
+   "name": "템퍼",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 41.7445,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    34.0129,
+    34.0481,
+    35.7635,
+    41.7445
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "037e029e-4a4b-4162-a5ef-3ff4245bdf42",
+   "slug": "시몬스",
+   "name": "시몬스",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 41.0173,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.1875,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.4681,
+    37.5568,
+    37.8555,
+    41.0173
+   ],
+   "rankTrend": [
+    1,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "3aa3948f-fde3-4dba-8c88-0d488705d301",
+   "slug": "프로젝트슬립-mattress-brand",
+   "name": "프로젝트슬립",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 32.2433,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2703,
+    22.1489,
+    28.8146,
+    32.2433
+   ],
+   "rankTrend": [
+    5,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "49777d69-972d-4ff8-8cd5-e215294e7379",
+   "slug": "슬립앤슬립",
+   "name": "슬립앤슬립",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 28.7621,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.1866,
+    25.4009,
+    31.4701,
+    28.7621
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "e7039249-116b-4277-9b7d-de6eba959233",
+   "slug": "가누다",
+   "name": "가누다",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 26.1832,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7765,
+    19.8716,
+    17.6361,
+    26.1832
+   ],
+   "rankTrend": [
+    17,
+    7,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "8e1f0544-11b5-488d-b9d0-b12739083f96",
+   "slug": "재우다-프리미엄-수면-안대",
+   "name": "재우다 프리미엄 수면 안대",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 21.6696,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    23,
+    21.6696,
+    21.6696
+   ],
+   "rankTrend": [
+    9,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "02f567d5-7a5a-48d3-853b-01de612c2260",
+   "slug": "수면공감-수면용품-브랜드",
+   "name": "수면공감 (수면용품 브랜드)",
+   "rank": 8,
+   "previousRank": 28,
+   "score": 19.6328,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.4044,
+    9.3057,
+    19.6328
+   ],
+   "rankTrend": [
+    null,
+    55,
+    28,
+    8
+   ]
+  },
+  {
+   "id": "b0b3af10-02c8-4770-bbf4-6e37f1f83bef",
+   "slug": "위드슬립",
+   "name": "위드슬립",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 16.8046,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8524,
+    13.5644,
+    14.6984,
+    16.8046
+   ],
+   "rankTrend": [
+    18,
+    12,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "7b65533a-0079-4d4a-a0c1-67a782824fa0",
+   "slug": "아임슬리핑",
+   "name": "아임슬리핑",
+   "rank": 10,
+   "previousRank": 13,
+   "score": 15.1244,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4371,
+    12.1832,
+    13.0643,
+    15.1244
+   ],
+   "rankTrend": [
+    37,
+    15,
+    13,
+    10
+   ]
+  },
+  {
+   "id": "dc9f7111-3d7f-4c3f-81f6-1bd7512b1797",
+   "slug": "3m-goodnight-earplugs",
+   "name": "3M Goodnight Earplugs",
+   "rank": 11,
+   "previousRank": 7,
+   "score": 14.0825,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.661,
+    15.5221,
+    20.7688,
+    14.0825
+   ],
+   "rankTrend": [
+    20,
+    10,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "fbd70ac9-1698-4ea9-877f-0f595f001579",
+   "slug": "evenlysleep-암막-수면-안대",
+   "name": "Evenlysleep 암막 수면 안대",
+   "rank": 12,
+   "previousRank": 9,
+   "score": 13.6272,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2483,
+    16.7993,
+    16.6486,
+    13.6272
+   ],
+   "rankTrend": [
+    15,
+    9,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "12a52b81-2a22-4210-9e8d-e0762384ea53",
+   "slug": "에이스침대",
+   "name": "에이스침대",
+   "rank": 13,
+   "previousRank": 10,
+   "score": 13.2924,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4859,
+    17.7808,
+    15.0644,
+    13.2924
+   ],
+   "rankTrend": [
+    8,
+    8,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "ffa8b502-c5bd-470c-84c9-b68f04a350e0",
+   "slug": "에이치비리빙-수면안대",
+   "name": "에이치비리빙 수면안대",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 12.6052,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.905,
+    9.7011,
+    12.8175,
+    12.6052
+   ],
+   "rankTrend": [
+    46,
+    27,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "b1165e46-029d-45f6-b459-3ee902d6ff65",
+   "slug": "컴포럽-수면안대",
+   "name": "컴포럽 수면안대",
+   "rank": 15,
+   "previousRank": 22,
+   "score": 12.0871,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    5.9755,
+    8.7455,
+    11.0362,
+    12.0871
+   ],
+   "rankTrend": [
+    45,
+    31,
+    22,
+    15
+   ]
+  },
+  {
+   "id": "e677d02e-c2a7-43db-873e-aaaf82799179",
+   "slug": "삼분의일-숙면베개",
+   "name": "삼분의일 숙면베개",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 12.02,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7347,
+    12.2312,
+    12.02,
+    12.02
+   ],
+   "rankTrend": [
+    12,
+    14,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "5f761b95-3355-4029-bf63-d5cb7468346a",
+   "slug": "프랑떼-워셔블-메모리폼-경추베개",
+   "name": "프랑떼 워셔블 메모리폼 경추베개",
+   "rank": 17,
+   "previousRank": 12,
+   "score": 12.0168,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.8552,
+    14.5487,
+    14.1135,
+    12.0168
+   ],
+   "rankTrend": [
+    6,
+    11,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "6231b94d-98b2-4b40-bedb-a8f6c9b808d2",
+   "slug": "solev-옆으로자는-메모리폼-경추베개",
+   "name": "SOLEV 옆으로자는 메모리폼 경추베개",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 11.6167,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5929,
+    11.1814,
+    11.1814,
+    11.6167
+   ],
+   "rankTrend": [
+    21,
+    19,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "5319585e-38b9-42bb-9178-b9b11030c7aa",
+   "slug": "발란스코드-경추베개",
+   "name": "발란스코드 경추베개",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 11.5,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    11.5,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    22,
+    18,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "514310a4-2dd3-4612-81f3-6d4e31d9bf92",
+   "slug": "갓라이프-차광안대",
+   "name": "갓라이프 차광안대",
+   "rank": 20,
+   "previousRank": 42,
+   "score": 11.4853,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    1.6801,
+    3.2741,
+    6.8123,
+    11.4853
+   ],
+   "rankTrend": [
+    187,
+    107,
+    42,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "숙면 용품은 개인의 수면 자세, 체형, 예민도에 따라 효과가 달라서 \"이 브랜드가 최고\"라고 단정하기는 어렵습니다. 아래는 최근 2026년 리뷰와 추천 목록에 자주 등장하는 브랜드를 용도별로 정리한 것입니다.\n\n**1. 베개 (해외 전문 리뷰 기준)**\n- **Coop Sleep Goods**: 높이를 조절할 수 있는 베개로 여러 리뷰에서 상위권에 올랐습니다. Forbes는 Coop Sleep Goods Original Adjustable Pillow를 종합 1위로 꼽았고, Mattress Clarity는 목 통증용 베개 부문에서 선정했습니다.\n- **Saatva**: 라텍스 베개가 대표 제품입니다. Sleep Foundation은 Saatva Latex Pillow를 최고의 종합 베개로 골랐습니다.\n- **Silk & Snow**: NCOA는 이 브랜드의 베개를 2026년 종합 최고 베개로 선정했고, 여러 체위에서 잘 맞는다고 평가했습니다.\n- **Tempur-Pedic**: 메모리폼 베개 부문에서 Tempur-Cloud Pillow가 꼽혔습니다.\n- **Brooklyn Bedding**: 쿨링 기능을 중시하면 고려할 만합니다. 쿨링 특성과 통기성이 좋아 밤새 체온 조절에 도움이 된다고 평가되었습니다.\n\n**2. 국내 침구 브랜드 (디자인·소재 중심)**\n- **식스티세컨즈**: 메모리 베개솜 '슈프렐'이 수면 중 목과 머리를 안정적으로 받쳐주어 깊은 잠을 유도한다고 소개되었습니다.\n- **보웰**: 알레르기 케어 기능이 있는 초고밀도 원단으로 주목받고 있습니다.\n- **오디넌트**: 텐셀 솜과 모달 섬유를 써서 피부 자극을 줄인 제품을 내놓고 있습니다.\n- **프람**: 60수 고밀도 원단의 차렵이불이 대표 제품입니다.\n\n**3. 수면 보조 용품 (안대·귀마개·밴드 등)**\n- **컴포럽 암막 수면안대**, **롬핏 온열 안대** 등이 쿠팡 리뷰 기준으로 자주 추천됩니다. 온열 기능이 있는 안대는 눈의 피로를 푸는 데 도움이 될 수 있다고 소개되어 있습니다.\n- 백색소음기는 빛과 소음을 차단하면 수면 깊이를 높이는 데 도움이 됩니다. 국내 추천 목록에는 필립스 슬립 라이트, 렉슨 화이트노이즈 머신 등이 올라 있습니다.\n- 입벌림 방지 밴드는 위드슬립, 소담생활 바른수면밴드 등이 가격 대비 평이 좋은 편입니다.\n\n**4. 수면 유도제 (주의)**\n- 멜라토닌이나 수면 영양제는 개인차가 크고, 복용 중인 약과 겹칠 수 있으니 장기 복용 전에 의사나 약사와 상담하세요.\n- 국내 쇼핑 가이드의 제품 목록은 쿠팡 파트너스 제휴 링크가 포함된 광고성 자료이므로, 가격과 효과는 직접 비교해 보는 것이 좋습니다.\n\n**고르는 팁**\n- 옆으로 자는 편이면 높이가 있는 베개나 라텍스 베개가, 바로 누워 자는 편이면 낮고 단단한 메모리폼 베개가 맞는 경우가 많습니다.\n- 빛에 민감하면 암막 안대나 암막 커튼을, 소음에 민감하면 귀마개나 백색소음기를 먼저 시도해 보세요.\n- 혹시 코골이나 입 호흡, 불면이 심하다면 용품보다 수면 클리닉 진료가 우선입니다",
+  "gemini": "숙면에 도움을 주는 수면 용품 브랜드는 매트리스·침구류부터 기능성 베개, 웨어러블 기기, 그리고 안대·귀마개 같은 소품류까지 카테고리별로 다양하게 존재합니다. 국내외에서 숙면용품으로 인지도와 만족도가 높은 대표적인 브랜드들을 카테고리별로 정리해 드립니다.\n\n---\n\n### 1. 기능성 베개 및 수면 공학 브랜드\n목과 어깨의 통증을 줄여주고 바른 수면 자세를 유도하는 베개 중심의 브랜드입니다.\n* **수면공감:** 목이 편안한 '우유베개'로 잘 알려져 있으며, 인체공학적 설계를 통해 체압을 분산하고 경추를 지지해 주는 베개와 토퍼류를 선보입니다.\n* **가누다(Kanuda):** 물리치료 원리를 적용한 기능성 정형 경추베개 브랜드로 유명하며, 수면 중 바른 자세를 유지하도록 돕는 제품군이 많습니다.\n* **프로젝트슬립 / 쉼표:** 매트리스 토퍼와 기능성 숙면 경추베개 등을 합리적인 가격대에 제공하며 쾌적한 수면 환경을 돕는 브랜드입니다.\n\n### 2. 웨어러블 및 테크 기반 수면 기 브랜드\n단순한 침구를 넘어 첨단 기술이나 빛·미세전류 등을 활용해 생체 리듬을 조절해 주는 브랜드입니다.\n* **슬리피솔 (Sleepisol):** 미세전류 웨어러블 기기를 통해 스트레스 완화와 수면 유도를 돕는 '꿀잠밴드' 및 관련 스마트 수면 솔루션을 제공합니다.\n* **꿀잠닥터랩:** 수면 전문의가 기반이 되어 잘 자기 위한 수면 유도 안경(리타이머 등)이나 허브차, 숙면 보조 제품들을 큐레이션하여 선보이는 브랜드입니다.\n\n### 3. 수면 안대, 귀마개 및 숙면 소품 브랜드\n빛과 소음을 차단해 수면의 질을 극대화하는 소품 전문 브랜드입니다.\n* **만타 슬립 (Manta Sleep):** 글로벌 시장에서 안대 끝판왕으로 불리는 브랜드로, 안압을 압박하지 않으면서 빛을 100% 완벽하게 차단해 주는 인체공학적 안대로 유명합니다.\n* **루프 (Loop Earplugs):** 수면 시 거슬리는 소음은 줄여주면서도 편안한 착용감을 주어, 특히 옆으로 누워 자는 이들에게 호평받는 귀마개 브랜드입니다.\n* **잠도깨비 / 잠루브:** 국내에서 수면 안대, 숙면 베개, 수면 양말 등 일상에서 쉽게 꿀잠 환경을 만들어주는 가성비·아이디어 수면 용품들을 판매합니다.\n\n---\n\n**💡 선택 팁:**\n* 목·어깨 결림이나 허리 통증으로 뒤척인다면 **기능성 베개 및 토퍼 브랜드(수면공감, 가누다 등)**를 살펴보시는 것이 좋고,\n* 빛이나 소리에 예민하다면 **완벽 차단 안대·귀마개 브랜드(만타, 루프 등)**를 활용하는 것이 수면 환경 개선에 큰 도움이 됩니다.",
+  "chatgpt": "숙면용품은 **브랜드보다 불편한 점에 맞춰 고르는 것**이 좋아요. 한국에서 찾아보기 쉬운 브랜드로는:\n\n- **베개·토퍼:** **슬립앤슬립**, **수면공감**, **슬립스파** — 베개나 토퍼를 비교해 보고 싶을 때 후보로 볼 만해요. 슬립앤슬립은 매장에서 베개와 토퍼를 체험할 수 있고, 슬립스파는 맞춤형 베개 제품을 판매합니다. ([homestyle.lge.co.kr](https://homestyle.lge.co.kr/brand/detail?brandId=2500000723&utm_source=openai))\n- **기능성 베개:** **템퍼** — 폼 베개를 고려한다면 자세와 높이를 확인해 보세요. 브랜드도 베개 크기를 고를 때 체형과 매트리스 등을 고려하라고 안내합니다. ([kr.tempur.com](https://kr.tempur.com/pillows/by-sleeping-position/side-TKR2004V.html?utm_source=openai))\n- **매트리스:** **에이스침대**, **시몬스** — 온라인 설명만 보고 정하기보다 매장에서 평소 자는 자세로 누워 보고 경도를 비교하는 편이 낫습니다. ([acebed.com](https://www.acebed.com/product/bed/mattress/view.do?detailsKey=34&utm_source=openai))\n\n**하나만 먼저 산다면**, 목·어깨가 불편한 경우엔 베개를, 침대에서 자고 나도 몸이 배기거나 불편한 경우엔 매트리스부터 살펴보세요. 제품이 숙면을 보장하는 것은 아니니 가능하면 체험해 보고 교환·반품 조건도 확인하세요.\n\n잠들기 어려운 건지, 자주 깨는 건지, 더위·소음·목 불편 중 무엇이 가장 큰 문제인지 알려주시면 그에 맞춰 더 좁혀드릴게요.",
+  "google_aio": "숙면에 도움을 주는 대표적인 수면 용품 브랜드로는 [강조 표시 시작] 기능성 베개 분야의 가누다·템퍼·수면공감\n\n수면의 질을 높이기 위해서는 해결하려는 불편함(목 통증, 빛 차단, 체온 조절 등)에 맞춰 브랜드를 선택하는 것이 좋습니다.\n\n## 1. 기능성 베개 및 침구 브랜드\n\n- 가누다: 물리치료의 도수기법 원리를 접목한 인체공학적 경추 베개 브랜드로, 목과 어깨의 긴장 완화를 돕는 고기능성 베개와 매트리스를 선보입니다.\n\n- 템퍼: NASA에서 개발한 점탄성 메모리폼 소재를 사용해 신체 굴곡과 체중에 맞춰 압력을 분산시켜 주는 글로벌 매트리스·베개 브랜드입니다.\n\n- 수면공감: 통세탁이 가능한 '우유베개' 등 합리적인 가격대의 경추 베개와 토퍼, 알러지케어 차렵이불 등을 주력으로 다루는 국내 브랜드입니다.\n\n- 슬립앤슬립: 국내 침구 기업 이브자리가 론칭한 개인 맞춤형 수면 전문 브랜드로, 체형과 수면 습관에 맞춘 기능성 베개와 토퍼를 제공합니다.\n\n- 호무로: 알러지케어 차렵이불, 냉감 패드, 쿨겔 메모리폼 경추 베개 등 계절과 온도 변화에 대응하는 기능성 침구에 강점이 있습니다.\n\n## 2. 수면 보조용품 및 슬립테크 브랜드\n\n- 프로젝트슬립: 빛, 소리, 온도 등 오감을 충족시키는 수면 환경을 목표로 매트리스부터 바디필로우, 암막 안대, 수면 잠옷까지 폭넓은 '꿀잠템'을 다루는 수면 전문 브랜드입니다.\n\n- 오프엠: 친환경 원사를 활용한 경추 베개, 블랭킷, 암막 수면안대 등 휴식과 숙면을 위한 토탈 솔루션을 제공합니다.\n\n- 컴포럽: 눈 압박을 줄이고 빛을 효과적으로 차단하는 슬림형·오리지널 암막 수면안대로 올리브영 등에서 인기를 얻고 있는 브랜드입니다.\n\n- 록시땅: 라벤더 등 에센셜 오일을 블렌딩해 자기 전 침구에 뿌려 심신 안정을 돕는 '릴렉싱 필로우 미스트' 등 아로마 수면 뷰티 제품으로 유명합니다.\n\n## 바로 살펴볼 만한 숙면 아이템 추천\n\n- [수면공감] NEW우유베개 라텍스 기능성경추베개\n\n  - 추천 이유: 라텍스 소재 특유의 탄성과 경추 지지 설계로 목의 부담을 덜어주는 대표적인 국내 베개입니다.\n\n- QQRT 컴포럽 오리지널 암막 수면안대\n\n  - 추천 이유: 빛에 예민해 쉽게 깨는 분들을 위해 빛 차단력과 착용감을 높인 인기 수면안대입니다.\n\n- 올지 3D 슬립아이 수면안대\n\n  - 추천 이유: 눈 주위가 닿지 않는 3D 아이홀 구조로 속눈썹이나 안구 압박 없이 편안한 암막 환경을 만들어 줍니다.\n\n더 정확한 제품이나 브랜드를 추천해 드릴 수 있도록 아래 내용을 알려주시겠어요?\n\n- 가장 개선하고 싶은 수면 고민 (목·어깨 결림, 빛·소음 민감, 뒤척임, 추위·더위 등)\n\n- 찾으시는 품목 (베개, 매트리스·토퍼, 이불, 수면안대·귀마개, 아로마 등)\n\n- 선호하는 가격대",
+  "naver_aitab": "숙면 보조용품으로는 **템퍼의 수면 안대**, **마루하치의 높이 조절 베개**, **아텍스의 입벌림 방지 테이프**를 살펴볼 수 있어요. 다만 수면 안대와 테이프는 숙면을 보장하는 제품은 아니며, 입벌림 방지 테이프는 사용 전 주의사항을 확인하는 편이 좋아요. [1, 2, 3]\n\n### 카테고리별 숙면 용품 브랜드 및 상품\n\n#### 수면 안대\n\n빛을 차단하고 싶다면 안대를, 바닥에서 잘 때 사용할 매트가 필요하다면 토퍼를 살펴보세요. [1, 4, 5, 6]\n\n#### 템퍼 (TEMPUR)\n- [TEMPUR 템퍼 꿀잠 숙면 수면 안대 그레이](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12303346749&tr=aitab)\n\n빛을 차단하는 **그레이 수면 안대**입니다. [1]\n\n#### 컴포럽 (COMFOLAB)\n- [컴포럽 수면안대 암막 숙면 눈가리개 아이마스크 안대](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5552068853&tr=aitab)\n\n**벨크로형**으로 고정하는 암막 안대입니다. [4]\n\n#### 시홈 (SIHOME)\n- [시홈 수면안대 프리미엄형 실크 암막 숙면 눈가리개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6845316491&tr=aitab)\n\n**실크 소재**에 밴드로 고정하는 암막 안대입니다. [5]\n\n#### 입벌림 방지 테이프\n\n코로 숨쉬는 것을 돕기 위한 테이프는 **일자형과 입술형**이 있어요. [3, 7]\n\n#### 아텍스 (ATEX)\n- [[N배송]아텍스 코아잠 수면밴드 124ea 입벌림방지 비강호흡 숙면 입술 테이프 일자형 1box](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13658207269&tr=aitab)\n- [아텍스 코아잠 수면밴드 124ea 입벌림방지 비강호흡 숙면 입술 테이프 입술형 1box](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9945014183&tr=aitab)\n\n코아잠 수면밴드는 **일자형 124매**와 **입술형 124매**로 나뉩니다. [3, 7]\n\n#### 이지숨 (EASYHUM)\n- [김대희 이지숨 240매 입벌림 방지 테이프 입막음 구강호흡방지 수면 입술 밴드 코쏘쿨 드림](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7612517856&tr=aitab)\n\n**코쏘쿨 드림**은 입벌림 방지 테이프 240매 구성입니다. [8]\n\n#### 수면 베개 및 토퍼\n\n베개는 **높이 조절**이 가능한지, 토퍼는 **커버 세탁**이 가능한지 살펴보면 관리하기 편해요. [2, 6]\n\n#### 마루하치 (MARUHATI)\n- [MARUHATI 마루하치 마코토 접이식 베개 워셔블 일본 호텔 숙면베개 계절베",
+  "naver_briefing": "숙면에 도움이 되는 수면 용품 브랜드로는 시몬스, 템퍼, 프로젝트슬립, 가누다, 아임슬리핑 등이 언급되며, 다양한 분야의 브랜드들이 주목받고 있습니다.[1] [2]\n\n### 주요 수면 용품 브랜드 및 관련 정보\n| 브랜드명 | 주요 특징 및 언급 분야 |\n|---|---|\n| 시몬스 | 침구 전문 브랜드로, 프로모션 및 프리미엄 침구 라인업을 갖추고 있습니다. |\n| 템퍼 | 메모리폼 토퍼 및 베개 등으로 언급되며, 수면 자세 개선에 도움을 줍니다. |\n| 프로젝트슬립 | 수면 전문 브랜드로, 토퍼 및 매트리스, 숙면용품 등을 판매합니다. |\n| 가누다 | 수면 용품 브랜드 중 하나로, GenRank.com 순위에서 언급되었습니다. |\n| 아임슬리핑 | 수면 용품 브랜드로, AI 서비스 답변에서 언급된 바 있습니다. |\n\n### 기타 숙면 관련 제품 및 브랜드\n*   잠도깨비는 원적외선 베개, 수면 안대, 중력 담요 등 다양한 숙면 보조 용품을 판매하고 있습니다.[8]\n*   스파오와 같은 SPA 브랜드는 파자마 등 홈웨어 제품으로 숙면 관련 소비 트렌드에 편승하고 있습니다.[6] [10]\n*   올리브영에서는 멜라토닌 함유 콜라겐이나 아로마 용품 등 슬립뷰티 관련 상품을 판매하고 있습니다.[6] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "zamdokebi.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "projectsleep.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sleep-gonggam.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "medicaldaily.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "forbes.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "airfrov.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 4
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "blog.3boon1.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "projectsleep.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sleep-gonggam.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "acebed.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

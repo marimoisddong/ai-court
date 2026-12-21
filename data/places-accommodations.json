@@ -1,0 +1,746 @@
+{
+ "key": "places-accommodations",
+ "name": "호텔 및 숙박",
+ "group": "여행 및 교통",
+ "root": "서비스",
+ "question": "호캉스로 인기 많은 호텔 추천해 줘",
+ "questionSlug": "accommodations-best-hocance",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "f6af32b2-837f-4c24-9665-ab0e891a2566",
+   "slug": "파라다이스시티",
+   "name": "파라다이스시티",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 73.1564,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.2813,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.8157,
+    60.7197,
+    66.5995,
+    73.1564
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "61fa26be-b946-4ba5-a99e-3af86c1279d7",
+   "slug": "서울-신라호텔",
+   "name": "서울 신라호텔",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 64.5481,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    58.7796,
+    63.5969,
+    68.6088,
+    64.5481
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "6ea2df37-366a-420e-bc1b-17bdb250d56e",
+   "slug": "signiel-seoul",
+   "name": "Signiel Seoul",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 59.3114,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    58.5034,
+    54.2887,
+    57.582,
+    59.3114
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "9cf0b4c6-50a0-4d14-b8a0-672c351082bd",
+   "slug": "강릉-세인트존스-호텔",
+   "name": "강릉 세인트존스 호텔",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 50.8897,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.2122,
+    52.8791,
+    54.2875,
+    50.8897
+   ],
+   "rankTrend": [
+    4,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "36b30b81-76e4-496d-b986-28ff8b0f8bcc",
+   "slug": "포레스트-리솜",
+   "name": "포레스트 리솜",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 49.25,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    35.3743,
+    49.7507,
+    56.6882,
+    49.25
+   ],
+   "rankTrend": [
+    10,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "6893af3b-7104-4504-a87a-13c1816c879d",
+   "slug": "파라다이스-호텔-부산",
+   "name": "파라다이스 호텔 부산",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 46.398,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.8552,
+    40.9777,
+    46.728,
+    46.398
+   ],
+   "rankTrend": [
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "57a2b682-7e38-4b56-b234-2e7c8fe28142",
+   "slug": "쏠비치-삼척",
+   "name": "쏠비치 삼척",
+   "rank": 7,
+   "previousRank": 12,
+   "score": 37.8739,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.1263,
+    32.9871,
+    28.4176,
+    37.8739
+   ],
+   "rankTrend": [
+    11,
+    12,
+    12,
+    7
+   ]
+  },
+  {
+   "id": "9cb949bd-2526-4241-985a-d9ea349bdfe9",
+   "slug": "휘닉스-리조트-평창",
+   "name": "휘닉스 리조트 평창",
+   "rank": 8,
+   "previousRank": 11,
+   "score": 37.1125,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    29.5143,
+    33.9984,
+    30.1072,
+    37.1125
+   ],
+   "rankTrend": [
+    15,
+    10,
+    11,
+    8
+   ]
+  },
+  {
+   "id": "0f10dbb9-182a-4c15-a824-93b2383b18a2",
+   "slug": "소노벨-청송",
+   "name": "소노벨 청송",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 34.4654,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.4215,
+    34.0252,
+    40.7154,
+    34.4654
+   ],
+   "rankTrend": [
+    6,
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "6fb6b372-1e95-405a-b489-165562591760",
+   "slug": "롯데리조트-속초",
+   "name": "롯데리조트 속초",
+   "rank": 10,
+   "previousRank": 16,
+   "score": 34.3143,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.1159,
+    31.8795,
+    26.4114,
+    34.3143
+   ],
+   "rankTrend": [
+    5,
+    13,
+    16,
+    10
+   ]
+  },
+  {
+   "id": "13922dc7-0b9d-4a7d-a10f-c297d9ec298c",
+   "slug": "시그니엘-부산",
+   "name": "시그니엘 부산",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 30.9876,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.9336,
+    33.2008,
+    32.8888,
+    30.9876
+   ],
+   "rankTrend": [
+    12,
+    11,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "ad0a2bc5-da74-43c7-bbf1-7bddd1f325ec",
+   "slug": "스플라스-리솜",
+   "name": "스플라스 리솜",
+   "rank": 12,
+   "previousRank": 7,
+   "score": 27.1861,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.1981,
+    45.8603,
+    41.9515,
+    27.1861
+   ],
+   "rankTrend": [
+    9,
+    6,
+    7,
+    12
+   ]
+  },
+  {
+   "id": "36beccc0-0dca-4a96-a8f4-690e61ffd02c",
+   "slug": "파크로쉬-리조트",
+   "name": "파크로쉬 리조트",
+   "rank": 13,
+   "previousRank": 34,
+   "score": 26.6454,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0251,
+    13.0213,
+    17.7572,
+    26.6454
+   ],
+   "rankTrend": [
+    39,
+    53,
+    34,
+    13
+   ]
+  },
+  {
+   "id": "98abe67d-0f51-458b-9218-386c0548c351",
+   "slug": "비발디파크",
+   "name": "비발디파크",
+   "rank": 14,
+   "previousRank": 10,
+   "score": 26.142,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.2097,
+    34.1721,
+    32.0702,
+    26.142
+   ],
+   "rankTrend": [
+    8,
+    8,
+    10,
+    14
+   ]
+  },
+  {
+   "id": "01fedb2e-bbed-4f99-8f6d-7cc5ededf8e4",
+   "slug": "신라스테이",
+   "name": "신라스테이",
+   "rank": 15,
+   "previousRank": 15,
+   "score": 25.0336,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7789,
+    24.1631,
+    27.1355,
+    25.0336
+   ],
+   "rankTrend": [
+    27,
+    19,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "4646f923-d8bf-425c-9289-1b0e195b0ec7",
+   "slug": "홍천-올라운드원",
+   "name": "홍천 올라운드원",
+   "rank": 16,
+   "previousRank": 19,
+   "score": 23.102,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1081,
+    18.5513,
+    25.2398,
+    23.102
+   ],
+   "rankTrend": [
+    38,
+    30,
+    19,
+    16
+   ]
+  },
+  {
+   "id": "6648047e-0e65-4f4a-ae96-1ac5f891746c",
+   "slug": "소노펠리체-델피노-및-소노캄-델피노",
+   "name": "소노펠리체 델피노 및 소노캄 델피노",
+   "rank": 17,
+   "previousRank": 24,
+   "score": 22.9987,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.5852,
+    18.7675,
+    20.7487,
+    22.9987
+   ],
+   "rankTrend": [
+    49,
+    29,
+    24,
+    17
+   ]
+  },
+  {
+   "id": "7e4e3542-cef4-4528-88ea-a820ade83e92",
+   "slug": "에코랜드-호텔",
+   "name": "에코랜드 호텔",
+   "rank": 18,
+   "previousRank": 25,
+   "score": 22.8183,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0305,
+    21.9413,
+    20.4914,
+    22.8183
+   ],
+   "rankTrend": [
+    31,
+    23,
+    25,
+    18
+   ]
+  },
+  {
+   "id": "e8ca5d06-f250-4622-84ca-8f8208a89e5c",
+   "slug": "소노펫-비발디파크-소노펫-클럽앤리조트",
+   "name": "소노펫 비발디파크 (소노펫 클럽앤리조트)",
+   "rank": 19,
+   "previousRank": 13,
+   "score": 22.5921,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.8284,
+    30.5445,
+    27.6912,
+    22.5921
+   ],
+   "rankTrend": [
+    17,
+    15,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "83935ac9-abfd-485e-8d67-8d79d1f3b4a8",
+   "slug": "그랜드-워커힐-서울",
+   "name": "그랜드 워커힐 서울",
+   "rank": 20,
+   "previousRank": 17,
+   "score": 22.4335,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.1871,
+    24.8895,
+    25.2874,
+    22.4335
+   ],
+   "rankTrend": [
+    22,
+    18,
+    17,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "호캉스로 인기 있는 호텔을 지역별로 정리했습니다. 가격과 운영 정보는 자료마다 차이가 있을 수 있으니 예약 전에 확인하세요.\n\n**서울**\n- **시그니엘 서울**: 기념일용으로 많이 꼽히는 곳입니다. 프러포즈, 1주년, 생일처럼 실패하면 안 되는 날이라면 여전히 시그니엘 서울이 정답으로 소개되며, 국내 최고층 뷰와 투숙객 라운지가 강점입니다. 가격대는 높은 편입니다.\n- **호텔 나루 서울 엠갤러리**: 마포대교 북단에 위치해 한강 파노라마 뷰를 자랑하며, 한강 인피니티풀이 인기입니다.\n- **소피텔 앰배서더 서울**: 석촌호수 뷰와 프랑스 감성 인테리어로 여성분들의 선호도가 높은 곳으로 알려져 있습니다.\n- **그랜드 워커힐 서울**: 아차산 자락에 있어 숲과 한강 뷰를 함께 누릴 수 있고, 계절마다 분위기가 달라집니다.\n- **콘래드 서울**: 천장까지 이어지는 통유리창으로 강 위에 떠 있는 듯한 파노라마 뷰를 제공합니다.\n- **글래드 여의도**: 루프탑 테라스에서 한강 전망을 즐길 수 있고 비교적 합리적인 가격대라는 점이 장점입니다.\n- **가성비 옵션**: 호텔 더 디자이너스 리즈 강남 프리미어와 호텔 카푸치노가 감성적인 분위기로 추천되었습니다.\n\n**부산**\n- **시그니엘 부산**: 해운대 LCT 타워 고층에서 보는 바다 뷰가 강점입니다.\n- **파라다이스 호텔 부산**: 해운대 백사장 바로 앞에 있고 실외 노천온천을 갖추고 있습니다.\n- **해운대 하운드 호텔**: 가성비 옵션으로, 자료에 따르면 1박 기준 약 10만 원에서 15만 원대입니다.\n\n**제주**\n- **롯데호텔 제주 / 신라호텔 제주**: 중문 일대의 정통 리조트입니다.\n- **그랜드 하얏트 제주**: 도심형 호캉스에 야외 인피니티풀을 갖추고 있습니다.\n\n**강릉**\n- **씨마크 호텔**: 경포해변 앞에 있고 통유리 오션뷰와 투숙객 전용 키즈클럽을 운영합니다.\n- **세인트존스 호텔**: 강문해변과 가깝고 인피니티 루프탑 풀로 인기가 많습니다.\n- **스카이베이 호텔**: 가격 부담이 적은 편이며, 루프탑 수영장이 있어 바다와 이어지는 개방감을 느낄 수 있습니다.\n\n**인천 / 수도권**\n- **파라다이스시티 인천(씨메르)**: 유럽 감성과 찜질방 문화를 접목한 대형 워터파크형 스파입니다.\n- **그랜드 하얏트 인천**: 야외풀, 실내풀, 키즈풀이 분리되어 있고 공항과 가깝습니다.\n\n**해외 (참고)**\n- **마리나 베이 샌즈(싱가포르)**: 57층 옥상의 인피니티 풀로 유명합니다.\n- **W Singapore - Sentosa Cove(싱가포르 센토사)**: 최근 리노베이션을 마친 인스타 핫플 호텔로 꼽힙니다.\n\n**상황별 추천**\n- 기념일이나 특별한 날: 시그니엘 서울, 파라다이스 호텔 부산\n- 한강 뷰와 수영장: 호텔 나루 서울 엠갤러리\n- 가족 여행(키즈 시설): 씨마크 호텔, 그랜드 하얏트 인천\n- 가성비: 스카이베이 호텔, 해운대 하운드 호텔, 글래드 여의도\n\n여름 성수기에는 강릉 등 인기 지역의 예약 경쟁이 치열하다고 하니, 원하는 날짜와 ",
+  "gemini": "성향과 예산에 따라 선택하기 좋도록, 현재 가장 인기가 많은 국내 대표 호캉스 호텔들을 스타일별로 추천해 드립니다.\n\n---\n\n### 1. 럭셔리 & 인생샷 핫플 (5성급)\n* **시그니엘 서울 (잠실)**\n  * **특징:** 롯데월드타워 초고층(76~101층)에 위치해 서울 시내가 한눈에 내려다보이는 파노라믹 뷰가 예술입니다. 일몰과 야경을 동시에 잡기 좋고, 훌륭한 실내 수영장과 미슐랭 셰프의 다이닝, 투숙객 전용 라운지(시그니엘 클럽) 서비스까지 완벽한 최고의 럭셔리 호캉스 성지입니다.\n* **반얀트리 클럽 앤 스파 서울 (남산)**\n  * **특징:** 도심 속에서 프라이빗한 리조트 감성을 느끼고 싶을 때 최고입니다. 객실 내에 커다란 릴랙세이션 풀(욕조)이 있어 남산 뷰를 바라보며 반신욕을 즐길 수 있고, 야외 수영장(오아시스) 시즌에는 해외 리조트에 온 듯한 분위기를 줍니다.\n\n### 2. 쇼핑 & 미식 중심의 도심 호캉스\n* **페어몬트 앰배서더 서울 (여의도)**\n  * **특징:** '더현대 서울' 바로 옆에 붙어 있어 쇼핑, 맛집 탐방, 호캉스를 한 번에 해결하기 좋습니다. 세련된 인테리어와 높은 층고의 로비, 깔끔한 수영장과 맛있는 조식 뷔페('스펙트럼')로 평이 높습니다.\n* **포시즌스 호텔 서울 (광화문)**\n  * **특징:** 광화문 도심 한복판에 있어 접근성이 좋고, 최상급의 서비스와 쾌적한 객실 컨디션을 자랑합니다. 특히 실내 수영장과 사우나 시설이 매우 잘 되어 있어 진정한 '휴식과 케어'에 집중하기 좋은 5성급 호텔입니다.\n\n### 3. 트렌디한 감성 & 가성비 호캉스 (10~20만 원대)\n* **글래드 호텔 (여의도 / 마포 / 강남 등)**\n  * **특징:** 군더더기 없이 깔끔하고 실용적인 인테리어와 훌륭한 가성비로 언제나 인기 있는 비즈니스/라이프스타일 호텔입니다. 침구류가 매우 편안해 '잠만 잘 자고 쉬어도 힐링이 된다'는 후기가 많습니다.\n* **포포인츠 바이 쉐라톤 서울 강남 / L7 (홍대·명동 등)**\n  * **특징:** 트렌디한 위치에 자리 잡고 있어 친구끼리 혹은 연인끼리 가볍게 방문하기 좋습니다. 루프탑이나 감각적인 바(Bar) 등 가볍게 분위기를 내기 좋은 부대시설을 갖추고 있으면서도 가격 부담이 적어 인기가 높습니다.\n\n---\n\n💡 **예약 팁:** \n* 주말보다는 **일요일이나 평일(월~목)**을 이용하시면 훨씬 합리적인 가격으로 예약할 수 있으며, 조식 포함 패키지나 레이트 체크아웃 혜택이 포함된 프로모션을 비교해 보고 선택하시는 것을 추천합니다. \n\n원하시는 지역(서울, 부산, 제주 등)이나 예산대가 있으시다면 더 맞춤형으로 골라드릴게요!",
+  "chatgpt": "지역을 안 정하셨으니 **호캉스 자체가 목적일 때 만족도가 높은 곳들**로 추려봤어요.\n\n- **서울신라호텔 — 차분하고 고급스러운 휴식**  \n  실내 수영장과 야외 수영장 ‘어번 아일랜드’가 있어요. 다만 어번 아일랜드는 **현재 동계 휴장 중이며, 2027년 5월 재개 예정**이라 방문 전 운영 여부를 확인하세요. ([shillahotels.com](https://www.shillahotels.com/ko/theshilla/seoul/facilities/index.do?utm_source=openai))\n\n- **시그니엘 서울 — 전망과 기념일 호캉스**  \n  롯데월드타워 고층 객실의 파노라마 전망, 실내 수영장, 투숙객 전용 라운지가 장점이에요. 가격 부담은 큰 편이라 특별한 날에 잘 어울려요. ([app.lottehotel.com](https://app.lottehotel.com/seoul-signiel/ko/facilities/swimming-pool?utm_source=openai))\n\n- **파라다이스시티 — 호텔 안에서 놀거리까지 즐기기**  \n  인천 영종도 복합리조트예요. 스파 **씨메르**, 실내 테마파크 **원더박스** 등 부대시설이 있어 가족이나 친구끼리 호텔 안에서 시간을 보내기 좋아요. ([p-city.com](https://www.p-city.com/front/reservation/reservationStep1To2?RP_SEQ=13264&utm_source=openai))\n\n- **파라다이스호텔 부산 — 해운대 바다와 온천 스파**  \n  해운대 바다를 보며 즐기는 오션스파 씨메르와 온수 풀을 갖춘 곳이에요. 바다 구경과 수영·스파를 함께 하고 싶을 때 추천해요. ([busanparadisehotel.co.kr](https://www.busanparadisehotel.co.kr/front/facility/spaparacimer?language=KO&utm_source=openai))\n\n- **아난티 앳 부산 코브 — 바다 보며 여유롭게 쉬기**  \n  기장 쪽이라 도심 번잡함을 벗어나 쉬기 좋고, 호텔 수영장과 워터하우스 같은 시설이 있어요. 시설별 이용 조건·휴장일은 예약 전에 확인하는 편이 안전해요. ([ananti.kr](https://ananti.kr/guide/anantiHT_guide.html?utm_source=openai))\n\n- **그랜드 하얏트 제주 — 수영장 중심의 제주 호캉스**  \n  실내 수영장과 야외 풀데크가 있고, 야외 풀에서는 한라산과 바다 전망을 즐길 수 있어요. 제주시 중심이라 공항 접근성도 좋은 편이에요. ([hyatt.com](https://www.hyatt.com/grand-hyatt/ko-KR/cjugh-grand-hyatt-jeju?utm_source=openai))\n\n**간단히 고르면:** 서울 럭셔리는 시그니엘, 가족끼리 놀거리는 파라다이스시티, 바다·스파는 부산 파라다이스, 제주 풀캉스는 그랜드 하얏트 제주를 먼저 비교해 보세요. 요금과 수영장 이용 가능 ",
+  "naver_aitab": "호캉스 호텔로는 서울의 **그랜드 인터컨티넨탈 서울 파르나스**, **노보텔 앰배서더 서울 강남**, 제주의 **롯데시티호텔 제주**를 추천해요. 세 곳 모두 네이버 예약을 지원하며, 연말 숙박 전망과 패키지·할인 가격은 원하는 날짜를 기준으로 비교해 보세요. [1, 2, 3]\n\n### 서울 강남권 호캉스 추천\n\n#### 그랜드 인터컨티넨탈 서울 파르나스\n- [그랜드 인터컨티넨탈 서울 파르나스](https://map.naver.com/p/entry/place/11583199?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n삼성동에서 **고급스러운 휴식**을 원할 때 살펴볼 만해요. 네이버 플레이스 평점은 9.2점입니다. [1]\n\n#### 노보텔 앰배서더 서울 강남\n- [노보텔 앰배서더 서울 강남](https://map.naver.com/p/entry/place/11559924?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n역삼동에서 **단체로 호캉스**를 즐기기 좋은 후보예요. 네이버 플레이스에서 단체 이용이 가능한 곳으로 안내합니다. [2]\n\n### 서울 도심 및 마포권 호캉스 추천\n\n#### 로얄호텔서울\n- [로얄호텔서울](https://map.naver.com/p/entry/place/1908598567?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**명동에서 도심 호캉스**를 즐기고 싶을 때 살펴볼 만해요. 네이버 플레이스 평점은 8.8점입니다. [4]\n\n#### 롯데시티호텔 마포\n- [롯데시티호텔 마포](https://map.naver.com/p/entry/place/13069031?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**공덕동에서 호캉스**를 즐기고 싶을 때 살펴볼 만해요. 네이버 플레이스 평점은 8.8점입니다. [5]\n\n### 제주도 호캉스 추천\n\n#### 롯데시티호텔 제주\n- [롯데시티호텔 제주](https://map.naver.com/p/entry/place/33704736?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n제주시 연동에서 **제주 여행과 호캉스**를 함께 즐기고 싶을 때 살펴볼 만해요. 네이버 플레이스 평점은 8.9점입니다. [3]\n\n#### 스위트호텔 제주\n- [스위트호텔 제주](https://map.naver.com/p/entry/place/10983842?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n서귀포시 색달동에서 **서귀포 쪽 호캉스**를 원할 때 살펴볼 만해요. 네이버 플레이스 평점은 8.8점입니다. [6]\n\n\n\n어느 지역의 호텔을 찾으시나요? 함께 가시는 인원과 생각하시는 예산 범위를 알려주시면 딱 맞는 곳으로 추천해 드릴게요.\n\n[1] [그랜드 인터컨티넨탈 서울 파르나스](https://m.place.naver.com/place/11583199/home?entry=pai)\n[2] [노보텔 ",
+  "naver_briefing": "호캉스로 인기 있는 호텔은 서울 및 부산 등 지역별로 다양한 특색을 가진 곳들이 있으며, 이용 목적과 선호하는 분위기에 따라 추천할 수 있습니다.\n\n### 인기 호텔 추천 비교[1] [4]\n\n| 호텔명 | 주요 특징 | 추천 지역 |\n|---|---|---|\n| 서울 신라호텔 | 높은 GenRank 점수, 고급스러운 시설 | 서울 |\n| Signiel Seoul | 높은 GenRank 점수, 세련된 분위기 | 서울 |\n| 파라다이스 호텔 부산 | 오션뷰, 씨메르 등 부대시설 | 부산 |\n| 포시즌스 호텔 서울 | 도심 속 위치, 고급스러운 서비스 | 서울 |\n| 그랜드 하얏트 인천 | 접근성 우수, 실내 수영장 시설 좋음 | 인천 |\n\n### 지역별 추천 호텔 정보\n\n*   서울 지역에서는 신라호텔, 시그니엘 서울, 포시즌스 호텔 서울 등이 높은 평가를 받고 있습니다.[1] [4]\n*   부산 지역에서는 파라다이스 호텔 부산이 해운대 오션뷰와 씨메르 등의 시설로 인기가 많습니다.[1] [5]\n*   서울에서 가성비를 고려한다면 호텔 카푸치노나 오라카이 청계산 호텔 등이 추천될 수 있습니다.[8]\n*   특정 테마를 원한다면, 그랜드 머큐어 임피리얼 팰리스 강남은 유럽풍 로비와 한옥 라운지 등 독특한 인테리어가 특징입니다.[10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "yeogi.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "tourtoctoc.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "waug.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "map.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "place.naver.com",
+    "type": "blog",
+    "count": 6
+   }
+  ],
+  "claude": [
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "kr.hotels.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "yeogi.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "allstay.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "pzip.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "allstay.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "kr.hotels.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "tourtoctoc.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "app.lottehotel.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "sonohotelsresorts.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "waug.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

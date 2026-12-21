@@ -1,0 +1,737 @@
+{
+ "key": "products-electronics-tvs",
+ "name": "TV 및 디스플레이",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "75인치 이상 대형 TV 추천해 줘",
+ "questionSlug": "electronics-tvs-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "473552d3-38cd-4438-b057-bd855b390ab5",
+   "slug": "samsung-s95h-oled",
+   "name": "Samsung S95H OLED",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 56.7414,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    21.7532,
+    34.3479,
+    45.3404,
+    56.7414
+   ],
+   "rankTrend": [
+    9,
+    3,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "eabfe852-1e3e-4a52-a035-bec7d8817d5f",
+   "slug": "asus-proart-pa279crv-2",
+   "name": "ASUS ProArt PA279CRV",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 45.354,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    26.47,
+    35.6155,
+    43.3998,
+    45.354
+   ],
+   "rankTrend": [
+    5,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "0308fb78-2133-4b08-9ea2-1a58fead8f6c",
+   "slug": "lg-스탠바이미-2",
+   "name": "LG 스탠바이미 2",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 42.0054,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.375,
+    34.4448,
+    43.2594,
+    42.0054
+   ],
+   "rankTrend": [
+    3,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "388c1236-afdc-4f3b-a551-eeb8a5de6051",
+   "slug": "lg-oled-evo-g6-2026년형",
+   "name": "LG OLED evo G6 (2026년형)",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 28.9058,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    5.3617,
+    13.395,
+    19.8757,
+    28.9058
+   ],
+   "rankTrend": [
+    110,
+    28,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "2b16741f-fca7-40d1-8acd-5fb99ab59183",
+   "slug": "lg-스탠바이미-2-max-32형",
+   "name": "LG 스탠바이미 2 Max 32형",
+   "rank": 5,
+   "previousRank": 7,
+   "score": 28.184,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.0125,
+    22.7449,
+    19.5694,
+    28.184
+   ],
+   "rankTrend": [
+    4,
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "id": "944ce1c8-af58-41fa-910f-30f798d6796a",
+   "slug": "hisense-u8qg-2",
+   "name": "Hisense U8QG",
+   "rank": 6,
+   "previousRank": 16,
+   "score": 19.9761,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9895,
+    13.7436,
+    16.387,
+    19.9761
+   ],
+   "rankTrend": [
+    24,
+    24,
+    16,
+    6
+   ]
+  },
+  {
+   "id": "84b79194-1f4d-4b40-862f-0f9fc0a304d9",
+   "slug": "dell-ultrasharp-u2725qe",
+   "name": "Dell UltraSharp U2725QE",
+   "rank": 7,
+   "previousRank": 32,
+   "score": 19.7344,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    15.8907,
+    10.9333,
+    12.2873,
+    19.7344
+   ],
+   "rankTrend": [
+    23,
+    42,
+    32,
+    7
+   ]
+  },
+  {
+   "id": "539f34e4-a8ba-4467-ab5a-714ec9d8b801",
+   "slug": "삼성-75인치-미니-led-ku75mh75afxkr",
+   "name": "삼성 75인치 미니 LED KU75MH75AFXKR",
+   "rank": 8,
+   "previousRank": 12,
+   "score": 19.7179,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    28.2664,
+    17.7385,
+    17.6123,
+    19.7179
+   ],
+   "rankTrend": [
+    2,
+    13,
+    12,
+    8
+   ]
+  },
+  {
+   "id": "43f0cd70-daec-4b23-b993-6c1186e56461",
+   "slug": "dell-ultrasharp",
+   "name": "Dell UltraSharp",
+   "rank": 9,
+   "previousRank": 5,
+   "score": 19.5,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2654,
+    19.0154,
+    23.5,
+    19.5
+   ],
+   "rankTrend": [
+    35,
+    9,
+    5,
+    9
+   ]
+  },
+  {
+   "id": "f8793854-8666-4f05-a7f0-646d86ca0747",
+   "slug": "sony-bravia-8-ii",
+   "name": "Sony BRAVIA 8 II",
+   "rank": 10,
+   "previousRank": 30,
+   "score": 19.0428,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2414,
+    6.8667,
+    12.7696,
+    19.0428
+   ],
+   "rankTrend": [
+    49,
+    80,
+    30,
+    10
+   ]
+  },
+  {
+   "id": "f866b225-e5b1-4024-aca5-4c8a9608df06",
+   "slug": "lg-c6",
+   "name": "LG C6",
+   "rank": 11,
+   "previousRank": 21,
+   "score": 18.8062,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    10.0165,
+    10.6011,
+    14.5024,
+    18.8062
+   ],
+   "rankTrend": [
+    40,
+    44,
+    21,
+    11
+   ]
+  },
+  {
+   "id": "1ce6d5ce-9811-4581-a5a0-977d030aecb1",
+   "slug": "삼성-무빙스타일-m7-43형",
+   "name": "삼성 무빙스타일 M7 43형",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 18.75,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0323,
+    25.0727,
+    17.3039,
+    18.75
+   ],
+   "rankTrend": [
+    16,
+    5,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "5a3913f5-0b9d-450e-a373-40fb9d173c70",
+   "slug": "삼성-ls27hg310",
+   "name": "삼성 LS27HG310",
+   "rank": 13,
+   "previousRank": 26,
+   "score": 18.6773,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    7.0205,
+    13.7006,
+    13.7611,
+    18.6773
+   ],
+   "rankTrend": [
+    77,
+    25,
+    26,
+    13
+   ]
+  },
+  {
+   "id": "451da6d8-e22b-4d8b-acd5-8be49e46729b",
+   "slug": "삼성-85인치-미니-led-ku85mh75afxkr",
+   "name": "삼성 85인치 미니 LED KU85MH75AFXKR",
+   "rank": 14,
+   "previousRank": 43,
+   "score": 18.6444,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    2.6902,
+    9.3244,
+    10.8712,
+    18.6444
+   ],
+   "rankTrend": [
+    274,
+    49,
+    43,
+    14
+   ]
+  },
+  {
+   "id": "eeef3cec-2d58-44b4-bff3-6531a6586178",
+   "slug": "samsung-smart-monitor-m7",
+   "name": "Samsung Smart Monitor M7",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 18.4945,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    20.2197,
+    14.6394,
+    17.1685,
+    18.4945
+   ],
+   "rankTrend": [
+    11,
+    19,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "6d5d8ccb-8e22-4bd1-adbc-1970ccc1bc1a",
+   "slug": "apple-studio-display-27-inch",
+   "name": "Apple Studio Display (27-inch)",
+   "rank": 16,
+   "previousRank": 11,
+   "score": 17.9224,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.1837,
+    19.007,
+    18.0244,
+    17.9224
+   ],
+   "rankTrend": [
+    12,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "id": "bb28afa8-053b-4d1c-b8e7-6bd68f067ea4",
+   "slug": "tcl-qm6k-2",
+   "name": "TCL QM6K",
+   "rank": 17,
+   "previousRank": 8,
+   "score": 17.4588,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4741,
+    12.2105,
+    19.5348,
+    17.4588
+   ],
+   "rankTrend": [
+    32,
+    33,
+    8,
+    17
+   ]
+  },
+  {
+   "id": "4e0c30e8-82c4-4685-888b-ad44bfc764ef",
+   "slug": "tcl-65c7l",
+   "name": "TCL 65C7L",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 16.9196,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.25,
+    21,
+    14.75,
+    16.9196
+   ],
+   "rankTrend": [
+    26,
+    7,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "29ae393a-a054-47c9-8628-8f5aa04945f4",
+   "slug": "msi-mp242l850",
+   "name": "MSI MP242L850",
+   "rank": 19,
+   "previousRank": 33,
+   "score": 15.7029,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4588,
+    7.3019,
+    12.0519,
+    15.7029
+   ],
+   "rankTrend": [
+    85,
+    74,
+    33,
+    19
+   ]
+  },
+  {
+   "id": "ec8a583c-6d36-4a49-8282-1b770c540849",
+   "slug": "asus-proart-2",
+   "name": "ASUS ProArt",
+   "rank": 20,
+   "previousRank": 10,
+   "score": 15.626,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.8309,
+    10.6592,
+    18.1228,
+    15.626
+   ],
+   "rankTrend": [
+    97,
+    43,
+    10,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "75인치 기준으로 예산별 추천을 정리했습니다. 85인치 이상 모델에 대한 정보는 검색 결과에 많지 않아서 뒤에 따로 적었습니다. 가격은 2026년 7월 쿠팡 기준이라 구매 전에 현재 가격을 다시 확인하세요.\n\n**예산별 추천**\n\n- **가성비: 아바 75인치 4K HDR (2026년형)**: 2026년 7월 쿠팡 기준 약 60만 원대로, 예산을 가장 낮출 수 있는 선택입니다. 세컨드 TV나 예산 우선 구매에 적합합니다. 2026년 7월 6일 쿠팡 기준으로 중소기업 모델이 59만 9,000원부터 시작합니다.\n- **균형형: 삼성 QLED 75Q7F**: 114만 원대로, 예능·스포츠·OTT 위주로 보신다면 무난합니다. 예능·스포츠·OTT 위주 시청이라면 75인치의 몰입감을 가장 합리적인 가격에 누리는 선이다.\n- **프리미엄 추천: 삼성 Neo QLED 75QN70F**: 187만 원대입니다. 한 기사는 75인치는 화면의 장점과 단점을 모두 확대하는 사이즈라서, 크기에 투자하기로 한 이상 패널에서 물러서지 않는 쪽이 후회가 적다고 설명하며 이 모델을 하나만 고른다면 꼽았습니다.\n- **화질 최우선: TCL 75C8L (Mini LED)**: 269만 원대로 가장 비싸지만, 화질 스펙을 가장 중시하는 분께 맞습니다.\n\n**해외 전문 리뷰 기준 (참고)**\n\n- 미드레인지 추천으로 Hisense 75U7SG가 꼽혔습니다. The Hisense 75U7SG is the strongest balanced midrange choice in the cited testing. 다만 시야각이 좁다는 단점이 있습니다.\n- 예산형으로는 TCL 75QM6K가 언급되었는데, 밝기가 다소 어둡고 색감이 덜 선명하다는 단점이 지적되었습니다.\n- 화질이 최고 수준인 제품으로는 LG와 삼성의 77인치 OLED가 비교 대상으로 올라와 있습니다.\n\n**85인치 이상을 찾으신다면**\n\n- 삼성 85인치 제품과 LG 85인치 TV가 가성비 대화면 후보로 소개된 자료가 있었습니다. 다만 2024년형 등 구형 모델이 섞여 있어 최신 모델인지 확인이 필요합니다.\n- 프리미엄 OLED 제품도 있지만, 검색 결과에서는 구체적인 85인치 모델 정보를 찾지 못했습니다.\n\n**구매 전 체크포인트**\n\n- 75인치는 패널 품질이 크기만큼 잘 드러납니다. 시청 거리가 약 3m 이상인 거실이라면 패널 등급을 높이는 쪽이 만족도가 높습니다.\n- 설치 방식(방문설치, 벽걸이, 스탠드)과 설치비 포함 여부도 확인하세요. 제품 가격 차이보다 설치비가 더 크게 나는 경우도 있습니다.\n- 밝은 거실이라면 Mini LED나 Neo QLED 계열이 밝기 면에서 유리합니다.\n\n시청 환경(거실 크기, 시청 거리, 주로 보는 콘텐츠: 게임, 영화, 스포츠 등)과 예산을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "75인치 이상 대형 TV는 최근 가격 진입 장벽이 낮아지면서 거실 가전의 표준으로 자리 잡았습니다. 다만 같은 75~85인치라도 **패널 기술(OLED, 미니 LED, 일반 LED)과 화질 처리 엔진**에 따라 가격이 100만 원 미만부터 수백만 원까지 큰 차이를 보입니다. \n\n예산과 시청 성향에 맞춰 가장 많이 추천되는 제품군을 정리해 드립니다.\n\n---\n\n### 1. 가성비 & 일상 시청용 (예산: 80만 ~ 130만 원대)\n*주로 지상파 방송, 유튜브, 넷플릭스 등 일반적인 콘텐츠를 편하게 즐기는 경우에 적합합니다.*\n\n* **삼성전자 크리스탈 UHD 시리즈 (예: DU8000 / U8000 계열)**\n  * **특징:** 국내 대기업 브랜드의 안정적인 A/S와 준수한 스마트 플랫폼(Tizen)을 누릴 수 있는 가장 대중적인 보급형 모델입니다. \n  * **추천 대상:** 복잡한 화질 스펙보다는 확실한 대기업 브랜드와 무난한 화질, 편리한 조작을 원하시는 부모님 댁이나 실속파 사용자.\n* **중소기업 / 가성비 QLED (예: 샤오미 TV A Pro 75, TCL 등)**\n  * **특징:** 70~100만 원대 파격적인 예산으로 구글 TV OS와 퀀텀닷(QLED) 색감을 챙길 수 있습니다.\n  * **추천 대상:** 예산을 최대한 아끼면서 OTT 중심의 스마트 기능을 대화면으로 즐기고 싶은 분.\n\n---\n\n### 2. 화질과 성능의 균형, 미니 LED & QNED (예산: 150만 ~ 250만 원대)\n*빛을 세밀하게 조절하는 로컬 디밍 기술이 들어가 어두운 장면과 밝은 장면의 대비가 뚜렷하며, 스포츠나 게임용으로도 좋습니다.*\n\n* **삼성 Neo QLED / 미니 LED 라인업 (예: QN70 / MH 계열)**\n  * **특징:** 촘촘한 미니 LED 백라이트와 삼성의 뛰어난 업스케일링 화질 엔진이 탑재되어 저화질 영상도 선명하게 보정해 줍니다. 밝은 거실에서도 화면 번짐이 적습니다.\n* **LG QNED 시리즈 (예: QNED65 / QNED85 계열)**\n  * **특징:** 나노셀 기술과 퀀텀닷 물질을 동시에 사용하여 풍부하고 자연스러운 색감을 보여줍니다. webOS를 탑재해 리모컨 조작과 직관적인 UI가 장점입니다.\n* **TCL 미니 LED 시리즈 (예: C765 / U7 계열)**\n  * **특징:** 가성비 미니 LED 시장의 강자로, 144Hz 고주사율과 뛰어난 로컬 디밍 성능을 갖춰 콘솔 게임(PS5 등)이나 스포츠 시청 가성비 끝판왕으로 불립니다.\n\n---\n\n### 3. 최고급 화질 지향, 프리미엄 (예산: 300만 원 이상)\n* **LG전자 OLED evo 시리즈 (예: C6 / G6 계열)**\n  * **특징:** 완벽한 블랙(Black) 표현과 무한대의 명암비를 보여주는 압도적인 화질의 유기발광다이오드 TV입니다. 영화 감상이나 어두운 환경에서의 몰입감이 독보적입니다.\n\n---\n\n### 💡 구매 전 꼭 확인해야 할 체크포인트\n\n1. **\"75인치 살까, 85인치 살까?\" (고민된다면)**\n   * 소파",
+  "chatgpt": "75인치 이상이면 **시청 거리 2.3~2.5m부터 75~85인치가 무난**하고, 85인치는 화면이 더 시원하지만 설치 공간과 배송 경로도 꼭 확인해야 해요. ([samsung.com](https://www.samsung.com/sec/tvs/tv-buying-guide/find-right-tv-size-for-each-room/))\n\n### 용도별 추천\n\n- **가성비 1순위 — 삼성 85형 KU85MH75AFXKR**\n  - 85인치 4K Mini LED 모델.\n  - 최근 판매가가 **약 186만 원**으로 확인돼, 큰 화면을 합리적인 가격에 원할 때 추천해요. ([ssg.com](https://www.ssg.com/item/itemView.ssg?itemId=1000850229403&salestrNo=6005&siteNo=6004))\n\n- **밝은 거실·스포츠·게임 — LG 85형 85QNED92AGA**\n  - 85인치 Mini LED, 4K, **120Hz·VRR 최대 144Hz** 지원.\n  - 움직임이 많은 스포츠나 콘솔 게임까지 고려한다면 좋은 선택이에요. 판매가는 확인 당시 **약 346만 원대**였어요. ([lge.co.kr](https://www.lge.co.kr/product/tvs/85qned92aga-wall?sKwd=+QNED+TV&sRank=7&sTab=unit_product_list))\n\n- **삼성 선호·한 단계 좋은 화질 — 삼성 85형 KQ85QNH70AFXKR**\n  - 2026년형 Neo QLED 모델.\n  - 삼성닷컴의 카드 혜택 적용 예상가가 **약 259만 원**, 쿠폰·카드 조건에 따라 달라질 수 있어요. ([samsung.com](https://www.samsung.com/sec/tvs/neo-qled-4k-qnh70-d2c/KQ85QNH70AFXKR/?utm_source=openai))\n\n- **영화 화질 최우선 — LG OLED 83형 OLED83C6SNA**\n  - 85인치는 아니지만, 83인치 OLED라 **검은색 표현과 명암비**를 중시할 때 후보로 추천해요.\n  - 다만 위 LCD/Mini LED 모델보다 가격대가 높은 프리미엄 선택지예요. ([lge.co.kr](https://www.lge.co.kr/product/tvs/oled83c6sna-stand?modelId=MD10770855&pdpType=PURCHASE&sKwd=%EC%98%AC%EB%A0%88%EB%93%9C+TV+%EC%8A%A4%ED%83%A0%EB%93%9C&sRank=17&sTab=unit_product_list))\n\n**제일 무난한 선택은 삼성 85형 KU85MH75AFXKR**, 게임을 자주 하거나 120Hz 이상이 중요하면 **LG 85QNED92AGA** 쪽을 먼저 보세요. 가격은 행사·카드 할인에 따라 변동되고, 벽걸이 설치비나 추가 설치 조건도 결제 전에 확인하는 게 좋아요.\n\n예산이 **200만 원대 / 300만 원대 / 500만 원 이상** 중 어디인지, 그리고 주로 영화·방송·게임 중 뭘",
+  "google_aio": "국내 기준 75인치 이상 대형 TV는 [강조 표시 시작] 최상위 화질·몰입감이면 77~83인치 OLED, 밝은 거실과 균형·가성비면 75~85인치 미니 LED(Neo QLED/QNED)\n\n## 프리미엄 OLED (영화·OTT·게이밍 몰입감)\n\n- LG전자 올레드 evo AI OLED77C6FNA: 2026년형 77인치 라인업으로, 자발광 패널 기반의 깊은 블랙과 인공지능 화질 처리가 강점인 주력 OLED 모델입니다.\n\n- LG전자 올레드 evo AI OLED83C6KNA: 83인치 대형 화면으로 OLED 화질을 체감하고 싶을 때 선택하기 좋은 모델입니다. (반사 저감과 최상위 밝기·프로세서를 중시한다면 G6 계열도 함께 비교해 볼 만합니다.)\n\n## 미니 LED · Neo QLED (밝은 거실·스포츠·번인 부담 완화)\n\n- 삼성전자 Neo QLED KQ75QNH80AFXKR: 75인치 144Hz급 사양을 갖춘 2026년형 Neo QLED 라인업으로, 시청 거리 약 2.5m 내외 거실이나 밝은 공간에서 균형 잡힌 선택지입니다.\n\n- 삼성전자 Neo QLED KQ85QNH80AFXKR: 시청 거리 3m 이상 거실에 어울리는 85인치 모델로, 가족 단위 스포츠·영화 시청에 맞춘 크기입니다.\n\n- 삼성전자 Mini LED KU75MH80AFXKR: NQ4 AI Gen2 프로세서와 144Hz VRR을 내세운 75인치 미니 LED 라인업으로, 플래그십 대비 가격 부담을 줄이려는 경우 후보가 됩니다.\n\n## 가성비 · 실속형 대형 (방송 위주·예산 우선)\n\n- 삼성전자 Crystal UHD KU75UH8000FXKR: 75인치 화면을 비교적 낮은 예산으로 들이고 싶을 때 거론되는 기본형 라인업입니다.\n\n- TCL 75C765: 미니 LED 계열을 합리적인 가격대로 노릴 때 비교 대상이 되는 모델입니다.\n\n## 구매 전 체크 포인트\n\n- 시청 거리·동선: 75~77인치는 2.3~2.7m 내외, 85인치 이상은 2.8~3m 이상에서 체감이 좋고, 85인치 이상은 엘리베이터·현관·벽면 폭 확인이 필요합니다.\n\n- 주사율·패널 확인: 같은 시리즈명이라도 인치나 세부 번호에 따라 주사율·프로세서 차이가 날 수 있어 최종 모델 코드를 확인하는 편이 안전합니다.\n\n- 국내 유통 채널별 사양·재고는 다나와 2026년형 TV 패널·삼성/LG 라인업 총정리 _8agma9WPBPSh5NoP0cf0oAU_32 나 삼성전자 2026 라인업 가이드 _8agma9WPBPSh5NoP0cf0oAU_33 에서 비교할 수 있습니다.\n\n대형 TV 크기별 체감 차이와 2026년 라인업별 선택 기준을 영상으로 먼저 훑어보고 싶다면 아래 비교 영상을 참고해 보세요:\n\n원하는 예산대, 거실 시청 거리, 주용도(OTT·영화, 스포츠, 게임, 지상파)를 알려주시면 후보를 2~3개로 좁혀 드릴게요.",
+  "naver_aitab": "75인치 이상 TV로는 **삼성 Neo QLED KQ75QNH70AFXKR**, **삼성 미니 LED KU75MH75AFXKR**, **LG 나노셀 75NANO90ABA**를 추천해요. 세 모델 모두 4K 해상도이며, 검색된 가격은 각각 227만 9천 원, 169만 9천 원, 156만 9천 원입니다. [1, 2, 3]\n\n### 삼성 Neo QLED 및 미니 LED 모델 특징\n\n#### 삼성 Neo QLED 75인치 (KQ75QNH70AFXKR)\n- [삼성 Neo QLED 189cm(75인치) TV KQ75QNH70AFXKR 스탠드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13273697722&tr=aitab)\n\n**퀀텀 AI 프로세서**를 탑재했고, 4K 업스케일링과 HDR10 Plus를 지원합니다. 게임을 즐긴다면 가변 주사율과 자동 저지연 모드도 지원해요. [1]\n\n#### 삼성 미니 LED 75인치 (KU75MH75AFXKR)\n- [삼성 Mini LED TV 189cm(75인치) KU75MH75AFXKR 스탠드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13274089183&tr=aitab)\n\n**미니 LED 프로세서 4K**를 탑재한 2026년형 모델입니다. Neo QLED보다 검색 가격이 낮고, 스탠드를 제외한 무게는 21.6kg으로 두 삼성 모델 중 가장 가벼워요. [2, 1]\n\n### LG 나노셀 및 나노 4K UHD 모델 특징\n\n#### LG 나노셀 AI TV 75인치 (75NANO90ABA)\n- [LG 나노셀 AI TV 75NANO90ABA 189cm(75인치), 벽걸이형](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12460288211&tr=aitab)\n\n**로컬 디밍**을 지원하는 LED TV로, 화면의 밝은 부분과 어두운 부분을 나눠 빛을 조절합니다. 게임용으로는 가변 주사율과 자동 저지연 모드를 지원해요. [3]\n\n#### LG 나노 4K UHD 85인치 (85NU850BENA)\n- [LG NANO 4K UHD AI 축구 대형 TV 85NU850BENA 1등급 214cm(85인치), 스탠드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13296366672&tr=aitab)\n\n75인치보다 더 큰 화면을 원한다면 **85인치**인 이 모델이 후보입니다. 알파7 AI 프로세서 9세대와 웹OS 26을 탑재했고, 에어플레이와 구글캐스트를 지원해요. [4]\n\n### 가성비 및 구글 TV 기반 모델\n\n#### 삼성 크리스탈 UHD 75인치 (U8000F)\n- [삼성 크리스탈 UHD U8000F 4K 스마트 TV](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13192701899&tr=aitab)\n\n**80만 원대에서",
+  "naver_briefing": "75인치 이상 대형 TV를 선택할 때는 시청 환경, 원하는 화질 수준, 그리고 예산을 종합적으로 고려하는 것이 중요합니다.\n\n### 대형 TV 선택 시 고려 사항\n*   화질 및 기능: QLED나 Mini LED와 같은 고급 패널 기술은 색 재현력과 명암비를 높여주며, 4K UHD는 기본적인 해상도입니다.[4] [5]\n*   시청 거리 및 공간: TV와 소파 사이의 거리가 중요하며, 75인치와 85인치 모델은 권장 시청 거리가 다릅니다.[1] [2]\n*   설치 및 구매: 대형 TV는 배송 및 설치 경로, 벽면 상태 등을 미리 확인해야 하며, 온라인 공식 판매처가 단품 구매 시 저렴할 수 있습니다.[1] [2]\n\n### 주요 모델 및 특징 비교[9] [10]\n| 구분 | 추천 대상 | 주요 특징 | 가격대 (참고) |\n| :--- | :--- | :--- | :--- |\n| 삼성 UHD 75형 | 화질보다 크기를 우선시하는 분 | 4K UHD, Tizen OS, 삼성 Knox 보안 | 100만 원대 |\n| 삼성 UHD 85형 | 거실 크기가 넉넉한 분 | 4K UHD, Tizen OS, 대형 화면 | 150만 원 내외 |\n| 삼성 더 프레임 75/85인치 | 인테리어를 중시하는 분 | 액자형 디자인, 매트 디스플레이, 144Hz 지원 | - |\n| LG 미니 RGB EVO 86형 | 최고급 대형 TV를 찾는 분 | 화려하고 선명한 색감, 대형 화면 | 300만 원대 |\n\n### TV 종류별 특징 요약\n*   가성비 모델: 100만 원 초반대의 삼성 크리스탈 UHD 75인치 TV는 가성비가 좋으며 HDR 템플러스를 지원합니다.[7]\n*   프리미엄 모델: QLED나 Mini LED 모델은 일반 UHD보다 풍부한 색감과 뛰어난 화질을 제공하며, 영화나 스포츠 감상에 적합합니다.[5] [8]\n*   패널 비교: OLED는 검은색 표현이 깊고 QLED는 밝기가 강점이 있어, 시청 환경에 따라 적합한 패널이 다를 수 있습니다.[6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "dailycomein.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "bohumpixel.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "lge.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "plan.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "bohumpixel.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "lge.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "asus.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "ovrclock.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

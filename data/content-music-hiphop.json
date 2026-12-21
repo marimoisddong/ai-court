@@ -1,0 +1,772 @@
+{
+ "key": "content-music-hiphop",
+ "name": "힙합 및 랩 아티스트",
+ "group": "음악 아티스트",
+ "root": "인물",
+ "question": "국내 힙합 레전드 래퍼 누구야?",
+ "questionSlug": "music-hiphop-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d3247da5-93de-4f56-8bbf-9ebce1d93548",
+   "slug": "빈지노",
+   "name": "빈지노",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 175.0095,
+   "mentionRate": 0.525,
+   "byModel": {
+    "chatgpt": 0.45,
+    "naver_briefing": 0.6,
+    "claude": 0.45,
+    "gemini": 0.55,
+    "google_aio": 0.5,
+    "naver_aitab": 0.6
+   },
+   "trend": [
+    146.2277,
+    167.9251,
+    160.8504,
+    175.0095
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "08a9e2e6-2721-4471-89de-d24dbd031849",
+   "slug": "이센스",
+   "name": "이센스",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 152.4867,
+   "mentionRate": 0.4,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.65,
+    "claude": 0.25,
+    "gemini": 0.45,
+    "google_aio": 0.3,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    117.8685,
+    129.5851,
+    146.5804,
+    152.4867
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "17ccf6d3-32b4-4a73-8d83-eda8327fcb8e",
+   "slug": "켄드릭-라마",
+   "name": "켄드릭 라마",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 127.4827,
+   "mentionRate": 0.4333,
+   "byModel": {
+    "chatgpt": 0.45,
+    "naver_briefing": 0.25,
+    "claude": 0.6,
+    "gemini": 0.35,
+    "google_aio": 0.55,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    123.0596,
+    121.6984,
+    117.2898,
+    127.4827
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "b0934205-ed45-42a9-acd3-96c12eeaa46b",
+   "slug": "다이나믹-듀오",
+   "name": "다이나믹 듀오",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 114.1876,
+   "mentionRate": 0.35,
+   "byModel": {
+    "chatgpt": 0.3,
+    "naver_briefing": 0.45,
+    "claude": 0.4,
+    "gemini": 0.25,
+    "google_aio": 0.4,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    86.2521,
+    96.925,
+    116.7053,
+    114.1876
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "887311da-59fd-4c34-a611-284db94bd4a2",
+   "slug": "에픽하이",
+   "name": "에픽하이",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 95.1119,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.2,
+    "claude": 0.35,
+    "gemini": 0.3,
+    "google_aio": 0.3,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    79.8493,
+    87.6369,
+    100.4988,
+    95.1119
+   ],
+   "rankTrend": [
+    6,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "32ea7f87-31f0-4b1b-84fd-f6ce71105b40",
+   "slug": "에미넴",
+   "name": "에미넴",
+   "rank": 6,
+   "previousRank": 9,
+   "score": 81.7499,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.05,
+    "claude": 0.5,
+    "gemini": 0.3,
+    "google_aio": 0.35,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    75.8712,
+    75.676,
+    73.4686,
+    81.7499
+   ],
+   "rankTrend": [
+    7,
+    7,
+    9,
+    6
+   ]
+  },
+  {
+   "id": "cd8602da-f5a2-40ae-8828-7a46b5d3ab28",
+   "slug": "nas-2",
+   "name": "Nas",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 81.5569,
+   "mentionRate": 0.2583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.55,
+    "gemini": 0.2,
+    "google_aio": 0.35,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    84.617,
+    84.6764,
+    83.0107,
+    81.5569
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fc875786-f97f-4b60-9ced-998f5528bb90",
+   "slug": "타블로",
+   "name": "타블로",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 73.4751,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.35,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    69.384,
+    73.9163,
+    80.3077,
+    73.4751
+   ],
+   "rankTrend": [
+    9,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "075f39b5-8d77-4763-9e67-64ce146dbcbe",
+   "slug": "에피",
+   "name": "에피",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 72.4145,
+   "mentionRate": 0.1833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.05,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    63.3306,
+    72.3853,
+    77.5458,
+    72.4145
+   ],
+   "rankTrend": [
+    11,
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "03ccec6e-9d51-44c4-a715-a56cc3791b75",
+   "slug": "jay-z-2",
+   "name": "JAY-Z",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 66.7415,
+   "mentionRate": 0.1833,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    67.1243,
+    62.7374,
+    62.6137,
+    66.7415
+   ],
+   "rankTrend": [
+    10,
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "0446b022-47ea-493e-ba6a-8dfdf087eb78",
+   "slug": "verbal-jint",
+   "name": "Verbal Jint",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 64.022,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.15,
+    "gemini": 0.3,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    55.1164,
+    54.7472,
+    60.8681,
+    64.022
+   ],
+   "rankTrend": [
+    17,
+    18,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "68acbb7f-783c-45a4-ba92-4bf463ced380",
+   "slug": "sik-k",
+   "name": "Sik-K",
+   "rank": 12,
+   "previousRank": 18,
+   "score": 60.0587,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.3,
+    "claude": 0.35,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    58.1611,
+    65.5221,
+    58.845,
+    60.0587
+   ],
+   "rankTrend": [
+    15,
+    11,
+    18,
+    12
+   ]
+  },
+  {
+   "id": "74ef03d4-df3c-41f0-a9e4-d35904a512c5",
+   "slug": "칸예-웨스트",
+   "name": "칸예 웨스트",
+   "rank": 13,
+   "previousRank": 10,
+   "score": 58.9887,
+   "mentionRate": 0.2167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.3,
+    "gemini": 0.4,
+    "google_aio": 0,
+    "naver_aitab": 0.35
+   },
+   "trend": [
+    59.9623,
+    59.4977,
+    63.8816,
+    58.9887
+   ],
+   "rankTrend": [
+    14,
+    16,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "90991eb2-d288-4fbd-a187-26cc85b7ccde",
+   "slug": "2dayellow",
+   "name": "2DaYellow",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 58.7954,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    56.755,
+    61.8347,
+    60.8463,
+    58.7954
+   ],
+   "rankTrend": [
+    16,
+    15,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "5f958d9e-1522-4075-a35b-aff3bbdd6d13",
+   "slug": "tupac-shakur-2",
+   "name": "Tupac Shakur",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 58.4916,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    61.8864,
+    64.1514,
+    60.4853,
+    58.4916
+   ],
+   "rankTrend": [
+    12,
+    12,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "6f62937c-3b98-4901-ac1e-60a2117c06b1",
+   "slug": "개코",
+   "name": "개코",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 58.1376,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.25,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    60.2415,
+    62.2859,
+    61.603,
+    58.1376
+   ],
+   "rankTrend": [
+    13,
+    14,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "2ad42cd7-b83d-4127-a7ba-5ee065ec236d",
+   "slug": "tiger-jk-south-korean-rapper",
+   "name": "Tiger JK",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 57.9811,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.05,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    70.4264,
+    68.5269,
+    60.7769,
+    57.9811
+   ],
+   "rankTrend": [
+    8,
+    10,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "24ee4890-c486-44a6-bff3-ed4fe4764503",
+   "slug": "마브",
+   "name": "마브",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 53.694,
+   "mentionRate": 0.1417,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    53.7598,
+    58.3139,
+    59.3674,
+    53.694
+   ],
+   "rankTrend": [
+    18,
+    17,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "2e5a46b5-54a7-4535-ab5e-84c1f2fc1ff7",
+   "slug": "드레이크",
+   "name": "드레이크",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 50.6577,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.25,
+    "google_aio": 0.15,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    50.2984,
+    50.5629,
+    48.9911,
+    50.6577
+   ],
+   "rankTrend": [
+    19,
+    19,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "997dbe8b-9eac-4fbe-bda8-be51e4f2f66b",
+   "slug": "넉살",
+   "name": "넉살",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 47.3548,
+   "mentionRate": 0.1417,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.05,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    46.6763,
+    46.4997,
+    45.8381,
+    47.3548
+   ],
+   "rankTrend": [
+    20,
+    20,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "국내 힙합 레전드로 꼽히는 아티스트는 세대별로 나눠 보면 이해하기 쉽습니다.\n\n**1세대 개척자**\n- **서태지**: 한국 힙합과 랩을 대중음악에 본격적으로 끌어들인 인물로 평가받습니다.\n- **드렁큰 타이거**: 한국 힙합 초창기를 대표하는 래퍼입니다.\n- **MC 메타**: 1990년대 한국 힙합 씬의 상징적인 존재입니다.\n- **미쓰라진**: 초기 힙합 씬에서 중요한 역할을 한 래퍼입니다.\n\n**2세대 (2000년대 중심)**\n- **타블로 (Epik High)**: 에픽하이로 힙합의 대중화와 작품성을 함께 이끌었습니다.\n- **개코·최자 (Dynamic Duo)**: 다이나믹듀오로 오랫동안 씬의 기준점이 되어 왔습니다.\n- **버벌진트 (Verbal Jint)**, **이센스**: 가사와 플로우 중심의 실력파로 자주 언급됩니다.\n\n**현재 활동 중인 대표 래퍼**\n- **도끼**, **빈지노**, **로꼬**, **기리보이** 등은 힙합 씬의 주류와 대중성을 모두 보여준 인물들입니다.\n\n레전드의 기준(대중성, 음악성, 씬에 미친 영향)에 따라 목록은 달라질 수 있습니다. 특정 시대나 스타일(예: boom bap, 트랩 등)에 맞춰 더 좁혀서 알려드릴 수도 있어요.",
+  "gemini": "국내 힙합 씬에서 '레전드'로 꼽히는 래퍼들은 힙합의 역사적 기여도, 앨범 커리어, 랩 실력, 그리고 대중성과 영향력 등에 따라 여러 세대에 걸쳐 존재합니다. 대중과 평단에서 공통적으로 레전드로 인정받는 대표적인 래퍼들을 세대와 성향별로 나누어 보면 다음과 같습니다.\n\n---\n\n### 1. 힙합 씬의 개척자 및 1세대 레전드\n* **타이거 JK (드렁큰 타이거):** 한국 힙합의 대중화와 기반을 다지는 데 가장 큰 기여를 한 인물 중 한 명입니다. 거친 목소리와 진정성 있는 메시지로 수많은 후배 래퍼들에게 영감을 주었습니다.\n* **가리온 (MC메타, 나찰):** 한국어 힙합 라임의 가능성을 극대화하며 언더그라운드 힙합 씬의 상징과도 같은 존재로 자리 잡은 레전드 그룹입니다.\n\n### 2. 황금기를 이끈 리빙 레전드 (2세대 및 중추적 역할)\n* **다이나믹 듀오 (개코, 최자):** 한국 힙합 역사상 최고의 명반들을 남긴 듀오입니다. 특히 **개코**는 독보적인 랩 스킬과 작사·작곡 능력으로 대중과 평단 모두에게 '국힙 원탑(최고의 래퍼)' 후보 중 한 명으로 꾸준히 꼽힙니다.\n* **에픽하이 (타블로 등):** 힙합의 대중화와 감성적인 스토리텔링을 결합해 국내뿐만 아니라 해외에서도 큰 성공을 거둔 레전드 그룹입니다.\n* **버벌진트:** 한국어 힙합에 '라임(Rhyme)'의 체계를 확립하고 다수의 명반을 통해 랩의 교과서라 불리는 아티스트입니다.\n* **사이먼 도미닉 & E SENS (전 디바이드/슈프림 팀 등):** 독보적인 음색과 경이로운 랩 타임, 리얼한 가사로 2010년대 힙합 씬을 뒤흔든 주역들입니다.\n\n### 3. 스타일을 바꾼 트렌드세터 및 아티스트\n* **빈지노 (Beenzino):** 탁월한 예술성, 세련된 플로우, 지적인 가사로 힙합 팬들과 대중 모두를 사로잡은 시대의 아이콘입니다. 수많은 후배 래퍼들의 롤모델로 꼽힙니다.\n* **더콰이엇 & 도끼:** 일리네어 레코즈를 이끌며 한국 힙합에 '스냅백, 일리네어 사인, 영앤리치' 등의 트렌드와 독보적인 힙합 바이브를 심어준 주역입니다.\n* **박재범:** 뛰어난 음악적 역량과 퍼포먼스는 물론, 글로벌 무대에서 한국 힙합과 알앤비를 알리는 데 결정적인 역할을 한 멀티 아티스트입니다.\n\n---\n\n이 외에도 지코, 저스디스, 창모, 비와이 등 각 시대마다 씬을 대표하는 뛰어난 래퍼들이 존재하지만, **'레전드'**라는 수식어에는 주로 한국 힙합의 역사적 맥락을 만들고 지금까지도 강력한 영향력을 행사하는 위의 이름들이 자주 언급됩니다.",
+  "chatgpt": "한 명만 꼽긴 어렵지만, **타이거JK**가 가장 먼저 나오는 이름 중 하나야. 드렁큰 타이거로 국내 힙합을 대중에게 알리는 데 큰 역할을 했지. ([melon.com](https://www.melon.com/artist/detail.htm?artistId=1630&utm_source=openai))\n\n레전드로 자주 언급되는 이름들을 더 꼽으면:\n\n- **가리온(메타·나찰)** — 한국어 랩과 언더그라운드 힙합의 상징\n- **윤미래** — 랩과 보컬을 모두 보여준 대표 여성 아티스트\n- **버벌진트** — 한국어 랩의 표현 방식에 큰 영향을 준 래퍼\n- **다이나믹듀오(개코·최자), 에픽하이(타블로), 리쌍** — 2000년대 힙합을 대중적으로 키운 팀들 ([joongang.co.kr](https://www.joongang.co.kr/article/12812809?utm_source=openai))\n- **빈지노, 이센스** — 이후 세대에서 음악성과 랩으로 특히 높게 평가받는 이름들\n\n그러니까 **입문용으로 한 명만 먼저 듣는다면 타이거JK**, 한국 힙합의 뿌리를 보고 싶으면 **가리온**부터 들어보면 좋아. ([khan.co.kr](https://www.khan.co.kr/article/200806121725535/amp?utm_source=openai))",
+  "google_aio": "국내 힙합의 '레전드'는 시대와 기준에 따라 여러 명이 꼽히지만, 대중성과 음악성을 모두 잡으며 씬의 역사를 바꾼 대표 주자로는 [강조 표시 시작] 타이거 JK\n\n## 1. 한국 힙합의 개척자와 1세대 거장\n\n- 타이거 JK (드렁큰 타이거) . 한국 힙합을 언더그라운드에서 메인스트림으로 끌어올린 상징적인 존재입니다.\n\n- 윤미래 . 한국 힙합 역사상 가장 압도적인 발성과 플로우, 소울을 겸비한 대체 불가의 레전드로 평가받습니다.\n\n- 가리온 (MC 메타, 나찰). 한국어 랩의 기틀을 다지고 언더그라운드 힙합 씬의 자존심을 지킨 1세대 선구자입니다.\n\n## 2. 한국어 랩의 패러다임을 바꾼 혁신가\n\n- 버벌진트 . 한국어에 최적화된 '다음절 라임'을 정립하며 한국 힙합 작사법과 랩 스타일의 역사를 새로 썼습니다.\n\n- 이센스 (E SENS) . 독보적인 박자 감각과 진솔한 가사로 평단과 리스너 모두에게 '래퍼들의 래퍼'로 추앙받습니다.\n\n## 3. 대중성과 음악성을 모두 잡은 아이콘\n\n- 개코 (다이나믹 듀오) . 완벽에 가까운 발성, 딕션, 멜로디 메이킹 능력을 바탕으로 20년 넘게 최정상급 기량을 유지하고 있습니다.\n\n- 빈지노 . 트렌디한 감각과 예술적인 가사, 대중적인 파급력을 모두 갖춰 2010년대 힙합 씬을 대표하는 아이콘이 되었습니다.\n\n- 타블로 (에픽하이) . 서정적이고 문학적인 가사로 한국 힙합의 대중화와 스펙트럼 확장에 크게 기여했습니다.\n\n특정 기준에 맞춰 더 자세히 알아볼까요?\n\n- 랩 스킬과 가사 (예: 이센스, 버벌진트)\n\n- 대중적 인기와 히트곡 (예: 다이나믹 듀오, 빈지노)\n\n- 특정 시대별 (1세대 90년대 vs 2010년대 전성기)\n\n원하시는 방향을 알려주시면 대표곡과 명반을 추천해 드릴게요.",
+  "naver_aitab": "국내 힙합 레전드로는 **1세대 타이거JK**, **2세대 버벌진트와 다이나믹듀오**, 그리고 **이센스와 빈지노**를 꼽을 수 있어요. 다만 레전드로 꼽는 기준은 사람마다 다를 수 있습니다. [1, 2]\n\n### 1세대 힙합 레전드: 타이거JK와 윤미래\n\n**타이거JK**는 드렁큰타이거로 데뷔해 한국 힙합을 대중에게 알린 인물이에요. **윤미래**는 업타운으로 데뷔해 랩과 보컬을 모두 선보였고, 타이거JK와 함께 굿라이프크루에서 활동했습니다. [1, 3]\n\n### 2세대 힙합 레전드: 버벌진트와 다이나믹듀오\n\n**버벌진트**는 앨범 《Modern Rhymes》에서 한국어 운율을 살린 랩을 선보였어요. **다이나믹듀오**는 개코와 최자로 구성된 듀오로, 2000년대 중후반 한국 힙합의 대중적 확장을 이끌었습니다. [1]\n\n### 현대 힙합을 이끈 레전드: 이센스와 빈지노\n\n**이센스**와 **빈지노**는 현대 한국 힙합을 대표하는 래퍼로 자주 거론돼요. 이센스는 랩의 흐름과 표현력, 빈지노는 개성 있는 가사와 스타일로 주목받습니다. [2, 4]\n\n특정 래퍼의 음악 스타일이나 대표곡을 알면 취향에 맞는 아티스트를 찾는 데 도움이 돼요.\n언급된 레전드 래퍼들의 대표곡 리스트를 찾아드릴까요?\n\n[1] [대한민국 힙합의 시작부터 황금기까지! 1세대·1.5세대·2세대 래퍼 완벽 정리](https://blog.naver.com/deep__end/224440612906)\n[2] [짬나서 소신발언(부제: 밀리의 양민학살) - 국내 힙합](https://hiphople.com/kboard/33286014)\n[3] [‘THE MAKING OF K-POP’ 한국 힙합 레전드는?](https://sports.khan.co.kr/article/202612170240003)\n[4] [한국 랩퍼 순위 - TikTok](https://www.tiktok.com/discover/%ED%95%9C%EA%B5%AD-%EB%9E%A9%ED%8D%BC-%EC%88%9C%EC%9C%84)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "국내 힙합 레전드 래퍼를 꼽는 것은 개인적인 선호와 평가 기준에 따라 달라지며, 여러 설문조사나 커뮤니티에서 다양한 의견이 제시되고 있습니다.\n\n### 국내 힙합 래퍼 관련 주요 언급[1] [2]\n\n*   일부 설문조사에서는 지코가 '21세기 가장 사랑받은 래퍼' 1위에 선정되기도 했습니다.[9]\n*   커뮤니티에서는 버벌진트, 개코, 이센스, 빈지노 등을 국내 힙합의 최고로 언급하는 의견이 많습니다.[6] [8]\n*   다이나믹 듀오, 에픽하이, 윤미래, 드렁큰 타이거 등도 꾸준히 언급되며 레전드급으로 평가받고 있습니다.[9]\n*   최근의 평가에서는 비와이, 로꼬, 창모 등도 활발하게 언급되고 있습니다.[1] [2]\n\n### 래퍼별 평가 및 특징[3] [4]\n\n| 래퍼 | 주요 평가 및 특징 |\n| :--- | :--- |\n| 버벌진트 | 가사 능력과 전반적인 역량이 뛰어나다는 평가가 있으며, 일부에서는 최고로 꼽힙니다 . |\n| 개코 | 대중적인 인식이 강하며 레거시가 있는 래퍼로 언급됩니다 . |\n| 이센스 | 현시점 폼이나 전세대 설득 가능한 래퍼로 자주 거론됩니다 . |\n| 빈지노 | 국내 대표 래퍼 중 한 명으로, 선호도 평가에서 높은 순위를 차지합니다 . |\n| 다이나믹 듀오 | 오랜 활동 경력과 히트곡을 보유하고 있으며, 꾸준히 언급되는 그룹입니다 . |"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "hiphople.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ip3-archive.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "melon.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "hiphople.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "magazine.weverse.io",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "hiphople.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "magazine.weverse.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "medium.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "quora.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "hiphople.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ip3-archive.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "koreanhiphopawards.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "magazine.weverse.io",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "melon.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "music.bugs.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "revolt.tv",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

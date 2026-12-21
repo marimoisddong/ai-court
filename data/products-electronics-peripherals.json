@@ -1,0 +1,732 @@
+{
+ "key": "products-electronics-peripherals",
+ "name": "키보드, 마우스 및 주변기기",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "기계식 키보드 입문용 추천해 줘",
+ "questionSlug": "electronics-peripherals-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "11a80e9f-0873-4e5b-a0a4-d11eb75ae830",
+   "slug": "logitech-mx-keys-s-2",
+   "name": "Logitech MX Keys S",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 99.6328,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.2917,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    100.6369,
+    106.4046,
+    106.7183,
+    99.6328
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "0740c905-d24e-476a-8e10-d9e80f741b08",
+   "slug": "lift-2",
+   "name": "Lift",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 98.6696,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    95.9895,
+    100.2536,
+    100.2536,
+    98.6696
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "cdb8bb56-8480-4fec-9a72-e24adb485aea",
+   "slug": "mk295",
+   "name": "MK295",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 78.8867,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.2083,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    41.0315,
+    73.1012,
+    83.3647,
+    78.8867
+   ],
+   "rankTrend": [
+    7,
+    6,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "9715c3c1-8709-4c05-9fc8-e8a7b330a3e5",
+   "slug": "aula-f87-pro-keyboard",
+   "name": "AULA F87 Pro keyboard",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 71.9163,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0.3333,
+    "google_aio": 0.375,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    94.9576,
+    82.6667,
+    84.7639,
+    71.9163
+   ],
+   "rankTrend": [
+    3,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "204652dd-894d-466b-bdc4-3068d8fa423b",
+   "slug": "logitech-g-pro-x-superlight-2-2",
+   "name": "Logitech G Pro X Superlight 2",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 64.5478,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.2917,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    67.6455,
+    71.2427,
+    67.6414,
+    64.5478
+   ],
+   "rankTrend": [
+    6,
+    7,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "4cf1ad2c-949b-4800-82f3-537195ad3b35",
+   "slug": "로지텍-mx-vertical",
+   "name": "로지텍 MX Vertical",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 61.8956,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    73.9936,
+    73.9951,
+    70.5999,
+    61.8956
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "b3e9682e-f3a5-41d0-b093-ca6795ddf27f",
+   "slug": "wooting-80he-2",
+   "name": "Wooting 80HE",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 46.408,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0833,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    73.76,
+    90.5849,
+    64.202,
+    46.408
+   ],
+   "rankTrend": [
+    5,
+    3,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "8d8f5bda-fe8a-4781-8549-ce7336d52301",
+   "slug": "logitech-mx-master-4-2",
+   "name": "Logitech MX Master 4",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 41.3654,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    31.0021,
+    43.6631,
+    39.0162,
+    41.3654
+   ],
+   "rankTrend": [
+    11,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "1e721e76-cc23-4f09-b18e-06b1f5d366e1",
+   "slug": "로지텍-mk270r",
+   "name": "로지텍 MK270R",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 39.6419,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7759,
+    19.5961,
+    25.8461,
+    39.6419
+   ],
+   "rankTrend": [
+    49,
+    21,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "9cba3905-d055-4724-80f6-37f582cacd9b",
+   "slug": "logitech-g304",
+   "name": "Logitech G304",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 30.4223,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2083,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    39.4893,
+    31.3688,
+    30.039,
+    30.4223
+   ],
+   "rankTrend": [
+    8,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "7b8dc1f3-b9f5-4dd3-8642-774da6376af5",
+   "slug": "keychron-q6-ultra-8k-2",
+   "name": "Keychron Q6 Ultra 8K",
+   "rank": 11,
+   "previousRank": 14,
+   "score": 22.5674,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.5089,
+    30.1704,
+    21.1892,
+    22.5674
+   ],
+   "rankTrend": [
+    12,
+    12,
+    14,
+    11
+   ]
+  },
+  {
+   "id": "a0ef17c3-288a-4f38-b257-8c7d229811a1",
+   "slug": "razer-viper-v3-pro-2",
+   "name": "Razer Viper V3 Pro",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 21.7129,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5934,
+    24.401,
+    24.62,
+    21.7129
+   ],
+   "rankTrend": [
+    18,
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "1b47bf4f-839e-4aee-9fe7-78bc8b82d397",
+   "slug": "레이저-헌츠맨-v3-프로",
+   "name": "레이저 헌츠맨 V3 프로",
+   "rank": 13,
+   "previousRank": 25,
+   "score": 21.4402,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.2917,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9806,
+    13.0029,
+    17.3542,
+    21.4402
+   ],
+   "rankTrend": [
+    21,
+    34,
+    25,
+    13
+   ]
+  },
+  {
+   "id": "6cae45ac-3053-4657-a9e8-529a8ff6ed1d",
+   "slug": "아이리버-silent-mwk601",
+   "name": "아이리버 Silent MWK601",
+   "rank": 14,
+   "previousRank": 22,
+   "score": 21.2273,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5053,
+    16.3667,
+    17.901,
+    21.2273
+   ],
+   "rankTrend": [
+    27,
+    25,
+    22,
+    14
+   ]
+  },
+  {
+   "id": "2ac63e6f-ab6d-4c89-9d08-63d154a3c598",
+   "slug": "razer-viper-v4-pro-2",
+   "name": "Razer Viper V4 Pro",
+   "rank": 15,
+   "previousRank": 9,
+   "score": 19.4785,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.0746,
+    33.7983,
+    33.3958,
+    19.4785
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    15
+   ]
+  },
+  {
+   "id": "1024aba8-404a-4dce-8133-2db620a907d5",
+   "slug": "앱코-k560",
+   "name": "앱코 K560",
+   "rank": 16,
+   "previousRank": 34,
+   "score": 19.0352,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    3.6222,
+    8.7064,
+    13.3508,
+    19.0352
+   ],
+   "rankTrend": [
+    179,
+    68,
+    34,
+    16
+   ]
+  },
+  {
+   "id": "9288748b-10c1-4790-821d-c4d0368d28fb",
+   "slug": "앱코-mk108",
+   "name": "앱코 MK108",
+   "rank": 17,
+   "previousRank": 31,
+   "score": 17.5862,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    6.7049,
+    9.0466,
+    13.8871,
+    17.5862
+   ],
+   "rankTrend": [
+    88,
+    64,
+    31,
+    17
+   ]
+  },
+  {
+   "id": "01b0f644-e124-42de-b858-883da8d4dd24",
+   "slug": "로이체-rx-3100",
+   "name": "로이체 RX-3100",
+   "rank": 18,
+   "previousRank": 30,
+   "score": 17.3292,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    7.9657,
+    14.1135,
+    17.3292
+   ],
+   "rankTrend": [
+    212,
+    73,
+    30,
+    18
+   ]
+  },
+  {
+   "id": "16497207-6f73-40ca-8c20-1931375086bf",
+   "slug": "로지텍-mk470",
+   "name": "로지텍 MK470",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 17.0096,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    9.7548,
+    19.5082,
+    19.0912,
+    17.0096
+   ],
+   "rankTrend": [
+    59,
+    22,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "5b6b54a4-f55c-446f-9f3d-7066dc97577e",
+   "slug": "logitech-mx-master-3s-2",
+   "name": "Logitech MX Master 3S",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 16.8113,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.4208,
+    15.1162,
+    18.9784,
+    16.8113
+   ],
+   "rankTrend": [
+    19,
+    30,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "입문용으로는 **갈축이나 적축 텐키리스(87키)** 모델이 소음, 가격, 사용성 면에서 무난하다는 평이 많습니다. 예산별로 정리하면 다음과 같습니다. 가격은 시점에 따라 바뀌니 구매 전에 확인하세요.\n\n**3만 원대 (처음 체험용)**\n- **앱코 K560**: 3만 원대 104키 구성이며, 고장 난 키만 축을 바꿀 수 있어 유지보수가 편합니다.\n- **앱코 축교환 레인보우 무빙 LED 유선 키보드**: 스위치를 쉽게 바꿀 수 있는 축교환 설계를 갖췄고, 최저가는 30,900원으로 확인됩니다.\n- **조이트론 게이밍 기계식 키보드**: 3만 원대 합리적인 가격에 기계식 입력을 경험하기 좋은 선택지입니다.\n\n**5만 원 이하 (가성비)**\n- **앱코 K660**: 여러 리뷰에서 입문용으로 최고의 가성비라고 평가되며, 처음 입문한다면 앱코 K660으로 시작해서 취향을 파악하라는 추천이 있습니다.\n- **한성컴퓨터 게이밍 유선 기계식 키보드**: 최저가 23,900원으로 가격 부담이 가장 적은 편입니다.\n\n**무선이나 저소음이 필요하다면**\n- **독거미 F108 저소음 바다축**: 한 리뷰는 가장 무난한 독거미 F108 저소음 바다축부터 시작하라고 권합니다. 엑셀 등 숫자 입력이 많고 PC와 노트북을 함께 쓴다면 잘 맞습니다.\n- **키크론 K2**: 가성비 입문용으로 추천되는 제품 중 하나이며, 맥과 윈도우를 오가는 사용자에게 적합하다고 소개됩니다.\n\n**고르는 기준**\n1. **축 종류**: 소음이 걱정되면 저소음 적축이나 갈축, 타건감을 원하면 갈축이 무난합니다. 사무실에서 쓴다면 ‘저소음’이 붙은 축을 고르세요.\n2. **배열**: 숫자 입력이 많으면 풀배열, 책상 공간이 좁으면 텐키리스나 65% 배열이 좋습니다.\n3. **축교환 가능 여부**: 나중에 축을 바꿔보고 싶다면 핫스왑이나 축교환 지원 모델을 고르세요. 입문자에게는 이 기능이 특히 유용합니다.\n\n처음이라면 **3만 원대 축교환 모델이나 앱코 K660**으로 시작해 보고, 취향이 생기면 그때 무선이나 고급 축으로 넘어가는 방법을 추천합니다. 주로 어떤 용도(게임, 사무, 타이핑)로 쓰실지와 예산을 알려주시면 더 좁혀 드릴게요.",
+  "gemini": "기계식 키보드 입문을 진심으로 환영합니다! 기계식 키보드는 어떤 스위치(축)를 쓰느냐와 키보드의 구조에 따라 타건감과 소리가 완전히 달라지기 때문에, 처음 고를 때 몇 가지 기준을 알면 실패 확률을 크게 줄일 수 있습니다.\n\n입문용 키보드를 고를 때 꼭 확인해야 할 포인트와, 현재 가장 인기 있고 평이 좋은 제품들을 정리해 드립니다.\n\n---\n\n### 💡 구매 전 꼭 알아야 할 기본 체크리스트\n\n1. **사용 장소와 소음 (가장 중요!)**\n   * **사무실 / 조용한 곳:** **적축, 저소음 적축, 갈축** (또는 무접점) 추천. ‘청축’은 PC방 감성의 찰칵거리는 소리가 매력이지만, 사무실이나 밤에는 소음 때문에 눈총을 받기 쉽습니다 [1.2.6].\n   * **방 안 / 혼자 쓰는 공간:** 취향에 따라 선택 (타건감을 즐기고 싶다면 리니어/넌클릭 계열 추천).\n2. **배열 (크기)**\n   * **풀배열 (104~108키):** 우측에 숫자 패드(텐키)가 있는 기본 형태. 엑셀 작업이나 금융 업무가 많다면 필수.\n   * **텐키리스 (87키 등):** 숫자 패드가 빠진 형태. 마우스 움직이는 반경이 넓어져 **게임용이나 책상 공간 활용**에 좋습니다.\n   * **미니 배열 (75% 등):** 방향키와 펑션열을 압축하여 공간을 극단적으로 아낀 형태 (최근 입문자들에게 매우 인기).\n\n---\n\n### 🏆 2026년 기준, 실패 없는 입문용 기계식 키보드 추천 TOP 4\n\n#### 1. 가성비 & 타건감 끝판왕 (중국발 가스켓 키보드 열풍의 주역)\n* **제품명:** **AULA 독거미 F75 (또는 F75 Max)**\n* **가격대:** 약 5만 원 ~ 7만 원대\n* **특징:** \n  * 기계식 키보드 입문계의 '치트키'로 불리는 제품입니다. \n  * 비싼 커스텀 키보드에만 쓰이던 '가스켓 구조'와 훌륭한 공장 윤활 덕분에, 별도의 튜닝 없이도 도각도각거리는 고급스러운 타건감을 느낄 수 있습니다.\n  * 유선, 블루투스, 2.4GHz 무선 모두 지원.\n* **추천 대상:** 가성비와 최고급 타건감을 동시에 챙기고 싶은 모든 입문자.\n\n#### 2. 한글 정발 & 깔끔한 마감의 대명사\n* **제품명:** **키크론 (Keychron) V 시리즈 또는 K Pro 시리즈** (예: V1, K10 Pro 등)\n* **가격대:** 약 10만 원 전후\n* **특징:**\n  * 맥(Mac)과 윈도우(Windows)를 완벽하게 호환하며, 국내 정발 제품이라 A/S가 편리합니다.\n  * 마감이 깔끔하고 전용 소프트웨어(VIA 등)를 통한 커스텀이 직관적입니다.\n* **추천 대상:** 맥북이나 아이패드를 함께 쓰며, 직구보다는 국내 정발 및 사후 지원을 중요하게 생각하시는 분.\n\n#### 3. 풀 알루미늄 감성과 정숙함\n* **제품명:** **WOBKEY Rainy 75**\n* **가격대:** 약 10만 원대\n* **특징:**\n  * 상판이 플라스틱인 제품들과 달리 통 알루미늄 하우징으로 되어 있어 묵직하고 단단한 무게감과 로우톤의 정숙",
+  "chatgpt": "처음 사는 거라면 **SPM PL87W 몽돌**을 먼저 볼 만해요. 5만 원대에 유·무선, 스위치 교체 기능, 한글 각인을 갖춘 텐키리스(숫자패드 없음) 모델이라 부담 없이 시작하기 좋습니다. 다만 기본 스위치는 부드럽게 눌리는 **리니어 계열**이에요. ([frisbeekorea.com](https://www.frisbeekorea.com/shopMo/products/products-detail.do?prod_idx=17537&utm_source=openai))\n\n### 용도별 추천\n\n- **가성비 입문 — SPM PL87W 몽돌**  \n  숫자패드가 없어도 괜찮고, 유·무선으로 편하게 쓰고 싶을 때. 판매처 기준 약 **5만~6만 원대**예요. ([frisbeekorea.com](https://www.frisbeekorea.com/shopMo/products/products-detail.do?prod_idx=17537&utm_source=openai))\n\n- **숫자패드 필요 / 무선도 원함 — 키크론 K10 PRO SE2**  \n  풀배열이라 엑셀·숫자 입력이 잦은 분께 적합해요. 키크론 공식몰에서 확인되는 가격은 **약 10만~13만 원대**입니다. ([shop.keychron.kr](https://shop.keychron.kr/k-series?utm_source=openai))\n\n- **숫자패드 없이 무선·맥 호환도 고려 — 키크론 K8 PRO SE**  \n  텐키리스 배열에 무선이고, 윈도우와 맥을 함께 쓰는 분이 살펴보기 좋아요. 공식몰 표시가는 **약 12만~14만 원대**입니다. ([keychron.kr](https://keychron.kr/products/k8pro_se?utm_source=openai))\n\n- **유선이면 충분하고, 단정한 기본기를 원함 — 레오폴드 FC750R PD**  \n  텐키리스 유선 모델로, 공식몰 표시가는 **약 12만 원대**예요. ([leopold.co.kr](https://leopold.co.kr/product/list.html?cate_no=49&page=2&utm_source=openai))\n\n**축은 이렇게 고르면 무난해요:**  \n- 조용하고 부드러운 키감: **저소음 리니어**  \n- 눌렀을 때 구분감이 있는 키감: **택타일(갈축 계열)**  \n- 소리와 클릭감을 확실히 느끼고 싶을 때: **클릭축(청축 계열)** — 주변에 소리가 크게 들릴 수 있어요.\n\n제일 무난하게 고르자면 **숫자패드가 필요 없으면 SPM PL87W**, 필요하면 **키크론 K10 PRO SE2**를 추천해요. 가격은 판매처와 할인에 따라 달라질 수 있습니다.",
+  "google_aio": "기계식 키보드 입문용으로는 [강조 표시 시작] 텐키리스(87키 전후) 배열에 적축·저소음 계열 또는 넌클릭(갈축·택타일) 스위치 [강조 표시 끝] 를 고르는 게 가장 무난해요. 공간 차지가 덜하고, 사무실·집·게임 어디서든 소음과 손목 피로 부담을 줄일 수 있거든요.\n\n## 1. 입문용 선택 기준\n\n- 배열: 숫자키가 꼭 필요하지 않다면 마우스 동선이 줄어드는 텐키리스(87키/TKL) 가 편해요.\n\n- 스위치: 처음이라면 딸깍거리는 청축보다 리니어(적축 계열)나 택타일(갈축 계열)이 호불호가 적고, 밤중·사무실 환경에선 저소음 옵션을 고려하는 편이 좋아요.\n\n- 비교 참고: 국내 리뷰·비교 콘텐츠에서는 Logitech G PRO X TKL 이 제품의 상세 페이지로 이동합니다., Logitech G413 TKL SE 이 제품의 상세 페이지로 이동합니다., SPM PL87C PBT 같은 텐키리스 모델이나 에이투 GK5 8K 같은 풀배열 모델이 언급되기도 하고, 입문 가성비 글에서는 더키 ZERO 3087나 체리 MX 1.0 계열이 거론돼요.\n\n  - 상세 비교는 노써치 기계식 키보드 추천 리뷰 _AKYma8OqEbT_wbkP1dmTsAE_32 와 JTOPPICK 기계식 키보드 입문 추천 _AKYma8OqEbT_wbkP1dmTsAE_33 , 커뮤니티 실사용 분위기는 디시인사이드 기계식키보드 마이너 갤러리 _AKYma8OqEbT_wbkP1dmTsAE_34 ·KBDMania 질문답변 _AKYma8OqEbT_wbkP1dmTsAE_35 에서 함께 참고해 보세요.\n\n## 2. 구매 전 체크할 점\n\n- 한글 각인·유무선 여부: 직구 모델은 영문 각인이나 유선 전용인 경우가 있으니 한글 각인·블루투스/2.4GHz 필요 여부를 먼저 확인하세요.\n\n- 타건샵 체험: 스위치 느낌은 사진이나 스펙보다 직접 눌러보는 게 제일 빨라요.\n\n원하시는 조건을 알려주시면 예산과 용도에 맞는 후보를 더 좁혀드릴게요:\n\n- 예산대 (예: 5만 원대 이하, 10만 원 안팎, 15만 원 이상)\n\n- 주 사용처 (사무/과제, 게임, 밤중 작업 등 소음 민감도)\n\n- 선호 배열 및 연결 방식 (풀배열/텐키리스/미니, 유선/무선)",
+  "naver_aitab": "입문용으로는 **앱코 ABKONCORE K660 ARC**가 저렴한 유선형이고, **앱코 A108K**는 블루투스와 USB로 연결할 수 있는 무선형이에요. 더 많은 기능을 원한다면 유무선 겸용인 **아우라 F108Pro**도 살펴볼 만합니다. [1, 2, 3]\n\n### 가격대별 추천 기계식 키보드\n\n#### 저가형 유선 모델\n\n숫자키가 있는 풀사이즈를 원한다면 아래 두 모델이 후보입니다. [1, 4]\n\n#### 앱코 ABKONCORE K660 ARC\n- [앱코 ABKONCORE K660 ARC 오테뮤 기계식 게이밍 키보드 입문용 (청축) (기본 키캡 영문)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13778499750&tr=aitab)\n\n**청축**은 누를 때 딸깍거리는 느낌이 뚜렷한 편이에요. 조용한 사무실에서 쓸 계획이라면 이 소리가 신경 쓰일 수 있습니다. [1]\n\n#### 에이투 AG0302\n- [에이투 AG0302 LED 게이밍 기계식 키보드 USB 리니어](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7157126696&tr=aitab)\n\n**리니어 스위치**는 청축처럼 딸깍거리는 구분감보다 매끄럽게 눌리는 느낌을 선호할 때 잘 맞아요. [4]\n\n#### 무선 및 중급형 모델\n\n#### 앱코 A108K\n- [앱코 A108K 무선 블루투스 기계식 키보드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12279874861&tr=aitab)\n\n**블루투스로 최대 3대**까지 연결할 수 있어, 컴퓨터와 태블릿을 번갈아 쓰는 환경에 잘 맞아요. 스위치를 납땜 없이 교체할 수 있는 핫스왑도 지원합니다. [2]\n\n#### 프리플로우 archon AK68\n- [프리플로우 archon AK68 DualDial 유무선 기계식 키보드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12486310284&tr=aitab)\n\n**볼륨 조절 다이얼**이 있어 자주 듣는 음악이나 영상의 소리를 빠르게 조절하기 편해요. [5]\n\n#### 고급형 LCD 모델\n\n#### AULA F108Pro\n- [AULA F108Pro 유무선 아우라 독거미 LCD 기계식키보드 국내정품](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13765701586&tr=aitab)\n\n**LCD와 배터리 표시등**이 있어 상태를 확인하기 편해요. 블루투스와 USB, 2.4GHz 무선 연결을 모두 지원하고, 기기 간 전환도 빠르게 할 수 있습니다. [3]\n\n주로 어떤 용도(사무용, 게임용, 코딩용)로 사용하실 예정인가요? 생각하시는 예산 범위도 알려주시면 그에 맞는 모델로 좁혀 볼게요.\n\n[1] [앱코 ABKONCORE K660 ARC 오테뮤 기계식 게이밍 키보드 입문용 (청축) (기본",
+  "naver_briefing": "기계식 키보드 입문용으로 추천할 때는 사용 목적(사무/게이밍), 선호하는 키감(축), 그리고 책상 공간 활용도(배열)를 고려하는 것이 중요합니다.\n\n### 입문용 키보드 선택 가이드[2] [7]\n\n| 구분 | 추천 축 | 추천 배열 | 주요 특징 |\n|---|---|---|---|\n| 무난한 입문/사무용 | 갈축 | 87키 (텐키리스) | 손맛과 정숙함의 균형이 잡혀 있어 가장 무난합니다. |\n| 조용한 환경/사무용 | 적축 또는 저소음축 | 87키 또는 풀배열 | 걸림 없이 부드럽고 소음이 적어 조용한 환경에 적합합니다. |\n| 경쾌한 타건감/게이밍 | 청축 | 풀배열 또는 텐키리스 | 찰칵거리는 경쾌한 소리와 구분감이 특징이나 소음이 큽니다. |\n\n### 배열 및 기능별 추천[1] [2]\n\n*   숫자패드 사용이 중요하다면 104키 풀배열 모델을 고려하시고, 마우스 공간 확보가 중요하다면 87키 텐키리스나 75키 컴팩트 배열이 좋습니다.[2]\n*   예산에 따라 2 \\~ 3만원대에서는 기본적인 기능을 갖춘 모델을, 6만원대 이상에서는 무선 연결이나 핫스왑 같은 추가 기능을 갖춘 제품을 선택할 수 있습니다.[2] [3]\n*   AULA F87Pro와 같은 텐키리스 모델은 마우스 공간을 넓히면서도 필수 기능은 유지하는 장점이 있습니다.[1]\n*   키보드 선택 시, 스위치(축)의 종류 외에도 키캡 재질(PBT/ABS)이나 통울림 여부 등 실물 타건감을 확인하는 것이 중요합니다.[2] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "quasarzone.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "coolenjoy.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "dcinside.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "keychron.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "keychron.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

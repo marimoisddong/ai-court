@@ -1,0 +1,737 @@
+{
+ "key": "products-beauty-masks",
+ "name": "마스크팩",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "피부 진정에 좋은 마스크팩 추천해 줘",
+ "questionSlug": "beauty-masks-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "a8573fe9-1cdd-4956-a6fd-857d65b2c2aa",
+   "slug": "비플레인-녹두-모공-클레이-팩",
+   "name": "비플레인 녹두 모공 클레이 팩",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 72.0832,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    66.4237,
+    62.0158,
+    67.9167,
+    72.0832
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "cb6ecf9b-933a-4784-950c-323581ab939e",
+   "slug": "라네즈-워터-슬리핑-마스크",
+   "name": "라네즈 워터 슬리핑 마스크",
+   "rank": 2,
+   "previousRank": 4,
+   "score": 61.3511,
+   "mentionRate": 0.1333,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    49.8507,
+    51.748,
+    54.4551,
+    61.3511
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "d608a3ab-298d-40a5-a41a-f26d35f1e5c5",
+   "slug": "이니스프리-수퍼-화산송이-모공-마스크",
+   "name": "이니스프리 수퍼 화산송이 모공 마스크",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 56.0921,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    52.6832,
+    53.7596,
+    57.9767,
+    56.0921
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "6bacaaac-c679-4137-be73-58a515db5733",
+   "slug": "메디힐-티트리-에센셜-마스크",
+   "name": "메디힐 티트리 에센셜 마스크",
+   "rank": 4,
+   "previousRank": 2,
+   "score": 55.6583,
+   "mentionRate": 0.15,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.25,
+    "gemini": 0.3,
+    "google_aio": 0.2,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    57.1248,
+    59.1313,
+    60.7901,
+    55.6583
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "d2c714b4-3c72-4968-aa01-83dd62a19d43",
+   "slug": "토리든-다이브인-저분자-히알루론산-뽑아쓰는-마스크",
+   "name": "토리든 다이브인 저분자 히알루론산 뽑아쓰는 마스크",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 48.999,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    42.169,
+    44.2557,
+    47.583,
+    48.999
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "6d835348-ea03-4042-be28-90b6dd7887ab",
+   "slug": "라네즈-시카-슬리핑-마스크",
+   "name": "라네즈 시카 슬리핑 마스크",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 39.356,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    41.88,
+    42.3312,
+    41.5318,
+    39.356
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "cb25e251-32f5-4e4c-a230-aaa119458775",
+   "slug": "아비브-약산성-ph-시트-마스크-어성초-핏",
+   "name": "아비브 약산성 pH 시트 마스크 어성초 핏",
+   "rank": 7,
+   "previousRank": 11,
+   "score": 34.1841,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.25,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.1114,
+    22.8869,
+    23.2359,
+    34.1841
+   ],
+   "rankTrend": [
+    10,
+    14,
+    11,
+    7
+   ]
+  },
+  {
+   "id": "44174ef2-f78e-4009-9b53-732c54ec068b",
+   "slug": "달빛유자-수면팩",
+   "name": "달빛유자 수면팩",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 28.3886,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    39.9729,
+    29.5074,
+    30.0924,
+    28.3886
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "3481ff46-37f4-45ea-b164-798a759a7ddb",
+   "slug": "스파-릴리프-비-프로즌-빙하토-모공팩",
+   "name": "스파 릴리프 비 프로즌 빙하토 모공팩",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 26.905,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.5044,
+    27.2715,
+    27.4827,
+    26.905
+   ],
+   "rankTrend": [
+    9,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "9c84d712-e0bf-43c2-8d55-646397ad0a51",
+   "slug": "메디힐-마데카소사이드-에센셜-마스크",
+   "name": "메디힐 마데카소사이드 에센셜 마스크",
+   "rank": 10,
+   "previousRank": 41,
+   "score": 24.0659,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5592,
+    10.9529,
+    10.1224,
+    24.0659
+   ],
+   "rankTrend": [
+    70,
+    36,
+    41,
+    10
+   ]
+  },
+  {
+   "id": "4029b41d-4403-4a98-8a3d-22a8ed143ef0",
+   "slug": "메디힐-에센셜-마스크",
+   "name": "메디힐 에센셜 마스크",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 22.174,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    20.4677,
+    25.1569,
+    24.4377,
+    22.174
+   ],
+   "rankTrend": [
+    14,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "27394ed9-443c-4d5b-9a99-647ef434f64c",
+   "slug": "아비브-어성초-스티커-마스크팩",
+   "name": "아비브 어성초 스티커 마스크팩",
+   "rank": 12,
+   "previousRank": 9,
+   "score": 21.682,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.3634,
+    25.4091,
+    27.1116,
+    21.682
+   ],
+   "rankTrend": [
+    8,
+    10,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "ae034c25-d768-440a-b414-e9f89eaf306f",
+   "slug": "리코셀-네이처리커버리-마스크팩",
+   "name": "리코셀 네이처리커버리 마스크팩",
+   "rank": 13,
+   "previousRank": 26,
+   "score": 21.4261,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.093,
+    8.0196,
+    14.2104,
+    21.4261
+   ],
+   "rankTrend": [
+    35,
+    57,
+    26,
+    13
+   ]
+  },
+  {
+   "id": "7073202f-e6fc-45f5-81b7-9e15d0991ebf",
+   "slug": "토르홉-로일리-그린머드-콜라겐-마스크",
+   "name": "토르홉 로일리 그린머드 콜라겐 마스크",
+   "rank": 14,
+   "previousRank": 25,
+   "score": 19.0087,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.8392,
+    14.5892,
+    19.0087
+   ],
+   "rankTrend": [
+    110,
+    48,
+    25,
+    14
+   ]
+  },
+  {
+   "id": "67ea85eb-9b7d-448c-8452-531f7dc13d27",
+   "slug": "은율-내츄럴-모이스처-알로에-마스크팩",
+   "name": "은율 내츄럴 모이스처 알로에 마스크팩",
+   "rank": 15,
+   "previousRank": 18,
+   "score": 18.6678,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6807,
+    15.5364,
+    17.6881,
+    18.6678
+   ],
+   "rankTrend": [
+    13,
+    24,
+    18,
+    15
+   ]
+  },
+  {
+   "id": "ffa0e54b-55f2-42fd-8f8a-e78ffb39ffeb",
+   "slug": "메디큐브-콜라겐-나이트-랩핑-마스크",
+   "name": "메디큐브 콜라겐 나이트 랩핑 마스크",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 18.1731,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    23.7796,
+    23.7413,
+    22.3501,
+    18.1731
+   ],
+   "rankTrend": [
+    11,
+    12,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "a3ded9d4-758b-422d-9f37-c06e0798393b",
+   "slug": "메디힐-데일리-솔루션-마스크팩-3종-세트",
+   "name": "메디힐 데일리 솔루션 마스크팩 3종 세트",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 17.901,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0053,
+    17.901,
+    17.901,
+    17.901
+   ],
+   "rankTrend": [
+    15,
+    18,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "f71489b9-44ab-426a-ba9b-1411378ce7fd",
+   "slug": "듀이트리-픽앤퀵-뽑아쓰는-데일리-마스크팩",
+   "name": "듀이트리 픽앤퀵 뽑아쓰는 데일리 마스크팩",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 16.3784,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19,
+    25.8245,
+    16.3784,
+    16.3784
+   ],
+   "rankTrend": [
+    20,
+    9,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "8c0e1c9c-3e41-4f45-9712-4a36c5cd32b8",
+   "slug": "달바-워터풀-비건-슬리핑팩",
+   "name": "달바 워터풀 비건 슬리핑팩",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 16.171,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    16.7212,
+    16.0819,
+    15.5297,
+    16.171
+   ],
+   "rankTrend": [
+    22,
+    20,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "a6476a28-7668-4308-ac2b-a42b0f3decd9",
+   "slug": "듀이트리-ac-열감-진정-마스크",
+   "name": "듀이트리 AC 열감 진정 마스크",
+   "rank": 20,
+   "previousRank": 15,
+   "score": 16.0771,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0839,
+    16.0736,
+    19.2893,
+    16.0771
+   ],
+   "rankTrend": [
+    28,
+    21,
+    15,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "피부 진정용 마스크팩은 국내 사용자 리뷰 랭킹에서 자주 보이는 제품 위주로 골라봤어요. 순위는 시기마다 바뀌니 구매 전에 최신 순위를 확인하세요.\n\n**국내 리뷰 랭킹 상위 제품 (시트 마스크)**\n- **프리메이 올리브 시카 카밍 앰플 마스크**: 화해 시트마스크 랭킹 1위예요. 리뷰 4.73점, 5,747개 리뷰가 달려 있습니다. \n- **비플레인 시카풀 카밍 마스크**: 진정이 필요할 때 응급용으로 쓰는 마스크로 불리며, 강한 진정감과 넉넉한 앰플 에센스에 대한 후기가 반복해서 나와요.\n- **메디힐 티트리 에센셜 마스크 진정 수분**: 올리브영 마스크/팩 랭킹 1위예요. 수분과 진정을 함께 원하는 분께 맞아요.\n- **다자연 어성초 마스크팩**: 리뷰 수가 2만 6천 개 이상으로 많고, 어성초 진정 계열을 찾는다면 후보예요.\n- **나드 티트리 진정 수분 마스크팩**: 화해 랭킹에 꾸준히 올라 있는 티트리 계열 제품이에요.\n\n**가성비 제품 (다이소)**\n- **VT 시카 카밍 마스크팩**: 다이소 진정 마스크 랭킹에서 상위권에 있어요. 일부 사용자는 진정 효과가 좋았다고 평가했지만, 한 번 써 보고는 효과를 잘 못 느꼈다는 후기도 있어요.\n- **제이엠솔루션 릴리프 핏 어성초 마스크팩**: 1,000원대라 부담이 적고, 어성초 진정 목적이라면 시도해 볼 만해요.\n\n**열감·홍조가 심할 때 (쿨링 계열)**\n- **포테놀 카밍 워시오프팩**: 화해 워시오프 팩 랭킹 상위권이에요. 열감 쿨링과 진정 케어를 내세운 제품입니다.\n- **Dr. Jart+ Cryo Rubber Firming Face Mask (해외)**: CNN 테스트에서 수분감이 뚜렷했고 쿨링되며 진정되는 느낌이 있었다고 평가됐어요.\n- **Rael Cryo + Soothing Hydrogel Mask (해외)**: 홍조가 잘 생기는 피부를 위한 추천으로 소개되어 있어요. 버섯 추출물이 닿을 때 시원한 느낌을 주는 성분입니다.\n\n**고르는 팁**\n- 진정 성분으로는 시카(병풀), 어성초, 티트리, 판테놀 등이 자주 쓰여요.\n- 민감성이 높거나 처음 써 보는 제품이라면 팔 안쪽에 먼저 패치 테스트를 해 보세요.\n- 피부가 붉고 따갑거나 진정이 잘 안 되는 상태가 오래가면 피부과 상담을 권해요.\n\n피부 타입(건성, 지성, 민감성)이나 예산을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "피부 진정에 효과적이기로 소문난, 올리브영 및 뷰티 어워드 등에서 꾸준히 사랑받는 대표적인 진정 마스크팩들을 추천해 드립니다. 본인의 피부 타입과 고민에 맞춰 선택해 보세요!\n\n---\n\n### 1. 아비브 (Abib) - 껌딱지 시트 마스크 어성초 스티커 / 약산성 pH 시트 마스크 어성초 핏\n* **주요 특징:** 민감성 피부 구원투수로 유명한 어성초 추출물이 함유되어 있어, 울긋불긋 성난 피부나 트러블 진정에 탁월합니다. \n* **추천 이유:** \n  * '껌딱지 스티커' 라인은 초극세사 시트가 피부에 완벽하게 밀착되어 에센스의 유효 성분을 깊숙이 전달해 줍니다. \n  * 저자극 약산성 포뮬러라 피부가 극도로 예민해졌을 때 부담 없이 쓰기 좋은 데일리 진정 팩입니다.\n\n### 2. 메디힐 (MEDIHEAL) - 티트리 에센셜 마스크 / 마데카소사이드 에센셜 마스크 흔적 리페어\n* **주요 특징:** 마스크팩 스테디셀러의 명가 메디힐의 대표 진정 라인입니다.\n* **추천 이유:**\n  * **티트리 에센셜:** 산뜻한 티트리 성분이 들어가 있어 과도한 유분기와 열감을 잡고 홍조와 트러블을 빠르게 진정시켜 줍니다. 지성·복합성 피부에 특히 추천합니다.\n  * **마데카소사이드:** 피부 흔적과 손상된 장벽 케어에 도움을 주어, 트러블이 지나간 자리를 케어하고 싶을 때 좋습니다.\n\n### 3. 토리든 (Torriden) - 밸런스풀 시카 마스크\n* **주요 특징:** 수분 장인이 만든 시카 진정 팩으로, 알란토인과 저분자 시카 성분이 복합적으로 작용합니다.\n* **추천 이유:** \n  * 수분감 넘치는 가벼운 에센스가 듬뿍 들어 있어 끈적임 없이 촉촉하게 흡수됩니다. \n  * 트러블 피부나 피지 분비로 인해 번들거리면서도 속건조가 있는 피부에 유수분 밸런스를 맞춰주며 산뜻하게 진정시켜 줍니다.\n\n### 4. 듀이트리 (DEWYTREE) - AC 딥 열감 진정 마스크\n* **주요 특징:** 자외선이나 외부 자극으로 인해 얼굴에 **‘열감’**이 올랐을 때 즉각적인 쿨링과 진정을 도와주는 마스크팩입니다.\n* **추천 이유:** \n  * 피부 온도를 빠르게 낮춰주어 붉은 기(홍조)를 잡는 데 효과적입니다. \n  * 여름철이나 야외 활동 후 화끈거리는 피부를 급속 냉각·진정시키고 싶을 때 제격입니다.\n\n### 5. 바이오던스 (BIODANCE) - 하이드로 딥 세라 마스크 (겔 마스크)\n* **주요 특징:** 에센스를 굳혀 만든 도톰한 고밀도 콜라겐·겔 마스크팩입니다.\n* **추천 이유:** \n  * 시트가 마르면서 에센스가 날아가는 일반 시트팩과 달리, 유효 성분이 피부에 흡수되면서 투명해지는 겔 타입입니다. \n  * 피부 컨디션이 완전히 무너졌거나 극도로 건조하고 예민할 때 스페셜 장벽 진정 케어용으로 붙이고 자거나 오래 방치하기 좋습니다.\n\n---\n\n💡 **Tip:** 피부에 열감이 심할 때는 마스크팩을 **냉장고에 살짝 넣어두었다가 시원하게 사용**하시면 진정 및 쿨링 효과를 훨씬 더 극대화할 수 있습니다!",
+  "chatgpt": "피부 진정용으로는 **향이 강하거나 각질·미백 기능이 강조된 제품보다, 시카·어성초 계열의 순한 시트팩**부터 골라보세요.\n\n- **아비브 약산성 pH 시트 마스크 핏 — 어성초**: 붉고 예민해진 피부에 무난한 선택지예요. 올리브영에서 어성초 옵션으로 판매 중입니다. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=90000010009&goodsNo=A000000120688&t_click=%ED%8C%90%EB%A7%A4%EB%9E%AD%ED%82%B9_%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9_%EC%83%81%ED%92%88%EC%83%81%EC%84%B8&t_number=100&t_page=%EB%9E%AD%ED%82%B9&trackingCd=Best_Sellingbest&utm_source=openai))  \n- **메디힐 마데카소사이드 에센셜 마스크**: 부담 없이 써볼 가성비 제품을 찾는다면 추천해요. 올리브영에서 현재 기획 상품으로 판매 중입니다. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=100000100090001&goodsNo=A000000239095&t_click=%EC%8B%9C%ED%8A%B8%ED%8C%A9_%EC%A0%84%EC%B2%B4__%EC%83%81%ED%92%88%EC%83%81%EC%84%B8&t_number=39&t_page=%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EA%B4%80&utm_source=openai))  \n- **셀리맥스 더 리얼 시카 카밍 앰플 마스크**: 여러 장 묶음보다 한 장으로 먼저 테스트하고 싶을 때 좋아요. ([oliveyoung.co.kr](https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?dispCatNo=500000101050030&goodsNo=A000000140306&t_click=%EC%83%81%ED%92%88%EC%83%81%EC%84%B8&t_disp_cat_no=500000101050030&t_number=10&t_page=%EA%B8%B0%ED%9A%8D%EC%A0%84%EC%83%81%EC%84%B8&t_plan_name=%ED%94%BC%EB%B6%80+%EA%B3%A0%EB%AF%BC%EB%B3%84+%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9%F0%9F%99%8C&utm_source=openai))  \n\n**하나만 고르라면:** 무난한 진정용으로는 아비브 어성초, 저렴하게 먼저 써볼 제품은 메디힐 마데카소사이드를 권할게요. 다만 마스크팩이 피부 트러블을 치료하는 건 아니고, 민감한 피부는 성분에 따라 따가울 수도 있어요. 처음이면 작은 부위에 먼저 시험하고, 사용 중 화끈거리거나 가렵다면 바로 떼",
+  "google_aio": "피부 진정용 마스크팩은 [강조 표시 시작] 티트리·어성초·병풀(시카) 계열 중에서 현재 피부 컨디션에 맞춰 고르는 게 가장 무난 [강조 표시 끝] 합니다. 국내 올리브영이나 화해 진정 시트마스크 랭킹\n\n## 진정 마스크팩 추천\n\n- 메디힐 에센셜 마스크 티트리 이 제품의 상세 페이지로 이동합니다. : 트러블이나 붉은기가 올라올 때 가볍게 쓰기 좋은 대표 진정템으로, 산뜻한 마무리감을 찾는 수부지·지성 피부에 자주 꼽힙니다.\n\n- 메디힐 마데카소사이드 에센셜 마스크: 장벽 케어와 수분 보충을 함께 노릴 때 무난하며, 바쁜 아침 퀵 케어나 데일리용으로 활용하기 좋다는 후기가 많습니다.\n\n- 아비브 껌딱지 시트 마스크 어성초 스티커: 밀착력이 좋은 시트와 어성초 성분 조합으로, 끈적임 없이 예민해진 피부를 다독일 때 많이 선택됩니다.\n\n- 토리든 밸런스풀 시카 마스크: 자극을 줄인 시카 계열 수분 진정 라인으로, 실사용자 랭킹에서도 꾸준히 언급되는 편입니다.\n\n- 듀이트리 AC 컨트롤 딥 그린 카밍 마스크: 열감이나 트러블 고민이 있을 때 병풀·진정 성분 위주로 접근하기 좋은 제품입니다.\n\n## 고를 때 체크할 포인트\n\n- 유·수분 밸런스: 유분이 돌고 뾰루지가 올라오면 티트리·어성초 위주, 속건조와 장벽 약화가 주원인이면 마데카소사이드·시카 계열이 맞기 쉽습니다.\n\n- 사용 시간: 에센스가 마르기 전에 떼어내는 게 기본이고, 1일 1팩처럼 자주 쓸 거라면 향·자극 성분이 적은 라인을 우선으로 보세요.\n\n진정 마스크팩과 함께 쓰기 좋은 올리브영 스킨케어 조합이나 루틴이 궁금하다면 아래 영상을 참고해 보세요:\n\n피부 타입과 고민에 맞춰 더 좁혀 드릴게요:\n\n- 피부 타입 (지성, 건성, 복합성, 민감성)\n\n- 주된 진정 포인트 (열감·홍조, 트러블, 속건조·장벽)\n\n- 선호하는 구매 방식 (올리브영 매장 픽업, 온라인 대용량)",
+  "naver_aitab": "피부 진정과 수분 공급을 원한다면 **바이옴 액티베이트 에센스 시트마스크**, **아비브 데일리 픽**, **듀이트리 픽앤퀵**을 추천해요. 아비브는 뽑아 쓰는 타입이고, 듀이트리는 건성·중건성 피부용으로 안내돼 있습니다. [1, 2, 3]\n\n### 바이옴 액티베이트 바액 에센스 시트마스크\n- [[바액] 에센스 시트마스크 [10매] 수분공급 피부진정 윤기부여 피부결관리](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7058206719&tr=aitab)\n\n수분 공급과 피부결 정돈을 내세운 **10매 구성**이에요. 피부결이 거칠어 보일 때 진정과 함께 관리하고 싶다면 살펴볼 만합니다. [1]\n\n### 아비브 뽑아쓰는 시트 마스크 데일리 픽\n- [아비브 뽑아쓰는 시트 마스크 데일리 픽](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12651546135&tr=aitab)\n\n**원터치형 용기**에 들어 있어 한 장씩 꺼내 쓰기 편해요. 시트가 얼굴에 잘 붙는 편이고, 사용 후 시원한 느낌을 원할 때도 잘 맞습니다. [2]\n\n### 듀이트리 픽앤퀵 보습 진정 수분케어 마스크팩\n- [[1+1] 듀이트리 픽앤퀵 뽑아쓰는 보습 진정 수분케어 마스크팩, 2개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12780241004&tr=aitab)\n\n**뚜껑형 용기**에 담긴 시트팩으로, 건성·중건성 피부용으로 안내돼 있어요. 각질 관리와 피부 탄력 관리도 내세운 제품입니다. [3]\n\n### 김정문알로에 피토그린 세럼 마스크팩\n- [[슈퍼적립] [김정문알로에] 피토그린 세럼 마스크팩](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13754918506&tr=aitab)\n\n수분 공급과 함께 **시원한 사용감**을 원할 때 살펴볼 만해요. 피부 탄력과 모공 관리도 제품 특징으로 안내돼 있습니다. [4]\n\n### 쥬베룩 PDLLA 콜라겐 부스팅 마스크\n- [[슈퍼적립] 쥬베룩 PDLLA 콜라겐 부스팅 마스크](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13189637896&tr=aitab)\n\n**콜라겐을 주요 성분**으로 내세운 시트팩이에요. 건성·민감성 피부용으로 안내되며, 수분 공급과 영양 공급을 함께 강조합니다. [5]\n\n### 메디힐 에센스 마스크\n- [메디힐 에센셜 마스크](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13720701181&tr=aitab)\n\n**한국비건인증원의 비건 인증**을 받은 제품이에요. 수분 공급과 함께 시원한 사용감을 내세우며, 피부결 정돈도 제품 특징으로 안내돼 있습니다. [6]\n\n### 더마초이스 프로젝트라이프 아쿠아 카밍 마스크팩\n- [[피부전문가용] 프로젝트라이프",
+  "naver_briefing": "피부 진정에 좋은 마스크팩을 선택할 때는 피부의 현재 상태를 고려하여 진정 성분이 포함된 제품을 사용하는 것이 중요합니다.\n\n### 피부 진정 마스크팩 선택 가이드\n*   붉고 예민한 피부에는 병풀(시카), 알로에, 판테놀 성분이 들어간 진정 팩이 적합하며, 냉장 보관 후 사용하면 시원한 느낌을 더할 수 있습니다.[1]\n*   피부가 예민해졌을 때 진정 관리를 원한다면 쑥과 시카 성분을 중심으로 피부 진정과 수분 밸런스를 맞추는 제품을 고려해 볼 수 있습니다.[5]\n*   피부가 열감이나 자극을 느낄 때는 시카와 쿨링 콘셉트를 가진 마스크팩이 도움이 될 수 있으며, 사용 전 성분 테스트가 권장됩니다.[4]\n*   진정 팩 사용 후에는 각질 제거제나 레티놀 같은 자극성 관리는 하루 쉬어주는 것이 좋습니다.[1]\n\n### 진정 및 수분 케어 추천 성분 및 제품 특징\n| 구분 | 주요 성분 | 특징 | 추천 대상 |\n| :--- | :--- | :--- | :--- |\n| 진정/수분 | 병풀(시카), 알로에, 판테놀 | 붉고 예민한 피부에 진정 및 수분 공급 | 피부가 붉어지거나 화끈거리는 날 |\n| 진정/수분 | 쑥, 시카 | 피부 진정 및 수분 밸런스 맞추기 | 외부 자극으로 컨디션이 떨어진 피부 |\n| 수분/진정 | 히알루론산, 판테놀 | 수분 공급과 보습을 함께 관리하며 피부 당김 완화 | 건조하고 푸석해 보이는 피부 |\n| 진정/순한 | 어성초 | 피부 예민 진정 관리에 초점을 맞춘 밀착 시트 마스크 | 피부 컨디션이 흔들릴 때 |\n\n마스크팩 사용 시에는 시트가 마르기 전에 떼어내고, 남은 에센스는 목이나 건조한 부위에 두드려 흡수시킨 후 보습 크림으로 마무리하는 것이 좋습니다.[1] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "claude": [
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "asmlove.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "byuppo.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "byuppo.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "digitalchosun.dizzo.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "display.wconcept.co.kr",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 5
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "aad.org",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "abib.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "beplain.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

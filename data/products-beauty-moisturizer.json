@@ -1,0 +1,742 @@
+{
+ "key": "products-beauty-moisturizer",
+ "name": "크림 및 로션",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "건성 피부에 좋은 수분크림 추천해 줘",
+ "questionSlug": "beauty-moisturizer-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "10729737-1992-40fe-b5b4-af973861e261",
+   "slug": "aestura-atobarrier-365-cream-2",
+   "name": "Aestura Atobarrier 365 Cream",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 171.6207,
+   "mentionRate": 0.2986,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.25,
+    "claude": 0.3333,
+    "gemini": 0.3333,
+    "google_aio": 0.25,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    146.2928,
+    149.6743,
+    160.3899,
+    171.6207
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "403c72e9-9f39-4f5c-8654-1ebbe6f167ad",
+   "slug": "일리윤-세라마이드-아토-집중-크림",
+   "name": "일리윤 세라마이드 아토 집중 크림",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 133.7237,
+   "mentionRate": 0.2708,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.2917,
+    "claude": 0.3333,
+    "gemini": 0.2917,
+    "google_aio": 0.3333,
+    "naver_aitab": 0
+   },
+   "trend": [
+    93.609,
+    104.9523,
+    131.6737,
+    133.7237
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "4505d2d1-eea3-4ec7-bf0b-59633e2ecee1",
+   "slug": "에스네이처-아쿠아-오아시스-수분-젤크림",
+   "name": "에스네이처 아쿠아 오아시스 수분 젤크림",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 65.5168,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    63.2423,
+    79.7834,
+    75.7757,
+    65.5168
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "30c15290-20b7-46d1-ab23-eeca80396118",
+   "slug": "토리든-다이브인-저분자-히알루론산-수딩-크림",
+   "name": "토리든 다이브인 저분자 히알루론산 수딩 크림",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 63.7983,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.2917,
+    "google_aio": 0.2917,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.9336,
+    50.68,
+    51.2193,
+    63.7983
+   ],
+   "rankTrend": [
+    5,
+    5,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "e0d16363-f6b9-4b26-87e7-fb93625e4cf6",
+   "slug": "라로슈포제-시카플라스트-밤-b5",
+   "name": "라로슈포제 시카플라스트 밤 B5+",
+   "rank": 5,
+   "previousRank": 8,
+   "score": 51.3115,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.6135,
+    36.2217,
+    44.7574,
+    51.3115
+   ],
+   "rankTrend": [
+    12,
+    11,
+    8,
+    5
+   ]
+  },
+  {
+   "id": "b8c51438-e8fd-491e-a2a7-10f80236e76e",
+   "slug": "바이오힐-보-프로바이오덤-3d-리프팅-크림",
+   "name": "바이오힐 보 프로바이오덤 3D 리프팅 크림",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 50.7441,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.6852,
+    52.6485,
+    53.4941,
+    50.7441
+   ],
+   "rankTrend": [
+    7,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "9537d05e-55b5-4bec-8ad7-3d721025b863",
+   "slug": "닥터지-레드-블레미쉬-클리어-수딩-크림",
+   "name": "닥터지 레드 블레미쉬 클리어 수딩 크림",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 49.9473,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.2917,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.653,
+    32.6093,
+    44.4146,
+    49.9473
+   ],
+   "rankTrend": [
+    8,
+    12,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "0e254635-2bb2-4f0f-908d-8aa1e7cf4f9e",
+   "slug": "설화수-탄력크림-ex",
+   "name": "설화수 탄력크림 EX",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 48.1007,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    35.004,
+    44.1107,
+    47.8656,
+    48.1007
+   ],
+   "rankTrend": [
+    11,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "135d40fe-19c1-461c-833d-1cb4f0637a8c",
+   "slug": "피지오겔-dmt-페이셜-크림",
+   "name": "피지오겔 DMT 페이셜 크림",
+   "rank": 9,
+   "previousRank": 4,
+   "score": 44.8137,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    44.6186,
+    49.3709,
+    60.7544,
+    44.8137
+   ],
+   "rankTrend": [
+    6,
+    6,
+    4,
+    9
+   ]
+  },
+  {
+   "id": "1763f466-ebfc-48e4-9542-f2e990d44d18",
+   "slug": "토니모리-원더-아쿠아-수분크림",
+   "name": "토니모리 원더 아쿠아 수분크림",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 42.8464,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    43.4302,
+    43.135,
+    41.9014,
+    42.8464
+   ],
+   "rankTrend": [
+    9,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "4d701a55-36a3-41ca-aaaf-af3bc8ca9061",
+   "slug": "에스네이처-아쿠아-스쿠알란-수분크림",
+   "name": "에스네이처 아쿠아 스쿠알란 수분크림",
+   "rank": 11,
+   "previousRank": 12,
+   "score": 41.5869,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.4167,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    36.2852,
+    37.8854,
+    30.2032,
+    41.5869
+   ],
+   "rankTrend": [
+    10,
+    10,
+    12,
+    11
+   ]
+  },
+  {
+   "id": "5352e3db-0a8d-4e0a-b12d-f8622389e392",
+   "slug": "일리윤-히알루론-모이스춰-수분크림",
+   "name": "일리윤 히알루론 모이스춰 수분크림",
+   "rank": 12,
+   "previousRank": 11,
+   "score": 29.2455,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    47.7915,
+    44.176,
+    33.6941,
+    29.2455
+   ],
+   "rankTrend": [
+    4,
+    7,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "3c1a41fa-b63c-4971-96b2-94ba6dc56b9d",
+   "slug": "유세린-하이알루론-3x-아이크림",
+   "name": "유세린 하이알루론 3X 아이크림",
+   "rank": 13,
+   "previousRank": 16,
+   "score": 26.6806,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.5697,
+    26.2777,
+    21.5277,
+    26.6806
+   ],
+   "rankTrend": [
+    16,
+    14,
+    16,
+    13
+   ]
+  },
+  {
+   "id": "8a8f695c-4cf0-4abb-bb84-6d9b08320c11",
+   "slug": "세타필-모이스춰라이징-크림",
+   "name": "세타필 모이스춰라이징 크림",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 23.8058,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8272,
+    16.0142,
+    25.2733,
+    23.8058
+   ],
+   "rankTrend": [
+    56,
+    20,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "fd944013-10d4-42a2-ba83-e38763307f39",
+   "slug": "히말라야크림",
+   "name": "히말라야크림",
+   "rank": 15,
+   "previousRank": 22,
+   "score": 21.6696,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    11.5,
+    15.9196,
+    21.6696
+   ],
+   "rankTrend": [
+    89,
+    37,
+    22,
+    15
+   ]
+  },
+  {
+   "id": "e10b92fd-7db8-47c0-918c-85413da6f1be",
+   "slug": "에스트라-아토베리어365-하이드로-수딩크림",
+   "name": "에스트라 아토베리어365 하이드로 수딩크림",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 21.1657,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3725,
+    17.7425,
+    23.9925,
+    21.1657
+   ],
+   "rankTrend": [
+    30,
+    17,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "3c4a832d-7137-4b4f-a1b7-d964a9551ec5",
+   "slug": "라네즈-워터뱅크-블루-히알루로닉-젤-크림",
+   "name": "라네즈 워터뱅크 블루 히알루로닉 젤 크림",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 20.7098,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7866,
+    13.4563,
+    19.6108,
+    20.7098
+   ],
+   "rankTrend": [
+    51,
+    26,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "e662bc70-5ae7-4dc6-876c-22f1f31d5015",
+   "slug": "제로이드-인텐시브-수딩-크림",
+   "name": "제로이드 인텐시브/수딩 크림",
+   "rank": 18,
+   "previousRank": 26,
+   "score": 20.2852,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.25,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9702,
+    13.2722,
+    14.2458,
+    20.2852
+   ],
+   "rankTrend": [
+    49,
+    27,
+    26,
+    18
+   ]
+  },
+  {
+   "id": "6f63f491-fa24-4d67-a2b6-b85f8d5821f8",
+   "slug": "아리얼-사크란크림",
+   "name": "아리얼 사크란크림",
+   "rank": 19,
+   "previousRank": 24,
+   "score": 19.8123,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8395,
+    15.9196,
+    15.3927,
+    19.8123
+   ],
+   "rankTrend": [
+    25,
+    21,
+    24,
+    19
+   ]
+  },
+  {
+   "id": "f0147e24-c6d3-46a3-91d3-5a5caaeb9809",
+   "slug": "피지오겔-데일리-모이스쳐-테라피-페이셜-크림",
+   "name": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림",
+   "rank": 20,
+   "previousRank": 74,
+   "score": 17.9622,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    7.576,
+    5.8703,
+    5.8703,
+    17.9622
+   ],
+   "rankTrend": [
+    58,
+    78,
+    74,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "건성 피부라면 **세라마이드, 히알루론산, 글리세린**이 들어 있고 유분이 적절히 포함된 크림 타입을 우선 보시는 게 좋습니다. 피부 장벽을 강화하는 성분을 고르는 것이 기본입니다.\n\n**한국 제품 (소비자 랭킹 기준)**\n- **에스트라 아토베리어365 크림**: 글로우픽 건성 크림 랭킹 2위에 올라 있습니다. 에스네이처 아쿠아 스쿠알란 수분크림이 1위, 에스트라 아토베리어365 크림이 2위입니다.\n- **일리윤 세라마이드 아토 집중 크림**: 얼굴과 바디에 함께 쓸 수 있어 실용적이라는 평이 많습니다. 쿠패스 가이드에서도 가성비 보습 제품으로 소개됩니다.\n- **라로슈포제 시카플라스트 밤 B5+**: 연고처럼 꾸덕한 텍스처라 극건성이나 손상된 피부에 맞습니다. 찬 바람에 얼굴이 붉어지거나 각질이 일어나는 경우에 적합합니다.\n- **토니모리 원더 아쿠아 수분크림**: 젤 타입이라 끈적임이 적어 가볍게 쓰고 싶은 분께 맞습니다. 다만 이 순위는 블로그형 자료라 참고용으로만 보시는 게 좋습니다.\n\n**해외 제품 (전문 리뷰 기준)**\n- **세라마이드 크림류(CeraVe Moisturizing Cream)**: 가장 무난한 선택지로 꼽힙니다. 한 리뷰는 대부분의 건성 피부에게 세라마이드 풍부한 크림이 가장 안전한 출발점이라고 정리합니다.\n- **Vanicream Daily Facial Moisturizer**: 민감하거나 쉽게 자극받는 피부에 적합합니다. 히알루론산과 다섯 종의 세라마이드를 담아 피부 장벽을 보습하고 진정시키는 구성입니다.\n- **Cetaphil Moisturizing Cream**: 가성비를 중시하는 분께 추천됩니다.\n\n**고르는 팁**\n- 성분 목록에서 세라마이드나 글리세린이 앞쪽에 있는지 확인하세요. 향료가 없는 제품이 자극이 적습니다.\n- 히알루론산만 쓰면 수분을 붙잡아 두기 어렵습니다. 히알루론산은 유지 역할을 하는 오클루시브(페트롤라텀, 디메티콘 등)와 함께 쓰는 것이 좋습니다.\n- 밤에는 크림을 두껍게 바르고, 필요하면 그 위에 바세린 같은 밀폐 성분을 얇게 더해 보세요.\n\n**참고할 점**\n- 한국 블로그나 쇼핑 사이트의 수치(보습 지속시간, 퍼센트 등)는 출처가 불분명한 경우가 많아 그대로 믿기 어렵습니다.\n- 피부가 민감하거나 아토피 성향이 있다면 새 제품은 소량 먼저 테스트해 보세요.\n\n피부 상태(속건조인지, 각질이나 홍조가 있는지, 민감성인지)와 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "건성 피부는 단순히 수분만 채워주는 가벼운 젤 타입보다는 **수분을 오래 붙잡아 두고 피부 장벽을 탄탄하게 케어해주는 고보습·장벽 크림**이 잘 맞습니다. \n\n피부 타입과 선호하는 제형에 따라 실패 없는 대표적인 수분·보습 크림들을 정리해 드립니다.\n\n---\n\n### 1. 극건성 & 무너진 피부 장벽 추천\n* **에스트라 아토베리어365 크림**\n  * **특징:** 건성 피부 토탈 1위로 자주 꼽히는 제품입니다. 눈에 보이는 세라마이드 캡슐이 들어 있어 바를 때 부드럽게 녹아들며, 피부 장벽을 탄탄하게 채워줍니다.\n  * **추천 대상:** 속당김이 심하고 하얗게 각질이 일어나는 악건성 피부, 찬바람에 피부가 쉽게 예민해지는 분.\n* **제로이드 인텐시브 크림**\n  * **특징:** 피부과나 병원에서도 민감·건성용으로 강력 추천하는 제품입니다. 자극이 거의 없고 보습 성분이 풍부해 피부 유수분 밸런스를 건강하게 맞춰줍니다.\n  * **추천 대상:** 아주 민감하고 예민해서 조금만 성분이 안 맞아도 뒤집어지는 건성 피부.\n\n### 2. 번들거림 없이 촘촘한 보습 추천\n* **에스네이처 아쿠아 스쿠알란 수분크림**\n  * **특징:** 수부지(수분 부족형 지성)부터 건성까지 두루 사랑받는 제품. 스쿠알란 성분이 함유되어 있어서 끈적임이나 무거운 유분감 없이 깊은 보습감을 줍니다.\n  * **추천 대상:** 너무 리치하고 꾸덕한 크림은 메이크업이 밀려서 싫지만, 속건조는 확실히 잡고 싶은 분.\n* **라운드랩 약콩 판테놀 크림**\n  * **특징:** 판테놀과 약콩 추출물이 들어가 있어 보습과 동시에 진정 케어를 도와줍니다. 부드럽게 발리면서도 보습막을 얇게 씌워주는 느낌입니다.\n\n### 3. 가성비 & 대용량 글로벌 스테디셀러\n* **세라비(CeraVe) 모이스춰라이징 크림**\n  * **특징:** 미국 피부과 의사들이 강력 추천하는 보습제로 유명합니다. 세라마이드와 히알루론산이 듬뿍 들어 있어 얼굴뿐만 아니라 바디까지 건조한 모든 곳에 바르기 좋습니다.\n  * **추천 대상:** 성분 탄탄하고 용량 많은 가성비 최고급 고보습 크림을 찾는 분.\n\n---\n\n💡 **건성 피부 스킨케어 팁:**\n건성 피부는 수분크림 하나만 바르기보다, 세안 직후 **히알루론산이나 글리세린 성분이 든 앰플/세럼**을 먼저 레이어드해서 수분을 깊숙이 채워준 뒤, 위에서 추천한 **고보습 크림으로 꽉 닫아주는 방식(보습 레이어링)**을 쓰시면 훨씬 오랫동안 촉촉함을 유지할 수 있습니다.",
+  "chatgpt": "건성 피부라면 **하나만 고를 때 에스트라 아토베리어365 크림**을 먼저 추천해요. 세라마이드·지방산·콜레스테롤 계열의 보습 성분이 들어 있고, 브랜드도 건성·악건성 피부용 고보습 크림으로 소개하고 있어요. ([aestura.com](https://www.aestura.com/m/product/view.do?prdSeq=1021&searchText=365&utm_source=openai))\n\n- **에스트라 아토베리어365 크림** — 얼굴용으로 무난한 고보습 선택지.\n- **일리윤 세라마이드 아토 집중 크림** — 가격 부담을 줄이고 싶거나 얼굴과 몸에 넉넉히 바르고 싶을 때. 꾸덕한 편이라 가벼운 제형을 선호하면 답답할 수 있어요. ([amoremall.com](https://www.amoremall.com/kr/ko/product/detail?onlineProdCode=111270000081&onlineProdSn=19239&utm_source=openai))\n- **라로슈포제 시카플라스트 밤 B5+** — 건조함에 더해 피부가 예민하거나 거칠어진 날, 국소적으로 덧바르기 좋은 묵직한 밤 타입이에요. ([larocheposay.co.kr](https://www.larocheposay.co.kr/m/product/view/4708.do?utm_source=openai))\n\n크림은 세안 후 피부가 살짝 촉촉할 때 발라 보세요. 건성 피부에는 로션보다 크림처럼 도톰한 제형이 잘 맞을 수 있고, 향에 민감하다면 무향 제품을 우선 살펴보는 게 좋아요. ([aad.org](https://www.aad.org/public/everyday-care/skin-care-basics/dry/pick-moisturizer?utm_source=openai))\n\n처음 쓰는 제품은 얼굴 전체에 바르기 전에 작은 부위에 먼저 시험해 보세요. 특히 따가움·붉어짐·가려움이 계속되면 사용을 중단하고 피부과에 상담하세요.",
+  "google_aio": "건성 피부의 보습과 장벽 케어에 검증된 대표적인 고보습 크림 4가지를 추천해 드립니다. 피부 고민이나 선호하는 발림성에 맞춰 선택해 보세요.\n\n- 에스트라 아토베리어365 크림 80ml: 피부 장벽을 구성하는 세라마이드 캡슐이 함유되어 있어 민감하고 건조한 피부의 속당김을 잡아주는 데 탁월합니다.\n\n- 피지오겔 DMT 페이셜 크림: 피부와 유사한 지질 성분을 적용해 수분 손실을 막아주며, 묵직하고 쫀쫀한 보습막을 형성해 극건성 피부에 적합합니다.\n\n- 일리윤 세라마이드 아토 집중 크림: 무향의 순한 저자극 포뮬러에 대용량 가성비를 갖추어 얼굴부터 건조한 바디까지 듬뿍 바르기 좋습니다.\n\n- 닥터지 Dr. G 로얄 블랙 스네일 크림: 블랙 스네일 점액 여과물과 로열젤리 성분이 보습과 함께 탄력 및 칙칙한 피부 톤 케어를 동시에 도와줍니다.\n\n더 정확한 제품 추천을 위해 아래 정보를 알려주실 수 있나요?\n\n- 피부 고민 (예: 속건조, 각질 들뜸, 붉은기·민감성, 탄력 저하)\n\n- 선호하는 제형 (예: 꾸덕한 고보습, 산뜻하고 흡수 빠른 크림)\n\n- 원하는 가격대\n\n알려주시면 현재 피부 컨디션에 딱 맞는 제품을 골라드릴게요.",
+  "naver_aitab": "건성 피부에는 **이니스프리 그린티 씨드 히알루론산 수분크림**, **피지오겔 DMT 페이셜 수분 보습 장벽크림**, **히말라야 고보습 인텐시브 수분크림**을 추천해요. 이니스프리는 히알루론산을 함유했고, 피지오겔은 무향의 고보습 크림이며, 히말라야 제품은 얼굴과 몸에 모두 사용할 수 있습니다. [1, 2, 3]\n\n### 이니스프리 그린티 씨드 히알루론산 보습 속건조 수분크림\n- [이니스프리 그린티 씨드 히알루론산 보습 속건조 수분크림](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8044688343&tr=aitab)\n\n**히알루론산**을 함유한 크림으로, 낮과 밤에 모두 사용할 수 있어요. 향이 있는 제품을 피하고 싶다면 다른 후보를 살펴보는 편이 좋아요. [1]\n\n### 피지오겔 DMT 페이셜 수분 보습 장벽크림\n- [[N단독기획] 피지오겔 DMT 페이셜 수분 보습 장벽크림 3종 세트 75ml X 3개 +DMT 토너 50mL+DMT 크림 10mL](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9221638908&tr=aitab)\n\n**무향 고보습 크림**을 찾는다면 피지오겔이 잘 맞아요. 상품 정보에는 밤용으로 표시돼 있어, 낮에도 쓸 제품을 찾는다면 사용 시간을 확인해 보세요. [2]\n\n### 히말라야 고보습 인텐시브 수분크림\n- [히말라야 고보습 인텐시브 수분크림 진정 슬리핑팩 영양케어](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7119312750&tr=aitab)\n\n**얼굴과 몸에 함께 쓸 크림**을 찾는다면 히말라야가 실용적이에요. 150ml 용량이라 얼굴뿐 아니라 건조한 몸에도 바르기 좋습니다. [3]\n\n### 유세린 아쿠아포린 수분크림 액티브 포 드라이스킨\n- [[1+1]유세린 아쿠아포린 수분크림 액티브 포 드라이스킨 50ml](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6650912094&tr=aitab)\n\n**건성·민감성 피부용**으로 나온 제품이에요. 크림보다 가벼운 로션 제형을 선호한다면 살펴볼 만합니다. [4]\n\n### 닥터콤마 세라캄 모이스처밤\n- [닥터콤마 세라캄 모이스처밤 극건성 고보습 세라마이드 크림 피부과 입점제품 건성 민감성 간지러운 피부 세라솜 DR.COMMA Ceracalm Moisture Balm](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8713756019&tr=aitab)\n\n**극건성·민감성 피부용**으로 소개된 고보습 크림이에요. 펌프형이라 크림을 덜어 쓰기 편하고, 얼굴에 사용할 제품을 찾는다면 잘 맞습니다. [5]\n\n### 그 외 추천 수분크림\n\n**향이 없는 제품**을 우선한다면 피지오겔이 가장 명확한 선택이에요. **얼굴과 몸에 함께 쓸 제품**을 찾는다면 히말라야가 실용적이고",
+  "naver_briefing": "건성 피부에 좋은 수분크림을 선택할 때는 피부 타입과 원하는 사용감에 맞춰 세라마이드, 판테놀, 스쿠알란 등의 보습 성분을 확인하는 것이 중요합니다.\n\n### 건성 피부 추천 수분크림 비교[4] [7]\n\n| 제품명 | 주요 특징 | 추천 피부 타입 |\n|---|---|---|\n| 빌리프 더 트루 크림 모이스춰라이징 밤 | 유분감과 보습감이 풍부하며 보습막 형성 도움 | 건성 및 악건성 피부, 겨울철 고보습 필요 시 |\n| 아리얼 사크란크림 | 가려움 개선 기능성 인증, 120시간 후에도 수분량 유지 | 피부 건조 및 간지러움, 속건조 고민인 수부지 |\n| 에스트라 아토베리어365 크림 | 고밀도 세라마이드 보습 캡슐 함유, 장벽 보습 크림 | 세안 직후 속당김 심하거나 각질이 일어나는 건성 피부 |\n| 촉촉미침 PDRN 콜라겐 수분충전 크림 | PDRN, 콜라겐 함유, 흡수가 빠르고 끈적임이 적음 | 속건조 및 피부 당김이 심한 건성·수부지 피부 |\n\n### 수분크림 선택 시 고려 사항\n\n*   건성 피부는 세라마이드나 스쿠알란처럼 수분 증발을 막아주는 보습 성분이 함유된 크림을 선택하는 것이 좋습니다.[4] [7]\n*   속건조가 고민이라면, 단순히 수분을 채우는 것을 넘어 수분 증발을 막고 장벽 케어까지 도와주는 제품을 고려해 볼 수 있습니다.[3] [8]\n*   피부 타입에 따라 제형을 다르게 선택하는 것이 중요하며, 건성 피부는 보습력이 높은 크림을, 지성이나 복합성 피부는 가벼운 젤 타입이나 로션을 고려할 수 있습니다.[4] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "claude": [
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "unpa.me",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kr.poizon.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "unpa.me",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "hwahae.co.kr",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "unpa.me",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "shopping.naver.com",
+    "type": "commerce",
+    "count": 3
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "aad.org",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "aestura.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "amoremall.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "oliveyoung.co.kr",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

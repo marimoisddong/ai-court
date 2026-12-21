@@ -1,0 +1,737 @@
+{
+ "key": "software-ai-video",
+ "name": "AI 비디오 도구",
+ "group": "AI 및 자동화",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 AI 영상 제작 도구는?",
+ "questionSlug": "ai-video-creation-tools-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "a73f3d0a-26c4-455e-843d-80ca4bf6b576",
+   "slug": "캡컷",
+   "name": "캡컷",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 181.4885,
+   "mentionRate": 0.5313,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.5,
+    "claude": 0.6875,
+    "gemini": 0.5625,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    186.3497,
+    187.1922,
+    184.8772,
+    181.4885
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "4136bd0c-d7de-433f-aac1-f5c95333c047",
+   "slug": "헤이젠",
+   "name": "헤이젠",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 165.6856,
+   "mentionRate": 0.5521,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.5,
+    "claude": 0.8125,
+    "gemini": 0.6875,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    156.9742,
+    162.9312,
+    165.7525,
+    165.6856
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "0754bc8c-21c2-46ed-9745-dbc5515bfb0a",
+   "slug": "runway-2",
+   "name": "Runway",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 120.551,
+   "mentionRate": 0.4688,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.5625,
+    "claude": 0.6875,
+    "gemini": 0.5625,
+    "google_aio": 0.5,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    106.9706,
+    112.5917,
+    112.2934,
+    120.551
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "445da440-8193-4991-ba4b-53140e3a4a9b",
+   "slug": "opusclip",
+   "name": "OpusClip",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 115.1044,
+   "mentionRate": 0.4063,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.3125,
+    "claude": 0.625,
+    "gemini": 0.5625,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    108.1886,
+    117.658,
+    112.3693,
+    115.1044
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "5dc470d0-3aff-49f1-9702-d3d715f0c069",
+   "slug": "synthesia-2",
+   "name": "Synthesia",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 106.3785,
+   "mentionRate": 0.3854,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.25,
+    "claude": 0.625,
+    "gemini": 0.5,
+    "google_aio": 0.375,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    105.7283,
+    105.0719,
+    105.7161,
+    106.3785
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "48e36a0d-cd45-4aee-b42d-39554de090bc",
+   "slug": "descript-2",
+   "name": "Descript",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 96.1948,
+   "mentionRate": 0.3333,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.1875,
+    "claude": 0.5625,
+    "gemini": 0.375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    74.5122,
+    88.6739,
+    88.5159,
+    96.1948
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "f254b613-3e22-4269-bb41-cc0b698d4009",
+   "slug": "kling-ai",
+   "name": "Kling AI",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 95.7059,
+   "mentionRate": 0.3958,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.4375,
+    "claude": 0.4375,
+    "gemini": 0.625,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    96.6492,
+    97.9655,
+    95.6575,
+    95.7059
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "26386c8a-724d-4d9f-a1e3-76bda22592a9",
+   "slug": "브루",
+   "name": "브루",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 55.3309,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.25,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.625,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    45.7354,
+    45.4805,
+    60.0045,
+    55.3309
+   ],
+   "rankTrend": [
+    10,
+    11,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "bc471af3-a232-4820-ac3f-a848b81d8d2a",
+   "slug": "adobe-premiere-pro-2",
+   "name": "Adobe Premiere Pro",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 50.6123,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    50.496,
+    49.0608,
+    49.3815,
+    50.6123
+   ],
+   "rankTrend": [
+    8,
+    9,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "b4a75e3d-80a5-4d6a-a9cf-482e5d32c09b",
+   "slug": "invideo-ai-2",
+   "name": "InVideo AI",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 49.5406,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.375,
+    "gemini": 0.5625,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    38.2981,
+    46.938,
+    53.28,
+    49.5406
+   ],
+   "rankTrend": [
+    14,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "5c57cc7e-2b78-4242-a93a-8d7b8c304486",
+   "slug": "google-flow-ai-filmmaking-tool",
+   "name": "구글 플로",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 49.344,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    40.0799,
+    52.8723,
+    53.2984,
+    49.344
+   ],
+   "rankTrend": [
+    13,
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "2dadb9d7-4360-4777-9187-abba505e5f21",
+   "slug": "d-id-2",
+   "name": "D-ID",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 44.8404,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.0126,
+    39.6281,
+    41.154,
+    44.8404
+   ],
+   "rankTrend": [
+    12,
+    14,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "6d88863b-de41-45b0-a7b2-e00d3ef33ab7",
+   "slug": "다빈치-리졸브",
+   "name": "다빈치 리졸브",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 44.4272,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0625,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    46.1734,
+    43.8904,
+    46.5236,
+    44.4272
+   ],
+   "rankTrend": [
+    9,
+    12,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "b197a773-72e3-4042-be95-3067f3795f19",
+   "slug": "google-veo-3-1-2",
+   "name": "Google Veo 3.1",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 36.1579,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    43.7413,
+    41.9158,
+    38.9501,
+    36.1579
+   ],
+   "rankTrend": [
+    11,
+    13,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "72262341-4a3c-4f50-bafc-e91b29a4c94d",
+   "slug": "colossyan-2",
+   "name": "Colossyan",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 31.8619,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    32.8955,
+    29.519,
+    31.5959,
+    31.8619
+   ],
+   "rankTrend": [
+    16,
+    16,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "0bf0d6f8-9de0-4f1a-a5a4-46a23bc6e7ac",
+   "slug": "veo",
+   "name": "Veo",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 30.7223,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.3125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    32.7218,
+    29.4503,
+    37.8549,
+    30.7223
+   ],
+   "rankTrend": [
+    17,
+    17,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "f88f8a92-21bc-46c6-95a5-c3866b3a0cac",
+   "slug": "pika-2",
+   "name": "Pika",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 26.2755,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    36.5047,
+    39.1209,
+    32.7081,
+    26.2755
+   ],
+   "rankTrend": [
+    15,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "c931c6cc-16e9-49df-ae73-ffc92520c8ea",
+   "slug": "runway-gen-4-5",
+   "name": "Runway Gen-4.5",
+   "rank": 18,
+   "previousRank": 22,
+   "score": 24.5028,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    19.6347,
+    18.5422,
+    20.2716,
+    24.5028
+   ],
+   "rankTrend": [
+    25,
+    25,
+    22,
+    18
+   ]
+  },
+  {
+   "id": "f63e04b7-fc46-4b58-a2b0-9fecd7d9b0de",
+   "slug": "luma-dream-machine-2",
+   "name": "Luma Dream Machine",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 20.8344,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    27.1101,
+    25.1581,
+    26.4255,
+    20.8344
+   ],
+   "rankTrend": [
+    20,
+    20,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "f9baf29a-a5a3-47c4-b4bd-6d6489fb3ab1",
+   "slug": "adobe-firefly-2",
+   "name": "Adobe Firefly",
+   "rank": 20,
+   "previousRank": 23,
+   "score": 20.5618,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.1417,
+    21.0201,
+    19.4537,
+    20.5618
+   ],
+   "rankTrend": [
+    24,
+    23,
+    23,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**짧은 결론:** 정해진 \"최고 도구\"는 없고, 용도에 따라 달라집니다. 2026년 12월 기준 여러 비교 글에서 공통으로 꼽히는 선택지는 다음과 같습니다. 다만 이 순위들은 대부분 업체나 블로그가 쓴 글이라 객관성은 감안하고 보셔야 합니다.\n\n**용도별 추천**\n- **전반적인 영상 품질:** Google Veo 3.1이 자주 꼽힙니다. 한 비교 글은 1080p와 4K 출력, 네이티브 오디오를 지원하는 점을 강점으로 들었습니다.\n- **가성비:** Kling이 여러 글에서 언급됩니다. Kling 4.5 Preview는 45초 클립을 만들 수 있다고 소개된 글도 있습니다.\n- **여러 샷에 걸친 일관된 인물:** Kling 3.0이 10초 이상 유지되는 일관된 캐릭터 용도로 추천됩니다.\n- **무료로 시작:** Google Flow가 하루 50 크레딧을 무료로 제공하는 것으로 소개되었습니다. Kling AI와 PixVerse도 무료 티어가 있다고 나옵니다.\n- **말하는 인물(아바타, 발표·교육 영상):** HeyGen과 Synthesia가 이 분야 전용 도구로 자주 언급됩니다.\n- **상업적 사용이 안전한 영상:** Adobe Firefly가 저작권 측면의 안전성 때문에 추천됩니다.\n- **편집까지 한 번에:** InVideo AI나 Runway처럼 생성과 편집을 함께 하는 도구가 있습니다.\n\n**참고할 점**\n- OpenAI의 Sora는 2026년 OpenAI가 서비스를 중단한 것으로 정리되어 있어 목록에서 제외해야 합니다.\n- 순위가 글마다 다릅니다. 한 글은 Seedance 2.5를 대부분의 사람에게 가장 좋은 도구로 꼽았고, 다른 글은 Veo 3.1을 1위로 뽑았습니다.\n- 요금제와 무료 혜택은 자주 바뀌므로 구매 전 공식 페이지에서 확인하시는 것이 좋습니다.\n\n어떤 영상을 만드실 계획인지(광고, 유튜브 콘텐츠, 교육 영상, 영화풍 연출 등)와 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "가장 좋은 AI 영상 제작 도구는 **‘어떤 목적의 영상’을 만드느냐**에 따라 완전히 달라집니다. AI 영상 툴은 크게 **① 텍스트로 장면을 생성하는 모델형, ② 아바타가 말을 하는 발표자형, ③ 대본을 넣으면 자동으로 편집해 주는 올인원 편집형**으로 나뉩니다.\n\n목적별로 가장 평가가 좋은 대표적인 AI 영상 제작 도구들은 다음과 같습니다.\n\n---\n\n### 1. 시네마틱 영상 및 고화질 장면 생성 (Text/Image-to-Video)\n글로나 이미지만으로 영화 같은 장면, 특수 효과, 숏폼 배경 소스를 만들 때 쓰는 도구들입니다.\n\n*   **Google Veo (Gemini / Google Flow):** 자연스러운 모션과 고화질(최대 4K) 출력, 그리고 오디오 싱크 능력이 뛰어나 가장 신뢰도 높은 결과물을 보여줍니다.\n*   **Kling (클링):** 뛰어난 시네마틱 사실감과 가성비를 자랑하며, 특히 캐릭터의 복잡한 움직임이나 일관성을 유지하는 데 강점이 있습니다.\n*   **Runway (Gen 시리즈):** 카메라 워크 제어(팬, 줌 등)와 세밀한 편집 파이프라인 기능이 강력해 전문 크리에이터와 영상 편집자들이 선호합니다.\n*   **Luma Dream Machine / Pika:** 빠른 속도로 감각적인 숏폼 클립이나 효과 중심의 영상을 만들 때 유리합니다.\n\n### 2. 아바타 및 기업 교육·마케팅 영상 (Avatar & Presenter)\n사람이 직접 출연하지 않고, AI 휴먼(가상 아바타)이 대본을 읽는 영상을 만들 때 독보적인 도구들입니다.\n\n*   **HeyGen (헤이젠):** 아바타 영상 제작 분야의 대표 주자로, 자연스러운 립싱크, 다국어 번역 및 음성 복제 기능이 뛰어나 글로벌 마케팅이나 교육용 영상에 최적화되어 있습니다.\n*   **Synthesia (신세시아):** 기업 교육, 사내 커뮤니케이션, 대규모 프레젠테이션 영상 제작에 가장 특화된 안정적인 비즈니스용 툴입니다.\n\n### 3. 대본만 넣으면 완성해 주는 올인원 편집 도구 (Script-to-Video)\n유튜브 쇼츠, 마케팅 광고 영상 등 자막, 음악, B-roll 소스가 알아서 조합되는 편리한 툴입니다.\n\n*   **InVideo AI:** 텍스트 프롬프트나 대본을 입력하면 스크립트 작성부터 편집, 성우 내레이션, 자막 생성까지 한 번에 끝내주어 초보자가 쓰기 좋습니다.\n*   **Canva AI:** 디자인 플랫폼 내에서 텍스트나 이미지를 가볍게 움직이는 영상으로 바꾸고, 기존 템플릿과 결합해 SNS용 콘텐츠를 빠르게 만들 때 유용합니다.\n\n---\n\n### 💡 요약 추천\n*   **영화 같은 멋진 장면이나 소스 클립을 만들고 싶다면:** Google Veo, Kling, Runway\n*   **사람(AI 아바타)이 나와서 설명하는 교육/발표 영상을 만들고 싶다면:** HeyGen, Synthesia\n*   **기획부터 편집, 자막까지 빠르고 쉽게 영상 하나를 뚝딱 완성하고 싶다면:** InVideo AI\n\n현재 무료 체험이나 크레딧을 제",
+  "chatgpt": "**하나만 고르라면 Google Flow(Veo 3.1)**를 추천해요. 영상의 사실감과 움직임이 좋고, 대사·배경음 같은 오디오도 함께 만들 수 있어 **짧은 광고·숏폼·시네마틱 영상**을 만들기 편합니다. ([deepmind.google](https://deepmind.google/models/veo/?aidalil_click_id=aidOR6JRJYXLWUJ&utm_source=openai))\n\n다만 목적에 따라 더 잘 맞는 도구가 달라요.\n\n- **영상미와 사운드:** Google Flow / Veo 3.1\n- **장면을 세밀하게 다듬고 반복 제작:** Runway Gen-4.5 — 텍스트·이미지 기반 영상 생성과 편집 워크플로가 강점이에요. ([help.runwayml.com](https://help.runwayml.com/hc/en-us/articles/37425232841875-Getting-Started-with-Generative-Video?utm_source=openai))\n- **광고·브랜드 콘텐츠와 Adobe 편집 연동:** Adobe Firefly — 단, 상업적 이용 조건은 선택한 모델에 따라 다를 수 있어요. ([adobe.com](https://www.adobe.com/products/firefly/features/ai-video-generator.html?msockid=0d1edce452cc68de2f71ca9f53ba6937&utm_source=openai))\n- **말하는 아바타·교육·회사 소개 영상:** HeyGen 같은 아바타 중심 도구\n\n**요약:** 프롬프트로 멋진 영상을 만들고 싶다면 **Flow**, 기존 영상 작업에 AI를 보태고 싶다면 **Firefly나 Runway**부터 써보세요. 어떤 영상을 만들려는지(예: 유튜브 쇼츠, 제품 광고, 발표 영상) 알려주시면 하나로 좁혀드릴게요.",
+  "google_aio": "목적에 따라 다르지만, 장면 생성·연출 중심이라면 Runway(Gen-4.5 등) 계열, [강조 표시 시작] 대본·음성·자막까지 한 번에 뽑는 마케팅/숏폼 제작이라면 InVideo AI나 Vrew [강조 표시 끝] 가 가장 많이 꼽힙니다. 브랜드 가이드라인이나 기존 디자인 툴 연계가 중요하다면 Adobe Firefly나 Canva 같은 워크플로도 함께 검토할 만합니다.\n\n비교 기준은 크게 AI가 장면을 새로 만들어 주는지(생성형), 텍스트·템플릿 기반으로 완성본을 빠르게 조립해 주는지(편집·자동화형)로 나뉩니다.\n\n## 목적별 주요 AI 영상 도구\n\n- Runway (Gen-4.5 등): 브랜드 필름, 콘셉트·티저처럼 장면 연출과 브라우저 기반 제작 흐름을 중시할 때 유리합니다. 다만 원하는 컷이 한 번에 나오지 않아 프롬프트·반복 테스트가 필요한 편입니다.\n\n- InVideo AI: 아이디어나 대본을 넣었을 때 장면 구성, 음악, 내레이션, 템플릿 조립을 빠르게 처리해 마케팅·홍보 영상에 적합합니다.\n\n- Vrew (브루): 한국어 숏폼·지식 전달형 유튜브처럼 대본, AI 성우, 자막, 소스 배치를 한 흐름으로 묶고 싶을 때 실용적입니다.\n\n- Adobe Firefly: 기존 Adobe 생태계와 브랜드 자산을 중심으로 협업하는 팀에 맞습니다.\n\n- Pika / Luma AI: 짧은 클립 생성이나 이미지 기반 확장 실험에서 자주 거론되지만, 모델 세대나 일관성 편차는 직접 테스트해 보는 편이 안전합니다.\n\n브라우저 기반 편집·협업 관점의 비교는 Media.io의 2026년 온라인 AI 동영상 생성기 비교에서, 대본·템플릿 중심 워크플로는 ClickUp의 AI 비디오 편집 도구 정리 에서 한눈에 훑어볼 수 있습니다.\n\n실제 프롬프트 입력부터 클립 생성·활용 감각을 빠르게 파악하려면 아래 영상을 참고해 보세요:\n\n용도에 딱 맞는 1~2개만 좁혀 드릴 수 있도록 아래 정보를 알려주세요:\n\n- 제작 목적 (유튜브 숏폼·릴스, 광고·제품 소개, 영화/아트 콘셉트 등)\n\n- 선호 작업 방식 (텍스트·대본 자동화 vs 장면 직접 연출·타임라인 편집)\n\n- 예산 및 언어 (무료 체험 위주 여부, 한국어 내레이션·자막 필수 여부)",
+  "naver_aitab": "**가장 좋은 도구는 하나로 정하기 어렵고**, 목적에 따라 달라요. 전문적인 영상 제작에는 **Runway**, 자연스러운 움직임에는 **Kling AI**, 영상과 오디오를 함께 만들고 싶다면 **Veo 3.1**을 추천합니다. [1, 2]\n\n### 목적별 추천 AI 영상 제작 도구 5선\n\n#### Runway: 영화 같은 화질과 전문 편집\nRunway는 **영화 같은 영상과 전문적인 편집**을 원할 때 적합해요. 카메라 움직임을 조절하고 생성한 영상을 편집할 수 있어, 한 장면을 만든 뒤 세부 요소를 다듬고 싶을 때 유용합니다. [1, 2]\n\n#### Kling AI: 자연스러운 움직임과 실사형 영상\nKling AI는 **사람이나 사물의 움직임이 자연스러운 실사 영상**을 만들 때 살펴볼 만해요. 사진을 영상으로 바꿀 때는 사진 속 대상이 어떻게 움직일지 구체적으로 설명하면 원하는 결과에 가까워집니다. [1]\n\n#### Veo 3.1: 영상과 오디오 통합 생성\nVeo 3.1은 **영상과 오디오를 함께 만들고 싶을 때** 적합해요. 구글의 영상 제작 도구인 Flow에서 사용할 수 있으며, 영상에 어울리는 소리까지 고려해 만들고 싶을 때 살펴볼 만합니다. [3, 2]\n\n#### Pika: 간편한 효과와 초보자 친화적\nPika는 **간편한 효과를 넣어 짧은 영상을 만들고 싶은 초보자**에게 잘 맞아요. 복잡한 편집보다 간단한 효과를 적용해 빠르게 결과물을 만들고 싶을 때 살펴볼 만합니다. [1]\n\n#### Luma AI: 장면 제어와 연속성 있는 연출\nLuma AI는 **장면을 제어하고 여러 장면의 흐름을 이어가고 싶을 때** 적합해요. 한 장면에서 끝내지 않고, 다음 장면으로 어떻게 이어질지까지 고려해 연출하고 싶을 때 살펴볼 만합니다. [1]\n\n### 무료 크레딧과 요금제 비교\n\n| 도구 | 무료 이용 조건 | 유료 요금제 |\n|---|---|---|\n| Runway | 최초 1회 125크레딧 | Standard 월 \\$15, Pro 월 \\$35 |\n| Kling AI | 일일 소량 무료 크레딧 | 월 200 통합 크레딧 |\n| Veo 3.1 | Flow에서 매일 무료 크레딧 | Gemini AI Plus 월 7,500원 |\n| Pika | 무료 이용 가능 | 요금제별 조건 확인 필요 |\n| Luma AI | 무료 이용 가능 | 요금제별 조건 확인 필요 |\n\n [4, 3, 5]\n\n무료 크레딧은 **한 번에 쓸 수 있는 양과 다시 채워지는 방식**이 달라요. 여러 번 테스트할 계획이라면 최초 제공량보다 재충전 조건을 먼저 확인하는 편이 좋습니다. [4, 3, 5]\n\n### 선택 전 확인 사항과 활용 팁\n\n먼저 **같은 사진이나 짧은 설명으로 여러 도구에서 테스트**해 보세요. 인물이 자연스럽게 움직이는지, 카메라가 원하는 방향으로 움직이는지, 장면이 이어지는지 비교하면 목적에 맞는 도구를 고르기 쉬워요. [6, 1, 2]\n\n결제 전에는 **무료 영상에 워터마크가 붙는지, 원하는 화질로 저장할 수 있는지** 확인하세요. 상업적으로 쓸 영",
+  "naver_briefing": "가장 좋은 AI 영상 제작 도구는 사용 목적과 제작 단계에 따라 적합한 도구가 다르므로, 자신의 필요에 맞춰 선택하는 것이 중요합니다.\n\n### AI 영상 제작 도구 유형 비교[4] [9]\n| 도구 유형 | 주요 기능 | 적합한 용도 |\n|---|---|---|\n| 영상 생성형 | 텍스트 프롬프트로 짧은 영상 생성 | 짧은 클립 제작, 아이디어 구체화 |\n| 이미지→영상 키프레임형 | 이미지에 움직임 부여, 구도 확정 | 광고, 홍보 컷, 브랜드 톤 유지 |\n| 음성·사운드·립싱크형 | 내레이션, 목소리 합성, 입 모양 생성 | 교육 자료, 설명 영상 |\n| NLE 편집·후반보정 통합형 | 컷 편집, 색보정, 자막, 출력 | 최종 영상 완성 및 보정 |\n\n### 주요 AI 영상 제작 도구 특징[1] [2]\n*   Kling AI 3.0은 키프레임과 네거티브 프롬프트를 활용하여 특정 동선이 중요한 마케팅/광고 작업에 강점이 있습니다.[1]\n*   Runway Gen-4는 영화 및 광고 업계에서 사용되며, 이미지, 텍스트, 영상 등 다양한 입력을 조합하는 멀티모달 생성이 특징입니다.[1]\n*   PixVerse는 매일 무료 크레딧을 제공하여 AI 비디오 생성에 진입 장벽이 낮은 가성비 좋은 무료 사이트입니다.[1]\n*   Sora 2는 ChatGPT와 연동되어 대화형으로 영상 기획부터 생성까지 이어지는 워크플로우가 장점입니다.[1]\n\n### 도구 선택 시 고려 사항\n*   AI 영상 제작은 단일 도구로 완성되지 않으며, 기획, 소스 생성, 편집 등 여러 단계를 거치므로 단계별로 적합한 도구를 나누어 사용하는 것이 효율적입니다.[4]\n*   영상 제작 시에는 영상의 목적, 시청 대상, 핵심 메시지 등을 명확히 기획하는 것이 가장 중요하며, AI는 이 과정에서 아이디어 구상이나 대본 구성에 도움을 줄 수 있습니다.[6]\n*   제품이나 사람이 등장하는 영상의 경우, 장면마다 얼굴이나 옷, 배경이 달라지는 문제를 줄이기 위해 기준 이미지를 설정하고 참고 자료로 활용하는 것이 좋습니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "beaulead.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "allai10.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "allai10.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pixverse.ai",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "higgsfield.ai",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "chatcut.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "help.runwayml.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "capcut.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "heygen.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "resources.rework.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "chatcut.io",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pixverse.ai",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,732 @@
+{
+ "key": "products-food-dairy",
+ "name": "유제품 및 대체유",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "가장 좋은 우유와 유제품 브랜드는?",
+ "questionSlug": "milk-dairy-brands-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b58fc77a-57f9-4168-8302-d6c11f0d4c70",
+   "slug": "서울우유-브랜드",
+   "name": "서울우유 브랜드",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 119.3255,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0.2188,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    117.2421,
+    133.9567,
+    129.7742,
+    119.3255
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "6addfb4d-8aef-44cd-a640-db1295662ab3",
+   "slug": "매일유업",
+   "name": "매일유업",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 102.1249,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2188,
+    "claude": 0.1563,
+    "gemini": 0.2188,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    111.7587,
+    109.7882,
+    103.8687,
+    102.1249
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "6e93f58f-120e-4e4d-bde8-0aafb356525e",
+   "slug": "소화가-잘되는-우유",
+   "name": "소화가 잘되는 우유",
+   "rank": 3,
+   "previousRank": 7,
+   "score": 79.5811,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    73.3906,
+    74.0238,
+    66.9198,
+    79.5811
+   ],
+   "rankTrend": [
+    4,
+    4,
+    7,
+    3
+   ]
+  },
+  {
+   "id": "f56316b8-19a0-40e0-a86d-83c1ece2b67c",
+   "slug": "그릭데이-시그니처-그릭요거트",
+   "name": "그릭데이 시그니처 그릭요거트",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 76.2487,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    74.3729,
+    78.9901,
+    76.2487,
+    76.2487
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "2e968e4a-8feb-4dfa-9edf-bb1c2fb43b4e",
+   "slug": "매일두유-99-9",
+   "name": "매일두유 99.9",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 74.4624,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    59.2312,
+    63.2593,
+    67.5166,
+    74.4624
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "b195f2b1-211e-49c6-89f5-b572d286e994",
+   "slug": "아몬드-브리즈",
+   "name": "아몬드 브리즈",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 69.6068,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    67.7293,
+    69.8639,
+    69.7639,
+    69.6068
+   ],
+   "rankTrend": [
+    5,
+    5,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+   "slug": "노브랜드",
+   "name": "노브랜드",
+   "rank": 7,
+   "previousRank": 5,
+   "score": 62.1683,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.9325,
+    55.4064,
+    68.1203,
+    62.1683
+   ],
+   "rankTrend": [
+    11,
+    8,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "ced80df8-bb08-401f-900b-494110056914",
+   "slug": "어메이징-오트",
+   "name": "어메이징 오트",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 57.2562,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    52.4815,
+    55.3971,
+    53.7522,
+    57.2562
+   ],
+   "rankTrend": [
+    8,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "2b27c53b-7572-4aab-b722-a5e045eaf9a2",
+   "slug": "오틀리",
+   "name": "오틀리",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 46.8011,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    62.6929,
+    59.8804,
+    52.75,
+    46.8011
+   ],
+   "rankTrend": [
+    6,
+    7,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "e9046d33-3ab2-4d4b-b014-a57c29023c25",
+   "slug": "이즈니",
+   "name": "이즈니",
+   "rank": 10,
+   "previousRank": 15,
+   "score": 41.1102,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    43.4152,
+    34.7919,
+    36.2037,
+    41.1102
+   ],
+   "rankTrend": [
+    12,
+    13,
+    15,
+    10
+   ]
+  },
+  {
+   "id": "f6354c43-7609-49db-9e17-da1aa554415d",
+   "slug": "에쉬레",
+   "name": "에쉬레",
+   "rank": 11,
+   "previousRank": 16,
+   "score": 40.3945,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.861,
+    40.6837,
+    32.5407,
+    40.3945
+   ],
+   "rankTrend": [
+    13,
+    12,
+    16,
+    11
+   ]
+  },
+  {
+   "id": "48e33e3d-be09-4d02-8cd7-90f923e2303f",
+   "slug": "상하목장",
+   "name": "상하목장",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 38.7327,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.8995,
+    43.591,
+    36.6919,
+    38.7327
+   ],
+   "rankTrend": [
+    9,
+    11,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "f7b19107-a5bd-4c73-9a53-ce0c678a8c7f",
+   "slug": "파스퇴르-유제품-브랜드",
+   "name": "파스퇴르 (유제품 브랜드)",
+   "rank": 13,
+   "previousRank": 20,
+   "score": 38.6191,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    13.8946,
+    22.211,
+    27.9149,
+    38.6191
+   ],
+   "rankTrend": [
+    45,
+    24,
+    20,
+    13
+   ]
+  },
+  {
+   "id": "f8abcc44-3128-443c-b7a2-9409b212eb1d",
+   "slug": "요즘-플레인-그릭요거트",
+   "name": "요즘 플레인 그릭요거트",
+   "rank": 14,
+   "previousRank": 10,
+   "score": 38.5836,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.2891,
+    33.0772,
+    41.6042,
+    38.5836
+   ],
+   "rankTrend": [
+    14,
+    15,
+    10,
+    14
+   ]
+  },
+  {
+   "id": "05b758e0-14dc-4947-b80f-b7228c5d5c88",
+   "slug": "남양-맛있는우유gt-소화-잘되는-배-안아픈-우유",
+   "name": "남양 맛있는우유GT 소화 잘되는 배 안아픈 우유",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 36.8376,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7351,
+    33.9185,
+    37.2041,
+    36.8376
+   ],
+   "rankTrend": [
+    24,
+    14,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "cf627877-e3ea-41fb-b250-9cd30ec31300",
+   "slug": "서울우유-더진한-그릭요거트",
+   "name": "서울우유 더진한 그릭요거트",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 36.8027,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.9426,
+    24.352,
+    36.4027,
+    36.8027
+   ],
+   "rankTrend": [
+    30,
+    22,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "1dbe2e52-c365-400d-bb2e-f527a94d8157",
+   "slug": "한미-완전두유-국산콩-무가당",
+   "name": "한미 완전두유 국산콩 무가당",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 35.1978,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    21.1559,
+    24.6887,
+    29.5478,
+    35.1978
+   ],
+   "rankTrend": [
+    29,
+    21,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "d0a37d24-b62c-42d7-859d-5fbe014868ba",
+   "slug": "매일유업-소화가-잘되는-우유-저지방",
+   "name": "매일유업 소화가 잘되는 우유 저지방",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 33.8954,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.1368,
+    31.8614,
+    30.7436,
+    33.8954
+   ],
+   "rankTrend": [
+    18,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "187ad163-b35b-42ae-bb82-784b55f2be23",
+   "slug": "매일두유",
+   "name": "매일두유",
+   "rank": 19,
+   "previousRank": 25,
+   "score": 33.562,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.3752,
+    19.6886,
+    24.3332,
+    33.562
+   ],
+   "rankTrend": [
+    54,
+    30,
+    25,
+    19
+   ]
+  },
+  {
+   "id": "c9c76284-ad89-4ea8-8311-71fe9a3631e0",
+   "slug": "믈레코비타",
+   "name": "믈레코비타",
+   "rank": 20,
+   "previousRank": 11,
+   "score": 32.3077,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    47.7434,
+    45.3778,
+    41.4159,
+    32.3077
+   ],
+   "rankTrend": [
+    10,
+    10,
+    11,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "\"가장 좋은\" 브랜드는 기준(맛, 유기농 여부, 가격, 원산지)에 따라 달라서 하나를 꼽기는 어렵습니다. 검색 결과는 주로 미국과 세계 시장 중심이라 참고용으로 정리해 드릴게요.\n\n**세계 유제품 브랜드 가치 순위 (Brand Finance 2026)**\n- 1위는 중국의 Yili(이리)로, 브랜드 가치가 145억 달러로 29% 성장했습니다.\n- 2위는 프랑스 Danone(다논), 3위는 중국 Mengniu(蒙牛)입니다.\n- 4위는 인도의 Amul(아물)입니다. 브랜드 강도 지수는 93점으로 전체 목록에서 가장 높았습니다.\n\n**미국 기준 우유 추천 (맛과 품질 평가)**\n- 전반적 최고: Maple Hill Creamery 유기농 전지유 (Best Overall)\n- 대중적으로 무난한 제품: Organic Valley 전지유\n- 민감한 속을 위한 제품: A2 Milk 전지유\n- 유기농 제품: Stonyfield 유기농 전지유\n- 저지방/무지방 우유 중 평가가 좋은 것: Straus Family Creamery 유기농 무지방 우유\n\n**저당·고단백 우유**\n- Fairlife는 일반 우유보다 단백질이 50% 많고 당은 50% 적은 것으로 알려져 있습니다.\n\n**한국에서 고를 때 참고할 점**\n- 검색 결과에는 국내 브랜드에 대한 정보가 없어서, 이 부분은 제 일반 지식에 기반한 것입니다. 국내에서는 서울우유, 매일유업(맛있는우유 GT 등), 남양유업, 파스퇴르 등이 널리 팔리며, 서울우유는 조합원 원유 기반의 신선도 면에서 평가받는 편입니다.\n- 1+1, 할인 행사 등을 고려해 가격 대비 만족도를 따져보시는 것도 좋습니다.\n- 우유 맛은 개인 취향 차이가 커서, 소용량 제품을 여러 개 비교해 보시는 것이 가장 확실합니다.\n\n혹시 찾으시는 게 유기농 우유인지, 저지방 제품인지, 치즈나 요거트 같은 가공 유제품인지 알려주시면 더 구체적으로 추천해 드릴 수 있습니다.",
+  "gemini": "가장 좋은 우유와 유제품 브랜드를 선택하는 기준은 **‘대중성 및 신선함’, ‘특화된 기능성(유기농·소화 등)’, ‘가성비(수입 멸균우유)’** 등 소비자의 취향과 목적에 따라 달라집니다. \n\n국내외 시장에서 소비자 선호도와 평판이 높은 대표적인 우유 및 유제품 브랜드를 목적별로 정리해 드립니다.\n\n---\n\n### 1. 시장 점유율 및 대중성 1위: **서울우유**\n* **특징:** 국내 우유 시장에서 압도적인 점유율(약 40~50%)과 인지도를 자랑하는 대표 브랜드입니다. \n* **장점:** 전용 목장 관리와 콜드체인 시스템이 잘 갖추어져 있어 신선도가 높고, 가장 익숙하고 대중적인 흰우유 맛을 냅니다. '나100%'(세균수·체세포수 모두 1등급 원유) 등 품질 관리가 철저합니다.\n\n### 2. 프리미엄 및 기능성 우유의 강자: **매일유업 (매일우유 / 상하목장)**\n* **특징:** 다양화되는 소비자 니즈를 맞춘 세분화된 라인업으로 인기가 높습니다.\n* **주요 제품:**\n  * **소화가 잘되는 우유 ('소하잘'):** 유당불내증(우유를 마시면 배가 아픈 증상)이 있는 사람들을 위해 유당을 제거해 큰 사랑을 받고 있습니다.\n  * **상하목장:** 유기농 우유 및 친환경 목장 컨셉의 프리미엄 브랜드로, 영유아를 둔 부모들이나 건강을 중시하는 소비자들이 선호합니다.\n\n### 3. 학교급식·전통의 품질: **연세유업 / 건국우유**\n* **특징:** 대학 법인이 운영하는 브랜드로, 자체 목장 관리와 엄격한 품질 기준으로 신뢰도가 높습니다.\n* **장점:** 깔끔하고 고소한 맛으로 가성비와 품질을 모두 잡았다는 평을 받으며, 베이커리나 카페 등 B2B(기업 간 거래) 시장에서도 원료용으로 많이 쓰입니다.\n\n### 4. 가공유 및 유제품의 강자: **빙그레**\n* **특징:** 흰우유보다는 가공유 시장에서 독보적인 존재감을 가집니다.\n* **주요 제품:** 국민 바나나맛우유를 비롯해 요플레(발효유), 따옴 등 유제품 및 디저트 라인업에서 강세를 보입니다.\n\n### 5. 가성비 최고의 선택: **수입 멸균우유 (폴스, 믈레코비타 등)**\n* **특징:** 최근 물가 상승과 맞물려 고소한 맛과 저렴한 가격(1L당 2천 원대 안팎)으로 큰 인기를 끌고 있는 호주, 폴란드 등의 수입 멸균우유입니다.\n* **장점:** 유통기한이 길고 상온 보관이 가능하며, 국산 우유보다 진하고 크리미한 풍미(지방 함량에 따라 다름)를 좋아하는 이들에게 추천됩니다. 프로틴이나 커피에 타 먹는 용도로도 호평을 받습니다.\n\n---\n\n### 💡 나에게 맞는 우유 고르는 팁\n* **배가 아프지 않고 편하게 마시고 싶다면:** 매일유업 '소화가 잘되는 우유'\n* **가장 신선하고 대중적인 맛을 원한다면:** 서울우유\n* **아이 건강을 위한 유기농 제품을 찾는다면:** 상하목장 (매일유업)\n* **가성비 좋게 대량으로 두고 마시고 싶다면:** 폴스(Pauls) 또는 믈레코비타 등의 수입 멸균우유\n\n제품을 고르실 때는 브랜드 이름뿐만 아니라 제품 뒷면의 **식품유형(‘우유",
+  "chatgpt": "한국에서 고른다면 **용도별로 다르지만, 하나만 꼽아 “무조건 최고”라고 하긴 어려워요.** 조사 기준마다 결과가 다릅니다. 2026년 KCSI 우유·발효유 만족도는 **빙그레**가 1위였고, NCSI에선 **hy**, 브랜드 경쟁력 조사에선 **서울우유**가 1위였습니다. 각 조사는 측정하는 항목이 달라요. ([kcsi.kmac.co.kr](https://kcsi.kmac.co.kr/upload/kcsi/library/2026/e8459dcc-c387-42ec-9e78-2014ae565003.pdf?utm_source=openai#page=32))\n\n- **일반 흰 우유:** 서울우유 — 구하기 쉽고 익숙한 맛을 찾을 때 무난한 선택  \n- **유기농·무항생제 우유:** 매일유업 **상하목장** — 제품에 따라 유기농·무항생제 인증 여부를 확인해 고르기 좋아요. ([direct.maeil.com](https://direct.maeil.com/m/brand/sangha?utm_source=openai))\n- **요거트·발효유:** **hy**, 빙그레 — 2026년 만족도 조사에서 각각 강점을 보였어요. ([kcsi.kmac.co.kr](https://kcsi.kmac.co.kr/upload/kcsi/library/2026/e8459dcc-c387-42ec-9e78-2014ae565003.pdf?utm_source=openai#page=32))\n- **유당이 불편하다면:** 브랜드보다 **락토프리 표시**를 우선 확인하세요.\n\n**간단 추천:** 일반 우유는 서울우유, 유기농은 상하목장, 발효유는 hy나 빙그레부터 비교해 보세요. 실제로는 브랜드보다 **원재료·인증 표시, 취향, 가격**이 더 중요할 수 있습니다.",
+  "google_aio": "한국 시장 기준으로 가장 무난하고 검증된 우유·유제품 브랜드는 [강조 표시 시작] 서울우유\n\n## 목적별 대표 브랜드 비교\n\n- 대중성·점유율 1위 — 서울우유: 국내 판매·선호도에서 가장 앞서는 기준점 브랜드로, 접근성과 재구매율이 높습니다.\n\n- 유제품 라인업·카페·프리미엄 — 매일유업 / 상하목장: 흰 우유·저지방·카페용 수요는 물론, 63도 저온살균이나 유기농·무항생제 콘셉트를 찾는 쪽에서 자주 꼽힙니다.\n\n- 가공유 강세 — 빙그레: 흰 우유보다는 바나나맛우유 등 가공유 영역에서 존재감이 큽니다.\n\n- 가성비·지역/특화 — 남양유업, 파스퇴르, 연세우유, 제주햇풀우유: 단위가격 비교나 저온살균 취향, 지역 원유·A2 등 세부 조건에 따라 선택지가 갈립니다.\n\n- 상온 보관·수입 멸균 — 믈레코비타 등 수입 UHT 브랜드: 냉장 공간이 부족하거나 오래 두고 쓰기 좋지만, 멸균 방식 특성상 생우유와는 풍미 차이가 납니다.\n\n## 고를 때 체크할 현실적인 기준\n\n- 영양 vs 공정: 유기농·무항생제나 저온살균은 생산 방식과 향미·투명성의 차이로 보는 편이 현실적이며, 일반 흰 우유 대비 영양 성분이 일괄적으로 월등하다고 단정하긴 어렵습니다 .\n\n- 유통기한·보관: 냉장 흰 우유는 신선도와 회전율이 중요하고, 멸균우유는 보관 편의성이 장점입니다.\n\n- 유당 불편감: 우유가 부담스럽다면 발효 과정에서 유당이 줄어드는 요거트·치즈류나 락토프리·A2 계열을 대안으로 검토할 수 있습니다.\n\n국내 마트 우유 16종의 표시와 실제 차이를 짚어보는 비교 영상입니다:\n\n원하는 용도(생음용, 라떼·베이킹, 아이 간식, 장보기 비축)와 고려 조건(가격, 유당 부담, 유기농·멸균 여부)을 알려주시면 구체적인 제품 후보로 좁혀드릴게요.",
+  "naver_aitab": "우유와 유제품 브랜드로는 **서울우유, 매일유업, 연세우유**를 살펴볼 만해요. 서울우유는 일반우유와 멸균우유 등 선택지가 다양하고, 매일유업과 연세우유도 제품군을 비교해 취향과 용도에 맞는 브랜드를 고를 수 있습니다. [1, 2]\n\n### 서울우유 대표 제품 및 특징\n\n#### 멸균우유 및 생우유 라인업\n- [[서울우유] A2플러스 멸균우유 (170mL X 18개)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12768862795&tr=aitab)\n- [[서울우유] 나 100% 우유 1000mL](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12274358036&tr=aitab)\n- [서울우유 멸균우유 1000mlx10개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7672947053&tr=aitab)\n- [[서울우유] A2 플러스 우유 1.7L](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12274633941&tr=aitab)\n- [[기획]서울우유 멸균우유 200ml 24개 + 클릭유 저당밸런스 140ml 6개 증정](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13795599440&tr=aitab)\n- [[서울우유] 나 100% 우유 1.8L](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12274362677&tr=aitab)\n- [[서울우유] 나100% 목장의 신선함이 살아있는 우유 1L](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12273065871&tr=aitab)\n- [[서울우유] 삼각 커피 우유 (200mL X 4개)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12273084243&tr=aitab)\n- [[서울우유] 나 100% 저지방 우유 1.8L](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12273073584&tr=aitab)\n- [서울우유 클릭유 1A등급 우유 950ml x 8개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12538760544&tr=aitab)\n\n**나 100%**는 냉장 보관하는 일반우유이고, **A2 플러스**는 실온 보관하는 멸균우유예요. 멸균우유를 고를 때는 170mL 소포장과 1L 묶음처럼 용량과 포장 형태도 비교해 보세요. [3, 1, 2]\n\n### 브랜드별 가격과 평점 비교\n\n| 브랜드 | 대표 제품 | 판매처 | 표시 가격 | 평점 |\n|---|---|---|---:|--",
+  "naver_briefing": "가장 좋은 우유와 유제품 브랜드는 소비자의 우선순위(예: 품질, 가성비, 특정 성분)에 따라 달라지며, 국내외 여러 브랜드가 각기 다른 강점을 가지고 있습니다.\n\n### 국내 주요 유제품 브랜드 특징\n*   서울우유는 '세균수 1A 등급'과 '체세포수 1등급'을 모두 달성한 '두 개의 1등급' 품질 기준으로 신뢰를 제공하며, 국내 우유 품질 기준을 높이는 데 기여하고 있습니다.[7]\n*   매일유업의 '상하목장'은 유기농 및 친환경 식품 브랜드로, 유기농 전용 목장에서 나온 우유를 사용하며 프리미엄 우유 시장을 선도하고 있습니다.[5]\n*   파스퇴르는 롯데푸드의 유제품 브랜드로, 저온살균 우유를 국내에 처음 선보였으며, GenRank.com 순위에서 유제품 및 대체유 부문 20위를 기록했습니다.[1]\n*   서울우유와 함께 언급되는 브랜드로는 남양유업, 상하목장, 롯데웰푸드 등이 있으며, 이들은 함께 언급된 답변 수에서 높은 순위를 보였습니다.[1] [2]\n\n### 프리미엄 및 특화 유제품 브랜드\n*   소담목장은 제주도의 깨끗한 환경에서 자란 젖소의 원유를 활용하며, 유기농 A2 목초우유와 같은 프리미엄 제품을 선보이는 브랜드입니다.[6] [10]\n*   요츠바유업은 홋카이도산 생유를 원료로 사용하며, 안정적이고 뛰어난 품질로 전문 분야와 일반 가정에서 신뢰받는 브랜드로 알려져 있습니다.[4]\n*   덴마크 우유는 유당불내증이 있는 사람도 마실 수 있는 유당분해 우유로, 소화 걱정 없이 즐길 수 있는 제품 중 하나입니다.[3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "joongang.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "contents.premium.naver.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "google.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "joongang.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "direct.maeil.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "productguide.maeil.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 3
+   },
+   {
+    "domain": "eathealthy365.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

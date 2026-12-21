@@ -1,0 +1,737 @@
+{
+ "key": "software-ai-image",
+ "name": "AI 이미지 생성기",
+ "group": "AI 및 자동화",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 AI 이미지 생성 도구는?",
+ "questionSlug": "ai-image-generation-tools-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "f9baf29a-a5a3-47c4-b4bd-6d6489fb3ab1",
+   "slug": "adobe-firefly-2",
+   "name": "Adobe Firefly",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 205.5283,
+   "mentionRate": 0.5583,
+   "byModel": {
+    "chatgpt": 0.55,
+    "naver_briefing": 0.7,
+    "claude": 0.5,
+    "gemini": 0.65,
+    "google_aio": 0.5,
+    "naver_aitab": 0.45
+   },
+   "trend": [
+    178.923,
+    190.2883,
+    200.2925,
+    205.5283
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "bb9cdff7-e863-4f8c-8bab-335c2cfb6d66",
+   "slug": "midjourney-2",
+   "name": "Midjourney",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 167.1036,
+   "mentionRate": 0.4333,
+   "byModel": {
+    "chatgpt": 0.35,
+    "naver_briefing": 0.35,
+    "claude": 0.6,
+    "gemini": 0.4,
+    "google_aio": 0.45,
+    "naver_aitab": 0.45
+   },
+   "trend": [
+    162.4311,
+    161.8848,
+    171.4654,
+    167.1036
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+   "slug": "chatgpt-2",
+   "name": "ChatGPT",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 163.1704,
+   "mentionRate": 0.4,
+   "byModel": {
+    "chatgpt": 0.3,
+    "naver_briefing": 0.45,
+    "claude": 0.5,
+    "gemini": 0.3,
+    "google_aio": 0.4,
+    "naver_aitab": 0.45
+   },
+   "trend": [
+    154.7425,
+    156.7481,
+    163.6772,
+    163.1704
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "85737a4a-25c7-436d-b16a-615e93b694d2",
+   "slug": "ideogram-2",
+   "name": "Ideogram",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 98.1639,
+   "mentionRate": 0.325,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.3,
+    "claude": 0.6,
+    "gemini": 0.5,
+    "google_aio": 0.4,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    85.3516,
+    83.9998,
+    88.475,
+    98.1639
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "4b85a528-2b19-4993-951e-1d38b929ee46",
+   "slug": "photoroom",
+   "name": "Photoroom",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 95.1912,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    81.4818,
+    87.4882,
+    96.5216,
+    95.1912
+   ],
+   "rankTrend": [
+    7,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "5eef8fe8-6671-4efd-a8d4-083eefecef35",
+   "slug": "캔바-canva",
+   "name": "캔바 (Canva)",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 88.7376,
+   "mentionRate": 0.275,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.15,
+    "claude": 0.45,
+    "gemini": 0.25,
+    "google_aio": 0.35,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    89.2193,
+    82.1526,
+    89.1278,
+    88.7376
+   ],
+   "rankTrend": [
+    4,
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+   "slug": "google-gemini",
+   "name": "Google Gemini",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 80.9452,
+   "mentionRate": 0.2667,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.35,
+    "claude": 0.35,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    84.6895,
+    86.1598,
+    71.2382,
+    80.9452
+   ],
+   "rankTrend": [
+    6,
+    5,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "effb5a8b-d590-484b-a48d-233a7dec1c2f",
+   "slug": "snow-selfie-app",
+   "name": "SNOW",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 74.6936,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    64.267,
+    76.1361,
+    72.3625,
+    74.6936
+   ],
+   "rankTrend": [
+    8,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "73379543-7e58-4ed4-8ffe-2fb1a9e7699b",
+   "slug": "photoshop-2",
+   "name": "Photoshop",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 63.8276,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.35,
+    "google_aio": 0.15,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    53.1188,
+    44.9414,
+    60.287,
+    63.8276
+   ],
+   "rankTrend": [
+    10,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "eab9c547-8686-4245-b4e5-834e17ae273e",
+   "slug": "flair-ai-product-photography-software",
+   "name": "Flair AI",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 51.8907,
+   "mentionRate": 0.1417,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    57.0284,
+    52.2073,
+    50.4011,
+    51.8907
+   ],
+   "rankTrend": [
+    9,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "219a9e91-7ce2-4019-92a1-f0d392d6ab64",
+   "slug": "recraft-ai",
+   "name": "Recraft.ai",
+   "rank": 11,
+   "previousRank": 12,
+   "score": 46.4011,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.35,
+    "gemini": 0.3,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    23.545,
+    29.9955,
+    40.3236,
+    46.4011
+   ],
+   "rankTrend": [
+    20,
+    17,
+    12,
+    11
+   ]
+  },
+  {
+   "id": "873d4ce6-55b2-42d7-8e4c-a9b81c4ba7d1",
+   "slug": "pebblely",
+   "name": "Pebblely",
+   "rank": 12,
+   "previousRank": 11,
+   "score": 44.8053,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.1092,
+    41.5165,
+    48.8947,
+    44.8053
+   ],
+   "rankTrend": [
+    11,
+    11,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "1c47b8c8-dbe5-427c-8d13-0062353054b3",
+   "slug": "stable-diffusion-2",
+   "name": "Stable Diffusion",
+   "rank": 13,
+   "previousRank": 16,
+   "score": 35.8166,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.3,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    36.7549,
+    39.6432,
+    34.9336,
+    35.8166
+   ],
+   "rankTrend": [
+    13,
+    14,
+    16,
+    13
+   ]
+  },
+  {
+   "id": "08a7282d-fdf8-42db-97be-a24e0c835552",
+   "slug": "dall-e-3",
+   "name": "DALL-E 3",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 34.0138,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.3,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    30.6011,
+    32.4317,
+    35.5657,
+    34.0138
+   ],
+   "rankTrend": [
+    14,
+    16,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "5e0c18fb-c730-45d6-b112-4ad944419e53",
+   "slug": "leonardo-ai-3",
+   "name": "Leonardo.ai",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 33.7614,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.15,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    38.6123,
+    41.4158,
+    35.3085,
+    33.7614
+   ],
+   "rankTrend": [
+    12,
+    12,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "f49baee8-9e93-4dc6-910a-c6a6bebefdd2",
+   "slug": "epik-photo-editing-app",
+   "name": "EPIK",
+   "rank": 16,
+   "previousRank": 20,
+   "score": 33.2509,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    19.9847,
+    18.8312,
+    24.2697,
+    33.2509
+   ],
+   "rankTrend": [
+    24,
+    25,
+    20,
+    16
+   ]
+  },
+  {
+   "id": "81284ff7-74c4-4fbc-acf1-47acf9cb4692",
+   "slug": "adobe-illustrator-2",
+   "name": "Adobe Illustrator",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 32.4529,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.25,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    17.2597,
+    16.3393,
+    29.7578,
+    32.4529
+   ],
+   "rankTrend": [
+    28,
+    28,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "0d53e21e-7f18-4237-a5de-cd8bed454d02",
+   "slug": "canva-ai-2",
+   "name": "Canva AI",
+   "rank": 18,
+   "previousRank": 15,
+   "score": 31.9269,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.2,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.9168,
+    40.547,
+    34.9502,
+    31.9269
+   ],
+   "rankTrend": [
+    16,
+    13,
+    15,
+    18
+   ]
+  },
+  {
+   "id": "fdcd13c0-c8ca-4455-b3a7-ad6c00cf7135",
+   "slug": "claid-ai",
+   "name": "Claid.ai",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 26.0111,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.0817,
+    25.0955,
+    25.0955,
+    26.0111
+   ],
+   "rankTrend": [
+    17,
+    20,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "98846f0d-9d83-4310-a15b-7389226e4777",
+   "slug": "images-2-6",
+   "name": "Images 2.6",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 25.1063,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3556,
+    22.2141,
+    23.6602,
+    25.1063
+   ],
+   "rankTrend": [
+    21,
+    21,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "목적에 따라 답이 달라지지만, 2026년 말 기준 여러 비교 자료에서 공통으로 꼽는 답은 다음과 같습니다.\n\n**1. 대부분의 사용자에게 추천: ChatGPT(GPT Image)**\n여러 리뷰가 종합 최강으로 ChatGPT를 꼽습니다. 무료 요금제에도 이미지 생성이 포함되고, 대화로 결과물을 다듬을 수 있다는 점이 주된 이유로 제시됩니다. 텍스트 표현과 대화형 수정도 강점으로 언급됩니다.\n\n**2. 목적별 추천**\n- **예술적 스타일·분위기:** Midjourney. 시각적 완성도 면에서는 여전히 기준점으로 평가됩니다.\n- **이미지 속 글자(포스터, 로고 문구):** Ideogram. 읽기 쉬운 글자가 필요한 포스터, 로고, 목업 제작에 적합하다고 소개됩니다.\n- **상업적 안전성(저작권 우려 최소화):** Adobe Firefly. 상업적 안전성 측면에서 선택되는 경우가 많습니다. 라이선스가 확보된 데이터로 학습된 점이 특징입니다.\n- **무료로 가볍게 쓰기:** Google Gemini의 Nano Banana. 무료 옵션 중 가장 강력하다는 평가를 받습니다.\n- **로고·벡터·브랜드 디자인:** Recraft. 디자인 작업에서 편집과 업스케일 기능을 갖춘 도구로는 Canva도 자주 언급됩니다.\n- **개발자·대량 생산(API):** FLUX.2 계열. 사진 같은 사실적 표현과 오픈 모델에 강점이 있습니다.\n- **직접 설치해 로컬에서 사용:** Stable Diffusion. 로컬에서 실행하면 이미지당 요금이 들지 않는다는 점이 장점입니다.\n\n**참고 사항**\n- 모델 이름과 가격은 자료마다 다르고 빠르게 바뀌고 있습니다. 예를 들어 어떤 글은 최신 모델을 GPT Image 2.5, 다른 글은 GPT Image 2로 표기합니다. 구매나 구독 전에 각 공식 사이트에서 현재 요금과 모델 버전을 확인하시는 것이 좋습니다.\n- 정리하면, **무엇이든 편하게 만들고 고치고 싶다면 ChatGPT**, **예술 작품 느낌이 중요하다면 Midjourney**, **글자가 들어간 디자인이라면 Ideogram**, **상업 사용의 법적 안정성이 중요하다면 Adobe Firefly**를 고르면 무난합니다.\n\n어떤 용도(블로그 썸네일, 상품 사진, 캐릭터 일러스트 등)로 쓰실지 알려주시면 더 구체적으로 추천해 드릴 수 있습니다.",
+  "gemini": "가장 좋은 AI 이미지 생성 도구는 **‘어떤 목적(용도)으로 사용하느냐’**에 따라 달라집니다. 현재 가장 뛰어난 성능과 평가를 받고 있는 대표적인 AI 이미지 생성 도구들을 용도별로 정리해 드립니다.\n\n---\n\n### 1. 만능 및 사용 편의성: **ChatGPT (GPT Image 모델)**\n* **특징:** OpenAI의 이미지 모델(GPT Image 시리즈)을 탑재한 ChatGPT는 복잡한 프롬프트를 정확히 이해하고 지시사항을 이행하는 능력에서 최상위권 평가를 받고 있습니다.\n* **추천 용도:** 대화하듯 자연스럽게 수정하고 싶을 때, 초보자가 가장 직관적으로 사용하고자 할 때 적합합니다.\n* **장점:** 이미지 속 텍스트 표현력이 뛰어나며, 채팅 창 안에서 맥락을 유지하며 수정하기 좋습니다.\n\n### 2. 예술적 감각 및 시각적 품질: **Midjourney (미드저니)**\n* **특징:** 특유의 감성적이고 예술적인 렌더링, 시네마틱한 분위기, 화려한 디테일 면에서 여전히 독보적인 '예술성'을 자랑합니다.\n* **추천 용도:** 고품질의 일러스트, 판타지 아트, 컨셉 아트, 감각적인 화보 스타일의 이미지를 만들 때.\n* **장점:** 결과물의 시각적 완성도와 미적 스타일이 매우 뛰어납니다.\n\n### 3. 접근성 및 편집 기능: **Google Gemini (구글 제미나이)**\n* **특징:** 구글의 이미지 생성/편집 모델을 기반으로 하며, 무료 티어에서도 안정적인 성능을 보여줍니다.\n* **추천 용도:** 비용 부담 없이 고품질 이미지를 자주 생성하고 일관성 있는 캐릭터/오브젝트를 다루고 싶을 때.\n* **장점:** 접근성이 좋고, 뛰어난 편집 및 수정 기능을 제공합니다.\n\n### 4. 이미지 내 정확한 텍스트 삽입: **Ideogram (아이디오그램)**\n* **특징:** 이미지 안에 들어가는 글자(타이포그래피)를 오타 없이 정확하게 구현하는 데 특화되어 있습니다.\n* **추천 용도:** 포스터 디자인, 유튜브 썸네일, 로고, 티셔츠 프린트 시안 등 글자가 중요한 이미지를 만들 때.\n* **장점:** 텍스트 렌더링 정확도가 매우 높습니다.\n\n### 5. 벡터 그래픽 및 디자인 작업: **Recraft (리크래프트)**\n* **특징:** 일반 래스터 이미지뿐만 아니라 일러스트레이터 등에서 수정 가능한 **SVG 벡터 파일**을 직접 출력해 주는 독보적인 기능을 가졌습니다.\n* **추천 용도:** 로고 디자인, 브랜드 에셋, 웹용 벡터 아이콘 제작.\n* **장점:** 디자인 편집 작업으로 바로 연계할 수 있는 파일 형식을 지원합니다.\n\n### 6. 상업적 안전성: **Adobe Firefly (어도비 파이어플라이)**\n* **특징:** 어도비 스톡(Stock) 이미지 등을 기반으로 학습되어 저작권 문제에서 비교적 안전합니다.\n* **추천 용도:** 기업 마케팅, 상업 프로젝트 등 저작권 이슈가 중요한 환경\n* **장점:** 포토샵 등 어도비 툴과 완벽하게 연동됩니다.\n\n---\n\n### 💡 요약 가이드\n* **처음 시작하",
+  "chatgpt": "**하나만 고르라면 ChatGPT 이미지 생성(Images 2.6)**을 추천해요. 프롬프트를 대화로 다듬고, 기존 이미지를 여러 차례 수정하는 작업까지 한곳에서 하기 편합니다. 최근 독립 평가에서도 GPT Image 2.6 계열이 상위권에 올라 있지만, 순위는 평가 방식과 설정에 따라 달라질 수 있어요. ([openai.com](https://openai.com/index/introducing-images-2-6/?trk=public_post_comment-text&utm_source=openai))\n\n용도별로는 이렇게 고르면 됩니다.\n\n- **전반적으로 편하고 수정도 쉽게:** ChatGPT Images 2.6\n- **분위기 있고 예술적인 이미지:** Midjourney V9 — 2026년 12월 9일 기본 모델로 공개됐어요. ([docs.midjourney.com](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version?utm_source=openai))\n- **사진을 올려 세밀하게 고치기:** Gemini의 Nano Banana 3 — 특정 요소 편집과 스타일 적용을 지원합니다. ([blog.google](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/?refer=similarlabs_ai-image_nano-banana-3-alternatives&utm_source=openai))\n- **포스터·로고처럼 이미지 안의 글자가 중요할 때:** Ideogram — 텍스트와 레이아웃 제어에 강점을 내세웁니다. ([ideogram.ai](https://ideogram.ai/?trk=public_post_embed-text&utm_source=openai))\n\n**간단히 시작하려면 ChatGPT**, 결과물의 미감이 최우선이면 **Midjourney**, 글자 들어간 디자인이면 **Ideogram**부터 써보세요.",
+  "google_aio": "용도에 따라 다르지만, 전반적인 완성도와 활용성 기준으로는 [강조 표시 시작] Midjourney\n\n## 목적별 추천 도구\n\n- 미학·아트 디렉션·실사 감성: Midjourney — 디테일과 감성적인 결과물이 강점이며, 4DDiG AI 이미지 생성기 추천 _a7Ama72qMf-Dxc8Pi8OYyQ4_35 에서도 주요 선택지로 꼽힙니다.\n\n- 커스터마이징·오픈 웨이트·API 활용: FLUX — GLAD-AI-TOR AI 이미지 생성기 순위 _a7Ama72qMf-Dxc8Pi8OYyQ4_37 에서 오픈 웨이트 계열 강자로 평가되며, 파이프라인에 붙이기 유리합니다.\n\n- 대화형 수정·빠른 반복 작업: ChatGPT Images / DALL·E 계열 — Media.io 무료 AI 이미지 생성기 비교 _a7Ama72qMf-Dxc8Pi8OYyQ4_39 에서 설명하듯, 첫 컷보다 수정 루프를 돌며 다듬을 때 편합니다.\n\n- 텍스트·타이포그래피 비중이 큰 그래픽: Ideogram — 포스터나 로고처럼 글자 배치가 중요한 작업에 유리합니다.\n\n- 벡터·상업용 편집 파이프라인: Recraft / Adobe Firefly — 편집 가능한 벡터(SVG)나 Photoshop·Adobe 작업 흐름, 상업적 안전성을 따질 때 적합합니다.\n\n## 고를 때 체크할 기준\n\n- 첫 컷보다 두 번째 패스: 어려운 프롬프트 한 번과 수정 요청 한 번을 넣어 보고, 실제 쓸 수 있는 파일까지 몇 단계가 걸리는지 비교해 보세요.\n\n- 언어·템플릿 요구: 한국어 안내나 SNS 템플릿 중심이면 범용 생성기보다 편집기 결합형 도구가 덜 번거로울 수 있습니다.\n\n원하시는 주요 용도(실사, 일러스트, 로고·텍스트, SNS 썸네일 등), 상업적 이용 여부, 예산 을 알려주시면 가장 잘 맞는 조합으로 좁혀드릴게요.",
+  "naver_aitab": "**예술적인 이미지**를 원한다면 미드저니, **대화로 이미지를 수정**하고 싶다면 챗GPT, **포토샵과 연동해 디자인 작업**을 한다면 어도비 파이어플라이가 잘 맞아요. 다만 ‘가장 좋은 도구’는 작업 목적에 따라 달라지며, 미드저니는 무료 체험이 제한적이고 챗GPT는 무료 계정에 생성 횟수 제한이 있습니다. [1, 2]\n\n### 작업 목적별 추천 AI 이미지 생성 도구\n\n#### 예술적 퀄리티와 스타일 완성도: 미드저니\n\n미드저니는 **컨셉 아트와 일러스트**에 강점이 있어요. 웹사이트에서 바로 사용할 수 있어 디스코드를 몰라도 이용할 수 있지만, 무료 체험은 제한적입니다. [3, 2]\n\n#### 대화형 수정과 초보자 접근성: 챗GPT\n\n챗GPT는 “배경을 카페로 바꿔줘”처럼 **일상적인 말로 이미지를 다듬을 수 있어** 처음 쓰는 사람에게 편해요. 무료 계정은 하루 생성 횟수에 제한이 있습니다. [4, 2]\n\n#### 실사 퀄리티와 자연어 편집: 구글 제미나이\n\n제미나이는 **일상 사진이나 제품 사진**을 만들 때 살펴볼 만해요. 구글 계정으로 무료 한도를 이용할 수 있고, 자연어로 이미지를 수정할 수 있습니다. [4]\n\n#### 상업적 활용과 디자인 워크플로: 어도비 파이어플라이\n\n파이어플라이는 **포토샵과 연동해 디자인 작업**을 할 때 유용해요. 상업용 이미지를 만들 계획이라면 결제 전에 선택한 요금제의 이용 약관을 확인하는 편이 좋습니다. [1, 2]\n\n#### 텍스트 렌더링과 일러스트: 이데오그램\n\n이데오그램은 **이미지 안에 글자를 넣는 작업**에 강점이 있어요. 포스터나 썸네일에 문구를 넣고 싶다면 살펴볼 만합니다. [4, 5]\n\n#### 다양한 모델 선택과 대량 생성: 레오나르도 AI\n\n레오나르도 AI는 **실사부터 3D 렌더링까지** 여러 스타일을 시험해 보기 좋아요. 무료 계정은 매일 150개의 빠른 생성 토큰을 받지만, 무료로 만든 이미지는 갤러리에 공개됩니다. [4]\n\n### 무료 및 유료 요금제 비교\n\n| 도구 | 무료 이용 | 유료 시작가 |\n|---|---|---|\n| 미드저니 | 신규 가입 시 약 25회 | 월 10달러 |\n| 챗GPT | 무료 계정, 일일 제한 | 월 7,500원 |\n| 구글 제미나이 | 무료 계정, 무료 한도 | 월 7,500원 |\n| 어도비 파이어플라이 | 무료 한도 | 월 15,200원 |\n| 이데오그램 | 매주 무료 슬로우 크레딧 | 월 20달러 |\n| 레오나르도 AI | 매일 150개 빠른 생성 토큰 | 월 12달러 |\n\n [3, 4, 5, 2, 6]\n\n무료로 여러 시안을 만들어 보고 싶다면 **레오나르도 AI**, 한 장을 대화로 다듬고 싶다면 **챗GPT**가 편해요. 반대로 한 장의 완성도가 중요하다면 무료 횟수를 먼저 써보고 미드저니로 넘어가는 편이 좋습니다. [3, 4, 2]\n\n### 상업적 이용 시 저작권 및 약관 체크사항\n\n상업적으로 쓸 이미지는 **선택한 요금제에서 상업적 이용을 허용하는지** 먼저 확인하세요. 그다음 생성물이 공개되는지, 유명 캐릭터나 타인의 ",
+  "naver_briefing": "가장 좋은 AI 이미지 생성 도구는 사용 목적과 중요하게 생각하는 요소에 따라 달라지므로, 본인의 필요에 맞춰 선택하는 것이 중요합니다.\n\n### 목적별 추천 AI 이미지 생성 도구 비교[1] [2]\n\n| 도구명 | 주요 강점 | 추천 용도 |\n|---|---|---|\n| ChatGPT Images / Gemini | 대화형 생성 및 수정 용이, 한국어 편의성 | 초보자 입문, 맞춤형 콘텐츠 비주얼 |\n| Midjourney | 예술적 감각이 뛰어난 고품질 아트 생성 | 컨셉 아트, 고품질 예술 작품 제작 |\n| Ideogram | 이미지 내 텍스트 및 타이포그래피 렌더링 최강 | 포스터, 배너, 로고, 썸네일 제작 |\n| Leonardo AI | 다양한 화풍과 세밀한 모델 선택 가능 | 아트, 컨셉 디자인, 대량 후보 이미지 생성 |\n| Stable Diffusion | 로컬 설치를 통한 완전 무료 무제한 사용 가능 | 높은 자유도와 커스터마이징이 필요한 고급 사용자 |\n\n### 도구 선택 시 고려 사항\n\n*   작업의 목적을 먼저 정의하고, 그에 맞는 워크플로를 선택하는 것이 중요합니다.[2] [3]\n*   무료 사용 시에는 일일/월간 생성 횟수 제한, 상업적 이용 가능 여부, 입력 데이터의 학습 사용 여부 등을 반드시 확인해야 합니다.[1] [3]\n*   텍스트가 이미지에 포함되어야 한다면 Ideogram과 같이 타이포그래피에 강한 도구를 고려하는 것이 좋습니다.[1] [5]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "ai.tiplab.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "openart.ai",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "openart.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "eopla.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "alici.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kimi.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "eopla.net",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "genimagepro.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "cloudspress.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "alici.ai",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "adobe.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "docs.midjourney.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "openai.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,747 @@
+{
+ "key": "products-pets-cat-food",
+ "name": "고양이 사료 및 간식",
+ "group": "반려동물 용품",
+ "root": "제품",
+ "question": "가장 믿을 만한 고양이 사료 브랜드는?",
+ "questionSlug": "cat-food-brands-trusted-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "51ff97d2-c277-4306-ad00-da7637393788",
+   "slug": "royal-canin-indoor",
+   "name": "Royal Canin Indoor",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 118.0141,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    91.6521,
+    110.4429,
+    114.0813,
+    118.0141
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "46348aac-2550-4abe-ae0c-f39a399ed20f",
+   "slug": "royal-canin-kitten",
+   "name": "Royal Canin Kitten",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 90.1674,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    91.4776,
+    87.1914,
+    83.7232,
+    90.1674
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "7f03a2a5-127f-4a83-a361-8f6139d3271f",
+   "slug": "로얄캐닌-헤어볼-케어",
+   "name": "로얄캐닌 헤어볼 케어",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 90.1539,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    76.1533,
+    91.1159,
+    95.1771,
+    90.1539
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "5875b62e-6f5a-4adc-b8a0-ea29f00e270f",
+   "slug": "이나바-챠오츄르",
+   "name": "이나바 챠오츄르",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 79.1428,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    68.7349,
+    69.7607,
+    64.4418,
+    79.1428
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "944cc17d-f77c-466c-b8ca-414075f16400",
+   "slug": "hill-s-science-diet-kitten-2",
+   "name": "Hill's Science Diet Kitten",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 53.2356,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    53.7602,
+    58.4061,
+    50.1116,
+    53.2356
+   ],
+   "rankTrend": [
+    7,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "379dc8fc-f97e-4b3c-a261-78005e8bd17f",
+   "slug": "힐스-hill-s",
+   "name": "힐스 (Hill's)",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 51.5087,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    53.8636,
+    49.0217,
+    54.8708,
+    51.5087
+   ],
+   "rankTrend": [
+    6,
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "ad49c78c-070d-44ee-a90b-843f5acaaf91",
+   "slug": "orijen-2",
+   "name": "Orijen",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 49.2956,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    38.8674,
+    41.6839,
+    47.023,
+    49.2956
+   ],
+   "rankTrend": [
+    11,
+    10,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "de4011ad-b0b2-4bf8-9ae0-5a00a56de2c9",
+   "slug": "로얄캐닌-마더-베이비캣",
+   "name": "로얄캐닌 마더 & 베이비캣",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 44.1828,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    47.8576,
+    43.571,
+    45.1083,
+    44.1828
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "bf92b136-d1e6-4c32-8886-c2c65d8f0e69",
+   "slug": "프로베스트-캣",
+   "name": "프로베스트 캣",
+   "rank": 9,
+   "previousRank": 12,
+   "score": 38.7941,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0061,
+    38.4387,
+    36.2778,
+    38.7941
+   ],
+   "rankTrend": [
+    10,
+    11,
+    12,
+    9
+   ]
+  },
+  {
+   "id": "b4dd5f2c-1130-4980-8984-38597f0278be",
+   "slug": "힐스-사이언스-다이어트-어덜트-헤어볼-컨트롤",
+   "name": "힐스 사이언스 다이어트 어덜트 헤어볼 컨트롤",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 36.4532,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.6264,
+    36.6644,
+    39.7388,
+    36.4532
+   ],
+   "rankTrend": [
+    18,
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "86188266-3e8b-46b2-9885-c8a48aa2c46d",
+   "slug": "acana-2",
+   "name": "Acana",
+   "rank": 11,
+   "previousRank": 15,
+   "score": 36.3413,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    26.9465,
+    28.0095,
+    32.8764,
+    36.3413
+   ],
+   "rankTrend": [
+    19,
+    21,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "0f57d826-3692-45dd-9a31-6699440261e2",
+   "slug": "purina-pro-plan-2",
+   "name": "Purina Pro Plan",
+   "rank": 12,
+   "previousRank": 11,
+   "score": 36.121,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    54.2924,
+    53.4544,
+    38.8682,
+    36.121
+   ],
+   "rankTrend": [
+    5,
+    6,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "5cba650b-a54a-4e1d-9c1a-22870dc718dc",
+   "slug": "royal-canin-urinary-care",
+   "name": "Royal Canin Urinary Care",
+   "rank": 13,
+   "previousRank": 9,
+   "score": 35.8544,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0637,
+    42.1892,
+    44.8123,
+    35.8544
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "d9d3b6e0-a5d7-4562-8987-182a1f8ddbb6",
+   "slug": "로얄캐닌-유리너리-s-o",
+   "name": "로얄캐닌 유리너리 S/O",
+   "rank": 14,
+   "previousRank": 16,
+   "score": 32.2526,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    38.4632,
+    32.8303,
+    31.737,
+    32.2526
+   ],
+   "rankTrend": [
+    12,
+    15,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "2ec9139b-2d6e-4b5f-a2c3-eacbc2f2b016",
+   "slug": "사이언스다이어트-어덜트-유리너리-헤어볼-컨트롤-고양이-사료",
+   "name": "사이언스다이어트 어덜트 유리너리 헤어볼 컨트롤 고양이 사료",
+   "rank": 15,
+   "previousRank": 13,
+   "score": 31.638,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    32.7425,
+    34.3018,
+    35.5778,
+    31.638
+   ],
+   "rankTrend": [
+    15,
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "0fd5030b-1f80-4fd7-8f38-d39ff2774ba9",
+   "slug": "냥쌤스틱",
+   "name": "냥쌤스틱",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 29.7694,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.4689,
+    32.875,
+    33.7062,
+    29.7694
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "39376685-d5b8-45bc-a651-37b0d51dbd3d",
+   "slug": "굿밸런스-짜먹는-간식",
+   "name": "굿밸런스 짜먹는 간식",
+   "rank": 17,
+   "previousRank": 26,
+   "score": 29.4422,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5705,
+    16.5115,
+    20.4765,
+    29.4422
+   ],
+   "rankTrend": [
+    90,
+    34,
+    26,
+    17
+   ]
+  },
+  {
+   "id": "f9eacc0f-6e27-41bc-aa24-562abab6b619",
+   "slug": "캐츠랑-catzrang-시리즈",
+   "name": "캐츠랑 (Catzrang) 시리즈",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 28.3646,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.6757,
+    28.2091,
+    28.1762,
+    28.3646
+   ],
+   "rankTrend": [
+    17,
+    20,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "93dca704-7392-46c6-bbc6-24422b358e80",
+   "slug": "힐스-프리스크립션-다이어트-c-d-멀티케어",
+   "name": "힐스 프리스크립션 다이어트 c/d 멀티케어",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 27.6681,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.2195,
+    29.6686,
+    29.5904,
+    27.6681
+   ],
+   "rankTrend": [
+    16,
+    16,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "3cc8453a-dec5-445a-b150-b232b90f2e34",
+   "slug": "로얄캐닌-인스팅티브-파우치-그레이비",
+   "name": "로얄캐닌 인스팅티브 파우치 그레이비",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 26.7294,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    18.75,
+    26.7294,
+    26.7294
+   ],
+   "rankTrend": [
+    51,
+    30,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론:** 영양 기준 충족 여부와 리콜 이력을 함께 보면, 로얄캐닌·힐스·퓨리나 프로플랜이 가장 자주 꼽힙니다. 다만 \"가장 믿을 만하다\"는 평가 기준에 따라 답이 달라집니다.\n\n**1. 영양 기준을 충족하는 브랜드 (수의사 권장 기준)**\n- 수의사들이 권장하는 기준으로는 퓨리나, 힐스, 로얄캐닌, 아이엠스가 자주 언급됩니다. There are four brands that are commonly suggested by veterinarians because of their adherence to these standards: Purina · Hill's Pet Nutrition · Royal Canin · Iams\n- 국내 블로그 비교에서도 WSAVA 가이드라인(세계소동물수의사회 권장 영양 기준)을 충족하는 브랜드로 로얄캐닌, 힐스, 퓨리나, 아이엠스가 꼽혔습니다. WSAVA 가이드라인을 충족하는 힐스·퓨리나·아이엠스는 상대적으로 저렴하지만 검증된 영양 기준을 갖추고 있습니다.\n\n**2. 브랜드 신뢰도 종합 순위**\n- 한 평가 사이트의 순위는 #1 로얄캐닌, #2 Hill's Science Diet, #3 Purina Pro Plan, #4 Orijen, #5 Acana입니다.\n- 로얄캐닌은 연구 기반이 탄탄하다는 평가를 받습니다. Vets widely trust Royal Canin cat food for its deep research. 다만 가격은 비싼 편입니다.\n\n**3. 리콜 이력 기준 (안전성)**\n- 리콜 이력이 없는 브랜드를 찾는다면 타이키캣, 지위픽, 오픈팜 등이 언급됩니다. Life's Abundance, Tiki Cat, Open Farm, and Ziwi Peak are among the top-rated brands that have never had a product recall as of May 11, 2026.\n- 다만 이 목록은 미국 판매 제품 기준이고, 일부 리뷰 사이트는 제휴 링크를 포함하고 있어 참고용으로 보는 것이 좋습니다.\n- 대형 브랜드도 리콜에서 예외가 아니라는 점은 알아두세요. Pedigree, Purina, and Hill's Science Diet have all appeared on recall lists.\n\n**4. 구매 시 확인할 점**\n- 라벨에 AAFCO 기준의 \"완전 균형 식사(complete and balanced)\" 표기가 있는지 확인하세요. 한 안전성 평가 기준에서도 AAFCO complete and balanced, confirm the AAFCO statement on the label before buying을 체크 항목으로 둡니다.\n- 가격이 곧 품질을 보장하지는 않습니다. 고양이의 나이, 건강 상태, 기호성에 맞는 사료가 가장 좋은 사료입니다.\n- 사료를 바꿀 때는 소화 장애를 막기 위해 일주일에 걸쳐 천천히 비중을 늘려야 한다는 점을 기억하세요.\n- 특정 건강 문제(민감한 위장, 비뇨기 등)가 있다면 수의사와 상담해 처방식 라인을 고려하는 것이 가장 확실",
+  "gemini": "고양이 사료는 아이들의 연령, 건강 상태, 입맛, 그리고 집사의 예산에 따라 ‘최고’의 기준이 달라지기 때문에 단 하나의 브랜드만 꼽기는 어렵습니다. \n\n다만 전 세계 수의사들과 집사들 사이에서 **‘객관적인 연구 기반’, ‘엄격한 품질 관리’, ‘높은 기호성 및 신뢰도’**를 바탕으로 가장 믿을 만하다고 평가받는 대표적인 브랜드들은 다음과 같이 분류할 수 있습니다.\n\n---\n\n### 1. 과학적 연구와 수의학적 처방 중심 (가장 안전하고 검증된 브랜드)\n오랜 역사 동안 대규모 영양학 연구를 바탕으로 만들어졌으며, 문제가 생겼을 때의 리콜 대처나 안전 검증 시스템이 철저한 브랜드들입니다.\n\n*   **로얄캐닌 (Royal Canin):**\n    *   **특징:** 전 세계 시장 점유율 1위 브랜드로, 연령별(키튼, 어덜트, 시니어)뿐만 아니라 묘종별, 그리고 신장·요로·소화기 등 질환 및 케어 목적별(VCN, 처방식)로 세분화된 맞춤형 사료를 제공합니다. \n    *   **신뢰도:** 까다로운 영양 밸런스와 안정성 덕분에 수의사들이 가장 기본적으로 추천하는 브랜드 중 하나입니다.\n*   **힐스 (Hill's Science Diet / Prescription Diet):**\n    *   **특징:** 수의사와 영양학자들이 연구하여 만든 대표적인 처방식 및 프리미엄 사료 브랜드입니다. 질병 관리(신장, 당뇨, 비만 등)가 필요한 반려묘들에게 독보적인 신뢰를 얻고 있습니다.\n*   **퓨리나 프로플랜 (Purina Pro Plan):**\n    *   **특징:** 네슬레 퓨리나의 상위 라인으로, 수십 년간의 반려동물 영양 연구를 바탕으로 만들어집니다. 알레르기 케어(LiveClear 등)나 장 건강에 특화된 라인업이 유명합니다.\n\n### 2. 고단백·고품질 원료 중심 (육식 동물 맞춤형 프리미엄 브랜드)\n고양이는 엄격한 육식동물이므로, 탄수화물을 줄이고 질 좋은 육류 단백질을 높이는 것을 철학으로 하는 캐나다·미국계 프리미엄 사료들입니다.\n\n*   **오리젠 & 아카나 (Orijen & Acana):**\n    *   **특징:** 캐나다 '챔피언펫푸드'사 제품으로, 신선한 육류와 내장, 연골 등을 통째로 사용하여 자연식에 가까운 고단백·저탄수화물 식단을 지향합니다. \n    *   **신뢰도:** 원재료의 퀄리티와 고양이의 식이 본능을 충족시켜 준다는 점에서 마니아층 집사들에게 압도적인 지지를 받습니다.\n*   **인스팅트 (Instinct):**\n    *   **특징:** 생식의 장점을 건식에 접목한 브랜드로 유명하며, 사료 표면에 동결건조(Freeze-Dried) 생식 코팅이 되어 있어 기호성과 영양 측면에서 높은 평가를 받습니다.\n\n---\n\n### 💡 믿을 만한 사료를 고르는 팁\n1. **WSAVA(세계소 동물수의사회) 가이드라인 충족 여부:** \n   * 로얄캐닌, 힐스, 퓨리나 같은 대기업 브랜드들은 자체 전담 영양학자(PhD)를 두고, 철저한 품질 관리 및 사료 급여 테스트를 거칩니다. 화려한 마케팅 문구보다 이런 ",
+  "chatgpt": "건강한 고양이라면 **로얄캐닌, 힐스 사이언스 다이어트, 퓨리나 프로플랜**을 믿을 만한 후보로 볼 수 있어요. 다만 “최고의 브랜드”가 하나로 정해져 있다기보다, **고양이의 나이·건강 상태에 맞는 완전균형식인지**가 더 중요합니다.\n\n고를 때는 포장지의 화려한 문구나 원재료 목록만 보지 말고, 제조사가 영양 전문가를 두고 있는지, 품질관리와 영양 적정성 검증을 어떻게 하는지 확인하는 게 좋습니다. WSAVA도 특정 브랜드를 인증·추천하는 게 아니라 이런 기준으로 사료를 살펴보도록 안내합니다. ([wsava.org](https://wsava.org/global-guidelines/global-nutrition-guidelines/?utm_source=openai))\n\n**간단히 고르면:**  \n- 건강한 성묘: 위 브랜드 중에서 **성묘용 완전균형식**을 선택  \n- 새끼 고양이: **성장기용**  \n- 신장·비뇨기·소화기 질환 등이 있음: 임의로 처방식을 고르지 말고 **수의사와 상담**\n\n그리고 고양이가 잘 먹고, 변 상태와 체중이 안정적으로 유지되는지도 중요해요. 나이와 건강 상태를 알려주시면 제품군을 더 구체적으로 좁혀드릴게요.",
+  "google_aio": "고양이 사료는 연령, 기호성, 기저질환에 따라 맞는 제품이 다르지만, 국내·해외에서 신뢰도 측면으로 자주 언급되는 브랜드는 [강조 표시 시작] 로얄캐닌\n\n## 자주 거론되는 대표 브랜드\n\n- : 키튼·성묘·품종별 라인업이 세분화되어 있고 기호성이 높아 입문용이나 입맛이 까다로운 아이에게 자주 선택됩니다.\n\n- 오리젠 / 아카나: 고단백·원재료 중심 구성을 찾는 집사들 사이에서 꾸준히 거론됩니다.\n\n- 웰니스 / 파미나 : 원료 구성이나 영양 밸런스를 비교할 때 함께 언급되는 브랜드들입니다.\n\n- 생식·특수 라인: 시판 생식 쪽에서는 레이앤이본 생식 후기 _w6Yma-SvO53ckPIP06jhuQw_23 처럼 영양 밸런스를 따져 언급되는 사례가 있고, 국내 유통 사료 중에서는 고양이 사료 추천 질문글 _w6Yma-SvO53ckPIP06jhuQw_24 처럼 제조사·이슈를 함께 확인하려는 움직임도 많습니다.\n\n## 믿고 고르기 위한 체크포인트\n\n- 인증과 기준: 사료 비교 기준으로는 AAFCO 등 영양 기준 충족 여부, 원료 표기 투명성, 리콜 이력, 제조국 관리 수준을 함께 봅니다.\n\n- 연령·건강 상태 : 1년 미만 키튼인지 성묘인지에 따라 맞추고, 구토·설사·요로계 민감도가 있다면 임의 교체보다 수의사 상담과 단계적 교체를 우선합니다.\n\n- 실제 반응 확인: 같은 브랜드라도 급여 초반에는 식사량과 변 상태를 보며 맞는지 확인하는 것이 안전합니다.\n\n고양이에게 더 잘 맞는 브랜드를 좁히려면 아래 정보를 알려주세요.\n\n- 나이 및 생애주기 (키튼, 성묘, 노령묘)\n\n- 급여 형태 선호 (건사료, 습식, 생식)\n\n- 건강 고민이나 알레르기 이력 (구토, 헤어볼, 비만, 요로계 등)\n\n- 예산대",
+  "naver_aitab": "**퓨리나 프로플랜, 로얄캐닌, 힐스 사이언스 다이어트**를 추천해요. 세 브랜드 모두 고양이 사료 추천 목록에 자주 등장하지만, 신뢰도 순위는 조사 기준에 따라 달라질 수 있으므로 고양이의 나이와 건강 상태에 맞는 제품을 고르는 것이 중요합니다. [1, 2]\n\n### 퓨리나 프로플랜, 로얄캐닌, 힐스 사이언스 다이어트 신뢰도 근거\n\n2026년 12월 13일 기준 GenRank의 ‘가장 믿을 만한 고양이 사료 브랜드’ 질문에서는 **퓨리나 프로플랜이 1위, 로얄캐닌이 2위, 힐스 사이언스 다이어트가 3위**였습니다. 다만 이 순위는 질문에 대한 답변을 집계한 결과이며, 개별 제품의 품질이나 안전성을 직접 비교한 순위는 아니에요. [1]\n\n### 주요 브랜드별 특징과 추천 대상\n\n#### 퓨리나 프로플랜\n\n**일반 사료를 찾는다면** 프로플랜을 살펴볼 만해요. 펫프렌즈의 사료 추천 목록에도 올라 있지만, 제공된 자료에서는 프로플랜의 구체적인 제품별 특징을 확인하기 어려워요. [2, 3]\n\n#### 로얄캐닌\n\n**실내에서 지내는 고양이**라면 로얄캐닌의 실내용 제품을 살펴볼 만해요. 다만 제공된 자료에는 실내용 제품의 구체적인 영양 성분이나 차별점이 나와 있지 않아, 구매 전 제품 포장의 영양 정보를 확인하는 편이 좋아요. [4, 1]\n\n#### 힐스 사이언스 다이어트\n\n**건강 관리가 필요한 고양이**라면 힐스 사이언스 다이어트의 처방식 제품을 살펴볼 만해요. 다만 처방식은 질환에 따라 필요한 영양 조건이 다르므로, 구매 전에 수의사와 상담해 해당 질환에 맞는 제품인지 확인하는 편이 좋아요. [4, 1, 5]\n\n고양이가 특별히 좋아하는 맛이나 피해야 할 성분이 있나요? 아이의 건강 상태나 취향을 알려주시면 더 적합한 브랜드로 좁혀 드릴게요.\n\n[1] [가장 믿을 만한 고양이 사료 브랜드는? | GenRank.com](https://www.genrank.com/ko-kr/q/cat-food-brands-trusted-ko)\n[2] [10개월 고양이 사료 추첨 - 반려동물 1등 쇼핑몰, 펫프렌즈](https://m.pet-friends.co.kr/community/detail/69c912f3f293483ad71bc87e)\n[3] [Purina Pro Plan: GenRank.com 순위 | GenRank.com](https://www.genrank.com/ko-kr/e/purina-pro-plan-2)\n[4] [고양이 사료 브랜드 가장 인기 있는 업체는](https://blog.naver.com/joosimbock/224297025433)\n[5] [Hill’s Science Diet: GenRank.com 순위 | GenRank.com](https://www.genrank.com/ko-kr/e/hill-s-science-diet-2)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가장 믿을 만한 고양이 사료 브랜드는 소비자가 중요하게 생각하는 기준(원료, 제조 환경, 영양 성분 등)에 따라 달라지므로, 여러 기준을 종합적으로 고려하여 선택하는 것이 중요합니다.\n\n### 고양이 사료 선택 시 고려 사항\n*   원료 및 제조 환경: 100% 휴먼그레이드 원료를 사용하고 자체 공장에서 생산하는 제품은 신뢰할 수 있는 선택지가 될 수 있습니다.[3]\n*   영양 기준: AAFCO와 같은 국제적인 영양 기준을 충족하는지 확인하는 것이 중요하며, 고단백 사료의 경우 신장 건강 등을 고려해야 합니다.[5] [9]\n*   주요 브랜드 언급: 검색 결과에서 로얄캐닌, 힐스(Hill's), 오리젠(Orijen), 아카나(Acana), 퍼리나 프로 플랜(Purina Pro Plan) 등이 언급되었습니다.[1] [2]\n\n### 브랜드별 특징 요약[2] [6]\n| 브랜드 | 주요 특징 | 언급된 순위/점수 |\n| :--- | :--- | :--- |\n| 로얄캐닌 | 연령/체형별 라인업이 촘촘하며, 52가지 영양소 함유 | GenRank.com 순위에서 상위권 언급 |\n| 오리젠 | 높은 점수를 기록하며 언급됨 | GenRank.com 순위에서 상위권 언급 |\n| 하림펫푸드 더리얼 | 100% 휴먼그레이드, 자체 공장 생산, 생고기 함유 | 기호성 및 원료 측면에서 긍정적 평가 |\n\n고양이 사료를 선택할 때는 단순히 브랜드 순위뿐만 아니라, 고양이의 건강 상태, 기호성, 그리고 사료의 구체적인 영양 성분(단백질, 칼슘:인 비율 등)을 종합적으로 확인하는 것이 가장 바람직합니다.[5] [9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "dognotebook.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "agservicesdirectory.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "royalcanin.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "wsava.org",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "hillspet.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

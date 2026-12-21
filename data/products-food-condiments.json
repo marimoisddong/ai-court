@@ -1,0 +1,736 @@
+{
+ "key": "products-food-condiments",
+ "name": "소스 및 조미료",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "집에서 스파게티 해먹을 때 쓰기 좋은 파스타 소스 추천해 줘",
+ "questionSlug": "food-condiments-best-pasta-sauce",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d0fe8c98-9bfd-4d97-b737-aae810f7d4cc",
+   "slug": "청정원",
+   "name": "청정원",
+   "rank": 1,
+   "previousRank": 3,
+   "score": 88.3772,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0.3125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    55.5073,
+    53.6568,
+    66.3283,
+    88.3772
+   ],
+   "rankTrend": [
+    4,
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "475383b0-c1da-412c-92cc-855de2c4792f",
+   "slug": "샘표",
+   "name": "샘표",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 80.1105,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.2188,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    69.2578,
+    61.1729,
+    71.107,
+    80.1105
+   ],
+   "rankTrend": [
+    2,
+    3,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "bd10347e-94e2-4bb9-9fa3-e6b62a3c8f2b",
+   "slug": "참소스",
+   "name": "참소스",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 68.6222,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    68.9891,
+    70.3155,
+    67.1076,
+    68.6222
+   ],
+   "rankTrend": [
+    3,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "0c55b500-55d9-4e5e-b53e-0981e13036e1",
+   "slug": "샘표-701",
+   "name": "샘표 701",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 64.958,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    72.1294,
+    65.101,
+    63.958,
+    64.958
+   ],
+   "rankTrend": [
+    1,
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "98d6da55-eefe-47bf-81cb-1858c8d5f461",
+   "slug": "곰곰-한알-육수",
+   "name": "곰곰 한알 육수",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 57.5232,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.9794,
+    57.7294,
+    57.0026,
+    57.5232
+   ],
+   "rankTrend": [
+    5,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "090b11d8-54f1-453d-a90a-9352b9280a2e",
+   "slug": "삼양-불닭소스",
+   "name": "삼양 불닭소스",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 50.0015,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    48.0693,
+    42.2166,
+    46.1287,
+    50.0015
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "b6c293c8-c95f-47ec-ace6-ea9b7b791b70",
+   "slug": "이금기",
+   "name": "이금기",
+   "rank": 7,
+   "previousRank": 10,
+   "score": 37.8357,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    39.1321,
+    33.3964,
+    33.2133,
+    37.8357
+   ],
+   "rankTrend": [
+    7,
+    10,
+    10,
+    7
+   ]
+  },
+  {
+   "id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+   "slug": "오뚜기",
+   "name": "오뚜기",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 37.3345,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.343,
+    25.2165,
+    33.6008,
+    37.3345
+   ],
+   "rankTrend": [
+    11,
+    18,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "26426518-e4b0-497c-9100-b852b32af200",
+   "slug": "타바스코-치폴레",
+   "name": "타바스코 치폴레",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 36.0934,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4566,
+    33.654,
+    36.0934,
+    36.0934
+   ],
+   "rankTrend": [
+    12,
+    9,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "9649e9d8-468a-4f20-9991-80e4e8f0046f",
+   "slug": "오뚜기-라이트앤조이-저칼로리-드레싱-오리엔탈",
+   "name": "오뚜기 라이트앤조이 저칼로리 드레싱 오리엔탈",
+   "rank": 10,
+   "previousRank": 7,
+   "score": 32.7697,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    25.3071,
+    30.0702,
+    40.0043,
+    32.7697
+   ],
+   "rankTrend": [
+    17,
+    13,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "1559eba7-61c6-45b8-8cd4-62400978c2a0",
+   "slug": "해찬들",
+   "name": "해찬들",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 31.714,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4331,
+    34.7323,
+    32.0525,
+    31.714
+   ],
+   "rankTrend": [
+    14,
+    8,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "d5ac023f-afd5-4c90-b866-c6324b7794d5",
+   "slug": "오뚜기-제주도식-멜젓소스",
+   "name": "오뚜기 제주도식 멜젓소스",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 27.3418,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    35.8871,
+    37.7663,
+    29.3115,
+    27.3418
+   ],
+   "rankTrend": [
+    8,
+    7,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "93e73fd3-ced4-4b39-a907-04257ca5e09a",
+   "slug": "폰타나",
+   "name": "폰타나",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 26.4729,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.3941,
+    25.7249,
+    26.0785,
+    26.4729
+   ],
+   "rankTrend": [
+    15,
+    17,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "611ac6e2-7d41-4327-920e-0a0716bfdcf6",
+   "slug": "오뚜기-light-joy-저칼로리-발사믹-드레싱",
+   "name": "오뚜기 LIGHT&JOY 저칼로리 발사믹 드레싱",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 26.3366,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5646,
+    19.9879,
+    28.6387,
+    26.3366
+   ],
+   "rankTrend": [
+    30,
+    23,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "e6b34725-672d-4971-836d-86ea2206f846",
+   "slug": "양조간장-501",
+   "name": "양조간장 501",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 26.29,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.2772,
+    28.9243,
+    29.7488,
+    26.29
+   ],
+   "rankTrend": [
+    9,
+    14,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "dcd8b14c-1ba9-4529-b1ed-851789fb86c6",
+   "slug": "샘표-맑은조선간장",
+   "name": "샘표 맑은조선간장",
+   "rank": 16,
+   "previousRank": 21,
+   "score": 23.1173,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    15.4136,
+    19.8158,
+    20.1385,
+    23.1173
+   ],
+   "rankTrend": [
+    33,
+    24,
+    21,
+    16
+   ]
+  },
+  {
+   "id": "3cbd4932-d59d-4998-8dc6-416a77db9f93",
+   "slug": "s-one-소스",
+   "name": "S ONE 소스",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 23,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    23,
+    23,
+    23
+   ],
+   "rankTrend": [
+    29,
+    20,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "e2831240-7815-4e9c-9224-185a97fc63bd",
+   "slug": "폰타나-나폴리-뽀모도로",
+   "name": "폰타나 나폴리 뽀모도로",
+   "rank": 18,
+   "previousRank": 22,
+   "score": 21.8184,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.6686,
+    30.1491,
+    19.8372,
+    21.8184
+   ],
+   "rankTrend": [
+    16,
+    12,
+    22,
+    18
+   ]
+  },
+  {
+   "id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+   "slug": "cj제일제당",
+   "name": "CJ제일제당",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 21.508,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    24.1949,
+    17.4044,
+    19.7253,
+    21.508
+   ],
+   "rankTrend": [
+    18,
+    27,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "1d742566-b8b4-4c26-9abf-7a5aa01e3fe2",
+   "slug": "폰타나-저칼로리-저당-드레싱-시리즈",
+   "name": "폰타나 저칼로리·저당 드레싱 시리즈",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 21.2149,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.8089,
+    18.9649,
+    21.2149,
+    21.2149
+   ],
+   "rankTrend": [
+    24,
+    26,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "집에서 만들기 쉬운 스파게티 소스를 난이도별로 정리했습니다.\n\n**1. 초보자용 (재료 3~5개, 15분 이내)**\n- **알리오 올리오**: 마늘, 올리브유, 페페론치노, 파슬리만 있으면 됩니다. 면수를 조금 넣어 유화시키는 게 포인트입니다.\n- **토마토 소스(마리나라)**: 토마토 캔 1개, 마늘, 양파, 올리브유로 충분합니다. 바질이나 파마산 치즈를 더하면 맛이 살아납니다.\n- **명란 크림 파스타**: 명란젓과 우유 또는 생크림, 버터를 섞으면 됩니다. 한국인 입맛에 잘 맞는 메뉴입니다.\n\n**2. 조금 더 맛을 내고 싶을 때**\n- **까르보나라**: 베이컨(또는 판체타), 달걀노른자, 파마산 치즈, 후추로 만듭니다. 달걀이 익지 않도록 불을 끄고 빠르게 섞는 것이 중요합니다.\n- **로제 소스**: 토마토 소스에 생크림을 더한 것으로, 토마토의 산미가 부드러워져 대중적으로 인기가 많습니다.\n- **봉골레**: 바지락, 화이트와인(없으면 면수), 마늘, 올리브유로 만듭니다. 바지락 국물이 소스가 됩니다.\n\n**3. 든든한 메뉴가 필요할 때**\n- **미트소스(라구·볼로네즈)**: 다진 고기와 양파, 당근, 토마토 캔으로 만듭니다. 한 번에 많이 만들어 소분해 두면 편리합니다.\n- **바질 페스토**: 바질, 잣 또는 호두, 마늘, 파마산 치즈, 올리브유를 갈아서 만듭니다. 시판 제품을 사용해도 좋습니다.\n\n**초보자에게 추천하는 순서**\n알리오 올리오 → 토마토 소스 → 까르보나라 순으로 도전하면 실패가 적습니다. 특히 까르보나라는 달걀 익히는 타이밍만 익히면 집에서도 훌륭하게 만들 수 있습니다.\n\n원하시면 특정 소스의 상세 레시피(재료 분량과 순서)를 알려드릴 수 있습니다.",
+  "gemini": "집에서 파스타를 해먹을 때 실패 없이 레스토랑 맛을 내기 좋은 시판 파스타 소스 인기 제품들을 취향별로 정리해 드립니다. 대형 마트나 온라인에서 쉽게 구할 수 있는 검증된 브랜드와 맛 위주로 골라봤어요.\n\n---\n\n### 1. 폰타나 (Fontana) — *외식하는 듯 풍부한 맛을 원할 때*\n* **특징:** 유럽 각 지역의 정통 레시피를 표방하여 깊고 진한 맛을 내는 것으로 유명합니다. \n* **추천 맛:**\n  * **밀라노 크림치즈 로제 / 로제 계열:** 폰타나가 로제 소스로 평이 아주 좋습니다. 너무 시큼하지 않고 크리미하면서도 토마토 감칠맛이 잘 살아있습니다.\n  * **베네치아 페페론치노 & 갈릭 봉골레:** 오일 파스타를 집에서 쉽게 만들고 싶을 때 좋습니다. 조개 감칠맛과 마늘 향이 배어 있어 페페론치노나 새우만 살짝 추가해도 훌륭한 요리가 됩니다.\n\n### 2. 청정원 (Chung Jung One) — *건더기가 실하고 호불호 없는 대중성*\n* **특징:** 마트에서 가장 흔하게 볼 수 있으면서도, 기본 이상을 하는 가성비·가심비 좋은 브랜드입니다. \n* **추천 맛:**\n  * **토마토 / 아라비아따:** 청정원은 크림류보다 토마토 베이스 계열이 원물(토마토, 마늘 등) 식감이 잘 살아있다는 평이 많습니다. 매콤한 것을 좋아하신다면 아라비아따를 추천합니다.\n  * **트러플&포르치니 크림 (시그니처 라인):** 일반 크림 소스보다 훨씬 고급스러운 트러플 향이 나기 때문에, 버섯이나 베이컨을 살짝 볶아 곁들이면 파스타 전문점 부럽지 않은 풍미를 냅니다.\n\n### 3. 백설 (Beksul) — *깔끔하고 트렌디한 맛*\n* **특징:** 대기업 제품답게 입맛에 잘 맞고 밸런스가 좋습니다. 최근 유명 셰프들과 협업하거나 트렌디한 맛을 잘 뽑아내는 편입니다.\n* **추천 맛:**\n  * **로제 / 치폴레 토마토:** 매콤하면서도 스모키한 맛을 좋아한다면 치폴레 계열도 별미입니다. \n  * **바질 토마토 / 청양고추 아라비아따:** 한국인 입맛에 맞춰 느끼함을 싹 잡은 제품들이라 물리지 않고 끝까지 먹기 좋습니다.\n\n---\n\n### 💡 집에서 시판 소스로 더 맛있게 먹는 꿀팁!\n시판 소스에 아래 재료들을 **딱 한두 가지만 추가**해도 맛이 확 고급스러워집니다.\n\n1. **면수 활용하기:** 면을 삶은 물(면수)을 국자로 반 컵 정도 소스와 함께 넣고 볶아주면 소스가 면에 훨씬 잘 감겨 찐득하고 부드러워집니다.\n2. **부재료 추가:** \n   * **토마토/로제 소스:** 양파, 마늘, 베이컨, 칵테일 새우를 먼저 올리브유에 볶다가 소스를 부어보세요.\n   * **크림 소스:** 편마늘, 페페론치노(고추), 버섯을 먼저 볶고 소스를 넣으면 기름에 향이 배어 느끼함이 줄어듭니다.\n3. **마무리 치즈 & 허브:** 파마산 치즈 가루나 파슬리, 혹은 집에 슬라이스 치즈가 있다면 마지막에 한 장 넣어주면 풍미가 훨씬 진해집니다.",
+  "chatgpt": "집에서 해먹기엔 **폰타나나 청정원 파스타 소스**가 구하기 쉽고, 취향별로 고르기도 편해요.\n\n- **무난한 토마토맛:** 폰타나 나폴리 뽀모도로 — 토마토의 상큼한 맛을 좋아할 때. 양파나 버섯을 조금 볶아 넣으면 더 든든해요. ([ssg.com](https://www.ssg.com/search.ssg?query=%ED%8C%8C%EC%8A%A4%ED%83%80+%EC%86%8C%EC%8A%A4&utm_source=openai))\n- **부드럽고 고소한 맛:** 폰타나 밀라노 크림치즈 로제 — 토마토와 크림이 섞인 익숙한 로제 스타일이에요. ([costco.co.kr](https://www.costco.co.kr/Foods/SaucesCondiments/SaucesDressings/Fontana-Tomato-Pasta-Sauce-Rose-Pasta-Sauce-600g-x-4-Tomato-x-4/p/646785-TO?utm_source=openai))\n- **살짝 매콤한 맛:** 청정원 아라비아따 — 토마토 베이스에 고추 풍미가 더해져 느끼함이 덜해요. ([kurly.com](https://www.kurly.com/goods/1000428051?collectionCode=sale231107&utm_source=openai))\n- **진한 크림맛:** 청정원 알프레도 — 생크림과 치즈의 고소한 맛을 원할 때 좋아요. 베이컨이나 버섯을 더해보세요. ([gsshop.com](https://www.gsshop.com/prd/prd.gs?lsectid=1660610&lseq=405302&msectid=1661023&prdid=1134768534&rank=13&sectid=1662914&ssectid=1662914&utm_source=openai))\n\n**하나만 먼저 사본다면:** 토마토는 폰타나 뽀모도로, 크림 쪽은 폰타나 로제를 추천해요. 소스만 붓기보다 면을 삶아 팬에서 소스와 1~2분 볶고, 면수를 조금 넣으면 더 잘 어우러져요. 소스마다 간이 다르니 소금은 마지막에 맛보고 더하세요.",
+  "google_aio": "집에서 간편하게 레스토랑 맛을 내기 좋은 취향별 시판 파스타 소스 대표 제품을 골라봤습니다. 토마토의 산미, 크림의 고소함, 로제의 부드러움 등 원하는 스타일에 맞춰 선택해 보세요.\n\n## 토마토 & 미트 베이스\n\n- 샘표식품 폰타나 대용량 파스타소스 스파게티소스 600g(나폴리 뽀모도로 토마토600g 밀라노 크림치즈 로제 600g) 택1: 토마토 과육과 채소가 씹히며 깔끔하고 본연의 맛이 잘 살아나는 대중적인 토마토 소스입니다.\n\n- 폰타나 볼로네제 파스타 소스 430g x 3: 고기와 토마토의 감칠맛이 어우러져 별도의 재료를 많이 추가하지 않아도 묵직한 미트 파스타를 완성하기 좋습니다.\n\n## 크림 & 로제 베이스\n\n- [청정원] 크림 파스타소스 4종: 한국인 입맛에 잘 맞는 진하고 고소한 풍미가 특징이며 베이컨이나 버섯만 볶아 곁들여도 훌륭한 한 끼가 됩니다.\n\n- 청정원 토마토와 생크림 로제 파스타 소스 600g 2개: 토마토의 상큼함과 생크림의 부드러움이 조화롭게 섞여 호불호 없이 즐기기 좋습니다.\n\n- 폰타나 밀라노 크림치즈 로제 파스타소스 (600G): 크림치즈가 더해져 일반 로제 소스보다 한층 꾸덕하고 깊은 치즈 풍미를 느낄 수 있습니다.\n\n## 식단 관리용 (저당)\n\n- [폰타나] 저당 파스타 소스 600g 2종: 당류 섭취를 줄이면서도 지중해산 토마토의 진한 맛은 그대로 즐기고 싶을 때 유용한 선택지입니다.\n\n집에서 더 맛있게 만드는 팁\n\n- 소스를 팬에 부어 끓일 때 면수(파스타 삶은 물)를 2~3국자 정도 함께 넣고 졸이면 소스가 면에 훨씬 잘 배어듭니다.\n\n- 다진 마늘이나 올리브오일을 먼저 볶아 향을 낸 뒤 시판 소스를 부으면 풍미가 크게 살아납니다.\n\n선호하시는 맛의 종류(토마토, 크림, 로제, 오일 등)나 함께 곁들일 재료(베이컨, 새우, 버섯 등)를 알려주시면 더 딱 맞는 소스와 간단한 레시피 조합을 추천해 드릴 수 있어요.",
+  "naver_aitab": "집에서 간편하게 먹기에는 **오뚜기 프레스코 미트 스파게티소스**를 추천해요. 고기 맛이 나는 토마토 소스이고, 실온 보관할 수 있습니다. [1]\n\n### 추천 파스타 소스별 특징과 가격\n\n#### 오뚜기 프레스코 미트 스파게티소스\n- [오뚜기 프레스코 미트 스파게티소스(소비기한 27년 4월 1일 이후)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6877833846&tr=aitab)\n\n고기 맛이 나는 토마토 소스를 찾을 때 고르기 좋아요. 이 판매처의 상품은 **600g에 6,500원**이며, 소비기한이 2027년 4월 1일 이후로 표시돼 있습니다. [2]\n\n#### 폰타나 로스티드 갈릭 토마토 파스타소스\n- [폰타나 로스티드 갈릭 토마토 파스타소스 캠핑 홈쿡 혼밥 600g 3개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13296708219&tr=aitab)\n\n구운 마늘 맛이 나는 토마토 소스를 원할 때 어울려요. 이 판매처에서는 **610g 3개 묶음이 24,000원**이며, 냉장 보관 제품입니다. [3]\n\n#### 폰타나 베이컨 볼로네제 파스타소스\n- [폰타나 베이컨 볼로네제 파스타소스 3개 430g 캠핑 홈쿡 혼밥 홈파티 간편식 자취생](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13296667715&tr=aitab)\n\n베이컨이 들어간 볼로네제 소스를 찾을 때 고르기 좋아요. 이 판매처에서는 **430g 3개 묶음이 26,400원**이며, 실온 보관 제품입니다. [4]\n\n#### 데체코 바질페스토 파스타소스\n- [데체코 바질페스토 파스타소스 바질라면 샐러드드레싱190gX3병](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5971446487&tr=aitab)\n\n토마토 소스 대신 **바질 향이 나는 소스**를 원할 때 어울려요. 이 판매처에서는 190g 3병 묶음이 17,490원이며, 실온 보관 제품입니다. [5]\n\n#### 레고 파스타 스파게티용 토마토 크림 소스\n- [레고 파스타 스파게티용 토마토 크림 소스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11702806803&tr=aitab)\n\n토마토와 크림이 어우러진 소스를 원할 때 고르기 좋아요. 이 판매처에서는 **490g에 6,800원**이며, 냉장 보관 제품입니다. [6]\n\n### 그 외 추천 파스타 소스\n- [오뚜기 프레스코 미트 파스타소스 600g](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5600577484&tr=aitab)\n- [오뚜기 프레스코 마늘&양파 파스타소스 600g](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=56005378"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "claude": [
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "sempio.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "ssg.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "cjthemarket.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "gsshop.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

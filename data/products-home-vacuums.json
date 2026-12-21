@@ -1,0 +1,747 @@
+{
+ "key": "products-home-vacuums",
+ "name": "청소기 및 로봇청소기",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "흡입력 좋은 무선청소기 추천해 줘",
+ "questionSlug": "home-vacuums-best-cordless-stick",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b1e00c62-180d-4eb2-a46b-cb26f3a29d6b",
+   "slug": "로보락-s10-maxv-ultra",
+   "name": "로보락 S10 MaxV Ultra",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 66.9153,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    67.1445,
+    66.0384,
+    69.4603,
+    66.9153
+   ],
+   "rankTrend": [
+    3,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+   "slug": "lg전자",
+   "name": "LG전자",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 66.3059,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    84.0555,
+    72.8773,
+    67.1315,
+    66.3059
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "6d79d0e9-55b2-44c1-b93c-75f511fe6efb",
+   "slug": "dyson-2",
+   "name": "Dyson",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 57.0854,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    63.9986,
+    59.0579,
+    57.0854,
+    57.0854
+   ],
+   "rankTrend": [
+    4,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "c3e7a21a-e944-438b-acd0-09ec23793a60",
+   "slug": "samsung-electronics-2",
+   "name": "Samsung Electronics",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 52.7584,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    67.5484,
+    59.9645,
+    51.3476,
+    52.7584
+   ],
+   "rankTrend": [
+    2,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "617dd1a9-a860-4c8f-8cef-e05aac7737f9",
+   "slug": "lg전자-코드제로-a5",
+   "name": "LG전자 코드제로 A5",
+   "rank": 5,
+   "previousRank": 3,
+   "score": 51.0694,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.2813,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    57.8697,
+    60.7897,
+    59.2011,
+    51.0694
+   ],
+   "rankTrend": [
+    5,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "239aa545-6841-4348-897f-b144413bd86c",
+   "slug": "삼성-비스포크-ai-스팀-울트라",
+   "name": "삼성 비스포크 AI 스팀 울트라",
+   "rank": 6,
+   "previousRank": 11,
+   "score": 45.346,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.1563,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    39.3174,
+    37.0882,
+    33.5796,
+    45.346
+   ],
+   "rankTrend": [
+    9,
+    9,
+    11,
+    6
+   ]
+  },
+  {
+   "id": "d3bbda27-34b2-4240-9bc5-7efbcf724668",
+   "slug": "파나소닉-mc-dc10w",
+   "name": "파나소닉 MC-DC10W",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 44.194,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    47.3252,
+    49.271,
+    44.0369,
+    44.194
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "4b31aa3d-261f-4b72-891e-21ea7dec20d4",
+   "slug": "삼성-비스포크-ai-제트-시리즈",
+   "name": "삼성 비스포크 AI 제트 시리즈",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 40.1369,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    57.4124,
+    47.3245,
+    37.8869,
+    40.1369
+   ],
+   "rankTrend": [
+    6,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "1edb5d75-19ac-4c90-be12-5f36dc50c3b6",
+   "slug": "샤오미-미지아-무선-핸디-청소기",
+   "name": "샤오미 미지아 무선 핸디 청소기",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 35.687,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.379,
+    39.5064,
+    37.937,
+    35.687
+   ],
+   "rankTrend": [
+    11,
+    8,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "b0c33246-6354-44c5-abe2-0916c538aeb8",
+   "slug": "로보락-f25-ultra",
+   "name": "로보락 F25 Ultra",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 32.6499,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    28.8711,
+    31.2876,
+    36.5493,
+    32.6499
+   ],
+   "rankTrend": [
+    15,
+    13,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "d64c510a-0a05-42ad-9b2c-a8651f8987d7",
+   "slug": "디베아-allnew22000",
+   "name": "디베아 ALLNEW22000+",
+   "rank": 11,
+   "previousRank": 22,
+   "score": 30.2469,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.4534,
+    24.0551,
+    23.9567,
+    30.2469
+   ],
+   "rankTrend": [
+    35,
+    24,
+    22,
+    11
+   ]
+  },
+  {
+   "id": "d6b024ea-8386-4555-b1b9-be77467e0377",
+   "slug": "한경희-hevs-d100",
+   "name": "한경희 HEVS-D100",
+   "rank": 12,
+   "previousRank": 54,
+   "score": 29.0588,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.5855,
+    12.3475,
+    14.0769,
+    29.0588
+   ],
+   "rankTrend": [
+    56,
+    66,
+    54,
+    12
+   ]
+  },
+  {
+   "id": "0478a88c-249e-46c3-a3ad-a80c4d3d66da",
+   "slug": "샤오미-g20-lite",
+   "name": "샤오미 G20 Lite",
+   "rank": 13,
+   "previousRank": 17,
+   "score": 28.1275,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5262,
+    20.4314,
+    26.6814,
+    28.1275
+   ],
+   "rankTrend": [
+    64,
+    31,
+    17,
+    13
+   ]
+  },
+  {
+   "id": "36dd844a-2395-4857-b8e5-f13ef82b88b4",
+   "slug": "디베아",
+   "name": "디베아",
+   "rank": 14,
+   "previousRank": 10,
+   "score": 27.9063,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    36.7528,
+    34.1932,
+    34.4231,
+    27.9063
+   ],
+   "rankTrend": [
+    10,
+    11,
+    10,
+    14
+   ]
+  },
+  {
+   "id": "54c15dc2-bb4b-4ced-8a1d-7f96c2925dea",
+   "slug": "아이닉-i50-아이타워",
+   "name": "아이닉 i50 아이타워",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 27.6716,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    41.5571,
+    35.7377,
+    27.6549,
+    27.6716
+   ],
+   "rankTrend": [
+    8,
+    10,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "d13ca3e4-6a7b-401c-b1b6-567309439e4e",
+   "slug": "한경희-uv-침구청소기",
+   "name": "한경희 UV 침구청소기",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 26.744,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.3832,
+    21.994,
+    26.744,
+    26.744
+   ],
+   "rankTrend": [
+    81,
+    28,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "e28cf16a-2cd9-47d7-9a27-aeb26bf2e281",
+   "slug": "dreame-l40s-pro-ultra",
+   "name": "Dreame L40s Pro Ultra",
+   "rank": 17,
+   "previousRank": 12,
+   "score": 26.3064,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4399,
+    24.1713,
+    29.1496,
+    26.3064
+   ],
+   "rankTrend": [
+    20,
+    23,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "01f816fa-d41f-4eaa-9a08-fbd47ab86681",
+   "slug": "미니센-무선-미니-청소기",
+   "name": "미니센 무선 미니 청소기",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 25.9654,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.5623,
+    19.5087,
+    25.2587,
+    25.9654
+   ],
+   "rankTrend": [
+    57,
+    34,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "93b88c44-fb5b-40ef-9376-887435a92939",
+   "slug": "레이캅-코드리스-uv-레니-무선-침구청소기-rjs2-100",
+   "name": "레이캅 코드리스 UV 레니 무선 침구청소기 (RJS2-100)",
+   "rank": 19,
+   "previousRank": 41,
+   "score": 25.6949,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.8629,
+    20.5562,
+    17.0518,
+    25.6949
+   ],
+   "rankTrend": [
+    53,
+    30,
+    41,
+    19
+   ]
+  },
+  {
+   "id": "c1a2d6c0-8503-4dc8-b7d5-2accc2f280ce",
+   "slug": "에코백스-t50-프로-옴니",
+   "name": "에코백스 T50 프로 옴니",
+   "rank": 20,
+   "previousRank": 13,
+   "score": 25.5548,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8741,
+    25.5549,
+    28.3506,
+    25.5548
+   ],
+   "rankTrend": [
+    28,
+    18,
+    13,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "흡입력 기준으로 보면 **삼성 비스포크 AI 제트**와 **다이슨 V 시리즈**가 가장 강하고, 예산을 줄이면 **드리미 Z30**이나 **디베아 X30 Pro**도 괜찮은 선택지입니다. 다만 출처마다 수치가 달라서 참고용으로만 보시는 게 좋습니다.\n\n**1. 흡입력 최상위: 삼성 비스포크 AI 제트**\n- 한 블로그는 이 모델을 400W 최강 흡입력, AI 자동 흡입 조절, 청정스테이션 기본 포함으로 소개합니다.\n- 다른 비교에서는 280W로 표기되어 있어, 실제 수치는 확인이 필요합니다.\n- 가격은 대략 100만 원 안팎입니다. 자동 먼지 비움 기능도 있어 관리가 편합니다.\n\n**2. 다이슨 V 시리즈 (먼지 감지·카펫·반려동물)**\n- V16 피스톤 애니멀 서브마린은 흡입력 315AW이고, 반려동물이나 카펫이 많은 집에 적합하다는 평가가 많습니다.\n- V15 Detect는 레이저 먼지 감지 기능과 업계 최고 수준 흡입력을 강조합니다. 다만 무게가 약 3kg 이상이라 오래 들고 쓰기는 부담될 수 있습니다.\n\n**3. 가성비 우수 모델**\n- 드리미 Z30: 25,000Pa의 강력한 흡입력을 갖추면서도 39만 원대 가격입니다.\n- 디베아 X30 Pro: 19만 원대 가격에 22,000Pa 흡입력을 제공합니다. 보조용으로 적합합니다.\n\n**4. 가볍고 관리가 편한 국산 모델: LG 코드제로 A9S 울트라라이트**\n- 흡입력은 다이슨보다 낮지만, 일상적인 먼지 청소에는 충분하다는 평가입니다. 가벼워서 실사용 만족도가 높다는 의견도 있습니다.\n\n**고르실 때 참고할 점**\n- 흡입력 단위(W, AW, Pa)가 제각각이라 숫자를 직접 비교하기 어렵습니다. 같은 브랜드 안에서 비교하는 게 정확합니다.\n- 일반 장판·마루는 20,000Pa 이상이면 충분하고, 카펫이나 굵은 먼지까지 생각하면 35,000Pa 이상을 권하는 의견도 있습니다.\n- 흡입력 외에도 무게, 배터리 시간, 먼지통 자동 비움 여부를 함께 보세요.\n\n평수, 카펫이나 반려동물 유무, 예산을 알려주시면 그에 맞춰 두세 가지로 좁혀 드리겠습니다.",
+  "gemini": "흡입력이 좋으면서도 실사용 만족도가 높은 무선청소기는 예산과 선호하는 기능(무게, 자동 먼지 비움 등)에 따라 선택하시는 것이 좋습니다. 현재 시장에서 가장 평이 좋은 대표적인 무선청소기들을 카테고리별로 추천해 드립니다.\n\n---\n\n### 1. 국내 프리미엄 & 강력한 흡입력 (대기업 제품)\n가장 강력한 흡입력은 물론, AS가 편리하고 '자동 먼지 비움 스테이션(올인원타워/청정스테이션)'이 포함되어 편의성이 극대화된 모델들입니다.\n\n*   **삼성전자 비스포크 AI 제트 (시리즈)**\n    *   **특징:** 최대 280W~400W대의 매우 강력한 흡입력을 자랑하며, 바닥 환경을 인식해 흡입력을 조절해 주는 AI 기능이 탑재되어 있습니다. \n    *   **추천 이유:** 청정스테이션에 꽂으면 충전과 동시에 먼지통을 알아서 비워주어 먼지 날림이 전혀 없고, 대기업의 탄탄한 사후관리를 원하시는 분들께 적합합니다.\n*   **LG전자 오브제컬렉션 코드제로 A9S (또는 AX 시리즈)**\n    *   **특징:** 약 280W의 뛰어난 흡입력과 함께 인기가 높은 올인원타워 세트 구성이 잘 되어 있습니다.\n    *   **추천 이유:** 직관적인 조작과 깔끔한 디자인, 그리고 올인원타워 내부에 액세서리까지 깔끔하게 보관할 수 있어 집안 인테리어와 실용성을 모두 잡은 스테디셀러입니다.\n\n### 2. 절제된 성능과 가벼운 핸들링 (외산 프리미엄)\n*   **다이슨 V12 / V15 (또는 최신 고성능 라인)**\n    *   **특징:** 다이슨 특유의 강력한 고속 디지털 모터로 미세먼지까지 놓치지 않는 탁월한 흡입력을 보여줍니다. 레이저 라이트로 바닥에 안 보이던 먼지를 비추어 주는 기능이 매우 유용합니다.\n    *   **추천 이유:** 흡입력 자체의 성능 수치도 높지만, 눈에 보이는 먼지를 확실하게 털어내는 감성 만족도가 높습니다. 다만, 국내 제품에 비해 손목에 묵직함이 느껴질 수 있어 무게를 타협할 수 있다면 좋은 선택입니다.\n\n### 3. 가성비 & 실속형 (10만~30만 원대)\n대기업 제품의 가격이 부담스럽고, 흡입력과 필수 기능(자동 먼지 비움 등)만 알차게 챙기고 싶을 때 추천합니다.\n\n*   **디베아 (차이슨) 무선청소기 (최신 라인업)**\n    *   **특징:** 10만 원대 예산으로 자동 먼지 비움 스테이션이나 물걸레 기능까지 누릴 수 있는 극강의 가성비 모델입니다.\n    *   **추천 이유:** 예전과 달리 흡입력과 모터 성능이 많이 개선되어 원룸, 자취방 혹은 서브 청소기로 부담 없이 쓰기에 좋습니다.\n\n---\n\n### 💡 무선청소기 고를 때 꿀팁\n1. **흡입력 수치 확인:** 무선청소기는 보통 **AW(에어와트)** 단위로 표시되는데, 메인으로 사용하시려면 **200AW 이상**인 제품을 고르셔야 카펫이나 틈새 먼지까지 시원하게 빨아들입니다.\n2. **자동 먼지 비움 기능:** 청소는 편하지만 먼지통 비울 때 먼지가 날려 스트레스를 받는 경우가 많으므로, 예산이 허락한다면 **먼지 비움 스테이션이 ",
+  "chatgpt": "흡입력을 최우선으로 보면 **삼성 비스포크 AI 제트 400W**를 먼저 추천해요.\n\n- **삼성 비스포크 AI 제트 400W** — 최대 흡입력 400W를 내세우는 강력한 모델이에요. 청정스테이션이 있어 먼지통 비우기도 편합니다. 반려동물 털이나 카펫 청소가 많다면 펫브러시 포함 패키지를 확인해 보세요. ([samsung.com](https://www.samsung.com/sec/vacuum-cleaners/all-vacuum-cleaners/?bespoke-ai-jet+bespoke-ai-steam=&utm_source=openai))\n- **LG 코드제로 AI 오브제컬렉션 A9** — 최대 320W, 본체 약 2.54kg이라 흡입력과 들고 쓰는 편의성을 함께 보고 싶을 때 좋아요. 스팀 물걸레 기능이 포함된 구성도 있습니다. ([lge.co.kr](https://www.lge.co.kr/product/vacuum-cleaners/ai958wa?sKwd=%EB%AC%BC%EA%B1%B8%EB%A0%88%EC%B2%AD%EC%86%8C%EA%B8%B0+%EB%B0%B0%ED%84%B0%EB%A6%AC&sRank=10&sTab=unit_product_list&utm_source=openai))\n- **다이슨 V16 피스톤 애니멀** — 최대 315AW에 긴 머리카락 엉킴 방지 브러시가 특징이에요. 다만 **AW와 W는 측정·표기 단위가 달라 숫자만으로 삼성·LG와 우열을 단정하긴 어렵습니다.** ([dyson.co.kr](https://www.dyson.co.kr/piston-animal-ds60-cordless-vacuum-matte-black-copper?utm_source=openai))\n\n**간단히 고르면:** 흡입력·먼지 비움 편의는 삼성, 무게와 물걸레 구성은 LG, 긴 머리카락 엉킴 방지는 다이슨 쪽을 보세요. 그리고 **Pa(파스칼) 숫자가 큰 제품이 꼭 더 강한 건 아니에요**—한국소비자원은 Pa가 진공도를 나타내며 실제 흡입력과 직접 비교하기 어렵다고 안내했습니다. ([kca.go.kr](https://www.kca.go.kr/kca/sub.do?menukey=5293&mode=view&no=1003924357&utm_source=openai))\n\n예산과 집 바닥이 마루인지 카펫인지 알려주시면 그 조건에 맞춰 하나로 좁혀드릴게요.",
+  "google_aio": "강력한 흡입력을 최우선으로 고려한다면 [강조 표시 시작] 삼성 비스포크 제트 AI(280W~310W급), LG 코드제로 오브제컬렉션 A9S\n\n바닥 재질이나 반려동물 유무, 선호하는 편의 기능에 따라 가장 잘 맞는 모델을 선택해 보세요.\n\n- 삼성전자 BESPOKE 무선청소기 제트 AI 펫브러시 310W VS30D973JSE\n\n  - 최강 흡입력: 최대 310W의 초강력 흡입력을 갖춰 카펫 깊숙한 먼지나 반려동물 털까지 깔끔하게 빨아들입니다.\n\n  - AI 모드 및 편의성 : 바닥 환경을 스스로 인식해 흡입력을 조절하며, 일체형 청정스테이션으로 먼지통을 위생적으로 비울 수 있습니다.\n\n- LG 코드제로 오브제컬렉션 A9 흡입 전용 AX920BWE\n\n  - 균형 잡힌 성능: 최대 280W의 준수한 흡입력과 약 2.49kg의 비교적 가벼운 무게로 손목 부담이 적습니다.\n\n  - 올인원타워 : 자동 먼지비움은 물론 액세서리 수납과 배터리 충전이 한 번에 해결되어 공간 활용도가 높습니다.\n\n- 다이슨 Gen5 디텍트 컴플리트\n\n  - 미세먼지 포착력: 강력한 흡입력과 더불어 헤드의 녹색 불빛이 마룻바닥의 보이지 않는 미세먼지까지 선명하게 비춰줍니다.\n\n  - 실시간 입자 측정 : LCD 화면으로 흡입되는 먼지의 크기와 양을 실시간으로 보여주며, 원터치 버튼 방식으로 작동이 편리합니다.\n\n## 어떤 기준을 더 중요하게 보시나요?\n\n- 압도적인 흡입 출력 이 최우선이라면 삼성 비스포크 제트 AI가 가장 유리합니다.\n\n- 가벼운 무게와 깔끔한 거치·수납 을 원한다면 LG 코드제로 A9S가 만족도가 높습니다.\n\n- 청정스테이션 없이 본체만으로 직관적인 청소 를 선호한다면 다이슨 Gen5 디텍트가 적합합니다.",
+  "naver_aitab": "흡입력과 자동 먼지 비움 기능을 함께 원한다면 **그로브텍 V-SCAN500**을 추천해요. 물걸레 기능도 필요하다면 **캐치웰 CX PRO 매직타워 N**, 가벼운 제품을 원한다면 **샤크 에보파워시스템 부스트+**를 살펴보세요. [1, 2, 3]\n\n### 고흡입력 무선청소기 추천 제품별 특징\n\n#### 그로브텍 V-SCAN500\n- [그로브텍 v-scan500 흡입력좋은 자동먼지비움 무선청소기 강아지털 고양이털 모래청소](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13657644924&tr=aitab)\n\n먼지 감지 센서와 3단계 흡입 조절 기능이 있어 **바닥 상태에 맞춰 흡입력을 조절**하기 좋아요. 먼지봉투 방식이라 먼지통을 직접 비우는 번거로움을 줄이고 싶을 때 적합합니다. [1]\n\n#### 에어메이드 스마트타워X 5501A\n- [에어메이드 자동 먼지비움 무선 청소기 570W AI모드 스마트타워X 5501A](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11847246504&tr=aitab)\n\n**먼지 감지 센서와 4단계 흡입 조절**을 갖췄고, 먼지봉투 방식이라 자동 먼지 비움 기능을 원할 때 살펴볼 만해요. 바닥용 회전 브러시와 침구용 브러시가 모두 있어 바닥과 침구를 함께 청소하기 좋습니다. [4]\n\n#### 캐치웰 CX PRO 매직타워 N\n- [캐치웰 무선 청소기 자동먼지비움 CX PRO 매직타워 N](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11705732817&tr=aitab)\n\n**흡입과 물걸레를 한 대로** 할 수 있고, 자동 먼지 비움 기능도 갖췄어요. 물걸레 패드와 물분사 기능이 있어 바닥을 닦는 청소도 함께 하고 싶을 때 적합합니다. [2]\n\n#### 디베아 차이슨 BLDC\n- [디베아 차이슨 무선 청소기 최신형 BLDC 진공 원룸 가벼운 물걸레 청소기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9173586542&tr=aitab)\n\n**흡입과 물걸레를 겸하는 핸디스틱형**으로, 3단계 흡입 조절과 물세척 가능한 필터를 갖췄어요. 물걸레 기능이 필요하면서 자동 먼지 비움은 원하지 않을 때 살펴볼 만합니다. [5]\n\n### 샤크 에보파워시스템 시리즈\n\n#### 에보파워시스템 부스트+ LC751KRLV\n- [샤크 무선청소기 에보파워시스템 부스트+ LC751KRLV 라벤더 초경량청소기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12405949698&tr=aitab)\n\n**1.7kg의 가벼운 무게**가 특징이에요. 바닥과 모서리 감지 센서가 있고, 먼지 감지 기능도 갖췄습니다. [3]\n\n#### 에보파워시스템 FIT+ LC152KRIV\n- [샤크 무선청소기 에보파워시스템 FIT+ 자동먼지비움 LC152KR",
+  "naver_briefing": "흡입력이 좋은 무선청소기를 선택할 때는 흡입력 수치 외에도 사용 환경, 배터리 성능, 그리고 편의 기능 등을 종합적으로 고려하는 것이 중요합니다.\n\n### 흡입력 및 성능 비교[3] [9]\n| 제품/특징 | 흡입력 관련 정보 | 주요 특징 |\n|---|---|---|\n| 아이닉 맥스제로 i90 | 308AW 흡입력, 675W 모터 | 자동 먼지 비움, AI 흡입력 조절, 그린라이트 |\n| 에어메이드 스마트타워X | 570W 흡입력 | 자동 먼지 비움, 듀얼 AI 모드, UV 헤드브러시 |\n| 비브르 스톰파워 V50 | 450W BLDC 모터 | 침구브러시 및 연장호스 기본 구성 |\n| 샤크 부스트 플러스 | - | 배터리 2개, 바닥/벽면 모서리 감지 기능 |\n\n### 무선청소기 선택 시 고려 사항\n* 흡입력 단위는 Pa(압력 차이)와 AW(공기 흐름 고려 흡입 동력)가 있으며, 카펫의 경우 회전 브러시가 있는 모델이 유리합니다.[8]\n* 자동 먼지 비움 기능은 청소 후 관리가 편리하지만, 스테이션 배치 공간이 필요합니다.[2] [3]\n* 배터리 사용 시간은 가장 센 모드보다 표준 모드 기준을 확인하는 것이 현실적이며, 브러시 장착 시 사용 시간이 줄어들 수 있습니다.[6] [10]\n* 가성비 제품이라도 흡입력 외에 헤드 청소 주기 관리나 부속품 구성 등을 확인하면 만족도를 높일 수 있습니다.[4] [5]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "uptoinfo.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "appliance-compare.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 6
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "dpg.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "pickreview.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "plan.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "gsshop.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "lge.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "appliance-compare.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ]
+ }
+}

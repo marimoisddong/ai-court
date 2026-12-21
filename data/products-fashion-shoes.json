@@ -1,0 +1,746 @@
+{
+ "key": "products-fashion-shoes",
+ "name": "신발 및 스니커즈",
+ "group": "패션 및 의류",
+ "root": "제품",
+ "question": "데일리로 신기 좋은 스니커즈는?",
+ "questionSlug": "sneakers-everyday-wear-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "0d39f8cb-608e-4e96-ab5b-e7bf857edc70",
+   "slug": "락포트-rockport",
+   "name": "락포트 (Rockport)",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 86.4323,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    81.2895,
+    84.2567,
+    85.1019,
+    86.4323
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "a2fefe46-9c73-4fc1-a10c-755b8ee6cbfd",
+   "slug": "호카-본디-9",
+   "name": "호카 본디 9",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 64.2215,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    30.3892,
+    45.969,
+    54.1452,
+    64.2215
+   ],
+   "rankTrend": [
+    11,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "70c11c82-5f74-423c-9253-a7d3b94023f9",
+   "slug": "뉴발란스-530",
+   "name": "뉴발란스 530",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 60.7385,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.2813,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    52.0043,
+    36.044,
+    50.9216,
+    60.7385
+   ],
+   "rankTrend": [
+    2,
+    7,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "eb353827-b874-4a56-aa71-2d9db751b4ac",
+   "slug": "아디다스-samba-og",
+   "name": "아디다스 Samba OG",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 44.446,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    50.7048,
+    36.0566,
+    39.3229,
+    44.446
+   ],
+   "rankTrend": [
+    3,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "c4238181-f6d7-4ca4-bfed-318ae705e3c1",
+   "slug": "hoka-bondi",
+   "name": "HOKA Bondi",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 42.5155,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.6893,
+    49.9765,
+    44.1266,
+    42.5155
+   ],
+   "rankTrend": [
+    5,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "37e49996-8346-45f5-b454-7d35c4e65f01",
+   "slug": "hoka-2",
+   "name": "Hoka",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 35.9535,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.7157,
+    33.1265,
+    33.0502,
+    35.9535
+   ],
+   "rankTrend": [
+    10,
+    12,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "540e4424-ea43-4bef-b6d0-1028dab5e8c1",
+   "slug": "new-balance-fresh-foam-x-1080-시리즈",
+   "name": "New Balance Fresh Foam X 1080 시리즈",
+   "rank": 7,
+   "previousRank": 14,
+   "score": 34.2795,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.5578,
+    26.1853,
+    29.0355,
+    34.2795
+   ],
+   "rankTrend": [
+    16,
+    18,
+    14,
+    7
+   ]
+  },
+  {
+   "id": "4f019b9c-4ea9-4384-8a46-fe8e88e5a851",
+   "slug": "뉴발란스",
+   "name": "뉴발란스",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 33.9393,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.6047,
+    40.0957,
+    33.9393,
+    33.9393
+   ],
+   "rankTrend": [
+    4,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "da4ed85e-f1a7-42a6-8530-4ed47f2384c2",
+   "slug": "스케쳐스-고워크-맥스쿠셔닝-아치핏-슬립인스",
+   "name": "스케쳐스 고워크 맥스쿠셔닝 아치핏(슬립인스)",
+   "rank": 9,
+   "previousRank": 16,
+   "score": 32.6966,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.6355,
+    19.7854,
+    26.0354,
+    32.6966
+   ],
+   "rankTrend": [
+    19,
+    27,
+    16,
+    9
+   ]
+  },
+  {
+   "id": "3b3d5086-08f5-4a4d-9622-d8b3c8ad7d12",
+   "slug": "salomon-xt-6-gore-tex",
+   "name": "Salomon XT-6 GORE-TEX",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 31.4705,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.952,
+    32.821,
+    31.716,
+    31.4705
+   ],
+   "rankTrend": [
+    7,
+    13,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "7962636d-3b7b-477c-8439-a5e2c2381c71",
+   "slug": "뉴발란스-880-일반-모델",
+   "name": "뉴발란스 880 (일반 모델)",
+   "rank": 11,
+   "previousRank": 24,
+   "score": 29.1331,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9287,
+    21.8894,
+    21.2213,
+    29.1331
+   ],
+   "rankTrend": [
+    26,
+    24,
+    24,
+    11
+   ]
+  },
+  {
+   "id": "1a826522-3ae6-4e2b-8bf7-b46922a262b2",
+   "slug": "아식스-젤-카야노",
+   "name": "아식스 젤 카야노",
+   "rank": 12,
+   "previousRank": 6,
+   "score": 28.8999,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.8124,
+    39.9387,
+    37.2362,
+    28.8999
+   ],
+   "rankTrend": [
+    6,
+    5,
+    6,
+    12
+   ]
+  },
+  {
+   "id": "65852e9c-02fa-4d75-b39f-bc1af64b09a6",
+   "slug": "온러닝-cloud-6-waterproof",
+   "name": "온러닝 Cloud 6 Waterproof",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 28.8324,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.7823,
+    34.8316,
+    28.5816,
+    28.8324
+   ],
+   "rankTrend": [
+    18,
+    8,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "9874ec77-9354-464f-9032-a8a11bc3c62f",
+   "slug": "반스-올드스쿨-vans-old-skool",
+   "name": "반스 올드스쿨 (Vans Old Skool)",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 27.8111,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.8841,
+    33.3317,
+    31.2736,
+    27.8111
+   ],
+   "rankTrend": [
+    17,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "22ac657d-8f29-428b-b588-5bec18ee1f90",
+   "slug": "아디다스-스탠-스미스",
+   "name": "아디다스 스탠 스미스",
+   "rank": 15,
+   "previousRank": 22,
+   "score": 27.0864,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.1711,
+    24.3972,
+    22.0428,
+    27.0864
+   ],
+   "rankTrend": [
+    20,
+    22,
+    22,
+    15
+   ]
+  },
+  {
+   "id": "2dcbdf10-9ec7-4733-be74-0132677a6b33",
+   "slug": "아식스-젤-라인",
+   "name": "아식스 젤 라인",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 26.895,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7881,
+    25.391,
+    25.895,
+    26.895
+   ],
+   "rankTrend": [
+    21,
+    19,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "5453bb1f-9f19-42bd-91d0-21776a3810e8",
+   "slug": "미소페",
+   "name": "미소페",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 26.1966,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.7209,
+    34.6489,
+    29.8476,
+    26.1966
+   ],
+   "rankTrend": [
+    14,
+    9,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "5b380c52-e86a-4daf-a42f-b7f98fca3421",
+   "slug": "살로몬-x-울트라-5-gtx",
+   "name": "살로몬 X 울트라 5 GTX",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 26.0774,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.9199,
+    29.4241,
+    23.7613,
+    26.0774
+   ],
+   "rankTrend": [
+    8,
+    16,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "52b87a27-6d95-431c-a6f6-c97ce9e13cec",
+   "slug": "asics-jog-100s",
+   "name": "Asics Jog 100s",
+   "rank": 19,
+   "previousRank": 35,
+   "score": 25.7686,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4968,
+    10.9143,
+    17.2858,
+    25.7686
+   ],
+   "rankTrend": [
+    69,
+    64,
+    35,
+    19
+   ]
+  },
+  {
+   "id": "c9b95df0-1254-40f7-b6f9-413dd132bfa9",
+   "slug": "호카-본디-8",
+   "name": "호카 본디 8",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 25.7475,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.8338,
+    25.3221,
+    25.3221,
+    25.7475
+   ],
+   "rankTrend": [
+    15,
+    20,
+    18,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "데일리로 편하게 신을 스니커즈는 용도에 따라 고르는 게 좋아요. 최근 소개된 모델 위주로 정리해 봤습니다.\n\n**1. 오래 걷거나 서서 일하는 날: 쿠셔닝 중심 러닝·워킹화**\n- **브룩스 고스트 18**: 한 리뷰어는 걷기 편함, 착화감, 가격의 균형이 좋아 기준으로 삼기 좋다고 평가했어요. 뒤꿈치 심이 단단하고 발볼도 여러 너비에서 고를 수 있다고 해요. 걷기 편함도, 착화감도, 가격도 밸런스가 좋아서, 우선 기준을 잡는다면 고스트 18로 틀림없습니다.\n- **브룩스 고스트 맥스 4**: 밑창이 두꺼워 발이 앞으로 굴러가는 느낌이 있어요. 서서 일하는 경우에도 쓰기 좋다는 평가입니다.\n- **온(On) 클라우드 6 지오 워터프루프**: 2026년 봄 트렌드 기사에서 데일리 워킹에 초점을 둔 쿠셔닝으로 장시간 착용에도 부담이 적어 출퇴근과 여행용으로 추천됐어요.\n\n**2. 출퇴근룩에 무난하게 맞추고 싶을 때: 클래식 로우탑**\n- **아디다스 스탠 스미스**: 단순한 디자인이라 비즈니스 캐주얼에도 잘 어울리고, 가격 대비 만족도가 높다고 소개됐어요.\n- **나이키 킬샷 2**: 클래식 디자인이라 사무실 캐주얼 룩에 무난하게 맞아요.\n- **커먼 프로젝트 아킬레스**: 테일러드 팬츠나 블랙 진과 잘 맞는 단정한 실루엣이 장점이에요.\n\n**3. 가볍고 통기성이 중요할 때: 메쉬 소재**\n- **나이키 LD-1000**: 가벼운 메쉬 구조라 날이 따뜻해질 때 특히 좋아요. 1977년 디자인을 재해석한 모델이에요.\n- **언더아머 UA 솔라**: 가벼운 착용감과 EVA 미드솔 쿠션이 장점이고, 데님부터 슬랙스까지 무난하게 어울린다는 평가가 있어요.\n\n**4. 가성비를 원할 때**\n- **캔버스 스니커즈(디아핏, SNRD 등)**: 1만 원대에 살 수 있고 여러 켤레를 돌려 신기 좋아요. 다만 내구성은 기대치를 낮추는 편이 좋아요.\n- 참고로 여성용 가성비 후보로 까발로 CA004(약 3만 4천 원), 슈리오 슬립온(약 4만 9천 원) 등도 언급됐어요.\n\n**고를 때 팁**\n- 발볼과 아치 형태는 사람마다 달라서, 같은 모델이라도 편차가 있어요. 가능하면 오후에 직접 신어 보고 고르세요.\n- 가격과 출시 상품은 자주 바뀌니 구매 전에 최신 가격을 확인하는 게 좋아요.\n\n어떤 용도가 주로 필요한지(장시간 보행, 출퇴근 정장 느낌, 여름용 등)와 예산을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "데일리로 신기 좋은 스니커즈는 **‘어떤 옷차림(캐주얼, 미니멀, 스포티 등)에도 잘 어울리고’, ‘오래 걸어도 발이 편하며’, ‘유행을 심하게 타지 않는 제품’**이 최고입니다. \n\n현재 트렌드와 대중성을 모두 잡은 대표적인 데일리 스니커즈들을 스타일별로 정리해 드릴게요.\n\n---\n\n### 1. 실패 없는 클래식 & 스테디셀러 (어디에나 잘 어울림)\n* **나이키 에어 포스 1 '07 (화이트)**\n  * **특징:** 명실상부한 대한민국 교복 신발이자 전투용 스니커즈의 대명사입니다. \n  * **장점:** 깔끔한 올백 디자인으로 스트리트룩, 캐주얼룩, 슬랙스 코디까지 두루 잘 어울립니다. 약간의 굽이 있어 키높이 효과도 살짝 있습니다.\n* **아디다스 삼바 (Samba) / 가젤 (Gazelle)**\n  * **특징:** 최근 몇 년간 가장 뜨거운 인기를 얻고 있는 로우 프로파일(납작하고 날렵한 쉐입) 스니커즈의 대표주자입니다.\n  * **장점:** 빈티지하면서도 클래식한 무드가 있어 데님이나 슬랙스, 스커트 등에 무심하게 신어도 센스 있어 보이는 코디가 완성됩니다.\n\n### 2. 세련된 포인트 & 빈티지 감성\n* **푸마 스피드캣 (Speedcat)**\n  * **특징:** 모터스포츠 감성의 날렵한 실루엣과 앞 toe 부분의 자수 디테일이 매력적인 스니커즈입니다.\n  * **장점:** 스웨이드 소재 특유의 고급스러움이 있어 밋밋한 룩에 확실한 포인트가 되어 줍니다. 발등이 낮고 슬림한 디자인을 좋아하신다면 추천합니다.\n* **나이키 킬샷 2**\n  * **특징:** 클래식한 코트화 디자인으로 가죽과 스웨이드가 믹스된 모델입니다.\n  * **장점:** 캐주얼하면서도 단정한 느낌을 주어 출근룩(비즈니스 캐주얼)이나 남녀 모두에게 호불호 없는 데일리 슈즈로 인기가 많습니다.\n\n### 3. \"무조건 편한 게 최고!\" 기능성 & 1만보 스니커즈\n* **아식스 젤-카야노 (Gel-Kayano) 또는 젤-1130 시리즈**\n  * **특징:** 러닝화 기반으로 만들어져 발의 안정감과 쿠셔닝이 뛰어난 스니커즈입니다.\n  * **장점:** 하루 종일 걸어도 발이 아프지 않아 '여행용 신발'이나 '만보용 운동화'로 손꼽힙니다. 최근에는 실버 컬러 등이 트렌디한 고프코어/스트리트 룩의 포인트 아이템으로도 자주 쓰입니다.\n* **뉴발란스 530**\n  * **특징:** 통기성이 좋은 메쉬 소재와 가벼운 무게가 특징인 클래식 러닝화입니다.\n  * **장점:** 신은 듯 안 신은 듯한 가벼운 착화감과 스포티하면서도 캐주얼한 디자인 덕분에 남녀노소 데일리 슈즈로 사랑받고 있습니다.\n\n---\n\n### 💡 구매 전 팁\n* **단색(화이트/블랙/그레이) 계열**을 선택하시면 어떤 옷에 매치하든 고민을 줄일 수 있어 데일리 활용도가 극대화됩니다.\n* 평소 즐겨 입는 옷 스타일에 맞춰 **슬림한 디자인(아디다스 삼바, 푸마 스피드캣 등)**을 고를지, **발 편한 쿠셔닝 중심의 디자인(아식스, 뉴발란스 등)**을 고를지 결정해 보세요!",
+  "chatgpt": "무난하게 한 켤레만 고른다면 **뉴발란스 574** 추천해요. 옷에 두루 잘 어울리고, 캐주얼한 디자인에 데일리 착화감도 괜찮은 편이에요. ([runrepeat.com](https://runrepeat.com/new-balance-574?utm_source=openai))\n\n- **걷는 시간이 많다면:** 아식스 **GEL-1130** — 레트로 러너 느낌이고, 오래 걷거나 서 있을 때 충격을 잘 받아주는 편이에요. ([runrepeat.com](https://runrepeat.com/asics-gel-1130?utm_source=openai))\n- **깔끔한 코디가 우선이라면:** 아디다스 **삼바 OG** — 예쁘고 활용도 높지만, 편안함만 보고 고르기보다는 직접 신어보는 게 좋아요. ([adidas.co.kr](https://www.adidas.co.kr/samba-og/KJ2396.html?forceSelSize=230&utm_source=openai))\n\n**요약:** 편하게 막 신기엔 **574**, 많이 걸을 땐 **GEL-1130**, 스타일 우선이면 **삼바**. 발볼이나 발등에 따라 착화감이 달라지니 가능하면 매장에서 걸어보고 고르세요. बजेट이나 원하는 스타일 알려주면 더 딱 맞게 추려드릴게요.",
+  "naver_aitab": "매일 신을 스니커즈로는 **나이키 코르테즈**, **아디다스 핸드볼 스페지알**, **뉴발란스 471**을 추천해요. 코르테즈는 가볍고, 핸드볼 스페지알은 폴리에스테르 소재이며, 471은 가죽과 메시 소재를 사용합니다. [1, 2, 3]\n\n### 데일리 추천 스니커즈 상세 정보\n\n#### 나이키 코르테즈\n- [나이키 코르테즈 스웨이드 나일론 블랙 화이트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9846262687&tr=aitab)\n\n스웨이드와 나일론을 조합한 **블랙·화이트 모델**이에요. 굽은 3cm 이하이고, 사계절용으로 안내돼 있어 계절에 상관없이 신을 신발을 찾을 때 살펴볼 만합니다. [1]\n\n#### 아디다스 핸드볼 스페지알\n- [[아디다스 공식] 핸드볼 스페지알 IE5897](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11499061040&tr=aitab)\n\n**굽이 3cm대**인 로우탑 스니커즈예요. 끈으로 발등을 조이는 방식이라, 평소 신는 운동화의 끈 조임이 편했다면 비슷한 착용감을 기대할 수 있어요. [2]\n\n#### 뉴발란스 471\n- [뉴발란스 여성 471 팀버울프 더스크 샤워 운동화 스니커즈 러닝화 데일리 U471AA](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11701781465&tr=aitab)\n\n**가죽·스웨이드·메시**를 함께 사용한 모델이에요. 메시 소재가 들어가 있어 통풍을 고려한다면 살펴볼 만합니다. [3]\n\n#### 나이키 에어맥스 90\n- [나이키 에어맥스 90 데일리 남성 운동화 스니커즈](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11181621379&tr=aitab)\n\n**에어 쿠션**이 특징인 남성용 스니커즈예요. 인조가죽과 스웨이드를 사용했고, 굽은 3cm 이하입니다. [4]\n\n#### 나이키 P6000\n- [나이키 P6000 데일리 블랙 쿠션 운동화 워킹화 스니커즈](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13658470144&tr=aitab)\n\n**통풍과 충격 흡수**를 내세운 남성용 스니커즈예요. 인조가죽과 스웨이드를 사용했고, 굽은 3cm대입니다. [5]\n\n#### 뉴발란스 480\n- [뉴발란스 480 운동화 남녀공용 레트로 스니커즈 데일리 커플 신발 블랙 그레이 화이트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13657753527&tr=aitab)\n\n**가죽 소재**의 남녀공용 스니커즈예요. 굽은 3cm대이고, 블랙·그레이·화이트 색상으로 소개돼 있습니다. [6]\n\n#### 투밴드 메리제인 플랫 스니커즈\n- [투밴드 메리제인 플랫 스니커즈(HPWPDGA301 re) 메리제인스니커즈 발레코어 여성운동화",
+  "naver_briefing": "데일리로 신기 좋은 스니커즈는 캐주얼한 스타일부터 고급스러운 명품까지 다양한 선택지가 있으며, 개인의 코디와 선호하는 스타일에 따라 적합한 모델이 다릅니다.\n\n### 데일리 스니커즈 추천 스타일 비교[1] [2]\n\n| 스타일 구분 | 추천 모델/브랜드 | 주요 특징 |\n|---|---|---|\n| 캐주얼/트렌디 | 푸마 스프린트, 리복 울트라 LO | 헤어리한 스웨이드 소재, 날렵한 실루엣, 빈티지 무드 |\n| 클래식/미니멀 | 아디다스 몬트리올, 뉴발란스 530 | 클래식한 디자인, 무난한 활용도, 가벼운 메시 소재 |\n| 고급/포인트 | 디올 리본 스니커즈, 에르메스 Jet 스니커즈 | 세련된 컬러 조합, 리본 디테일, 가벼운 착화감 |\n| 가성비/실용 | 아식스 조그 100S, P-31 화이트 스니커즈 | 편안한 쿠션감, 다양한 옷에 어울리는 범용성 |\n\n### 스니커즈 선택 시 고려 사항\n\n*   소재와 디자인: 스웨이드 소재는 빈티지한 무드를 주지만 비 오는 날에는 관리가 필요하며[3], 가죽이나 스웨이드의 배합은 착용 시 인상을 다르게 합니다.[10]\n*   착화감과 실루엣: 로우 프로파일의 슬림한 디자인을 선호하는지, 아니면 두툼한 아웃솔의 볼륨감을 선호하는지에 따라 선택할 수 있습니다[1],.[10]\n*   활용도: 어떤 옷에 잘 어울리는지가 중요하며, 화이트나 블랙 같은 기본 색상은 코디에 구애받지 않고 활용하기 좋습니다[2],.[1]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "kr.poizon.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   },
+   {
+    "domain": "shopping.naver.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "content.shopping.naver.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "kr.poizon.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "musinsa.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "skecherskorea.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "pay.nbkorea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "salomon.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "musinsa.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

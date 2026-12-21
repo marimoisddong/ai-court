@@ -1,0 +1,57 @@
+name: Refresh GenRank data
+
+on:
+  schedule:
+    # 매주 월요일 06:00 KST = 일요일 21:00 UTC
+    # (일요일 KST는 주간 측정일이라 API 한도가 낮아 월요일 아침에 돌린다)
+    - cron: '0 21 * * 0'
+  workflow_dispatch:
+    inputs:
+      category_limit:
+        description: '수집할 카테고리 수 (0 = 적격 리프 전체, 기본 125)'
+        required: false
+        default: '125'
+      dry_run:
+        description: 'true면 data/를 건드리지 않고 .raw/dryrun/에만 출력 (연결 테스트용)'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch GenRank API v2
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          CATEGORY_LIMIT: ${{ github.event.inputs.category_limit || '125' }}
+          DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+          MAX_ITEMS: '20'
+        run: node scripts/fetch-genrank.mjs
+
+      - name: Commit data/ if changed
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            git commit -m "data: GenRank 주간 갱신 $(TZ=Asia/Seoul date +%F)"
+            git push
+          fi

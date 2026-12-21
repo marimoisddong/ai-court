@@ -1,0 +1,747 @@
+{
+ "key": "products-electronics-phones",
+ "name": "스마트폰 및 태블릿",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "가성비 좋은 스마트폰 추천해 줘",
+ "questionSlug": "electronics-phones-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+   "slug": "삼성-갤럭시-s26-울트라",
+   "name": "삼성 갤럭시 S26 울트라",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 183.1452,
+   "mentionRate": 0.2798,
+   "byModel": {
+    "chatgpt": 0.2857,
+    "naver_briefing": 0.2857,
+    "claude": 0.2857,
+    "gemini": 0.2857,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    163.9429,
+    171.5566,
+    179.3344,
+    183.1452
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+   "slug": "애플-아이폰-18-프로-맥스",
+   "name": "애플 아이폰 18 프로 맥스",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 100.6338,
+   "mentionRate": 0.1726,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    102.7501,
+    107.9474,
+    103.2759,
+    100.6338
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+   "slug": "갤럭시탭-s10-fe",
+   "name": "갤럭시탭 S10 FE",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 97.5385,
+   "mentionRate": 0.1905,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.25,
+    "gemini": 0.1786,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    79.0789,
+    77.6047,
+    75.3946,
+    97.5385
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+   "slug": "삼성-갤럭시-a37",
+   "name": "삼성 갤럭시 A37",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 94.9227,
+   "mentionRate": 0.1786,
+   "byModel": {
+    "chatgpt": 0.2857,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.2143,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    101.0522,
+    98.5674,
+    92.402,
+    94.9227
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "2495855f-9347-455c-a419-eba078c9107c",
+   "slug": "삼성-갤럭시-a17",
+   "name": "삼성 갤럭시 A17",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 68.8861,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2143,
+    "claude": 0.1071,
+    "gemini": 0.2143,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    68.1902,
+    73.8762,
+    69.8863,
+    68.8861
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+   "slug": "iphone-18-pro",
+   "name": "iPhone 18 Pro",
+   "rank": 6,
+   "previousRank": 9,
+   "score": 61.7555,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    38.5425,
+    45.9205,
+    47.8914,
+    61.7555
+   ],
+   "rankTrend": [
+    12,
+    10,
+    9,
+    6
+   ]
+  },
+  {
+   "id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+   "slug": "z-폴드8",
+   "name": "Z 폴드8",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 61.5848,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    56.4279,
+    53.3828,
+    56.2966,
+    61.5848
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+   "slug": "갤럭시-z플립8",
+   "name": "갤럭시 Z플립8",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 51.6653,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    46.7933,
+    50.8042,
+    51.6245,
+    51.6653
+   ],
+   "rankTrend": [
+    10,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+   "slug": "삼성-갤럭시-z-폴드-8-울트라",
+   "name": "삼성 갤럭시 Z 폴드 8 울트라",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 50.4412,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    47.8122,
+    47.5137,
+    46.9239,
+    50.4412
+   ],
+   "rankTrend": [
+    8,
+    9,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+   "slug": "갤럭시-탭-s10-라이트",
+   "name": "갤럭시 탭 S10 라이트",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 50.2787,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    47.3429,
+    40.3188,
+    39.2722,
+    50.2787
+   ],
+   "rankTrend": [
+    9,
+    11,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+   "slug": "삼성-갤럭시-a17-lte",
+   "name": "삼성 갤럭시 A17 LTE",
+   "rank": 11,
+   "previousRank": 8,
+   "score": 40.4388,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    61.6499,
+    50.1594,
+    48.5627,
+    40.4388
+   ],
+   "rankTrend": [
+    6,
+    8,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+   "slug": "google-pixel-10a-2",
+   "name": "Google Pixel 10a",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 34.5518,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.4286,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.8547,
+    32.5096,
+    34.2051,
+    34.5518
+   ],
+   "rankTrend": [
+    14,
+    15,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+   "slug": "xiaomi-17-ultra-2",
+   "name": "Xiaomi 17 Ultra",
+   "rank": 13,
+   "previousRank": 19,
+   "score": 34.1094,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.528,
+    26.373,
+    29.0203,
+    34.1094
+   ],
+   "rankTrend": [
+    32,
+    22,
+    19,
+    13
+   ]
+  },
+  {
+   "id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+   "slug": "samsung-galaxy-tab-s11-2",
+   "name": "Samsung Galaxy Tab S11",
+   "rank": 14,
+   "previousRank": 18,
+   "score": 32.1503,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    28.2686,
+    34.7048,
+    30.6877,
+    32.1503
+   ],
+   "rankTrend": [
+    18,
+    14,
+    18,
+    14
+   ]
+  },
+  {
+   "id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+   "slug": "iphone-duo",
+   "name": "iPhone Duo",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 30.8501,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    26.0527,
+    27.0855,
+    30.8816,
+    30.8501
+   ],
+   "rankTrend": [
+    20,
+    19,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+   "slug": "xiaomi-redmi-pad-2-2",
+   "name": "Xiaomi Redmi Pad 2",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 30.4234,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    29.0185,
+    31.7142,
+    36.8376,
+    30.4234
+   ],
+   "rankTrend": [
+    16,
+    17,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+   "slug": "갤럭시-a36",
+   "name": "갤럭시 A36",
+   "rank": 17,
+   "previousRank": 24,
+   "score": 30.1844,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1786,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    29.7878,
+    25.522,
+    24.1203,
+    30.1844
+   ],
+   "rankTrend": [
+    15,
+    26,
+    24,
+    17
+   ]
+  },
+  {
+   "id": "156678ab-25cf-46dd-a025-814410d8d552",
+   "slug": "삼성-갤럭시-z-fold-8",
+   "name": "삼성 갤럭시 Z Fold 8",
+   "rank": 18,
+   "previousRank": 14,
+   "score": 29.8466,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    39.6685,
+    38.7406,
+    33.7479,
+    29.8466
+   ],
+   "rankTrend": [
+    11,
+    12,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+   "slug": "삼성-갤럭시-a35-5g",
+   "name": "삼성 갤럭시 A35 5G",
+   "rank": 19,
+   "previousRank": 33,
+   "score": 28.4945,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6314,
+    14.0115,
+    18.4573,
+    28.4945
+   ],
+   "rankTrend": [
+    37,
+    41,
+    33,
+    19
+   ]
+  },
+  {
+   "id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+   "slug": "갤럭시-a18-lte",
+   "name": "갤럭시 A18 LTE",
+   "rank": 20,
+   "previousRank": 35,
+   "score": 26.3886,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    17.3937,
+    23.0877,
+    17.8768,
+    26.3886
+   ],
+   "rankTrend": [
+    39,
+    29,
+    35,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "2026년 기준으로 예산대별 가성비가 좋다고 평가받는 기종을 정리했어요. 다만 출처마다 가격 시점이 달라서, 구매 전에 최저가를 한 번 더 확인하시는 게 좋아요.\n\n**1. 40~50만 원대: 성능과 배터리를 함께 원할 때**\n- **샤오미 포코 X7 프로**: 여러 리뷰에서 2026년 가성비폰 1순위로 꼽혔어요. 44만8천원에 디멘시티 8400 울트라 프로세서, 6,000mAh 배터리, 90W 충전, IP68 방수까지 갖추고 있어 가격 대비 스펙이 압도적이다.\n- **갤럭시 S24 FE**: 출시가 대비 50만 원 이상 저렴해지며 플래그십급 성능과 카메라를 싸게 누릴 수 있어요. 현재 최저가는 31만 원대로 소개됐어요(3-6 기준).\n- **갤럭시 A56**: 한 가성비 순위 조사에서 1위를 차지했어요. 오래 쓸 계획이라면 무난한 선택이에요(6-4 참고).\n\n**2. 30만 원대: 삼성 브랜드를 선호할 때**\n- **갤럭시 A36 / A37**: A36은 가격과 구성이 “딱 중간”이라서 추천이 쉽습니다. A37은 120Hz 화면에 IP68 방수를 갖췄고 2026년 3월에 출시됐어요(3-9 기준).\n- **샤오미 포코 M8 5G**: 8GB 램에 로켓배송이 가능한 5G폰이고, 최저가는 36만 9천 원대로 나와 있어요(2-3 기준).\n\n**3. 20만 원대 이하: 통화·메신저 위주로 쓸 때**\n- **갤럭시 A35 5G**: 20만 원대의 합리적인 가격대를 갖췄습니다. 일상 기능 위주 사용자에게 맞아요.\n- **갤럭시 A25 5G**: 23만 원대로 서브 기기나 통신비 절감용으로 좋다는 평가예요(1-3, 1-4 참고).\n- **아이폰 SE3**: 4.7인치 작은 화면을 선호하고 아이폰 생태계에 들어오고 싶다면 최저가 21만 원대로 고려해볼 만해요(3-6 기준).\n\n**해외 기준 참고**\n- 전반적으로 가장 무난한 추천은 구글 **Pixel 10a**예요. 카메라와 업데이트 지원이 강점이고 출고가는 $499입니다(13-5 참고).\n- 예산이 $300 안팎이라면 **Moto G Power 2026**이 배터리 위주 사용자에게 적합하다는 평가가 있어요(12-6 참고).\n\n**고르기 전에 확인하면 좋은 것**\n- 주로 게임을 하는지, 사진을 많이 찍는지, 배터리 지속 시간이 중요한지에 따라 추천이 달라져요.\n- 한국에서는 통신사 약정 없는 자급제 모델을 사면 통신비를 아낄 수 있어요.\n\n예산(대략 얼마까지 생각하시는지)과 주로 쓰는 용도(게임, 카메라, 통화 등)를 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "가성비 스마트폰을 고를 때는 **‘예산’**과 **‘주요 사용 목적(게임, 카메라, 효도·학생용 등)’**을 먼저 정하는 것이 좋습니다. 최근 출시된 모델들을 중심으로 예산대별 가장 평이 좋은 가성비 스마트폰들을 정리해 드립니다.\n\n---\n\n### 1. 20~30만 원대 (초가성비, 효도폰, 학생 서브폰)\n*   **추천 모델:** **갤럭시 A 시리즈 (A16, A17/A18 등 보급형 라인)**\n*   **특징:**\n    *   출고가가 저렴하고 자급제로 구매하기에 부담이 없습니다.\n    *   화면이 크고(약 6.7인치) 배터리 용량이 넉넉해(5,000mAh) 유튜브 시청, 웹서핑, 카카오톡 등의 일상적인 용도에 최적화되어 있습니다.\n    *   삼성페이를 지원하므로 지갑 없이 외출할 때 편리합니다.\n*   **추천 대상:** 부모님 효도폰, 자녀 첫 스마트폰, 업무용 서브폰을 찾는 분\n\n### 2. 40~50만 원대 (성능과 가격의 균형, 국민 보급형 마지노선)\n*   **추천 모델:** **갤럭시 A 시리즈 중급형 (A36, A37 등)**\n*   **특징:**\n    *   너무 저렴한 폰은 버벅거릴까 봐 걱정될 때 선택하기 좋은 마지노선입니다.\n    *   120Hz 화면 주사율을 지원하여 화면 스크롤이나 애니메이션이 훨씬 부드럽습니다.\n    *   방수·방진(IP67/IP68)과 OIS(손떨림 방지) 카메라가 탑재되어 사진 결과물과 내구성이 한층 좋아집니다.\n    *   고속 충전(45W 등)을 지원해 충전 속도가 빠릅니다.\n*   **추천 대상:** 가벼운 캐주얼 게임, SNS, 영상 시청 등을 쾌적하게 즐기면서 예산을 아끼고 싶은 대학생 및 직장인\n\n### 3. 70~90만 원대 (준플래그십 / 실속형 프리미엄)\n*   **추천 모델:** **갤럭시 FE (Fan Edition) 시리즈 (S24 FE, S26 FE 등)** 또는 **전작 플래그십(갤럭시 S25 등 할인 모델)**\n*   **특징:**\n    *   플래그십(최상위 모델)에 준하는 고성능 칩셋이 탑재되어 무거운 게임이나 멀티태스킹도 훌륭하게 소화합니다.\n    *   최신 AI 기능이나 고화질 카메라, 뛰어난 마감 기성능을 비교적 저렴한 가격에 누릴 수 있습니다.\n    *   오랫동안(최대 7년) 소프트웨어 업그레이드를 지원받아 폰을 한 번 사면 오래 쓰는 경향이 있는 분들에게 유리합니다.\n*   **추천 대상:** 성능, 카메라, 게임 어느 하나 포기할 수 없지만 200만 원에 육박하는 최신 울트라 모델은 너무 부담스러운 분\n\n---\n\n### 💡 구매 팁 (자급제 + 알뜰폰 조합)\n*   대리점 약정 노예 계약이나 비싼 요금제 대신, **쿠팡이나 오픈마켓 등에서 ‘자급제폰’을 할인받아 일시불이나 무이자 할부로 구매**한 뒤, 월 요금이 저렴한 **‘알뜰폰 요금제’**를 조합하시면 2년 기준 통신비를 수십만 원 이상 크게 아낄 수 있습니다. \n*   평소 스마트폰으로 **고사양 3D 게임을 자주 하신다면 최소 S 시리즈(FE 포함)**를 선",
+  "chatgpt": "한국에서 **자급제 기준**으로 고른다면, 무난한 추천은 이 세 가지예요.\n\n- **30만 원 안팎 — 갤럭시 A17 LTE:** 일상적인 앱·영상·메신저용으로 충분한 실속형. 128GB, 5,000mAh 배터리, AMOLED 화면이고, 삼성닷컴에는 혜택가 30만 원으로 표시돼 있어요. 다만 **LTE 모델**이라 5G와 고사양 게임이 중요하면 다른 모델을 보세요. ([samsung.com](https://www.samsung.com/sec/smartphones/galaxy-a17-a175/SM-A175NLBAKOO/?utm_source=openai))\n- **약 57만 원 — 갤럭시 A37 5G:** 제일 무난한 종합 추천. 5G와 120Hz 화면을 지원하고, 삼성닷컴 혜택가는 568,400원으로 표시돼요. 공식 출고가는 598,400원입니다. ([samsung.com](https://www.samsung.com/sec/smartphones/?msockid=17daba40c16f651c3d2ead1cc06a6428&utm_source=openai))\n- **약 67만 원 — POCO X8 Pro:** 게임 성능을 우선한다면 고려할 만해요. 공식 스토어 가격은 669,000원부터지만, 삼성 갤럭시보다 국내 서비스·사용 경험이 낯설 수 있어 감안하세요. ([mi.com](https://www.mi.com/kr/product-list/phone/?utm_source=openai))\n\n**한 대만 딱 고르면:** 일반 사용은 **A17 LTE**, 조금 더 오래 쓸 5G 폰은 **A37 5G**를 추천해요. 예산과 게임·사진 중 무엇이 중요한지 알려주시면 더 딱 맞게 좁혀드릴게요.",
+  "google_aio": "한국 시장 기준으로 준수한 성능과 합리적인 가격을 갖춘\n\n- 삼성전자 갤럭시 S24 FE: 6.7인치 120Hz 대화면 디스플레이와 플래그십급 성능을 합리적인 가격대에 경험할 수 있는 모델입니다.\n\n- 삼성전자 갤럭시 A37: 삼성페이와 방수·방진 등 실생활 필수 기능을 갖추어 무난하게 쓰기 좋은 보급형 스마트폰입니다.\n\n- Apple 아이폰 15: 최신 모델 대비 가격 부담을 낮추면서 iOS 생태계와 준수한 카메라 성능을 누리기에 적합한 선택지입니다.\n\n원하시는 가격대나 선호하는 브랜드(갤럭시/아이폰), 그리고 주된 사용 목적(게임, 영상 시청, 효도폰 등)을 알려주시면 딱 맞는 모델 한 가지를 골라드릴 수 있습니다.",
+  "naver_aitab": "가성비를 우선한다면 **샤오미 포코 M8 5G**를 추천해요. 큰 화면과 넉넉한 저장 공간을 갖췄고, 카메라와 성능을 더 중시한다면 **갤럭시 S26 FE**도 고려할 만합니다. [1, 2]\n\n### 추천 스마트폰별 주요 스펙과 가격\n\n| 모델 | 화면 | 저장 공간 | 메모리 | 판매가 |\n|---|---|---|---|---:|\n| 갤럭시 A36 | 6.7인치 | 128GB | 8GB | 475,000원 |\n| 갤럭시 A37 | 6.7인치 | 128GB | 6GB | 598,400원 |\n| 포코 M8 5G | 6.78인치 | 256GB | 8GB | 369,900원 |\n| 포코 X8 프로 | 6.6인치 | 256GB | 12GB | 669,000원 |\n| 갤럭시 S26 FE | 6.73인치 | 256GB | 8GB | 1,045,000원 |\n| 아이폰 17e | 6.1인치 | 256GB | 8GB | 1,104,310원 |\n\n [3, 4, 1, 5, 2, 6]\n\n표의 가격은 검색된 자급제 상품 기준입니다. **포코 M8 5G는 저장 공간 대비 가격이 가장 낮고**, 포코 X8 프로는 메모리가 가장 넉넉해요. 갤럭시 S26 FE는 무선 충전과 광학 3배 줌을 지원합니다. [1, 5, 2]\n\n### 용도별 추천 포인트\n\n#### 삼성전자 갤럭시 A36\n- [삼성전자 갤럭시 A36 128GB 8GB 자급제 듀얼심+e심 5G 가성비 효도폰 키즈폰](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13638396794&tr=aitab)\n\n**큰 화면과 방수·방진**을 갖춘 삼성폰을 찾는다면 적합해요. IP67 등급으로 먼지와 물로부터 보호되며, 나노 유심과 이심을 모두 지원합니다. [3]\n\n#### 삼성전자 갤럭시 A37\n- [[홀리데이+세일]삼성 공식 갤럭시 A37 128GB 자급제 SM-A376N](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13636833649&tr=aitab)\n\nA36보다 **방수·방진 등급이 높고**, 후면 카메라가 3개인 점이 특징이에요. 다만 메모리는 A36보다 적어, 여러 앱을 동시에 쓰는 일이 많다면 A36이 더 나을 수 있습니다. [4, 3]\n\n#### 샤오미 포코 M8 5G\n- [샤오미 포코 M8 5G 알뜰폰 자급제 스마트폰 효도폰 휴대폰 8GB+256GB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12913909995&tr=aitab)\n\n**사진과 영상을 많이 저장한다면** 이 모델이 잘 맞아요. 256GB 저장 공간에 마이크로SD 카드를 추가할 수 있고, 배터리 용량도 5,520mAh로 비교 모델 중 가장 큽니다. [1]\n\n#### 샤오미 포코 X8 프로\n- [[8만원 즉시할인] 샤오미 포코 X8 프로 120Hz 디스플레이](https://product.shopping.naver.com/inflow/outlink/ai-ta",
+  "naver_briefing": "가성비 좋은 스마트폰을 선택할 때는 프로세서 성능, 디스플레이 품질, 카메라 성능, 배터리 용량 등 자신의 사용 목적에 맞는 요소를 종합적으로 고려하는 것이 중요합니다.[1] [10]\n\n### 가성비 스마트폰 추천 모델 비교[3] [4]\n\n| 모델명 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 삼성 갤럭시 A55 | 5000mAh 배터리, OIS 적용 카메라, 120Hz AMOLED | 배터리 및 카메라 성능을 중시하는 사용자 |\n| 삼성 갤럭시 A35 | 5000mAh 배터리, AMOLED 디스플레이, 90Hz 주사율 | 예산이 제한적이지만 준수한 성능을 원하는 사용자 |\n| 갤럭시 A17 자급제 | 매우 저렴한 가격, 기본 기능 충실, 안정적인 성능 | 전화, 문자, 간단한 웹서핑 등 가벼운 사용 목적 |\n| 갤럭시 와이드9 | 40만 원대 출고가, 대화면, 5000만 화소 카메라 | 큰 화면과 합리적인 가격을 원하는 사용자 |\n\n### 스마트폰 구매 시 고려사항\n\n*   자급제폰과 알뜰폰 조합은 통신사 약정 대비 2년 총유지비를 절약하는 방법이 될 수 있습니다.[4]\n*   가성비는 단순히 저렴한 것이 아니라, 가격 대비 실제로 생활에 필요한 수준의 성능을 얻는 것을 의미합니다.[3]\n*   리퍼 제품을 활용하면 플래그십 모델의 성능과 디자인을 합리적인 가격에 경험할 수 있습니다.[2]\n*   스마트폰 선택 시에는 자신의 사용 패턴과 예산을 가장 먼저 고려해야 합니다.[2] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "dailycomein.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kokzip.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "digitaltoday.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "digitaltoday.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "kokzip.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "digi-royal.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "androidheadlines.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "cnn.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "kokzip.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "news.samsung.com",
+    "type": "news",
+    "count": 3
+   }
+  ]
+ }
+}

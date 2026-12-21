@@ -1,0 +1,742 @@
+{
+ "key": "products-sports-camping",
+ "name": "캠핑 및 등산 장비",
+ "group": "스포츠 및 아웃도어 장비",
+ "root": "제품",
+ "question": "발 편한 등산화 추천해 줘",
+ "questionSlug": "sports-camping-best-general-4",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "7b0c90db-6b64-4340-838b-d99ee85eaad0",
+   "slug": "코베아",
+   "name": "코베아",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 200.0597,
+   "mentionRate": 0.3512,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.2857,
+    "claude": 0.2857,
+    "gemini": 0.4643,
+    "google_aio": 0.3571,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    209.0221,
+    210.8912,
+    202.9829,
+    200.0597
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "eab8800a-596b-4fcb-9fb9-d0aba4f18f64",
+   "slug": "네이처하이크",
+   "name": "네이처하이크",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 116.648,
+   "mentionRate": 0.2381,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2857,
+    "claude": 0.1071,
+    "gemini": 0.3571,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    111.1621,
+    110.9929,
+    113.1627,
+    116.648
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "c871dbee-7600-419e-ab8c-2b557b9c1def",
+   "slug": "스노우피크",
+   "name": "스노우피크",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 90.815,
+   "mentionRate": 0.2202,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.2857,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.2857
+   },
+   "trend": [
+    81.8956,
+    94.2763,
+    85.9508,
+    90.815
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "0516ee37-c20e-4e54-a96f-5f7dafd57c80",
+   "slug": "msr-2",
+   "name": "MSR",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 82.85,
+   "mentionRate": 0.1726,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.1429,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.1786,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.1822,
+    69.1392,
+    84.9445,
+    82.85
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "da20cfb1-551c-45da-a4d6-7e1af53e975e",
+   "slug": "스노우라인",
+   "name": "스노우라인",
+   "rank": 5,
+   "previousRank": 3,
+   "score": 74.6416,
+   "mentionRate": 0.1429,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1071,
+    "claude": 0.2857,
+    "gemini": 0.2143,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    91.6395,
+    99.9157,
+    95.0409,
+    74.6416
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "9aae24e6-9c5d-487e-bf97-edd879963add",
+   "slug": "카즈미",
+   "name": "카즈미",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 58.0723,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.25,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    46.3074,
+    44.7532,
+    53.3504,
+    58.0723
+   ],
+   "rankTrend": [
+    12,
+    12,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "ca97488b-0920-4c67-943e-cc259562ba0b",
+   "slug": "hilleberg-2",
+   "name": "Hilleberg",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 47.5234,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.1433,
+    47.5302,
+    57.0254,
+    47.5234
+   ],
+   "rankTrend": [
+    13,
+    9,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "3333db0a-556f-4746-a72f-3059f4730310",
+   "slug": "헬리녹스",
+   "name": "헬리녹스",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 47.0723,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1786,
+    "claude": 0.0357,
+    "gemini": 0.3214,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    58.4158,
+    55.6426,
+    50.0201,
+    47.0723
+   ],
+   "rankTrend": [
+    6,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "a9577be9-2df8-4336-9cfe-dd344be39d22",
+   "slug": "헬리녹스-체어원",
+   "name": "헬리녹스 체어원",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 47.0222,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    55.0448,
+    56.6143,
+    49.5458,
+    47.0222
+   ],
+   "rankTrend": [
+    8,
+    6,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "8dee4be4-fb4e-4819-ae3c-d1fde4374047",
+   "slug": "osprey-2",
+   "name": "Osprey",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 44.9849,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    56.5664,
+    52.4783,
+    47.4132,
+    44.9849
+   ],
+   "rankTrend": [
+    7,
+    8,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "b587d985-ae03-4bdf-9daa-09f254bd17b1",
+   "slug": "콜맨",
+   "name": "콜맨",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 44.8939,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.1786,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    53.8009,
+    46.5703,
+    47.0355,
+    44.8939
+   ],
+   "rankTrend": [
+    9,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "0ebc4235-7175-4730-89c7-fa5f16f78cf2",
+   "slug": "big-agnes-2",
+   "name": "Big Agnes",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 44.5297,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.2143,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.3915,
+    37.5919,
+    43.3906,
+    44.5297
+   ],
+   "rankTrend": [
+    20,
+    16,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "5992d0da-23ad-4715-96bb-a0ed9a19e346",
+   "slug": "파세코-camp-25s",
+   "name": "파세코 CAMP-25S",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 42.929,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    52.3648,
+    47.1583,
+    42.4821,
+    42.929
+   ],
+   "rankTrend": [
+    10,
+    10,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "a8b4f215-b2f1-4aec-9984-4569f4a055d1",
+   "slug": "black-diamond-2",
+   "name": "Black Diamond",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 40.9438,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.25,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.8787,
+    38.5011,
+    40.791,
+    40.9438
+   ],
+   "rankTrend": [
+    15,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "e9d1e6e7-6102-457d-ac64-4bd6f44ffa64",
+   "slug": "nemo-2",
+   "name": "Nemo",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 40.5289,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.5919,
+    31.5927,
+    33.3035,
+    40.5289
+   ],
+   "rankTrend": [
+    26,
+    20,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "faf71569-96a2-4352-b15d-37e6e9cfeddf",
+   "slug": "arc-teryx-2",
+   "name": "Arc'teryx",
+   "rank": 16,
+   "previousRank": 22,
+   "score": 38.5355,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.6234,
+    33.0751,
+    27.9901,
+    38.5355
+   ],
+   "rankTrend": [
+    14,
+    18,
+    22,
+    16
+   ]
+  },
+  {
+   "id": "a7da1e02-243e-44fb-b6b0-6b8eec43839b",
+   "slug": "노르디스크",
+   "name": "노르디스크",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 38.1617,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1786,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.8068,
+    39.1156,
+    38.9529,
+    38.1617
+   ],
+   "rankTrend": [
+    17,
+    13,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "e89af8d5-e9f9-4183-b163-b1df503715f6",
+   "slug": "노스피크",
+   "name": "노스피크",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 34.3989,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.8796,
+    35.3757,
+    33.8452,
+    34.3989
+   ],
+   "rankTrend": [
+    11,
+    17,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "0579458d-fe2c-44d6-b9da-36f2a4bec9d4",
+   "slug": "미니멀웍스",
+   "name": "미니멀웍스",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 30.409,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    33.7087,
+    38.3859,
+    33.2776,
+    30.409
+   ],
+   "rankTrend": [
+    16,
+    15,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "58c6ffda-3da9-495b-a142-0d107828bbb0",
+   "slug": "salomon-2",
+   "name": "Salomon",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 30.2363,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.2143,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6092,
+    19.4478,
+    28.8006,
+    30.2363
+   ],
+   "rankTrend": [
+    34,
+    27,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "발 편한 등산화를 고르려면 **산행 강도, 발볼, 쿠션, 무게**를 먼저 보는 것이 좋습니다. 최근 리뷰 기사들의 추천을 정리하면 다음과 같습니다.\n\n**1. 가벼운 산책·둘레길이라면: 경량 트레킹화**\n왕복 2~3시간 안팎의 둘레길이나 평탄한 숲길이라면 무거운 중등산화보다 가벼운 트레킹화가 유리하다는 설명이 많습니다. 쿠션이 좋은 제품은 일상 워킹화로도 쓸 수 있다는 점도 장점입니다.\n\n**2. 쿠션을 최우선으로 본다면: 해외 경량 브랜드**\n호카(Hoka)는 쿠셔닝과 경량성이 강점이라 발 편한 등산화를 찾는 분들에게 자주 추천됩니다. 같은 맥락에서 살로몬, 메렐 같은 브랜드도 함께 거론됩니다. 호카 모델 중에는 고어텍스(방수·투습) 버전도 있습니다.\n\n**3. 발목 보호가 필요하다면: 미드컷 중등산화**\n경사가 급하거나 장거리 산행을 한다면 발목을 잡아주는 중등산화가 부상 예방에 좋다는 의견이 일반적입니다. 반대로 가벼운 산행에는 미드컷이나 일반 트레킹화가 충분합니다.\n\n**4. 가성비·입문용: 국내 소가죽/다이얼 제품**\n인터넷 쇼핑 기준 가성비 추천 목록에는 천연 소가죽 제품이나 다이얼(원터치) 방식 제품이 많이 올라와 있습니다. 다이얼 방식은 끈 묶기가 번거롭지 않고 발등을 고정해 주는 장점이 있습니다. 다만 이런 목록은 쿠팡 파트너스 등 제휴 상품이 섞여 있으니, 평점과 후기를 직접 확인하는 것이 좋습니다.\n\n**구매 팁**\n- 오후나 저녁에 신어 보세요. 산행 중 발이 붓기 때문에 그때 기준으로 맞아야 합니다.\n- 산행 때 신을 양말을 가지고 가서 함께 신어 보세요.\n- 발볼이 넓다면 발볼 치수가 넉넉한 제품인지 확인하세요.\n- 신발 끝과 발가락 사이에 여유가 있는지 확인하세요.\n\n**어떤 산행을 주로 하시나요?** 산행 시간과 난이도, 예산, 발볼 넓이를 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "발이 편한 등산화를 고를 때는 **‘어떤 산을, 얼마나 자주 가는지(등산 스타일)’**와 **‘내 발 모양(발볼 등)’**이 가장 중요합니다. 무조건 비싸고 유명한 제품보다는 발에 잘 맞는 제품이 피로감을 가장 크게 줄여줍니다. \n\n등산 초보자부터 장거리 산행을 즐기는 분들까지 두루 만족도가 높은 **발 편한 등산화 대표 브랜드와 모델**을 추천해 드립니다.\n\n---\n\n### 1. 국내 지형(화강암·바위)에 최적화된 편안함: **캠프라인 (Campline)**\n* **특징:** 한국 산악 지형 특유의 미끄러운 화강암 바위에서 절대적으로 유리한 **‘릿지엣지(Hanch/Ridge Edge)’ 밑창**을 사용하여 접지력이 매우 뛰어납니다. 한국인 발볼에 맞춘 넉넉한 목형(라스트)으로 제작되어 착화감이 편안하기로 유명합니다.\n* **추천 모델:** **애니스톰 시리즈, 마스타 등**\n* **이런 분께 추천:** 바위가 많은 한국 산을 주로 다니며, 미끄러움에 대한 공포를 줄이고 발볼 편한 등산화를 찾는 분.\n\n### 2. 가볍고 운동화 같은 착화감: **K2 (플라이하이크 시리즈) & 블랙야크**\n* **특징:** 등산화 특유의 무거움과 딱딱함을 빼고, 일반 운동화나 트레킹화처럼 가볍고 유연하게 신을 수 있도록 만든 제품들이 주를 이룹니다. 다이얼(BOA) 시스템이 적용되어 신고 벗기 편합니다.\n* **추천 모델:** **K2 플라이하이크 시리즈, 블랙야크 엑섬 GTX 등**\n* **이런 분께 추천:** 둘레길, 가벼운 당일치기 산행, 야간 산책이나 트레킹을 주로 하며 발이 가벼운 신발을 선호하는 초보자.\n\n### 3. 압도적인 쿠션감과 장거리 피로 감소: **호카 (HOKA) - 트레일러닝화 및 등산화**\n* **특징:** 뛰어난 쿠셔닝으로 유명한 브랜드입니다. 등산화의 단단함보다는 폭신한 쿠션을 선호하는 사람들에게 최고의 찬사를 받는 제품으로, 장시간 걸어도 발바닥이나 무릎에 오는 충격을 잘 흡수해 줍니다.\n* **추천 모델:** **안카파(Anacapa) 시리즈, 마파테 스피드(트레일러닝화 겸용)**\n* **이런 분께 추천:** 오래 걸으면 발바닥이 쉽게 아프거나, 무릎과 발목의 충격을 최소화하고 싶은 장거리 트커/등산러.\n\n### 4. 발목을 든든하게 잡아주는 프리미엄 정통 등산화: **코오롱스포츠 (274 등) / 잠발란(Zamberlan)**\n* **특징:** 발목을 단단히 지지해 주어 장거리 산행이나 하산 시 부상을 방지해 줍니다. 코오롱스포츠의 일부 장거리용 모델은 한국인 발 모양에 잘 맞으면서도 내구성이 튼튼해 마니아층이 두텁습니다.\n* **이런 분께 추천:** 무게감은 조금 있더라도 발목을 안전하게 보호하고 오래 신을 수 있는 튼튼한 4계절용 등산화를 원하시는 분.\n\n---\n\n### 💡 실패 없는 등산화 구매 꿀팁\n\n1. **사이즈는 여유 있게 (10mm 크게!):** \n   등산할 때는 내려올 때 발이 앞으로 쏠리기 때문에 평소 신는 운동화 사이즈보다 **5mm~10mm 정도 크게** 사는 것이 좋습니다. 발가락 끝이 신",
+  "chatgpt": "**하나만 먼저 신어본다면 살로몬 X ULTRA 5 WIDE GTX**를 추천해요. 가볍고 안정적인 편이고, 발볼이 넓거나 일반 등산화가 답답했던 분에게 특히 고려할 만합니다. 국내 공식몰 가격은 **24만 원**으로 확인돼요. 다만 와이드 핏도 발 모양에 따라 안 맞을 수 있으니 꼭 신어보고 고르세요. ([salomon.co.kr](https://salomon.co.kr/shop/detail.php?cno1=1991&ctype=1&pno=A8BADD37C221A3F19D9AD0AC2196849A&utm_source=openai))\n\n다른 선택지는 이렇게요.\n\n- **머렐 모압 3 GTX**: 푹신하고 편안한 착화감을 선호하거나, 발을 탄탄하게 감싸는 신발을 원할 때. 국내 공식몰에 GTX 로우·미드 모델이 있고, 가격은 모델에 따라 **23만 9천~25만 9천 원**으로 나와 있어요. ([merrellkorea.co.kr](https://www.merrellkorea.co.kr/add_moab.html?utm_source=openai))\n- **살로몬 X ULTRA 5 WIDE GTX**: 가볍고 발볼 여유가 있는 신발을 찾을 때. 공식 안내 기준 무게는 **한 짝 380g**이고, 방수 기능과 측면 지지 구조가 적용돼 있어요. ([salomon.co.kr](https://salomon.co.kr/shop/detail.php?cno1=1991&ctype=1&pno=A8BADD37C221A3F19D9AD0AC2196849A&utm_source=openai))\n\n**발 편한 건 모델보다 핏이 더 중요해요.** 등산 양말을 신고 오후에 매장에서 신어 보세요. 발가락이 앞에 닿지 않고, 내리막을 걷는 느낌으로 발을 앞으로 밀었을 때도 발톱이 신발 앞쪽에 부딪히지 않아야 합니다. 발볼이나 발등이 눌리거나 뒤꿈치가 들리면 다른 모델을 신어보세요.\n\n주로 **둘레길·낮은 산**을 가는지, **바위 많은 산이나 장시간 산행**을 하는지 알려주시면 용도에 맞춰 더 좁혀드릴게요.",
+  "google_aio": "발이 편한 등산화는 [강조 표시 시작] 발볼 여유(와이드 핏·토박스 공간), 초반 착화감(쿠셔닝·유연성), 산행 강도에 맞는 발목 지지력을 기준으로 고르면 실패가 적습니다 [강조 표시 끝]\n\n## 입문·둘레길·가벼운 당일 산행\n\n- K2 플라이하이크 스카이: 운동화처럼 가볍고 유연해 도심 겸용이나 당일 하이킹에 무난하며, 보아 다이얼과 비교적 여유 있는 발볼 설계로 신고 벗기 편하다는 평가가 많습니다. 다만 발목 지지력은 보통 수준이라 험한 바위 코스에는 한계가 있습니다.\n\n- 네파 칸네토 트랙션 GTX: 와이드핏과 고어텍스 방수·투습, 비브람 메가그립 계열 아웃솔을 갖춘 초보·주말 산행용 모델로, 가벼운 무게와 유연함 쪽에서 자주 언급됩니다.\n\n## 발볼 넓음·장거리 착화감 중심\n\n- 머렐 모압 3: 길들이기 부담이 적고 쿠셔닝·통기성 밸런스가 좋아 장거리 도보나 트레킹에서 편안함을 우선시할 때 많이 꼽힙니다.\n\n- 킨 타기 4 워터프루프 : 발가락 압박을 줄인 설계와 내구성을 강조하는 모델로, 기존 등산화에서 발볼·앞코가 조였던 사람에게 맞습니다.\n\n## 내리막 안정성·중급 코스 겸용\n\n- 살로몬 X 울트라 5 GTX: 내리막길 발목 흔들림을 잡아주는 프레임 구조가 강점이며, 별도 와이드 옵션이 있어 발볼 선택 폭이 넓습니다.\n\n- 로바 레니게이드 GTX 미드 : 장거리 트레킹과 미드컷 지지력을 찾는 쪽에서 꾸준히 거론되는 클래식 경등산화 계열입니다.\n\n## 구매 전 체크 팁\n\n- 시착 시간과 양말: 발이 약간 부은 오후·저녁 시간대에 실제 산행용 양말을 신고 신어보고, 뒤꿈치에 손가락 하나 정도 여유가 있는지 확인하는 것이 좋습니다.\n\n- 컷 선택 : 둘레길·단거리 위주면 로우컷, 돌길·내리막 비중이 크면 미드컷이 편합니다. (추가 옵션이나 라인업 안내는 코오롱스포츠 등산화 가이드 _Yp4ma9HZLserwbkP5ObkoAk_32 에서도 구조 차이를 비교할 수 있습니다.)\n\n실착 기준으로 한국 지형 트레킹화의 발볼·착화감과 미드컷/경등산화별 장단점을 비교해 보고 싶다면 아래 영상을 참고해 보세요:\n\n더 딱 맞는 모델로 좁히려면 아래 정보를 알려주세요.\n\n- 평소 발볼 (좁음, 보통, 넓음/칼발·평발 여부)\n\n- 주 코스 (둘레길·당일산행, 바위·종주 등)\n\n- 선호 스타일 (로우컷/미드컷, 다이얼·끈 방식, 예산대)",
+  "naver_aitab": "발볼이 넓다면 **네파 클라씨**를 추천해요. 다이얼로 끈을 조절하고 싶다면 **블랙야크 타이탄D**, 방수와 접지력을 중시한다면 **캠프라인 산티아고**가 선택지입니다. [1, 2, 3]\n\n### 블랙야크 타이탄D\n- [블랙야크 경량 등산화 타이탄D 발편한 남성 여성 공용 트레킹화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13826487611&tr=aitab)\n\n**경량 등산화**로, 다이얼 시스템과 방수·투습 기능을 갖췄어요. 가벼운 산행에서 끈을 조이고 푸는 번거로움을 줄이고 싶을 때 잘 맞습니다. [2]\n\n### 네파 클라씨\n- [네파 남여 공용 등산화 발편한 발볼넓은 와이드핏 클라씨 7LE7603](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11424033891&tr=aitab)\n\n**발볼이 넓은 와이드핏**으로 소개된 중등산화예요. 고어텍스 소재를 사용했고, 비브람 밑창과 충격 흡수 기능을 갖췄습니다. [1]\n\n### 캠프라인 산티아고\n- [캠프라인 경등산화 산티아고 남녀공용 릿지엣지창](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4896366181&tr=aitab)\n\n**릿지엣지 밑창**을 적용한 경등산화입니다. 고어텍스와 메시 소재를 사용했고, 방수·투습 기능과 미끄럼 방지 기능을 갖췄어요. [3]\n\n### 컬럼비아 크레스트우드\n- [컬럼비아 방수 등산화 크레스트우드 미드컷 남성 여성 발목 트레킹화 하이킹화 BKI0652](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5124330449&tr=aitab)\n\n**발목을 덮는 중등산화**로, 방수·투습 기능과 충격 흡수 기능을 갖췄습니다. 발목을 감싸는 형태를 선호한다면 살펴볼 만해요. [4]\n\n### 월드컵 어센드\n- [월드컵 어센드 남자 여자 등산화 트레킹화 다이얼 운동화 전문화 안전화 작업화](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11610097253&tr=aitab)\n\n**다이얼로 끈을 조절하는 트레킹화**입니다. 메시 소재를 사용했고, 다른 후보보다 가격 부담을 낮추면서 다이얼 기능을 원할 때 살펴볼 만해요. [5]\n\n### 발 편한 등산화 선택 시 고려할 점\n\n발이 편하려면 **발볼이 조이지 않는지** 먼저 확인해 보세요. 그다음 평소 신는 등산 양말을 신고, 걸을 때 뒤꿈치가 들뜨거나 발가락이 앞쪽에 닿지 않는지 살펴보는 편이 좋아요. [1, 2, 3]\n\n주로 어떤 산행을 하시나요? (가벼운 둘레길, 당일 산행, 장거리 종주) 산행 수준에 따라 발을 지지해 주는 기능이 다른 제품으로 추천해 드릴게요.\n\n[1] [네파 남여 공용 등산화 발편한 발볼넓은 와이드핏 클라씨 7LE7603](https://product.shopping.naver.com/infl",
+  "naver_briefing": "발이 편한 등산화를 선택할 때는 개인의 발 모양과 산행 환경을 고려하여, 발볼 너비, 쿠셔닝, 발목 지지력, 그리고 접지력 등을 종합적으로 확인하는 것이 중요합니다.\n\n### 발 편한 등산화 선택 시 고려 사항\n*   사이즈 선택 시에는 두꺼운 등산 양말을 착용하고 발이 붓는 것을 고려하여 평소보다 5 \\~ 10mm 크게 신는 것이 일반적입니다.[7] [8]\n*   발볼이 넓은 경우, 와이드핏으로 설계된 모델을 선택하거나, 신발 내부 공간을 조절할 수 있는 기능이 있는지 확인하는 것이 좋습니다.[1] [2]\n*   장거리 산행이나 험한 지형에서는 발목을 안정적으로 잡아주는 미드컷 등산화나 중등산화를 추천하며, 접지력이 좋은 아웃솔을 확인해야 합니다.[5] [8]\n*   방수 기능과 통기성의 균형을 맞춘 제품을 선택하는 것이 현명하며, 너무 푹신한 신발보다는 지지력이 있는 밑창을 고르는 것이 피로도 관리에 도움이 됩니다.[3]\n\n### 추천 등산화 유형 및 특징\n| 등산화 유형 | 주요 특징 | 추천 대상 |\n| :--- | :--- | :--- |\n| 와이드핏 미드컷 등산화 | 발볼 압박이 적고 발목을 안정적으로 지지함 | 발볼이 넓거나 발목 보호가 필요한 분 |\n| 경등산화/트레킹화 | 가벼운 무게와 세련된 디자인, 일상 겸용 가능 | 가벼운 산행이나 둘레길을 즐기는 분 |\n| 중등산화 (고어텍스) | 뛰어난 접지력과 발목 지지력, 험로 대응력 우수 | 장거리 산행이나 험한 산행을 계획하는 분 |\n\n### 주요 추천 제품 및 기능\n*   오쏘핏 달튼과 같은 제품은 족저압 측정 등을 통해 발 상태에 맞춰 아치 부스터나 스페이서로 내부 공간을 조절할 수 있는 강점이 있습니다.[1]\n*   캠프라인 산티아고로우 2026과 같은 국산 명품 등산화는 한국 지형에 맞춘 아시안 와이드 핏과 고어텍스 방수 기능을 제공하며, 일부 제품은 무상 볼 넓힘 A/S를 지원합니다.[2]\n*   로바 레니게이드 MID GTX와 같은 모델은 한국형 와이드 핏과 메가그립 아웃솔을 결합하여 편안함과 접지력을 동시에 고려한 선택지로 언급됩니다.[6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "plan.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "antiegg.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "antiegg.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "dpg.danawa.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "noahlangphotography.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "kovea.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rei.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kolonsport.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "gearjunkie.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rei.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "noahlangphotography.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sansuyuram.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

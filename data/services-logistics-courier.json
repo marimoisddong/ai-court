@@ -1,0 +1,752 @@
+{
+ "key": "services-logistics-courier",
+ "name": "택배 및 퀵서비스",
+ "group": "이사 및 물류 서비스",
+ "root": "서비스",
+ "question": "편의점 택배 가격 제일 저렴한 곳 어디야?",
+ "questionSlug": "logistics-courier-transactional-convenience-store",
+ "questionIntent": "transactional",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "050942a2-960f-4db5-8bc5-241d758ed838",
+   "slug": "cj대한통운",
+   "name": "CJ대한통운",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 293.6216,
+   "mentionRate": 0.5104,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.5,
+    "claude": 0.6563,
+    "gemini": 0.5938,
+    "google_aio": 0.5938,
+    "naver_aitab": 0.4375
+   },
+   "trend": [
+    281.1884,
+    292.259,
+    314.5226,
+    293.6216
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "cf7548c6-4345-4092-85b9-8724f2ebb696",
+   "slug": "우체국-소포",
+   "name": "우체국 소포",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 223.4364,
+   "mentionRate": 0.3594,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.3125,
+    "claude": 0.3438,
+    "gemini": 0.5625,
+    "google_aio": 0.5313,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    228.5612,
+    242.332,
+    234.1642,
+    223.4364
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "fd26f387-8525-41bd-b073-951b383d89c0",
+   "slug": "롯데택배",
+   "name": "롯데택배",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 204.6926,
+   "mentionRate": 0.3802,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.2813,
+    "claude": 0.5,
+    "gemini": 0.4063,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    197.6015,
+    193.7571,
+    194.2415,
+    204.6926
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "3a5e6217-24b6-4ebe-92f3-75df2162624d",
+   "slug": "한진택배",
+   "name": "한진택배",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 194.1199,
+   "mentionRate": 0.375,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.3125,
+    "claude": 0.4688,
+    "gemini": 0.3125,
+    "google_aio": 0.375,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    162.3257,
+    160.7905,
+    178.8445,
+    194.1199
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+   "slug": "cu",
+   "name": "CU",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 107.8931,
+   "mentionRate": 0.1927,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.2813,
+    "gemini": 0.375,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    117.8698,
+    106.999,
+    124.1919,
+    107.8931
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+   "slug": "gs25",
+   "name": "GS25",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 102.4682,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.4063,
+    "gemini": 0.3438,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    104.7294,
+    94.7056,
+    108.503,
+    102.4682
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "807dae5e-d8f5-4902-bcda-7045e0397b3f",
+   "slug": "경동택배",
+   "name": "경동택배",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 90.8772,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    82.1227,
+    87.5081,
+    87.7371,
+    90.8772
+   ],
+   "rankTrend": [
+    8,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "ee15e380-bc1f-42aa-a642-f40198b1e68c",
+   "slug": "우체국",
+   "name": "우체국",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 87.5015,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.2813,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    46.455,
+    66.3595,
+    82.5808,
+    87.5015
+   ],
+   "rankTrend": [
+    14,
+    10,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "0ddf78f9-43d2-4f82-a4b6-50eb97439de6",
+   "slug": "로젠택배",
+   "name": "로젠택배",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 87.4807,
+   "mentionRate": 0.2031,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.5,
+    "gemini": 0.2188,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    85.6311,
+    84.2203,
+    81.2693,
+    87.4807
+   ],
+   "rankTrend": [
+    7,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "1e8336ab-8fea-47cd-b962-f826f2192b24",
+   "slug": "페덱스",
+   "name": "페덱스",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 72.4726,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    68.9109,
+    63.4815,
+    66.5036,
+    72.4726
+   ],
+   "rankTrend": [
+    9,
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "3a4aff10-1c35-4fdc-a131-162b075eef45",
+   "slug": "dhl-2",
+   "name": "DHL",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 64.0938,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    46.1666,
+    54.4634,
+    56.4392,
+    64.0938
+   ],
+   "rankTrend": [
+    15,
+    13,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "a30dfc79-39cb-4026-8085-48f1858ff69b",
+   "slug": "ups-2",
+   "name": "UPS",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 60.1277,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    58.7358,
+    53.9628,
+    57.0179,
+    60.1277
+   ],
+   "rankTrend": [
+    10,
+    14,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "cdab9306-81c8-4b0f-9d21-6a313ead75b6",
+   "slug": "홈픽",
+   "name": "홈픽",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 57.298,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    48.1244,
+    50.4817,
+    55.4697,
+    57.298
+   ],
+   "rankTrend": [
+    13,
+    15,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "4b607662-a335-4bec-a679-2ae3788c6d27",
+   "slug": "한진",
+   "name": "한진",
+   "rank": 14,
+   "previousRank": 11,
+   "score": 47.1666,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    58.5245,
+    67.9248,
+    63.9318,
+    47.1666
+   ],
+   "rankTrend": [
+    11,
+    9,
+    11,
+    14
+   ]
+  },
+  {
+   "id": "2dbe0987-fe66-4edd-ad8c-0700e711da1a",
+   "slug": "gs포스트박스",
+   "name": "GS포스트박스",
+   "rank": 15,
+   "previousRank": 18,
+   "score": 38.8251,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7846,
+    21.4709,
+    34.0743,
+    38.8251
+   ],
+   "rankTrend": [
+    23,
+    25,
+    18,
+    15
+   ]
+  },
+  {
+   "id": "29399a16-a962-4659-bc83-f6b1989d158c",
+   "slug": "롯데글로벌로지스",
+   "name": "롯데글로벌로지스",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 38.4044,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    55.0533,
+    58.5804,
+    55.054,
+    38.4044
+   ],
+   "rankTrend": [
+    12,
+    12,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "deccb9ab-fd02-47db-87a0-785757fa2c07",
+   "slug": "로지아이",
+   "name": "로지아이",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 37.504,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    15.5981,
+    22.7034,
+    28.0968,
+    37.504
+   ],
+   "rankTrend": [
+    28,
+    22,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+   "slug": "이마트24",
+   "name": "이마트24",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 32.6561,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.3757,
+    32.5906,
+    37.869,
+    32.6561
+   ],
+   "rankTrend": [
+    20,
+    17,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+   "slug": "세븐일레븐",
+   "name": "세븐일레븐",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 30.8384,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.0638,
+    37.4568,
+    35.3209,
+    30.8384
+   ],
+   "rankTrend": [
+    18,
+    16,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "0e8e1e6d-01bb-436e-b95e-c40a0172acc5",
+   "slug": "합동택배",
+   "name": "합동택배",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 26.6306,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.2444,
+    23.2713,
+    25.8996,
+    26.6306
+   ],
+   "rankTrend": [
+    21,
+    21,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론: 받는 사람이 편의점에 직접 가서 찾아가는 방식이면 반값택배가 가장 쌉니다.** 500g 이하는 CU, 그 이상은 세븐일레븐이 유리하다는 정보가 많습니다. 다만 출처마다 가격이 달라서 보내기 전에 앱에서 확인하셔야 합니다.\n\n**1. 편의점 수령 (반값택배) 기준**\n- 500g 이하는 CU가 가장 저렴합니다. 한 블로그는 500g 이하 1,800원(CU), 1kg 이하 2,100원(CU), 5kg 이하 1,980원(세븐일레븐)으로 정리했습니다. 같은 표에서 GS25는 500g 이하 1,900원, 1kg 이하 2,300원입니다.\n- 500g 초과~5kg 구간은 세븐일레븐 착한택배가 1,980원 균일가라 가장 저렴하다는 자료가 많습니다. 500g 초과~5kg, 편의점 수령 가능: 세븐일레븐 착한택배가 1,980원으로 가장 쌉니다.\n- 세븐일레븐의 1,980원은 2025년 출시 당시 기본 운임입니다. 서비스 출시 기념 프로모션 가격이 따로 있었고, 행사 종료 후 기본 운임은 1980원이라고 보도되었습니다. 최근 가격은 확인이 필요합니다.\n\n**2. 주소로 받는 일반택배 기준**\n- 2026년 11월 확인 자료에 따르면 CU·GS25·이마트24는 350g 이하 동일권 3,400원부터, 세븐일레븐은 무게와 관계없이 동일권 3,400원 단일 요금입니다. 무거운 물건일수록 세븐일레븐이 유리합니다.\n- 이마트24는 앱 예약 시 할인이 있습니다. '택배로' 앱으로 예약하면 2,900원으로 가장 싸다는 자료가 있습니다.\n\n**3. 참고할 점**\n- 반값택배는 수령 방식에 제약이 있습니다. 원하는 주소가 아니라 각 편의점의 점포로 보내고, 수령인이 직접 편의점에 방문해 받아야 합니다.\n- 5kg 이상 대형 물품은 반값택배가 안 되는 경우가 많고, 편의점 택배는 보통 20kg까지 접수됩니다.\n- 제주나 도서 지역은 추가 운임이 붙습니다.\n- 가격은 자주 바뀌므로 GS Postbox, 포켓CU, 세븐일레븐, 택배로 앱에서 무게와 지역을 넣어 직접 비교하시는 것이 가장 정확합니다.\n\n정리하면, 소형(500g 이하)은 CU 반값택배, 500g~5kg은 세븐일레븐 착한택배, 주소로 보내는 무거운 물건은 세븐일레븐 단일 요금을 먼저 확인해 보시면 됩니다. 보내실 물건의 무게와 받는 방식을 알려주시면 더 정확히 골라 드릴게요.",
+  "gemini": "편의점 택배는 **'받는 사람이 집 주소로 받는 일반 택배'**인지, 아니면 **'편의점에서 보내고 받는 사람이 지정한 편의점에서 찾아가는 저렴한 택배(반값/알뜰택배)'**인지에 따라 가장 저렴한 곳이 다릅니다.\n\n상황에 맞는 가장 저렴한 곳을 정리해 드립니다.\n\n---\n\n### 1. 집으로 받는 일반 택배 (일반 편의점 택배)\n* **가장 저렴한 곳: 이마트24 (앱 예약 균일가)**\n  * **특징:** 이마트24는 앱(또는 제휴 플랫폼)을 통해 사전 예약을 하고 보낼 경우, 무게가 다소 나가더라도(20kg 이하) 합리적인 가격에 보낼 수 있는 **균일가 상품(약 3,200원 대)**을 운영하고 있어 일반적인 동일권 택배 대비 가격 경쟁력이 가장 높습니다.\n  * GS25나 CU의 일반 국내택배는 무게(g/kg 단위)와 거리(동일권/타권)에 따라 요금이 세분화되어 올라가므로, 가벼운 짐이 아니라면 이마트24 사전 예약이 유리합니다.\n\n### 2. 편의점에서 찾아가는 택배 (반값·알뜰·착한 택배)\n중고거래나 지인 간에 주소를 노출하지 않고 싸게 보낼 때 쓰는 방식입니다. 이 서비스들은 각 편의점마다 가격 차이가 있습니다.\n* **가장 가벼운 물건 (500g 이하): CU (알뜰택배)**\n  * 500g 이하 초소형 물품은 **CU**가 가장 저렴하게 시작합니다 (약 1,800원대).\n* **무게가 조금 나가는 물건 (1kg 이상 ~ 5kg 이하): 세븐일레븐 (착한택배) 또는 CU·GS25**\n  * **세븐일레븐 착한택배**는 무게 구간 구분 없이 일정 무게(5kg, 80cm 이하)까지 균일가(약 1,980원)로 받는 경우가 많아, 무게가 1kg을 넘어갈 때 가성비가 가장 좋습니다. \n  * 단, 세븐일레븐은 크기 제한(세 변의 합 80cm 이하)이 다른 곳보다 조금 빡빡하므로 박스가 크다면 CU나 GS25 반값택배를 이용하는 것이 안전합니다.\n\n---\n\n### 💡 요약 추천\n* **집으로 보내야 한다면?** $\\rightarrow$ **이마트24 앱 사전 예약 택배**가 가장 저렴합니다.\n* **받는 사람이 편의점에 직접 와서 찾아가도 된다면?** \n  * 아주 가벼운 물건(500g 이하)은 **CU**\n  * 무게가 1kg 이상으로 살짝 나가면 **세븐일레븐 착한택배**가 유리합니다.",
+  "chatgpt": "**제일 싸게 보내려면 받는 사람이 편의점에서 찾아가는 ‘점포 간 택배’가 유리해요.** CU 반값택배는 **500g 이하 1,800원부터**예요. ([cu.bgfretail.com](https://cu.bgfretail.com/service/parcel_info.do?category=service&depth2=1&depth3=4&utm_source=openai))\n\n받는 사람 집으로 보내야 한다면 **이마트24 앱에서 올라잇택배를 예약하는 방법**이 현재 저렴해요. **제주 제외, 20kg 이하 3,200원 균일가**입니다. ([m.emart24.co.kr](https://m.emart24.co.kr/service/life/parcel?utm_source=openai))\n\n요약하면 **편의점 수령은 CU**, **집 배송은 이마트24 앱 예약**을 추천해요. 더 정확히 비교하려면 무게와 받는 방법(집 배송/편의점 수령)을 알려주세요.",
+  "google_aio": "편의점끼리 주고받는 반값택배(알뜰·착한택배) 기준으로 보면 [강조 표시 시작] 500g 이하는 CU, 500g 초과~5kg까지는 세븐일레븐 [강조 표시 끝]\n\n## 무게별 최저가 요약 (동일 브랜드 점포 수령 기준)\n\n- 500g 이하: CU 반값택배(구 알뜰택배) 1,800원 (GS25 반값택배 1,900원대)\n\n- 500g 초과 ~ 5kg 이하: 세븐일레븐 착한택배 1,980원 균일가\n\n- 참고(CU·GS25 1~5kg 구간): 1kg 이하 2,100원~2,300원대, 5kg 이하 2,700원 선\n\n## 이용 전 체크할 점\n\n- 수령 매장 제한: 같은 브랜드 점포끼리만 오가므로 받는 사람 집 근처에 해당 편의점이 있는지 먼저 확인하는 게 좋아요.\n\n- 프로모션가 주의: 과거 출시 행사 때 나왔던 990원대 요금은 종료된 경우가 많으니 앱·키오스크 예약 화면에서 최종 운임을 확인하세요.\n\n- 일반택배와 차이: 집 앞 문앞 배송이나 빠른 도착이 필요하면 반값택배보다 일반택배를 쓰는 편이 맞아요.\n\n보내려는 조건을 알려주시면 가장 유리한 접수 방식을 좁혀드릴게요:\n\n- 대략적인 무게 (500g 이하·1kg·5kg 등)\n\n- 수령 방식 (편의점 픽업 가능 여부 또는 문앞 배송)\n\n- 지역 (내륙·제주·도서산간 여부)",
+  "naver_aitab": "**받는 사람이 편의점에서 찾아가도 된다면**, 500g 이하는 CU 반값택배가 1,800원으로 가장 저렴해요. 500g 초과 5kg 이하는 세븐일레븐 착한택배가 1,980원으로 저렴합니다. **집으로 배달하는 일반택배**는 20kg까지 3,200원인 이마트24가 12월 기준 가장 저렴해요. [1, 2]\n\n### 무게별 가장 저렴한 편의점 택배 비교\n\n| 무게 | 가장 저렴한 편의점 택배 | 요금 |\n|---|---|---:|\n| 500g 이하 | CU 반값택배 | 1,800원 |\n| 500g 초과 ~ 1kg 이하 | CU 반값택배 | 2,100원 |\n| 1kg 초과 ~ 5kg 이하 | 세븐일레븐 착한택배 | 1,980원 |\n\n [1, 3]\n\n반값택배는 **같은 브랜드의 편의점끼리** 주고받는 서비스예요. 세븐일레븐 착한택배는 무게와 관계없이 5kg까지 같은 요금이 적용됩니다. [1, 3]\n\n### 집 앞 배달이 필요한 경우 가장 저렴한 곳\n\n**이마트24 올라잇 택배**는 제주를 제외한 전국에 집 앞 배송을 제공하며, 12월 한 달간 회원과 비회원 모두 3,200원에 이용할 수 있어요. 제주로 보내거나 20kg을 초과하면 이 요금이 적용되지 않으니, 접수 전에 해당 지역과 무게를 확인하는 편이 좋아요. [4]\n\n택배를 받는 방식에 따라 가장 저렴한 서비스가 달라질 수 있어요.\n편의점에서 직접 수령하시겠어요, 아니면 집으로 배송받으시겠어요?\n\n[1] [반값택배 가격 총정리 2026, GS25·CU·세븐일레븐 500g·1kg·5kg 얼마](https://blog.naver.com/todayuseful93/224492731560)\n[2] [편의점 택배 가격 비교 TOP10, 12월에 가장 싼 곳은?](https://blog.naver.com/having_2024/224522221267)\n[3] [편의점 택배 3사 요금 비교 — 500g은 CU, 5kg까지는 세븐일레븐 (2026년 10월)](https://blog.naver.com/dasaja1/224461991691)\n[4] [CU·GS25·이마트24 편의점 택배, 어디가 가장 저렴할까? 무게별 가격 비교](https://blog.naver.com/jehnya0518/224498551550)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "편의점 택배의 가장 저렴한 곳은 물품의 무게, 크기, 그리고 수령 방식(편의점 수령 또는 집 배달)에 따라 달라지므로, 모든 조건을 고려하여 비교해야 합니다.\n\n### 수령 방식 비교[2] [3]\n\n| 수령 방식 | 가장 저렴한 옵션 (예시) | 주요 조건 |\n|---|---|---|\n| 편의점 수령 (반값택배) | CU 반값택배 (500g 미만) | 1,800원부터 시작, 같은 브랜드 편의점에서 수령 |\n| 편의점 수령 (반값택배) | 세븐일레븐 착한택배 (1kg 이상) | 1,980원부터 시작, 5kg 미만일 때 유리 |\n| 집 배달 (일반택배) | 이마트24 올라잇 택배 | 20kg까지 3,200원 (앱 예약 시, 12월 기준) |\n| 집 배달 (일반택배) | 우체국 일반소포 | 2,700원부터 시작 (3kg·80cm 이하 기준), 배상 불가 |\n\n### 주요 서비스별 특징[2] [3]\n\n*   반값택배는 받는 사람이 지정된 같은 브랜드 편의점에서 직접 찾아가야 하며, 집 앞까지 배달되지 않는 것이 일반적입니다.[2] [3]\n*   무게가 5kg을 초과하거나 큰 물품의 경우, 우체국 창구 일반소포나 이마트24와 같은 일반택배가 편의점 일반택배보다 저렴할 수 있습니다.[3] [5]\n*   CU와 GS25 반값택배는 무게 구간과 크기 제한(CU 100cm 이하, GS25 80cm 이하)이 다르므로, 물품 규격을 확인하는 것이 중요합니다.[3] [5]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "akkimnote.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "bestgoodluck.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "moveit.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "shopify.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "blog.box4u.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "dasaja.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "bestgoodluck.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "xn--vk1b220biobf5ms7fc5a.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "blog.box4u.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "ddolmang.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "shopify.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "allra.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "dasaja.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ddolmang.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "seoulfn.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "shopify.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "hanjin.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

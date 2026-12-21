@@ -1,0 +1,727 @@
+{
+ "key": "products-beauty-fragrance",
+ "name": "향수",
+ "group": "뷰티 및 퍼스널케어",
+ "root": "제품",
+ "question": "여름에 뿌리기 좋은 시원한 향수 추천해 줘",
+ "questionSlug": "beauty-fragrance-best-seasonal-fragrance",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "0cad1f04-2e3c-46c2-bf3c-aefecb01f0db",
+   "slug": "byredo-blanche",
+   "name": "Byredo Blanche",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 109.6522,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.25,
+    "claude": 0.1563,
+    "gemini": 0.2813,
+    "google_aio": 0.375,
+    "naver_aitab": 0
+   },
+   "trend": [
+    93.7749,
+    94.9036,
+    103.584,
+    109.6522
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "3f4f5d13-d920-41c9-9372-3adb1ff58b8e",
+   "slug": "조-말론-jo-malone-wood-sage-sea-salt",
+   "name": "조 말론 (Jo Malone) Wood Sage & Sea Salt",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 77.1353,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    85.5589,
+    76.2328,
+    80.2731,
+    77.1353
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "2998727d-ea33-47db-b642-d2145a103918",
+   "slug": "bleu-de-chanel",
+   "name": "Bleu de Chanel",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 74.3135,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    87.562,
+    87.8945,
+    86.4508,
+    74.3135
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "cda85af3-e6af-4dee-91ef-91476db013eb",
+   "slug": "메종-마르지엘라-레플리카-레이지-선데이-모닝",
+   "name": "메종 마르지엘라 - 레플리카 레이지 선데이 모닝",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 70.915,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.2813,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    58.2659,
+    59.7479,
+    63.9941,
+    70.915
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "ade0a785-1d6d-48cb-a52c-f7670e122186",
+   "slug": "tom-ford-tobacco-vanille-2",
+   "name": "Tom Ford Tobacco Vanille",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 63.7067,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.4526,
+    57.8434,
+    56.7133,
+    63.7067
+   ],
+   "rankTrend": [
+    10,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "66e0e5ab-f594-47bc-82b8-4f84853e109b",
+   "slug": "클린-웜-코튼",
+   "name": "클린 - 웜 코튼",
+   "rank": 6,
+   "previousRank": 10,
+   "score": 56.8831,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    55.5594,
+    51.0445,
+    48.082,
+    56.8831
+   ],
+   "rankTrend": [
+    5,
+    7,
+    10,
+    6
+   ]
+  },
+  {
+   "id": "300f1acc-7197-4a38-8e8f-57738d6c893c",
+   "slug": "maison-margiela-by-the-fireplace",
+   "name": "Maison Margiela - By the Fireplace",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 55.9212,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.4535,
+    50.4354,
+    55.2075,
+    55.9212
+   ],
+   "rankTrend": [
+    9,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "cc948667-17ed-4f6e-ab55-1791f9deb354",
+   "slug": "조-말론-우드-세이지-씨-솔트",
+   "name": "조 말론 우드 세이지 & 씨 솔트",
+   "rank": 8,
+   "previousRank": 11,
+   "score": 47.0121,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.1555,
+    35.5328,
+    47.0121,
+    47.0121
+   ],
+   "rankTrend": [
+    34,
+    13,
+    11,
+    8
+   ]
+  },
+  {
+   "id": "6eb36eaa-cc74-4e85-915c-7c3378f4806f",
+   "slug": "baccarat-rouge-540-2",
+   "name": "Baccarat Rouge 540",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 45.6438,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.7921,
+    43.8497,
+    51.1546,
+    45.6438
+   ],
+   "rankTrend": [
+    8,
+    11,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "e4f0bb7f-36a7-4406-814a-36ed979f0e41",
+   "slug": "sauvage",
+   "name": "Sauvage",
+   "rank": 10,
+   "previousRank": 8,
+   "score": 42.6391,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.582,
+    47.061,
+    49.0047,
+    42.6391
+   ],
+   "rankTrend": [
+    11,
+    9,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "853f9c7e-a180-4008-a3b9-91f21676d0e1",
+   "slug": "디올-소바주-엘릭시르",
+   "name": "디올 소바주 엘릭시르",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 40.9483,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.3979,
+    41.4869,
+    36.1477,
+    40.9483
+   ],
+   "rankTrend": [
+    14,
+    12,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "f6c2f800-b977-4715-8e26-1010009211c8",
+   "slug": "딥티크-플레르-드-뽀",
+   "name": "딥티크 플레르 드 뽀",
+   "rank": 12,
+   "previousRank": 9,
+   "score": 40.7121,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    50.013,
+    51.09,
+    48.1301,
+    40.7121
+   ],
+   "rankTrend": [
+    7,
+    6,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "a15b4530-c420-47ed-94d2-b101ba28bf2a",
+   "slug": "portrait-of-a-lady",
+   "name": "Portrait of a Lady",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 37.3367,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.0418,
+    27.2408,
+    33.8152,
+    37.3367
+   ],
+   "rankTrend": [
+    19,
+    20,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "f278d1bc-ca6f-455e-b13f-54207c68301e",
+   "slug": "산타마리아노벨라-프리지아",
+   "name": "산타마리아노벨라 - 프리지아",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 35.2723,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    50.1076,
+    44.2866,
+    38.9328,
+    35.2723
+   ],
+   "rankTrend": [
+    6,
+    10,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "3665d56b-6733-4ad9-ad4c-48a468fbf8af",
+   "slug": "le-labo-santal-33-2",
+   "name": "Le Labo Santal 33",
+   "rank": 15,
+   "previousRank": 39,
+   "score": 34.4415,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4734,
+    17.068,
+    19.0001,
+    34.4415
+   ],
+   "rankTrend": [
+    42,
+    43,
+    39,
+    15
+   ]
+  },
+  {
+   "id": "86f1436d-7e00-4dbf-886c-9d1cb4120ba2",
+   "slug": "탬버린즈-퍼퓸-밤",
+   "name": "탬버린즈 퍼퓸 밤",
+   "rank": 16,
+   "previousRank": 29,
+   "score": 32.7553,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3652,
+    14.728,
+    23.9514,
+    32.7553
+   ],
+   "rankTrend": [
+    65,
+    57,
+    29,
+    16
+   ]
+  },
+  {
+   "id": "ae0a5382-ba70-4304-bcdf-03ed01e1fa98",
+   "slug": "john-varvatos-artisan",
+   "name": "John Varvatos Artisan",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 31.1888,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    31.4211,
+    34.6734,
+    28.0892,
+    31.1888
+   ],
+   "rankTrend": [
+    13,
+    14,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "20d416d2-405e-4f6f-be0b-53ae5efcb338",
+   "slug": "이솝-테싯",
+   "name": "이솝 - 테싯",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 30.3223,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.7609,
+    33.4545,
+    31.8971,
+    30.3223
+   ],
+   "rankTrend": [
+    20,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "6587e731-b9f7-41c6-8c1e-65bebcccdafe",
+   "slug": "랑방-에끌라-드-아르페쥬",
+   "name": "랑방 에끌라 드 아르페쥬",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 30.2835,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    24.5423,
+    33.8267,
+    30.3568,
+    30.2835
+   ],
+   "rankTrend": [
+    23,
+    15,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "b498e338-d49d-4573-a4ff-69a7e13749f9",
+   "slug": "디올-소바쥬-edt",
+   "name": "디올 소바쥬 EDT",
+   "rank": 20,
+   "previousRank": 23,
+   "score": 29.1207,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.9314,
+    24.8455,
+    26.4494,
+    29.1207
+   ],
+   "rankTrend": [
+    12,
+    24,
+    23,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "여름에는 시트러스, 아쿠아틱(바다향), 클린·비누향 계열이 무난합니다. 무겁고 달콤한 향은 더위에 과하게 느껴질 수 있어서, 가볍고 상큼한 향 위주로 고르는 편이 좋습니다. 무겁고 달콤한 향은 정오쯤 되면 지나치게 느껴지기 쉬운 반면, 신선한 향은 하루 종일 깔끔하게 유지됩니다.\n\n**시트러스 계열**\n- **조말론 라임 바질 앤 만다린 코롱**: 라임에 바질의 허브향이 더해져 달콤하지 않고 세련되고 청량한 느낌을 줍니다. 여름향수 추천 리스트에서 빠지지 않는 스테디셀러로 꼽힙니다.\n- **메종 마르지엘라 레플리카 비치 워크**: 같은 라인 가운데 여름 느낌이 가장 강한 향으로 소개됩니다. 메종 마르지엘라 레플리카 라인이 다 유니섹스인데, 비치 워크는 그 중에서 제일 여름 냄새가 나는 향수예요.\n- **아쿠아 디 지오(Acqua di Giò)**: 바다 느낌과 시트러스가 합쳐진 대표적인 여름 향입니다. 시트러스와 바다 노트, 그리고 가벼운 머스크 잔향이 있어 깔끔하고 자극이 적은 여름 향을 원하면 고르기 좋습니다.\n- **라이트 블루(Light Blue)**: 시칠리아 레몬과 사과 향 위에 부드러운 시더와 머스크가 얹힌 구성으로, 데일리로 쓰기 쉬운 시트러스 향입니다.\n\n**아쿠아틱·클린 계열**\n- **쿨워터(Cool Water)**: 발매된 지 거의 40년이 된 향이지만 여전히 가성비가 좋은 시원한 향수로 꼽힙니다. 민트와 라벤더 느낌의 청량함이 특징입니다.\n- **이세이 미야케 로 드 이세이(L'Eau d'Issey)**: 연꽃과 물 같은 플로럴 노트가 들어가 공기처럼 시원하게 느껴지는 조용하고 투명한 아쿠아틱 향입니다.\n- **바이레도 블랑쉬 바디 미스트**: 빨래한 면 셔츠 같은 뽀송뽀송하고 깨끗한 비누향이 특징이고, 니치향수 입문용으로도 자주 추천됩니다.\n- **이솝 테싯 오 드 퍼퓸**: 흔한 레몬 대신 유자와 바질이 어우러진 개성 있는 아로마틱 향입니다.\n\n**여성용 가벼운 플로럴**\n- **샤넬 샹스 오 땅드르(Chance Eau Tendre)**: 자몽과 자스민 노트로 산뜻하고 깔끔한 느낌을 줍니다.\n- **조이 바이 디올(Joy by Dior)**: 밝은 장미향이 특징이며, 같은 자료에서 여름 여성 향으로 함께 추천됩니다.\n\n**상황별 간단 정리**\n- 처음 고르신다면 라이트 블루나 아쿠아 디 지오처럼 대중적인 시트러스·아쿠아틱 계열이 실패가 적습니다.\n- 예산을 줄이고 싶다면 쿨워터나 바디 미스트 같은 제품을 고려해 보세요.\n- 땀이 많은 날에는 지속력이 더 중요하니 오드퍼퓸(EDP)보다 오드뚜왈렛(EDT)이나 코롱 농도의 제품을 가볍게 여러 번 뿌리는 방법도 있습니다.\n\n참고로 위 내용은 2026년 여름을 겨냥한 해외 향수 블로그와 리뷰 사이트의 소개를 바탕으로 한 것이라, 가격과 판매처, 제품 구성은 시기에 따라 달라질 수 있습니다. 구매 전 백화점이나 향수 매장에서 손목에 직접 테스트해 보시는 것을 권합니다.",
+  "gemini": "여름에는 덥고 습한 날씨 때문에 무겁고 달달한 향수보다는 **상큼한 시트러스, 시원한 아쿠아(바다), 맑은 허브·그린, 혹은 깨끗한 비누·머스크 계열**이 답답하지 않고 좋습니다. \n\n취향에 따라 선택하실 수 있도록 카테고리별 대표 여름 향수들을 추천해 드립니다.\n\n---\n\n### 1. 상큼하고 청량한 '시트러스' 계열\n지중해의 햇살이나 잘 익은 과일, 쌉싸름한 껍질의 느낌으로 기분까지 리프레시해주는 향수들입니다.\n\n* **아쿠아 디 파르마 - 피코 디 아말피 (Fico di Amalfi)**\n  * **특징:** 이탈리아 아말피 해안의 무화과 나무와 상큼한 시트러스가 어우러진 향. 달콤하면서도 시원하고 청량해 여름철 국민 향수 중 하나로 꼽힙니다.\n* **조 말론 런던 - 라임 바질 앤 만다린 (Lime Basil & Mandarin)**\n  * **특징:** 톡 쏘는 라임과 알싸한 바질, 만다린이 조화된 향. 쌉싸름하면서도 시원한 청량감이 강해 여름철 땀 냄새를 싹 잡아주는 매력이 있습니다.\n* **에르메스 - 오 드 팜플무스 로즈 (Eau de Pamplemousse Rose)**\n  * **특징:** 속칭 '에르메스의 포카리'라고 불리는 자몽 계열 코롱. 방금 껍질을깐 신선한 자몽의 쌉싸름하고 상큼한 과즙 향 뒤로 은은한 장미가 스쳐 지나가며 매우 깔끔합니다.\n\n### 2. 깨끗하고 중성적인 '아쿠아 / 비누' 계열\n방금 샤워하고 나온 듯한 물의 느낌이나 깨끗한 잔향을 선사하는 향수들입니다.\n\n* **메종 마르지엘라 - 레이지 선데이 모닝 (Lazy Sunday Morning)**\n  * **특징:** 햇살이 내리쬐는 주말 아침, 뽀얗게 세탁된 하얀 면 이불에서 날 법한 깨끗하고 포근한 비누·머스크 향입니다. 여름철 호불호 없이 무난하게 쓰기 좋습니다.\n* **이세이미야케 - 르 셀 디세이 (L'Eau d'Issey) / 뿌르 옴므 라인**\n  * **특징:** 맑고 투명한 물의 이미지와 미네랄 솔티(소금) 노트 등이 어우러져 시원하고 세련된 바다의 느낌을 줍니다. \n* **딥티크 - 오 데 썽 (Eau des Sens)**\n  * **특징:** 오렌지 나무의 잎, 껍질, 꽃에서 나는 향을 모두 담아 쌉쌀하면서도 비누처럼 깨끗하게 떨어지는 매력적인 시트러스 플로럴 향입니다.\n\n### 3. 숲속이나 풀잎 같은 '그린 / 허브' 계열\n무더위를 차분하게 식혀주는 숲길이나 풀잎, 이슬 맺힌 정원의 느낌을 줍니다.\n\n* **록시땅 - 버베나 오 드 뚜왈렛 (Verbena)**\n  * **특징:** 레몬을 연상시키는 싱그러운 허브 향의 정석. 뿌리는 순간 시원한 레몬에이드나 허브티를 마시는 듯 상쾌함이 퍼져 여름철 가볍게 뿌리기 좋습니다.\n* **르 라보 - 베이 19 (BAIE 19)**\n  * **특징:** 비가 갠 뒤 뜨거운 아스팔트와 마른 흙, 촉촉한 초록 잎사귀에서 피어오르는 '페트리코르(젖은 흙 냄새)'를 담은 향. 숲속에 와 있는 듯한 청량하고 유니크한 시원함을 줍니다.\n* **탬버린즈 - 썸머테일스 (Summer Tales)*",
+  "chatgpt": "여름에 시원하게 쓰기 좋은 향수는 취향별로 이렇게 골라보세요.\n\n- **레몬처럼 산뜻하고 깔끔한 향 — 디올 옴므 코롱**  \n  자몽꽃을 중심으로 한 시트러스·머스크 계열이라, 더운 날 가볍고 단정한 느낌을 원할 때 좋아요. ([eco-beauty-sfra.dior.com](https://eco-beauty-sfra.dior.com/ko_kr/beauty/products/kr_dior-homme-cologne-F091955009.html?utm_source=openai))\n\n- **바닷바람 같은 향 — 조 말론 우드 세이지 앤 씨 솔트**  \n  소금기 어린 바다 향에 세이지의 우디함이 더해져, 해변 산책 같은 분위기를 내요. ([jomalone.co.kr](https://www.jomalone.co.kr/scents-of-adventure?utm_source=openai))\n\n- **허브와 초록 잎의 향 — 이솝 테싯 트루스**  \n  유자·바질·베티버 조합이라 상큼하면서도 풀잎처럼 차분해요. 달콤한 향이 부담스러운 분께 추천해요. ([kr.aesop.com](https://kr.aesop.com/kr/fragrance/fresh/tacit-truths-eau-de-parfum/FR41.html?utm_source=openai))\n\n- **상큼한 시트러스 플로럴 — 샤넬 샹스 오 땅드르?**  \n  아, 더 또렷하고 생기 있는 쪽을 원하면 **샹스 오 프레쉬**가 맞아요. 시트론으로 시작해 재스민과 우디 노트로 이어져요. ([chanel.com](https://www.chanel.com/us/fragrance/p/136150/chance-eau-fraiche-eau-de-parfum-spray/?utm_source=openai))\n\n**하나만 먼저 시향한다면:** 가장 깔끔한 시트러스는 디올, 바다 느낌은 조 말론, 초록 허브 느낌은 이솝부터 맡아보세요. 향은 피부에서 시간이 지나며 달라지니, 가능하면 매장에서 뿌린 뒤 잠깐 기다려보고 고르는 걸 추천해요.",
+  "google_aio": "여름철 덥고 습한 날씨에는 무겁고 달콤한 향보다 가볍고 산뜻하게 퍼지는 [강조 표시 시작] 시트러스, 아쿠아, 비누 계열의 향수 [강조 표시 끝] 가 잘 어울립니다. 취향에 따라 선택할 수 있는 대표적인 시원한 여름 향수 4가지를 추천합니다.\n\n- 조말론 우드 세이지 앤 씨 솔트 코롱\n\n  - 향의 특징: 바다 소금의 시원한 미네랄 노트와 흙내음이 감도는 세이지가 어우러진 자연스럽고 중성적인 향입니다.\n\n  - 추천 대상 : 인위적인 쿨링감보다 은은하고 차분한 바닷바람 느낌의 데일리 향수를 찾는 분께 적합합니다.\n\n  - 고려 사항: 코롱 등급이라 지속력이 짧은 편이므로 휴대용 공병에 담아 수시로 덧뿌리는 것이 좋습니다.\n\n- 아쿠아 디 파르마 미르토 디 파나레아 오 드 뚜왈렛\n\n  - 향의 특징: 상큼한 레몬·베르가못 시트러스에 바질과 바다 노트가 더해져 청량하고 쾌활한 지중해 휴양지를 떠올리게 합니다.\n\n  - 추천 대상 : 첫 분사부터 톡 쏘는 상쾌함과 맑고 깨끗한 비누 잔향을 동시에 느끼고 싶은 분께 추천합니다.\n\n  - 고려 사항: 시트러스 노트 특성상 초반의 상큼함은 빠르게 날아가고 은은한 아로마틱 잔향이 남습니다.\n\n- 메종 마르지엘라 레플리카 세일링 데이 오 드 뚜왈렛\n\n  - 향의 특징: 맑고 투명한 아쿠아틱 노트에 주니퍼와 알데하이드가 섞여 갓 샤워하고 나온 듯 시원한 물향을 구현했습니다.\n\n  - 추천 대상 : 한여름 무더위를 식혀줄 직관적이고 쿨한 마린·아쿠아 계열을 선호하는 분께 잘 맞습니다.\n\n  - 고려 사항: 전형적인 시원한 남자 스킨향(아쿠아 노트)에 가까워 호불호가 갈릴 수 있으므로 시향 후 구매를 권장합니다.\n\n- 바이레도 블랑쉬 오 드 퍼퓸\n\n  - 향의 특징: 깨끗한 알데하이드와 화이트 로즈, 머스크가 조화를 이루어 햇볕에 잘 마른 흰 셔츠나 세탁 비누 향이 납니다.\n\n  - 추천 대상 : 톡 쏘는 시트러스나 물향 대신 깔끔하고 포근한 비누향으로 청량감을 내고 싶은 분께 알맞습니다.\n\n  - 고려 사항: 오 드 퍼퓸이라 여름철에 과하게 뿌리면 다소 파우더리하고 답답하게 느껴질 수 있어 1~2회만 가볍게 뿌리는 것이 좋습니다.\n\n선호하시는 향의 계열(상큼한 시트러스, 시원한 물향, 깔끔한 비누향 등)이나 예산대를 알려주시면 취향에 더 잘 맞는 제품으로 좁혀서 추천해 드릴 수 있습니다.",
+  "naver_aitab": "여름에 뿌리기 좋은 시원한 향수로 **돌체앤가바나 라이트 블루**, **랄프로렌 폴로 블루**, **다비도프 쿨워터 맨**을 추천해요. 라이트 블루는 사과와 시트러스 향이, 폴로 블루는 오렌지와 베르가못 향이, 쿨워터 맨은 머스크 향이 특징입니다. [1, 2, 3]\n\n### 추천 여름 시원한 향수\n\n#### 에르메스 오 드 메르베이\n- [에르메스 오 드 메르베이 EDT 100ml 시원한여름향수 20대여자향수](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8865949994&tr=aitab)\n\n여름용으로 소개된 여성 향수입니다. 다만 제공된 상품 정보에는 구체적인 향 노트가 없어, 어떤 향이 나는지보다 **여름용 여성 향수**라는 점을 기준으로 고르기 좋아요. [4]\n\n#### 돌체앤가바나 라이트 블루\n- [돌체앤가바나 향수 라이트 블루 오드뚜왈렛 EDT](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=275405766&tr=aitab)\n\n처음 뿌렸을 때 **사과와 시트러스 향**이 느껴지고, 시간이 지나면 자스민과 대나무 향이 올라와요. 과일 향과 꽃 향이 어우러진 시원한 향을 원할 때 잘 맞습니다. [1]\n\n#### 아쿠아디파르마\n- [아쿠아디파르마 향수](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11839114956&tr=aitab)\n\n**시트러스와 아로마틱 계열**이 주요 향으로 표시된 여성 향수입니다. 다만 상품명에 구체적인 제품명이 없어, 구매 전 원하는 제품의 향 노트를 확인하는 편이 좋아요. [5]\n\n#### 랄프로렌 폴로 블루\n- [랄프로렌 폴로 블루 향수 오드뚜왈렛 EDT 125ml](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6219653305&tr=aitab)\n\n오렌지와 베르가못에 이어 **파인애플과 해초 향**이 올라와요. 과일 향으로 시작하지만 중간에 바다를 떠올리게 하는 향이 더해져, 상큼하면서도 짭조름한 느낌을 원할 때 잘 맞습니다. [2]\n\n#### 다비도프 쿨워터 맨\n- [다비도프 향수 쿨워터 맨 오드뚜왈렛 EDT 125ml](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=3041674287&tr=aitab)\n\n**머스크 계열**을 선호한다면 살펴볼 만해요. 상품 정보에는 구체적인 향 노트가 없어, 어떤 과일이나 바다 향이 나는지보다 머스크 향을 기준으로 고르기 좋습니다. [3]\n\n#### 아뜰리에페이 어바이트 오브 워터멜론\n- [아뜰리에페이 어바이트 오브 워터멜론 여름 향수 니치향수](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13155297757&tr=aitab)\n\n**꽃 향과 과일 향**이 어우러진 남녀 공용 향수입니다. 상품명에 수박이 들",
+  "naver_briefing": "여름에 뿌리기 좋은 시원한 향수는 시트러스, 그린, 아쿠아틱 계열처럼 산뜻하고 청량한 향이 적합하며, 개인의 취향에 따라 다양한 선택지가 있습니다.\n\n### 여름에 추천하는 시원한 향수 계열 및 제품[1] [8]\n\n| 향수 계열 | 추천 향수 예시 | 주요 특징 |\n|---|---|---|\n| 시트러스/그린 | 르 라보 베르가못 22 | 베르가못의 시원하고 쌉싸름한 시트러스가 중심이며, 아침 공기 같은 맑고 세련된 분위기를 줍니다. |\n| 아쿠아틱/솔트 | 조말론 우드 세이지 앤 씨 솔트 | 바다의 짠 기운과 세이지 허브향이 어우러져 과하지 않고 청량하여 데일리용으로 많이 추천됩니다. |\n| 클린 머스크 | 바이레도 블랑쉬 | 씻고 나온 듯한 비누향의 정석으로, 가볍고 깨끗한 인상을 주어 더운 날에도 무겁지 않습니다. |\n| 시트러스/트로피컬 | 크리드 버진 아일랜드 워터 | 라임과 베르가못으로 시원하게 시작하며 코코넛이 더해져 카리브해 휴양지 같은 이국적인 분위기를 연출합니다. |\n\n### 향수 선택 시 고려할 점\n\n*   향수의 시원함은 다양하게 표현되므로, 남들이 좋다는 향수보다는 본인이 가장 편안하고 기분 좋게 느끼는 시원함을 가진 향수를 선택하는 것이 중요합니다.[1]\n*   더운 날씨에는 향의 밀도가 높은 달콤하거나 묵직한 향보다는 시트러스, 그린, 아쿠아 계열처럼 산뜻한 향이 편안하게 느껴집니다.[7] [8]\n*   향수를 고를 때는 시향 직후의 첫 향뿐만 아니라 최소 2 \\~ 30분 이후의 잔향까지 확인하는 것이 좋습니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "chanel.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "scents.theablelab.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "glowpick.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "mohazi.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "harpersbazaar.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "marieclairekorea.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "boyupackaging.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "cher951.tistory.com",
+    "type": "blog",
+    "count": 2
+   }
+  ]
+ }
+}

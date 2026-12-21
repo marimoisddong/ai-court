@@ -1,0 +1,737 @@
+{
+ "key": "products-food-coffee",
+ "name": "커피",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "맛있는 캡슐 커피 추천해 줘",
+ "questionSlug": "food-coffee-best-capsule-coffee",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+   "slug": "스타벅스",
+   "name": "스타벅스",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 95.393,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.3438,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    69.817,
+    84.1491,
+    87.825,
+    95.393
+   ],
+   "rankTrend": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "49c3f6e1-d09f-4886-b1fa-b3a876f1962a",
+   "slug": "모모스커피",
+   "name": "모모스커피",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 79.9574,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    72.3007,
+    79.5994,
+    82.9312,
+    79.9574
+   ],
+   "rankTrend": [
+    1,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "7670f0b1-24a9-4863-8d9c-f62c06471549",
+   "slug": "프릳츠",
+   "name": "프릳츠",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 53.0255,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    51.6163,
+    58.8683,
+    53.1263,
+    53.0255
+   ],
+   "rankTrend": [
+    6,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "a176e399-6680-49aa-a3a1-7eb2b7d86e52",
+   "slug": "테라로사",
+   "name": "테라로사",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 52.4937,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    69.2775,
+    70.6292,
+    62.4694,
+    52.4937
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "4614f97a-397a-413d-9806-4eac052dd3bd",
+   "slug": "블루보틀",
+   "name": "블루보틀",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 47.8834,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.1958,
+    49.4384,
+    51.9035,
+    47.8834
+   ],
+   "rankTrend": [
+    7,
+    7,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "b557293f-367b-434c-88a3-cf06f963bd3d",
+   "slug": "메가커피",
+   "name": "메가커피",
+   "rank": 6,
+   "previousRank": 11,
+   "score": 47.6112,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.9781,
+    34.2812,
+    40.9588,
+    47.6112
+   ],
+   "rankTrend": [
+    13,
+    13,
+    11,
+    6
+   ]
+  },
+  {
+   "id": "2c441e63-29f9-4098-ad0e-30a228c02e07",
+   "slug": "컴포즈커피",
+   "name": "컴포즈커피",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 44.4018,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.7866,
+    39.4695,
+    44.1109,
+    44.4018
+   ],
+   "rankTrend": [
+    9,
+    10,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "95b567ab-34d1-4b2f-b2a5-2f2cd18cb6da",
+   "slug": "brazil-cerrado-coffee-bean",
+   "name": "Brazil Cerrado coffee bean",
+   "rank": 8,
+   "previousRank": 14,
+   "score": 43.8718,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.5176,
+    39.406,
+    35.4056,
+    43.8718
+   ],
+   "rankTrend": [
+    16,
+    11,
+    14,
+    8
+   ]
+  },
+  {
+   "id": "bb9c7389-9e93-49a4-b96a-eb55ef57467c",
+   "slug": "아르페지오",
+   "name": "아르페지오",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 41.3091,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    56.1576,
+    55.3362,
+    45.5883,
+    41.3091
+   ],
+   "rankTrend": [
+    4,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "f2b34170-f75c-4921-8d0a-320bf7d81f71",
+   "slug": "illy-coffee-brand",
+   "name": "illy",
+   "rank": 10,
+   "previousRank": 6,
+   "score": 39.5562,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.3125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    55.3146,
+    51.9006,
+    45.6229,
+    39.5562
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "3c38f914-20d7-43b2-ac0b-59aa49cd15a6",
+   "slug": "bacha-coffee",
+   "name": "Bacha Coffee",
+   "rank": 11,
+   "previousRank": 18,
+   "score": 38.7827,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.7187,
+    29.0969,
+    31.9152,
+    38.7827
+   ],
+   "rankTrend": [
+    15,
+    17,
+    18,
+    11
+   ]
+  },
+  {
+   "id": "6636af1b-6b17-4381-8a90-6824e01978b3",
+   "slug": "네스프레소-볼루토",
+   "name": "네스프레소 볼루토",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 38.285,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    46.0721,
+    48.1657,
+    44.1037,
+    38.285
+   ],
+   "rankTrend": [
+    8,
+    8,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "a07d6819-1ceb-4a02-ac8f-af1dd20cb9bf",
+   "slug": "폴바셋",
+   "name": "폴바셋",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 37.2736,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    33.8331,
+    32.6655,
+    37.6433,
+    37.2736
+   ],
+   "rankTrend": [
+    12,
+    15,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "7f4b58ab-d1b0-45bf-ba2b-b446546ce442",
+   "slug": "브라질",
+   "name": "브라질",
+   "rank": 14,
+   "previousRank": 8,
+   "score": 34.25,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.9414,
+    39.5,
+    45.25,
+    34.25
+   ],
+   "rankTrend": [
+    11,
+    9,
+    8,
+    14
+   ]
+  },
+  {
+   "id": "01af4036-3539-44e9-beb7-7a7c11163619",
+   "slug": "스타벅스-하우스-블렌드",
+   "name": "스타벅스 하우스 블렌드",
+   "rank": 15,
+   "previousRank": 29,
+   "score": 32.4367,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.6423,
+    19.5868,
+    20.9704,
+    32.4367
+   ],
+   "rankTrend": [
+    154,
+    33,
+    29,
+    15
+   ]
+  },
+  {
+   "id": "c506f564-d68b-40d9-ac82-7a31b524e116",
+   "slug": "illy-classico-coffee-product",
+   "name": "illy Classico coffee product",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 31.4017,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    24.466,
+    31.899,
+    37.8961,
+    31.4017
+   ],
+   "rankTrend": [
+    21,
+    16,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "485d9aaa-266c-4347-9aad-e96075548ba7",
+   "slug": "nespresso-2",
+   "name": "Nespresso",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 30.7598,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    35.1051,
+    35.4471,
+    32.887,
+    30.7598
+   ],
+   "rankTrend": [
+    10,
+    12,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "8c70ec1f-7452-4020-bce1-5a6d659dd5f2",
+   "slug": "투썸",
+   "name": "투썸",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 27.5038,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6725,
+    25.0643,
+    27.2743,
+    27.5038
+   ],
+   "rankTrend": [
+    20,
+    19,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "3143ea8b-dda9-4f50-9727-af6cacf64201",
+   "slug": "맥심-모카골드-마일드",
+   "name": "맥심 모카골드 마일드",
+   "rank": 19,
+   "previousRank": 20,
+   "score": 27.1883,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.062,
+    24.9406,
+    27.1883,
+    27.1883
+   ],
+   "rankTrend": [
+    23,
+    20,
+    20,
+    19
+   ]
+  },
+  {
+   "id": "3b74d75f-ecb3-4e0d-8913-0c4b3a2b2441",
+   "slug": "브라운체리-꼬숩-하우스-블렌드",
+   "name": "브라운체리 꼬숩 하우스 블렌드",
+   "rank": 20,
+   "previousRank": 26,
+   "score": 26.3815,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4967,
+    10.6236,
+    21.478,
+    26.3815
+   ],
+   "rankTrend": [
+    53,
+    68,
+    26,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "머신 종류와 취향에 따라 고르는 게 좋아요. 아래는 최근 자료에서 많이 언급된 제품들을 정리한 것입니다.\n\n**1. 네스프레소 버츄오(Vertuo) 머신을 쓴다면**\n- **Melozio(멜로지오)**: 해외 리뷰 여러 곳이 가장 무난한 데일리 커피로 꼽습니다. 미디엄 로스트에 곡물 같은 단맛이 있고, 큰 머그잔에 채워 블랙이나 우유를 섞어 마시기 좋다는 평가입니다.\n- **Vertuo Intenso(인텐소)**: 진하고 강한 맛을 원하면 고강도 머그 커피용으로 추천되는 제품입니다.\n- 국내에서도 버츄오 라인은 회전 추출 방식이라 풍성한 크레마와 부드러운 목넘김을 원하는 사람에게 유리하다는 설명이 있습니다.\n\n**2. 네스프레소 오리지널(Original) 머신을 쓴다면**\n- **Volluto(볼루토)**: 가볍고 달콤한 에스프레소를 원하면 좋습니다. 가벼운 오리지널 에스프레소를 찾는 사람에게 적합하다고 소개됩니다.\n- **Ispirazione Napoli(이스피라지오네 나폴리)**: 오리지널 라인 중 강도 수치가 가장 높은 편이라 진한 맛을 원하면 고려해 볼 만합니다.\n- **Livanto(리반토)**: 라떼를 자주 마신다면 라떼용 캡슐로 가장 많이 추천되는 제품입니다.\n- **스타벅스 하우스 블렌드**: 매장 맛을 집에서 즐기고 싶은 분께 인기가 많습니다. 국내 쿠팡 순위 기사에서도 자주 언급됩니다.\n\n**3. 가성비 호환 캡슐(서드파티)**\n- **Peet's Coffee 바리에티 팩**: 해외 리뷰에서 맛 면에서 최고로 꼽히는 제품으로 소개됩니다.\n- **Bestpresso 바리에티 팩**: 가격 대비 성능이 좋다는 평가입니다. 캡슐 한 개당 약 0.32달러 수준이라고 합니다.\n- **Café Bustelo**: 우유를 넣는 음료나 진한 커피를 즐기는 분께 맞습니다.\n- 국내에서는 커피비(50캡슐 대용량)나 폴바셋 시그니처 블렌드 호환 캡슐이 가성비 제품으로 많이 언급됩니다.\n\n**4. 디카페인, 돌체구스토 등 기타**\n- **디카페인**: 오리지널 Volluto 디카페인이 있고, 해외에서는 Intenso 디카페인도 많이 추천됩니다.\n- **돌체구스토**: 블랙 아메리카노용 캡슐이 1만 원대에 많이 팔리고 있습니다.\n\n**참고할 점**\n- 가장 중요한 건 **본인 머신과 맞는 규격**입니다. 버츄오와 오리지널 캡슐은 서로 호환되지 않습니다.\n- 맛은 개인차가 커서, 처음에는 **바리에티 팩**으로 여러 개를 먼저 맛보고 고르는 방법을 추천합니다.\n- 가격은 자료마다 차이가 있고 수시로 바뀌니, 구매 전에 확인하세요.\n\n어떤 머신을 쓰고 계신지(네스프레소 오리지널, 버츄오, 돌체구스토 등), 그리고 주로 블랙으로 드시는지 라떼로 드시는지 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "사용 중이신 **커피 머신 브랜드(네스프레소 오리지널/버츄오, 일리, 돌체구스토 등)**에 따라 호환되는 캡슐이 다릅니다. 가장 대중적인 **네스프레소(오리지널/버츄오)**와 **일리** 머신을 기준을 바탕으로, 취향별로 가장 평이 좋은 인기 캡슐들을 추천해 드립니다.\n\n---\n\n### 1. 네스프레소 (Nespresso)\n\n#### [오리지널 머신용 추천]\n*   **아르페지오 (Arpeggio) - *강렬하고 묵직한 맛***\n    *   네스프레소 베스트셀러 부동의 1위입니다. 코코아 향과 강한 로스팅 향이 어우러져 우유를 섞어 라떼로 만들어 먹어도 커피 맛이 진하게 살아납니다.\n*   **볼루토 (Voluto) - *부드럽고 고소한 맛***\n    *   산미가 적고 비스킷 향과 달콤한 과일 향이 은은하게 감도는 부드러운 커피입니다. 쓴맛이 적은 연한 아메리카노나 에스프레소를 선호하시는 분들께 좋습니다.\n*   **스타벅스 하우스 블렌드 (Starbucks House Blend) - *카페의 대중적인 맛***\n    *   마트나 온라인에서 쉽게 구할 수 있는 호환/제휴 캡슐로, 캐러멜과 견과류 향이 조화로워 누구나 호불호 없이 마시기 좋습니다.\n\n#### [버츄오 머신용 추천]\n*   **스토미오 (Stormio) - *풍부하고 진한 대용량***\n    *   머그 크기(230ml)로 추출되는 대용량 캡슐 중 가장 인기가 많습니다. 우디향과 스파이시향이 묵직하게 다가와 아침에 마시기 좋습니다.\n*   **더블 에스프레소 돌체 (Double Espresso Dolce) - *다양한 활용도***\n    *   산뜻하면서도 부드러운 더블샷(80ml) 캡슐입니다. 아메리카노, 아이스 커피, 라떼 어디에 넣어도 잘 어울립니다.\n\n---\n\n### 2. 일리 (illy) — *네스프레소 오리지널 호환 가능*\n\n일리 머신을 쓰시거나 네스프레소 오리지널 머신에 일리 호환 캡슐을 넣는 분들에게 사랑받는 라인입니다.\n\n*   **클라시코 미디엄 (Classico) - *부드러움과 균형감***\n    *   일리 고유의 부드러움과 은은한 캐러멜 향이 특징입니다. 산미와 쓴맛이 과하지 않고 밸런스가 아주 좋아 일리 입문용으로 가장 추천합니다.\n*   **인텐소 다크 (Intenso) - *구수한 쓴맛과 바디감***\n    *   묵직하고 진한 바디감과 함께 구운 빵 같은 고소함, 약간의 카카오 향이 느껴집니다. 진한 아메리카노나 라떼를 좋아하는 분들에게 제격입니다.\n*   **아라비카 셀렉션 과테말라 (Guatemala) - *고소함과 풍부한 풍미***\n    *   특유의 단맛과 풍부한 아로마가 일품입니다. 일리 라인업 중에서도 고소한 맛을 좋아하는 한국인 입맛에 잘 맞는다는 평이 많습니다.\n\n---\n\n### 💡 선택 가이드 요약\n*   **진하고 쌉싸름한 라떼나 진한 아메리카노**를 좋아한다면 👉 **네스프레소 아르페지오 / 일리 인텐소 다크**\n*   **산미 없이 부드럽고 고소한 스타일**을 좋아한다면 👉 **네스프레소 볼루토 / 일리 클",
+  "chatgpt": "머신 종류에 따라 캡슐이 달라서 **네스프레소 오리지널인지 버츄오인지** 먼저 확인해 주세요. 맛으로 고르자면:\n\n- **진하고 초콜릿처럼 쌉싸름한 맛:** 아르페지오 — 크리미하고 코코아 향이 있어요. ([nespresso.com](https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/capsule-recommendation?utm_source=openai))  \n- **부드럽고 달콤한 맛:** 볼루토 — 비스킷·과일 향에 은은한 산미가 특징이에요. ([nespresso.com](https://www.nespresso.com/pro/kr/ko/story/coffeeNmachine/capsule-recommendation?utm_source=openai))  \n- **아메리카노로 편하게 마실 맛(버츄오):** 멜로지오 — 고소한 곡물·비스킷 풍미가 부드러워요. ([nespresso.com](https://www.nespresso.com/kr/ko/order/capsules/vertuo/melozio-vertuo-coffee?utm_source=openai))  \n- **라테용으로 진한 맛(버츄오):** 더블 에스프레소 스쿠로 — 스모키하고 코코아 풍미가 강한 편이에요. ([nespresso.com](https://www.nespresso.com/kr/ko/order/capsules/vertuo?msockid=2b15a1b7d3976e44113db7c6d28e6ffc&utm_source=openai))  \n\n처음이면 **아르페지오와 볼루토를 하나씩** 사서 취향을 비교해 보세요. 머신 모델명 알려주시면 그 기계에 맞는 캡슐로 더 딱 맞게 골라드릴게요.",
+  "google_aio": "가장 대중적이고 호불호가 적은 [강조 표시 시작] 네스프레소 아르페지오\n\n캡슐 커피는 사용하시는 머신 규격(네스프레소 오리지널, 버츄오, 돌체구스토 등)과 선호하는 원두의 맛(고소함, 진한 바디감, 산미)에 따라 만족도가 크게 달라집니다. 가장 많이 사용되는 네스프레소 오리지널 규격 기준의 인기 제품들을 맛의 특징별로 정리했습니다.\n\n## 진하고 고소한 맛 (아메리카노·라떼 추천)\n\n- : 코코아 향과 진하고 크리미한 바디감이 특징으로, 산미가 적고 고소해 아이스 아메리카노와 라떼 모두에 잘 어울리는 스테디셀러입니다.\n\n- [스타벅스] : 견과류와 코코아의 고소한 풍미가 균형 있게 잡혀 있어 매일 부담 없이 마시기 좋은 데일리 캡슐입니다.\n\n## 화사한 산미와 깔끔한 맛\n\n- [일리] 커피 캡슐 10개입 5종(네스프레소 호환)(택1) : 일리 라인업 중 특히 '에티오피아' 캡슐은 자스민과 시트러스의 은은하고 화사한 산미가 살아있어 스페셜티 카페 스타일의 깔끔한 커피를 원할 때 적합합니다.\n\n- 네스프레소 정품 캡슐 커피 카프리치오: 섬세한 산미와 담백한 곡물 향이 조화를 이루어 묵직하고 쓴맛보다 가볍고 산뜻한 에스프레소를 선호하는 분께 알맞습니다.\n\n## 달콤한 밀크 베리에이션 (돌체구스토 호환)\n\n- , 16개입, 1개: 에스프레소 캡슐과 우유 캡슐이 함께 구성되어 별도의 우유 거품기 없이도 간편하게 달콤하고 부드러운 카푸치노를 즐길 수 있습니다.\n\n제품명 | 호환 규격 | 맛의 특징 | 추천 음용법\n\n네스프레소 아르페지오 | 네스프레소 오리지널 | 진한 바디감, 코코아향, 낮은 산미 | 아이스 아메리카노, 카페라떼\n\n스타벅스 하우스 블렌드 | 네스프레소 오리지널 | 견과류·코코아의 고소함, 균형 잡힌 맛 | 데일리 아메리카노\n\n일리 캡슐 (에티오피아 등) | 네스프레소 오리지널 | 화사한 꽃·과일 산미, 깔끔한 여운 | 따뜻한 아메리카노\n\n네스프레소 카프리치오 | 네스프레소 오리지널 | 섬세한 산미, 담백한 곡물 노트 | 에스프레소, 롱고\n\n돌체구스토 카푸치노 | 돌체구스토 | 부드러운 우유 거품, 달콤한 맛 | 카푸치노\n\n더 정확한 추천을 위해 알려주시면 맞춰서 골라드릴게요:\n\n- 사용 중인 커피 머신 규격 (네스프레소 오리지널, 버츄오, 돌체구스토, 일리 등)\n\n- 선호하는 맛의 방향 (고소하고 묵직한 맛 vs 산뜻한 산미 vs 디카페인)\n\n- 주로 마시는 레시피 (아메리카노 vs 우유를 넣은 라떼)",
+  "naver_aitab": "네스프레소 오리지널 머신을 쓰신다면 **볼루토**와 **마일드 셀렉션**을 추천해요. 볼루토는 아메리카노용이고, 마일드 셀렉션은 여러 맛을 골라 마실 수 있는 구성입니다. [1, 2]\n\n### 스타벅스 네스프레소 캡슐\n\n#### 스타벅스 네스프레소 캡슐 대표 5종 세트\n- [[슈퍼적립]스타벅스 네스프레소 캡슐 대표5종2세트(하우스 리스트레토 파이크 에스프 토피넛)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10503912668&tr=aitab)\n\n하우스, 리스트레토, 파이크, 에스프레소, 토피넛을 한 번에 맛볼 수 있는 구성이에요. **토피넛**처럼 향이 뚜렷한 캡슐도 들어 있어, 평소 좋아하는 커피 향을 기준으로 취향을 찾기 좋아요. [3]\n\n### 네스프레소 오리지널 전용 캡슐\n\n#### 볼루토 아르페지오\n- [네스프레소 오리지널 캡슐커피 볼루토 아르페지오 외](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8437606849&tr=aitab)\n\n볼루토는 **아메리카노용**으로, 진한 에스프레소보다 부드럽게 마시고 싶을 때 고르기 좋아요. [1]\n\n#### 마일드 셀렉션\n- [네스프레소 오리지널 캡슐커피 마일드 셀렉션(40캡슐)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8494971785&tr=aitab)\n\n**40캡슐 구성**이라 한 가지 맛만 사기 부담스러울 때 좋아요. 여러 맛을 마셔보고 가장 잘 맞는 캡슐을 고르기 좋습니다. [2]\n\n### 호환 캡슐 추천: 카누·스타벅스\n\n#### 카누 네스프레소 호환 캡슐: 바닐라\n- [[네스프레소 전용] 카누 네스프레소 호환캡슐](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13823240402&tr=aitab)\n\n**바닐라 향**을 좋아한다면 카누 바닐라가 잘 맞아요. 10개입 구성이라 처음 맛보는 향이라면 소량으로 시도하기 좋습니다. [4]\n\n#### 카누 네스프레소 호환 캡슐: 디카페인\n- [[네스프레소 전용] 카누 네스프레소 호환캡슐](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13346262455&tr=aitab)\n\n**카페인을 피하고 싶다면** 카누 디카페인 아메리카노가 잘 맞아요. 10개입 구성입니다. [5]\n\n#### 스타벅스 네스프레소 호환 캡슐: 하우스블렌드\n- [스타벅스 네스프레소 캡슐 호환 커피 하우스블렌드 외 16종](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9488679456&tr=aitab)\n\n**하우스블렌드**는 아메리카노용으로, 스타벅스 커피 맛을 네스프레소 오리지널 머신에서 즐기고 싶을 때 고르기 좋아요. [6]\n\n### 돌체구스토 호환 캡슐\n\n#### 스타벅스 돌체구스토 캡슐\n- [스",
+  "naver_briefing": "맛있는 캡슐 커피를 추천받으실 때는 사용하시는 커피 머신의 종류와 선호하는 맛의 특징(산미, 쓴맛, 고소함 등)을 고려하시는 것이 좋습니다.\n\n### 캡슐 커피 추천 종류 및 특징[1] [2]\n\n| 커피 종류 | 추천 대상 | 주요 특징 |\n|---|---|---|\n| 스타벅스 하우스 블렌드 | 무난하고 고소한 아메리카노 선호 시 | 고소하고 묵직한 맛으로 실패가 적음 |\n| 아르페지오 | 쓴맛과 크리미한 질감 선호 시 | 진한 코코아향이 나며 강하면서도 깔끔한 맛 |\n| 오리진 콜롬비아 | 적절한 산미와 과일향 선호 시 | 와이니한 산미와 붉은 과일향이 특징 |\n| 씨즌커피 파운데이션 | 산미 없이 고소하고 깔끔한 맛 선호 시 | 고소하고 진한 크레마가 잘 나오며 산미가 적음 |\n\n### 캡슐 커피 선택 시 고려 사항\n\n*   캡슐 머신은 다양한 맛을 기분에 따라 골라 마시는 재미가 있어 여러 맛을 즐기고 싶은 분께 적합합니다.[3]\n*   캡슐 커피의 1개당 가격은 브랜드와 구매처에 따라 다르며, 일리, 네스프레소, 돌체구스토 모두 약 700원 내외이나, 매일 여러 잔을 마실 경우 비용 부담이 있을 수 있습니다.[3]\n*   네스프레소 버츄오 캡슐 중에서는 더블 에스프레소 키아로가 고소한 라떼용으로 추천되며, 멜로지오 디카페인은 호불호 없이 좋은 맛으로 언급됩니다.[5]\n*   캡슐 커피 머신을 선택할 때는 물통이나 캡슐 통이 분리되어 청소 및 관리가 편리한지 확인하는 것이 좋습니다.[6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "ggha.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "browncherry.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "browncherry.co.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "blog.alacartemall.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "browncherry.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "cafegrade.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

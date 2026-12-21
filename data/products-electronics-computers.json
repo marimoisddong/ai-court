@@ -1,0 +1,747 @@
+{
+ "key": "products-electronics-computers",
+ "name": "컴퓨터 및 노트북",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "대학생 노트북 추천해 줘",
+ "questionSlug": "electronics-computers-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "cfe59b1f-d76c-4c2b-8dca-f5508a9c211c",
+   "slug": "lg-그램",
+   "name": "LG 그램",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 71.6932,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.1786,
+    "gemini": 0.2143,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    76.8213,
+    79.5496,
+    72.8117,
+    71.6932
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "118f2f53-5344-4456-8703-91492a3eb9fb",
+   "slug": "레노버-아이디어패드-슬림3",
+   "name": "레노버 아이디어패드 슬림3",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 68.2004,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.25,
+    "gemini": 0.3214,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    64.9342,
+    55.3791,
+    64.1283,
+    68.2004
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "9be7680b-0374-4644-837d-8a20cb1d8b85",
+   "slug": "lenovo-thinkpad-x1-carbon-2",
+   "name": "Lenovo ThinkPad X1 Carbon",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 45.7057,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.25,
+    "gemini": 0.1786,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.3227,
+    40.2987,
+    46.6892,
+    45.7057
+   ],
+   "rankTrend": [
+    16,
+    6,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "4ece2e5f-f53a-437d-bfcf-a5f48c3eca7e",
+   "slug": "lenovo-loq-15-2",
+   "name": "Lenovo LOQ 15",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 44.9663,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.2143,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    47.6844,
+    47.6914,
+    37.1354,
+    44.9663
+   ],
+   "rankTrend": [
+    4,
+    4,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "2720754e-a604-4ee5-8299-74304b8b27ef",
+   "slug": "레노버-loq-시리즈",
+   "name": "레노버 LOQ 시리즈",
+   "rank": 5,
+   "previousRank": 3,
+   "score": 44.4673,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.25,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    47.8053,
+    49.3467,
+    49.4206,
+    44.4673
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "fecd1cf7-6fff-4560-992b-b53643623f46",
+   "slug": "베이직북14",
+   "name": "베이직북14",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 43.2582,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2143,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    36.422,
+    44.2037,
+    45.4228,
+    43.2582
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "1bef5860-735f-4d45-a901-31da373d3c30",
+   "slug": "hp-victus-15",
+   "name": "HP Victus 15",
+   "rank": 7,
+   "previousRank": 14,
+   "score": 38.189,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    26.897,
+    23.7208,
+    28.5294,
+    38.189
+   ],
+   "rankTrend": [
+    12,
+    18,
+    14,
+    7
+   ]
+  },
+  {
+   "id": "0c718852-fb1f-41ee-b34e-470cacb57c46",
+   "slug": "삼성-갤럭시북-계열",
+   "name": "삼성 갤럭시북 계열",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 35.9611,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2143,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.2873,
+    35.4096,
+    35.4828,
+    35.9611
+   ],
+   "rankTrend": [
+    10,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "1d36892c-b08a-43a9-8c3e-9f5d697406fe",
+   "slug": "macbook-pro-m5-pro",
+   "name": "MacBook Pro M5 Pro",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 34.8578,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.0316,
+    33.7326,
+    34.8578,
+    34.8578
+   ],
+   "rankTrend": [
+    13,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "3e5c011d-8623-45e2-a4d4-185464b26dae",
+   "slug": "apple-macbook-air",
+   "name": "Apple MacBook Air",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 32.7621,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1506,
+    34.133,
+    31.0327,
+    32.7621
+   ],
+   "rankTrend": [
+    23,
+    9,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "dce65c77-bb9b-49ef-89eb-5e80fa473e16",
+   "slug": "macbook-air-m5-13형",
+   "name": "MacBook Air M5 13형",
+   "rank": 11,
+   "previousRank": 7,
+   "score": 32.5366,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.5658,
+    35.8036,
+    36.4378,
+    32.5366
+   ],
+   "rankTrend": [
+    14,
+    7,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "d0c73d6c-5948-4d3b-bf25-fca7a5a61136",
+   "slug": "lg-그램-14",
+   "name": "LG 그램 14",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 29.9792,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    21.353,
+    24.4658,
+    31.3355,
+    29.9792
+   ],
+   "rankTrend": [
+    22,
+    17,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "eaca9c09-bdd8-49df-b643-84effbc902a1",
+   "slug": "hp-오멘-16",
+   "name": "HP 오멘 16",
+   "rank": 13,
+   "previousRank": 23,
+   "score": 29.6503,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    11.5678,
+    13.4177,
+    20.6074,
+    29.6503
+   ],
+   "rankTrend": [
+    57,
+    39,
+    23,
+    13
+   ]
+  },
+  {
+   "id": "8a99f9d6-16dc-4418-bf66-c932f4e57fee",
+   "slug": "beelink-eq14",
+   "name": "Beelink EQ14",
+   "rank": 14,
+   "previousRank": 18,
+   "score": 29.4973,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2528,
+    25.7476,
+    25.713,
+    29.4973
+   ],
+   "rankTrend": [
+    19,
+    15,
+    18,
+    14
+   ]
+  },
+  {
+   "id": "140f1eb6-88c0-48b1-a17b-fb5bdb1db97f",
+   "slug": "asus-tuf-시리즈",
+   "name": "ASUS TUF 시리즈",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 28.9393,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.8924,
+    28.3551,
+    30.8208,
+    28.9393
+   ],
+   "rankTrend": [
+    8,
+    14,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "68d4e1be-b442-4c0c-a5ae-d8c2309e9d23",
+   "slug": "레노버-loq-15ahp11",
+   "name": "레노버 LOQ 15AHP11",
+   "rank": 16,
+   "previousRank": 20,
+   "score": 28.0834,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    16.0353,
+    16.9196,
+    23.1696,
+    28.0834
+   ],
+   "rankTrend": [
+    33,
+    26,
+    20,
+    16
+   ]
+  },
+  {
+   "id": "02e8afdc-17da-4fd0-80da-1ccb3d5eb956",
+   "slug": "apple-macbook-air-13-15인치-m3-m4",
+   "name": "Apple MacBook Air 13/15인치 (M3/M4)",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 28.0351,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.6649,
+    25.2048,
+    25.7236,
+    28.0351
+   ],
+   "rankTrend": [
+    9,
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "42431ab6-a592-41ed-b02d-d98af234026a",
+   "slug": "삼성-갤럭시북4",
+   "name": "삼성 갤럭시북4",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 25.2062,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    27.4819,
+    22.2671,
+    25.8949,
+    25.2062
+   ],
+   "rankTrend": [
+    11,
+    20,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "812b8db7-2263-4537-a58e-1ce7fcff2221",
+   "slug": "레노버-아이디어패드-slim-5",
+   "name": "레노버 아이디어패드 Slim 5",
+   "rank": 19,
+   "previousRank": 13,
+   "score": 22.2859,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.3109,
+    29.2666,
+    29.8442,
+    22.2859
+   ],
+   "rankTrend": [
+    7,
+    12,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "b1eba3db-24b0-45ba-bcc7-1897b41f084c",
+   "slug": "삼성전자-올인원-pro-dm970aga-시리즈",
+   "name": "삼성전자 올인원 Pro (DM970AGA 시리즈)",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 22.1489,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1926,
+    23.494,
+    23.494,
+    22.1489
+   ],
+   "rankTrend": [
+    26,
+    19,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "대학생 노트북은 예산, 전공, 휴대성 기준으로 고르면 됩니다. 아래는 최근 후기와 추천 글을 바탕으로 정리한 것이며, 가격은 시점에 따라 달라서 구매 전에 확인이 필요합니다.\n\n**1. 예산 100만 원 이하 (가성비)**\n- **레노버 아이디어패드 슬림 3**: 과제, 인강, 줌 정도라면 가장 무난합니다. 80만원대에 16GB 램과 고성능 CPU를 챙긴 가성비 끝판이라는 평가가 있습니다.\n- **삼성 갤럭시북4**: AS와 휴대성, 갤럭시 폰 연동을 중시한다면 좋습니다. 알루미늄 몸체, 국내 AS, 갤럭시 폰 연동이 강점으로 꼽힙니다.\n- **베이직스 베이직북 14**: 윈도우 설치가 부담스러운 초보자에게 맞습니다. 69만원대, 윈도우 탑재 모델로 소개됩니다.\n\n**2. 100만~150만 원대 (대부분 전공 커버)**\n- **삼성 갤럭시북 15 (북4 계열)**: 여러 추천 글에서 대학생 기본형으로 꼽힙니다. 다나와 최저 130만 원대에서 대학생에게 필요한 스펙을 빠짐없이 갖췄다는 평가가 있습니다. 같은 제품의 가격이 글마다 달라 확인이 필요합니다.\n- **LG 그램 14**: 가볍고 배터리가 오래 가서 통학이나 이동이 많은 학생에게 맞습니다. 온라인 수업과 과제용으로 적합하다는 평가입니다.\n\n**3. 전공별 추천**\n- **문과, 사회계열**: 그램이나 갤럭시북처럼 가볍고 배터리가 긴 모델이 무난합니다.\n- **공대, 코딩**: 레노버 V15 G5(i5-13420H, 16GB)는 파이썬, VS Code, 가벼운 포토샵 작업에 여유가 있다고 소개됩니다. 타이핑이 많다면 튼튼한 내구성과 우수한 키보드를 가진 씽크패드 X1 Carbon도 후보입니다.\n- **설계, 그래픽**: ASUS TUF Gaming A14가 설계/그래픽 작업용을 찾을 때 휴대성까지 고려하면 좋은 선택으로 소개됩니다.\n- **영상 편집, 3D 작업**: 맥북 프로 M4 Pro가 대안이 적다는 평가가 많습니다. 영상 편집이 업인 사람이라면 맥북 프로 M4 Pro 외에 마땅한 대안이 없다고 봅니다.\n- **도서관 위주 사용**: 맥북 에어 13이 자주 언급됩니다. 팬 소음이 없어 도서관에서 쓰기 좋다는 평가가 있고, 교육 할인 혜택이 붙는 경우도 있으니 구매 시점의 혜택을 확인하세요.\n\n**4. 구매 전 체크 포인트**\n- **CPU**: 웹서핑과 문서 작업이 전부라면 Core 5 120U나 Core Ultra 5면 충분하고, 멀티태스킹이 잦으면 Core Ultra 7을 보는 것이 좋습니다.\n- **저장 공간**: 일부 저가 모델은 저장장치가 256GB인 경우가 있으므로 용량을 꼭 확인하세요.\n- **무게와 배터리**: 매일 들고 다닌다면 1.5kg 이하, 배터리 사용 시간이 긴 모델을 고르는 편이 편합니다.\n\n전공, 예산, 주로 쓰는 프로그램(게임, 영상 편집, 코딩 등)을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "대학생 노트북은 **전공, 예산, 그리고 학교를 오갈 때의 휴대성(무게)**에 따라 선택지가 완전히 달라집니다. \n\n현재 가장 인기 있고 후회 없는 선택지를 용도 및 스타일별로 정리해 드릴게요.\n\n---\n\n### 1. 가성비 & 무난한 올라운드형 (문과, 상경계, 가벼운 과제용)\n*예산: 70만 원 ~ 100만 원대 / 무난한 성능과 합리적인 가격*\n\n* **레노버 아이디어패드 Slim3 시리즈 (예: Slim3 15 또는 16 라인업)**\n  * **특징:** 100만 원 이하 예산에서 가장 추천받는 베스트셀러입니다. \n  * **장점:** 넉넉한 16GB 램(RAM)과 512GB SSD 기본 탑재 모델이 많아 문서 작업, 인터넷 강의, 다중 창 띄우기 등의 멀티테스킹을 버벅임 없이 할 수 있습니다. 윈도우(OS) 포함 모델을 고르면 초기 설정도 편합니다.\n\n---\n\n### 2. 가벼움과 휴대성 최고조 (이동이 많은 대학생 추천)\n*예산: 130만 원 ~ 160만 원대 / 매일 백팩에 넣고 다니는 사람*\n\n* **LG전자 그램 (LG Gram 시리즈)**\n  * **특징:** \"어깨 건강을 지켜주는 노트북\"으로 유명합니다. \n  * **장점:** 15인치나 16인치의 대화면이면서도 무게가 매우 가볍습니다(약 1.1kg~1.3kg 대). 배터리 효율도 좋아 충전기를 안 들고 등교해도 하루 종일 버틸 수 있습니다. 가벼운 무게와 화면 크기가 중요할 때 최적입니다.\n* **애플 맥북 에어 (MacBook Air - M2 또는 최신 M3/M4 시리즈)**\n  * **특징:** 아이폰, 아이패드 등 애플 생태계를 쓰거나 문과·디자인·기획 계열 학생들에게 인기.\n  * **장점:** 압도적인 트랙패드 편의성, 예쁜 디자인, 무소음(팬리스 설계), 그리고 괴물 같은 배터리 타임이 장점입니다. 단, 윈도우 전용 프로그램(일부 대학 행정 프로그램, 사내망 등)을 꼭 써야 하는 학과라면 불편할 수 있으니 학과 특성을 확인해야 합니다.\n\n---\n\n### 3. 고성능 & 작업·게임 병행형 (공대, 건축, 디자인, 컴퓨터공학, 게이머)\n*예산: 150만 원 이상 / 무거운 프로그램이나 외장 그래픽 필요*\n\n* **게이밍 겸용 노트북 또는 고성능 크리에이터 북 (예: HP 오멘, 에이수스 TUF 또는 제니퍼/프로급 라인)**\n  * **특징:** 캐드(CAD), 3D 렌더링, 코딩, 영상 편집, 혹은 고사양 게임을 해야 하는 경우 필수입니다.\n  * **장점:** 외장 그래픽 카드(RTX 시리즈 등)와 고성능 프로세서가 탑재되어 무거운 프로그램을 원활하게 돌릴 수 있습니다.\n  * **단점:** 성능이 좋은 대신 노트북 무게가 무겁고(2kg 안팎) 충전기 무게도 묵직하며, 배터리가 빨리 닳는 편입니다.\n\n---\n\n💡 **구매 전 체크리스트 3가지!**\n1. **RAM(메모리)은 최소 16GB 이상**으로 가세요. 8GB는 요즘 크롬 창 몇 개만 띄워도 버거울 수 있습니다.\n2. **윈도우(OS) 포함 여부**를 꼭 확인하세요. '프리도스(FreeDOS)' 제",
+  "chatgpt": "예산·전공을 아직 모른다는 기준으로 고르면, **대부분의 대학생에게는 윈도우 노트북 14~16인치, RAM 16GB 이상, SSD 512GB** 구성이 무난해요.\n\n- **무난한 윈도우 선택:** 삼성 **갤럭시 북6** — 문서·강의·팀플용으로 두루 쓰기 좋아요. 갤럭시폰을 쓰면 기기 연동도 편리합니다. 구매할 땐 가능하면 **16GB RAM·512GB SSD** 구성을 고르세요. 기본형 모델과 사양이 다른 모델이 함께 판매되고 있어요. ([samsung.com](https://www.samsung.com/sec/galaxybook/all-galaxybook/?galaxybook=&utm_source=openai))\n- **가벼운 통학용:** **LG 그램 AI 2026** — 매일 들고 다니는 게 중요하다면 살펴볼 만해요. LG 안내 기준 기본 그램은 약 1.29kg, Pro는 약 1.2kg 구성이 있습니다. ([bestshop.lge.co.kr](https://bestshop.lge.co.kr/story/insight/benefit/IN10002001))\n- **아이폰·아이패드 사용자:** **MacBook Air M5** — Apple 기기를 이미 쓰고 있고, 전공 프로그램이 macOS에서 잘 돌아간다면 좋은 선택이에요. 13·15인치와 16GB 메모리 구성이 확인됩니다. 다만 학교에서 쓰는 프로그램이 윈도우 전용인지 먼저 확인하세요. ([apple.com](https://www.apple.com/kr/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/?utm_source=openai))\n\n**한 줄 추천:** 전공 특수 프로그램이 없다면 갤럭시 북6, 가벼움이 최우선이면 그램, 애플 기기를 이미 쓰면 MacBook Air를 우선 비교해 보세요. 디자인·영상·공학 전공이라면 필요한 프로그램에 따라 그래픽 성능이 달라져서 모델을 더 좁혀야 해요.\n\n예산과 전공, 원하는 화면 크기를 알려주시면 그 조건에 맞춰 **구체적인 모델로 2~3개** 골라드릴게요.",
+  "google_aio": "대학생 노트북은 [강조 표시 시작] 전공(문서·인강 위주 vs 코딩·3D·영상 편집)과 휴대성·예산\n\n## 가성비·문서/인강 위주\n\n- 레노버 아이디어패드 Slim 3: 약 1.55kg대 무게에 50만 원대 후반대로 거론되는 가성비 모델로, 과제·웹서핑·인강 중심으로 무난합니다.\n\n- ASUS 비보북 Go 15: 약 1.63kg대, 40만 원대 후반 수준으로 언급되는 입문용 모델입니다.\n\n- 국내 AS 접근성과 평점이 높은 편으로, 기본기 위주 대학생 노트북으로 자주 꼽힙니다.\n\n## 고성능·멀티태스킹/전문 작업용 (예산 여유 있을 때)\n\n- 갤럭시 북6 프로: 16인치(40.6cm)급 Copilot+ PC 라인업으로, Intel Core Ultra X7 프로세서(358H)·32GB RAM·1TB SSD 구성이 확인되며 배터리 효율과 작업 여유를 중시할 때 맞습니다 (samsung.com 기준 4,190,000원 _Za4ma8LoPKWmptQP5viUYA_31 ).\n\n- 삼성 갤럭시북6 울트라: 16인치급에 GeForce RTX 5070·64GB RAM 등 고사양 구성을 갖춘 모델로, 3D·영상·무거운 연산이 필요한 경우에 해당합니다 (컴퓨존 기준 7,780,000원 _Za4ma8LoPKWmptQP5viUYA_32 ).\n\n## 고르기 전 체크포인트\n\n- 전공 호환성: 공대·시뮬레이션·일부 국내 금융/관공서 프로그램은 Windows 환경이 편하고, 디자인·영상·미디어 계열은 디스플레이 색감과 작업 툴 환경을 함께 보는 편입니다 .\n\n- RAM·저장공간: 요즘은 브라우저 탭·문서·화상회의를 같이 띄우는 경우가 많아 16GB 이상을 여유 기준으로 잡는 게 무난합니다.\n\n- 리퍼·구형 모델 주의 : 초저가 리퍼 제품(예: CJ온스타일 HP 프로북 450 G7 리퍼 _Za4ma8LoPKWmptQP5viUYA_33 )은 예산은 아낄 수 있지만 세대 차이와 배터리 상태를 꼭 확인해야 합니다.\n\n2026년 기준 가성비·인강용 대학생 노트북 선정 기준과 실제 비교 포인트를 빠르게 훑어볼 수 있는 영상입니다:\n\n어떤 노트북이 맞을지 더 좁혀 볼까요? 전공이나 주 용도, 예산대, 선호하는 화면 크기·무게 를 알려주시면 후보를 추려 드릴게요.\n\n- 예산·용도별 추천 모델 2~3종 압축\n\n- RAM·SSD·OS(윈도우 포함 여부) 구성 비교\n\n- 전공 필수 프로그램 기준 호환성 체크",
+  "naver_aitab": "대학생용으로는 **베이직북 16**을 가성비 선택으로, **LG 그램북 14**를 휴대용으로, **맥북 에어 M3**를 애플 생태계에서 쓰기 좋은 선택으로 추천해요. 베이직북은 인강과 문서 작업에, 그램북은 강의실에 자주 들고 다니는 용도에, 맥북 에어는 가벼운 휴대성과 긴 배터리 시간을 중시할 때 잘 맞습니다. [1, 2, 3]\n\n### 가격대별 추천 노트북\n\n#### 저가형 (100만 원 미만)\n\n#### 베이직스 베이직북 16\n- [베이직스 노트북 베이직북 16인치 사무용 업무용 인강용 대학생 가벼운 8GB 256GB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11065832613&tr=aitab)\n\n**16인치 화면**으로 강의 자료를 보면서 필기하기 좋아요. 다만 무게가 1.6kg이라 매일 들고 다닌다면 가방에 넣었을 때 부담이 될 수 있어요. [1]\n\n#### LG전자 그램북 14\n- [LG전자 그램북 14 노트북 AI 인텔 코어5 가벼운 대학생 게이밍 인강 8GB 256GB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8523886424&tr=aitab)\n\n**1.29kg**으로 베이직북보다 가벼워 강의실과 도서관을 자주 오간다면 부담이 덜해요. 14인치 화면은 16인치보다 작지만, 세로로 더 긴 화면 비율이라 문서 읽기에 편합니다. [2, 1]\n\n#### 중가형 (130만 ~ 170만 원대)\n\n#### 삼성전자 갤럭시북5\n- [[혜택가 131만] 삼성전자 갤럭시북5 NT750XHW-A51A 대학생 사무용 노트북 U5 16GB 256GB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12705483829&tr=aitab)\n\n**15.6인치 화면과 16GB 메모리** 조합으로, 여러 강의 자료와 문서, 웹페이지를 동시에 띄워 놓고 작업하기 좋아요. 구매 후기에서는 화면 크기와 두께가 적당하다는 평가가 있었어요. [4, 5]\n\n#### Apple 맥북 에어 M3\n- [Apple 2024 맥북 에어 M3 13 스페이스 그레이 8GB 256GB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11843706255&tr=aitab)\n\n**1.24kg**으로 가볍고, 화면은 13.6인치입니다. 아이폰이나 아이패드를 함께 쓴다면 기기 간 연동이 편해요. 다만 이 구성은 메모리 8GB와 저장 공간 256GB이므로, 영상 편집이나 대용량 파일을 자주 다룬다면 용량을 더 확보하는 편이 좋아요. [3]\n\n#### LG전자 그램 16 올데이\n- [LG그램 16 올데이 16ZD90RU-GX54K 사무용 대학생 인강용 가벼운 노트북](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9701659162&tr=aitab)\n\n**1.199kg**으로 16인",
+  "naver_briefing": "대학생 노트북을 선택할 때는 휴대성, 배터리 수명, 그리고 주된 사용 목적에 맞는 성능을 고려하는 것이 중요합니다.\n\n### 대학생 노트북 선택 시 고려 사항\n*   휴대성과 화면 크기 균형이 좋은 LG 그램 시리즈는 캠퍼스 생활에 적합하며, 문서 작업이나 분할 화면 사용에 편리합니다.[10]\n*   삼성 갤럭시 북 시리즈는 국내 대학 환경에서 호환성이 뛰어나고, 갤럭시 스마트폰이나 태블릿을 사용하는 경우 생태계 연동의 편리함을 누릴 수 있습니다.[4]\n*   가성비를 중시한다면 100만 원 전후에서 16GB 메모리와 512GB 저장 공간을 갖춘 모델을 고려해 볼 수 있으며, AMD 라이젠 프로세서가 좋은 대안이 될 수 있습니다.[5] [6]\n*   노트북 구매 시에는 운영체제(OS) 포함 여부, 메모리 및 저장 공간의 확장성, 그리고 포트 구성 등을 꼼꼼히 확인하는 것이 좋습니다.[2]\n\n### 주요 추천 모델 비교[4] [10]\n| 모델/특징 | 주요 장점 | 추천 용도 |\n| :--- | :--- | :--- |\n| LG 그램 시리즈 | 초경량, 대화면, 긴 배터리 수명 | 강의, 문서 작업, 이동이 잦은 경우 |\n| 삼성 갤럭시 북 시리즈 | 갤럭시 생태계 연동성, 국내 호환성 우수 | 범용 문서 작업, 갤럭시 기기 사용자 |\n| 베이직북16 Pro 등 가성비 모델 | 16GB/512GB 구성, 합리적인 가격대 | 인강, 과제, 문서 작업 중심 |"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "dpg.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "content.shopping.naver.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "bestshop.lge.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "psref.lenovo.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "allogue.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

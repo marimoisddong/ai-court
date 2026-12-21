@@ -1,0 +1,752 @@
+{
+ "key": "products-baby-toys",
+ "name": "장난감",
+ "group": "베이비 및 키즈",
+ "root": "제품",
+ "question": "원목 장난감 유명한 브랜드 추천해 줘",
+ "questionSlug": "baby-toys-best-wooden-toys",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "5999146a-4789-4812-9506-2115e754c122",
+   "slug": "레고",
+   "name": "레고",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 120.1748,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.125,
+    "claude": 0.2813,
+    "gemini": 0.2813,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    116.614,
+    117.8283,
+    113.673,
+    120.1748
+   ],
+   "rankTrend": [
+    1,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "56af00fd-b15e-41ea-b6af-62e4c8bc790e",
+   "slug": "스마트베어-튤립-사운드북",
+   "name": "스마트베어 튤립 사운드북",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 115.8656,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.2188,
+    "gemini": 0.2813,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    116.3644,
+    121.1538,
+    116.2259,
+    115.8656
+   ],
+   "rankTrend": [
+    2,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "4dada018-b6f5-4fe8-8637-e4171bb13be5",
+   "slug": "피셔프라이스",
+   "name": "피셔프라이스",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 87.9139,
+   "mentionRate": 0.151,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.1875,
+    "gemini": 0.2188,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    96.7807,
+    97.7647,
+    91.8655,
+    87.9139
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "c97ed280-3484-418f-8fd4-e6858fed011d",
+   "slug": "플랜토이즈-plantoys",
+   "name": "플랜토이즈 (PlanToys)",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 75.2179,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    68.4293,
+    72.6608,
+    71.1941,
+    75.2179
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "e210ccd0-a8e7-49f2-944c-76f049e2c973",
+   "slug": "하페",
+   "name": "하페",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 75.1932,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    74.4331,
+    79.4803,
+    71.9722,
+    75.1932
+   ],
+   "rankTrend": [
+    5,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "394d3d40-7b45-4c5d-996c-285a83fc9993",
+   "slug": "레고-듀플로-lego-duplo",
+   "name": "레고 듀플로 (LEGO Duplo)",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 69.6869,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.0625,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    80.2755,
+    78.2279,
+    78.0905,
+    69.6869
+   ],
+   "rankTrend": [
+    4,
+    5,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "c8e999b4-7436-4aba-8cf9-d917b86ba0fa",
+   "slug": "블루래빗",
+   "name": "블루래빗",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 55.1561,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    46.4615,
+    55.9735,
+    58.4914,
+    55.1561
+   ],
+   "rankTrend": [
+    10,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "4ab92839-0c11-4866-bff4-025c6cadee19",
+   "slug": "타이니-러브-모빌",
+   "name": "타이니 러브 모빌",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 53.0519,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    58.5313,
+    60.052,
+    56.401,
+    53.0519
+   ],
+   "rankTrend": [
+    7,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "86937e9a-fc8e-47a0-a0c8-eaa688f8d21b",
+   "slug": "grimm-s-그림스",
+   "name": "Grimm’s (그림스)",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 50.3447,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.5165,
+    46.3363,
+    49.6432,
+    50.3447
+   ],
+   "rankTrend": [
+    13,
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "c8b0a789-1858-4b58-8ac2-494241a74b3a",
+   "slug": "숲소리",
+   "name": "숲소리",
+   "rank": 10,
+   "previousRank": 12,
+   "score": 45.5452,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    50.9816,
+    49.7799,
+    45.804,
+    45.5452
+   ],
+   "rankTrend": [
+    8,
+    10,
+    12,
+    10
+   ]
+  },
+  {
+   "id": "385c3d64-b680-44b7-9d3e-eb586c166663",
+   "slug": "코니스-에듀테이블",
+   "name": "코니스 에듀테이블",
+   "rank": 11,
+   "previousRank": 19,
+   "score": 44.7827,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.114,
+    41.3059,
+    35.7367,
+    44.7827
+   ],
+   "rankTrend": [
+    14,
+    12,
+    19,
+    11
+   ]
+  },
+  {
+   "id": "482b4141-201f-4304-850e-e4f6bdf3ae72",
+   "slug": "다이소",
+   "name": "다이소",
+   "rank": 12,
+   "previousRank": 9,
+   "score": 41.4718,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.6461,
+    49.9161,
+    52.3029,
+    41.4718
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "bbc6718c-f6b9-4089-8088-a47f07b8dfd3",
+   "slug": "brio",
+   "name": "Brio",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 39.6688,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.3228,
+    35.9889,
+    39.5438,
+    39.6688
+   ],
+   "rankTrend": [
+    23,
+    19,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "d596b81a-5185-41e3-8af6-24f34dbf9055",
+   "slug": "하베브릭스",
+   "name": "하베브릭스",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 38.6659,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    36.1231,
+    40.2612,
+    45.4274,
+    38.6659
+   ],
+   "rankTrend": [
+    15,
+    13,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "b5b54de2-914b-4987-a024-2e9f247dba9f",
+   "slug": "오볼",
+   "name": "오볼",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 36.8309,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.2085,
+    35.4111,
+    36.51,
+    36.8309
+   ],
+   "rankTrend": [
+    21,
+    20,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "038123c3-012f-4371-b925-a7b032a07af5",
+   "slug": "멜리사-더그",
+   "name": "멜리사 & 더그",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 35.72,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.814,
+    40.1258,
+    35.9713,
+    35.72
+   ],
+   "rankTrend": [
+    12,
+    14,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "4cfcafd4-66b3-42e6-8bec-f8c56a17bf6e",
+   "slug": "lego-building-system",
+   "name": "LEGO building system",
+   "rank": 17,
+   "previousRank": 23,
+   "score": 34.8559,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.5681,
+    36.8382,
+    30.2309,
+    34.8559
+   ],
+   "rankTrend": [
+    20,
+    17,
+    23,
+    17
+   ]
+  },
+  {
+   "id": "8e470177-a2ed-4452-9dd6-7f93132fbded",
+   "slug": "꼬꼬맘",
+   "name": "꼬꼬맘",
+   "rank": 18,
+   "previousRank": 15,
+   "score": 34.2982,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    26.0521,
+    37.5146,
+    38.1617,
+    34.2982
+   ],
+   "rankTrend": [
+    26,
+    16,
+    15,
+    18
+   ]
+  },
+  {
+   "id": "406e1d7a-f9fd-4f26-8fe2-7f08475ec9e3",
+   "slug": "그림스-빅레인보우",
+   "name": "그림스 빅레인보우",
+   "rank": 19,
+   "previousRank": 29,
+   "score": 33.0315,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0307,
+    11.0723,
+    24.8003,
+    33.0315
+   ],
+   "rankTrend": [
+    96,
+    62,
+    29,
+    19
+   ]
+  },
+  {
+   "id": "e1c5b981-3b6a-4cda-8798-3449b9f061ca",
+   "slug": "타이니러브",
+   "name": "타이니러브",
+   "rank": 20,
+   "previousRank": 11,
+   "score": 32.1479,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    45.2956,
+    37.8428,
+    46.6711,
+    32.1479
+   ],
+   "rankTrend": [
+    11,
+    15,
+    11,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "원목 장난감은 유럽 브랜드가 오래 강세를 보였고, 국내에서도 좋은 제품이 많습니다. 제가 찾아본 자료를 바탕으로 정리했어요.\n\n**해외 브랜드**\n- **Brio(브리오)**: 스웨덴 브랜드로 1884년에 시작됐고, 원목 기차 세트로 특히 유명합니다. Brio emerged in 1884 in Sweden.\n- **Hape(하페)**: 독일 브랜드로 교육적인 요소와 품질에 강점이 있습니다. 1986년 설립된 것으로 소개되어 있습니다.\n- **PlanToys(플랜토이즈)**: 태국 브랜드로 친환경 소재와 아이의 발달을 중시하는 제품으로 알려져 있습니다.\n- **Melissa & Doug(멜리사앤더그)**: 미국 브랜드로 소꿉놀이 세트, 퍼즐 보드, 블록 등 상상 놀이용 제품이 많습니다. 색감이 밝고 디자인이 재미있다는 평가가 많습니다.\n- **Janod(자노드)**: 프랑스 브랜드로, 마롱글라세 파리 같은 수입 쇼핑몰에서 원목 놀이 제품을 만날 수 있습니다. 원목 밸런스 놀이 같은 제품이 대표적입니다.\n- **Vilac(빌락)**: 프랑스 브랜드로 원목 미니카와 퍼즐 세트로 알려져 있습니다.\n\n**국내 브랜드**\n- **숲소리**: 돌 전후 아이들이 많이 쓰는 원목 교구 브랜드입니다. 천연 원목 소재라 구강기 아기에게 많이 고르고, 가성비가 좋다는 평이 많습니다.\n- **발도르프**: 원목 교구로 창의력 놀이에 많이 쓰이는 브랜드입니다. 자석 블록(스틱오, 메가맥타일즈 등)과 함께 자주 언급됩니다.\n- **오롯이(Orosy)**: 원목 아기·유아 장난감 전문 브랜드로, 탱그램 퍼즐, 차곡 블록, 도형 실꿰기 같은 제품이 있습니다.\n\n**고르는 팁**\n- 아기(0~3세)라면 숲소리처럼 구강기 안전 소재와 천연 마감을 확인하세요.\n- 놀이 확장성을 원하면 Brio나 Hape처럼 세트 구성이 다양한 브랜드가 좋습니다.\n- 도료 안전 인증(KC 인증 등)이 있는지 구매 전 확인하는 것이 안전합니다.\n\n참고로 검색 결과의 가격이나 판매 정보는 시점에 따라 달라질 수 있으니, 구매 전 공식 쇼핑몰이나 판매처에서 최신 정보를 확인해 보시길 권합니다. 특정 연령이나 용도(교구, 자동차, 소꿉놀이 등)를 알려주시면 더 맞춤형으로 골라 드릴게요.",
+  "gemini": "원목 장난감은 아이의 촉감 발달과 정서적 안정에 도움을 주고, 유행을 타지 않아 오래 쓸 수 있다는 장점이 있습니다. 부모들 사이에서 선호도가 높고 유명한 원목 장난감 브랜드들을 철학과 특징에 따라 몇 가지 카테고리로 나누어 추천해 드립니다.\n\n---\n\n### 1. 발도르프 & 열린 놀이 (Open-ended Play) 계열\n정답이 정해져 있지 않고 아이의 상상력에 따라 무궁무진하게 활용할 수 있어 최근 가장 인기 있는 브랜드들입니다.\n\n*   **그림스 (Grimm's - 독일)**\n    *   **특징:** 영롱하고 부드러운 파스텔톤 및 무지개 색감의 원목 교구로 유명합니다. 나무의 결(나이루)과 질감이 그대로 살아있어 손에 닿는 느낌이 좋습니다.\n    *   **대표 제품:** 레인보우 아치 (무지개 터널), 세미서클 등\n*   **그라팟 (Grapat - 스페인)**\n    *   **특징:** 자연 친화적인 수제 원목 인형과 조각들로 구성된 브랜드입니다. 주로 역할놀이나 수 세기, 색깔 분류 놀이에 좋습니다.\n    *   **대표 제품:** 닌스 (모자가 있는 작은 나무 인형 세트)\n*   **오스타이머 (Ostheimer - 독일)**\n    *   **특징:** 장인의 손길로 하나하나 깎아 만들고 물감으로 채색한 피규어 브랜드입니다. 동화 속에서 튀어나온 듯한 따뜻하고 빈티지한 감성이 특징입니다.\n    *   **대표 제품:** 동물 피규어, 나무, 사람 인형 등\n\n### 2. 프리미엄 역할놀이 & 교구 계열\n아기자기한 소품이나 주방놀이, 정교한 수공예 완구를 찾을 때 추천하는 브랜드입니다.\n\n*   **텐더리프 토이즈 (Tender Leaf Toys - 영국)**\n    *   **특징:** 영국의 자연주의 지향 브랜드로, 인도네시아산 천연 고무나무를 사용하여 수작업으로 제작합니다. 디자인이 감각적이고 디테일이 살아있어 아이들과 부모 모두에게 인기가 많습니다.\n    *   **대표 제품:** 주방놀이 소품, 티세트, 화장대 놀이 등\n*   **하바 (Haba - 독일)**\n    *   **특징:** 오랜 전통을 지닌 독일의 대표적인 유아 완구 브랜드로, 안전성이 매우 뛰어나고 아이들의 발달 단계에 맞춘 교구가 많습니다.\n    *   **대표 제품:** 원목 블록, 치어링(소리 나는 장난감), 보드게임 등\n*   **플랜토이즈 (PlanToys - 태국/글로벌)**\n    *   **특징:** 화학 처리를 하지 않은 방부 고무나무를 사용하고, 유기농 염료와 무독성 수성 물감을 사용하는 친환경 대표 브랜드입니다. 가성비와 안전성을 모두 잡았습니다.\n    *   **대표 제품:** 의사놀이 세트, 욕실/주방놀이 장난감\n\n### 3. 전통적인 블록 & 가베 계열\n공간 지능과 수학적 사고를 키워주는 데 좋은 클래식한 브랜드입니다.\n\n*   **하페 (Hape - 독일/스위스)**\n    *   **특징:** 세계에서 가장 큰 목재 장난감 브랜드 중 하나로, 대중적이면서도 튼튼한 내구성을 자랑합니다. 가격대가 비교적 합",
+  "chatgpt": "원목 장난감으로 유명하고 국내에서도 비교적 찾아보기 쉬운 브랜드를 꼽으면 이 정도예요.\n\n- **플랜토이즈(PlanToys)** — 첫 원목 장난감으로 무난해요. 딸랑이·도형 끼우기부터 주방놀이, 자동차까지 제품군이 넓고, 고무나무를 재활용해 태국에서 만든다고 소개합니다. ([plantoys.com](https://www.plantoys.com/pages/history?utm_source=openai))\n- **하페(Hape)** — 색감이 밝고 놀이 종류가 다양해요. 악기·기차·역할놀이 완구를 함께 보기 좋습니다. 독일에서 시작한 브랜드예요. ([toys.hape.com](https://toys.hape.com/pages/about-us?utm_source=openai))\n- **그림스(GRIMM’S)** — 무지개 블록, 쌓기·균형놀이처럼 아이가 자유롭게 쓰는 개방형 놀잇감으로 유명해요. 가격대는 높은 편이지만 오래 두고 놀 제품을 찾을 때 좋아요. 독일·유럽에서 제작한다고 안내합니다. ([grimms.eu](https://www.grimms.eu/en/pages/we-are-grimms?utm_source=openai))\n- **오스타이머(Ostheimer)** — 동물·사람·나무 피규어가 대표적이에요. 자연스러운 형태의 인형으로 동물농장이나 이야기 놀이를 꾸미기 좋습니다. ([ostheimer.de](https://www.ostheimer.de/en/pages/https-www-ostheimer-de-en-more-about-ostheimer-original-ostheimer?utm_source=openai))\n- **헤로스(HEROS)** — 블록이나 조립 장난감을 찾을 때 살펴볼 만해요. 국내 유통처에서는 컬러 원목 블록과 조립 완구를 대표 제품으로 소개합니다. ([koreaheros.com](https://www.koreaheros.com/brand.html?utm_source=openai))\n\n**간단히 고르면:** 첫 장난감은 플랜토이즈, 다양한 기능·놀이를 원하면 하페, 오래 쓰는 블록은 그림스, 동물 피규어는 오스타이머를 추천해요. 한국에서는 정토이즈에서 그림스·오스타이머·헤로스 등 여러 브랜드를 함께 볼 수 있습니다. ([jungtoys.com](https://www.jungtoys.com/?utm_source=openai))\n\n구매 전에는 제품별 **권장 연령, 작은 부품·자석 여부, KC 인증 표시**를 확인하세요. 아이 나이와 예산을 알려주시면 그에 맞춰 제품군까지 좁혀드릴게요.",
+  "google_aio": "원목 장난감은 놀이 스타일과 안전 기준에 따라 유명한 대표 브랜드가 나뉩니다. 국내외에서 가장 인지도 높고 선호도가 높은 브랜드들을 특징별로 정리해 드립니다.\n\n## 1. 국내 대표 친환경 무도장 브랜드\n\n- 숲소리 (Soopsori)\n\n  - 특징. 페인트나 화학 코팅 없이 천연 오일로만 마감하여 나무 본연의 색과 향이 살아있습니다.\n\n  - 추천 대상. 장난감을 입에 넣는 구강기 영아(돌 전후)의 첫 원목 교구로 가장 인기가 많습니다.\n\n## 2. 발도르프 & 오픈엔드(열린 놀이) 교구 브랜드\n\n정해진 규칙 없이 아이의 상상력에 따라 블록, 인형, 소품 등을 자유롭게 조합해 노는 유럽 프리미엄 브랜드입니다.\n\n- 그림스 (Grimm's)\n\n  - 특징. 독일 브랜드로, 무지개 교구와 다양한 색감의 원목 블록이 대표적입니다. 무독성 수성 염료를 사용해 나무결이 은은하게 비치는 것이 매력입니다.\n\n- 그라팟 (Grapat)\n\n  - 특징. 스페인 브랜드로, 표정이 없는 원목 인형(닌스)과 만다라 조각 등 감성적이고 자유로운 역할놀이와 패턴 놀이에 특화되어 있습니다.\n\n- 오스타이머 (Ostheimer)\n\n  - 특징. 독일의 수작업 원목 피규어 브랜드로, 동물과 자연물 피규어의 따뜻한 질감과 디테일이 뛰어나 소장 가치가 높습니다.\n\n## 3. 역할놀이 및 종합 원목 완구 브랜드\n\n주방놀이, 기차놀이, 퍼즐, 악기 등 구체적인 테마가 있는 장난감을 찾으실 때 좋습니다.\n\n- 하페 (Hape)\n\n  - 특징. 독일 브랜드로 신생아 딸랑이부터 주방놀이, 악기, 기차놀이까지 라인업이 매우 넓고 내구성이 탄탄합니다.\n\n- 브리오 (BRIO)\n\n  - 특징. 스웨덴 왕실 납품 브랜드로 유명한 원목 기차놀이의 대명사입니다. 레일과 기차 호환성이 뛰어나 확장하기 좋습니다.\n\n- 플랜토이즈 (PlanToys)\n\n  - 특징. 태국의 친환경 원목 완구 브랜드로, 수명을 다한 고무나무를 재활용해 만들며 걸음마 장난감이나 소꿉놀이 소품이 유명합니다.\n\n- 르토이반 (Le Toy Van) & 에이치비카펜트리\n\n  - 특징. 인형의 집, 마켓놀이, 주방놀이 등 인테리어 효과가 뛰어난 큼직한 역할놀이 가구형 장난감으로 인기가 높습니다.\n\n## 💡 브랜드 선택 팁\n\n- 구강기 아기 (6~18개월): 도색이 없는 숲소리나 코팅이 안전한 하페, 플랜토이즈를 추천합니다.\n\n- 창의력·쌓기 놀이 (24개월 이상): 조각이 다양하고 확장이 쉬운 그림스, 그라팟 같은 발도르프 교구가 오래 활용하기 좋습니다.\n\n- 역할놀이·기차놀이 (36개월 이상): 테마가 확실한 브리오, 르토이반 , 하페 제품이 아이들의 몰입도를 높여줍니다.\n\n아이의 연령(개월 수)과 선호하는 놀이 유형(블록 쌓기, 주방·역할놀이, 기차·자동차 등) 을 알려주시면, 딱 맞는 구체적인 제품 모델까지 추천해 드릴게요.",
+  "naver_aitab": "원목 장난감 브랜드로는 **숲소리, 브랜드B, 피카비**를 추천해요. 숲소리는 블록, 브랜드B는 원목 롤러코스터, 피카비는 몬테소리 교구를 살펴볼 만합니다. [1, 2, 3]\n\n### 숲소리 대표 제품\n- [숲소리 블럭 천연블럭 66P 원목블럭장난감 원목장난감 원목퍼즐 원목교구 원목블럭](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5846609864&tr=aitab)\n\n블록을 쌓고 모양을 맞추는 놀이에 좋아요. **66개 조각**으로 구성돼 있고, 최소 사용 연령은 12개월입니다. [1]\n\n#### 브랜드B 대표 제품\n- [브랜드B 제니쥬 원목 롤러코스터 유아 아기 장난감 소근육 발달 놀이 교구](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=355865663&tr=aitab)\n\n공을 굴리며 **문제 해결력과 집중력**을 기르는 놀이에 어울려요. 최소 사용 연령은 12개월입니다. [2]\n\n#### 피카비 대표 제품\n- [피카비 플레이키트 Growth 2 (16-18개월) 7개구성 몬테소리교구 아기장난감 돌 선물](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12274740290&tr=aitab)\n\n**16 ~ 18개월 아이**를 위한 성장 단계별 교구예요. 7개 구성으로, 최소 사용 연령은 3개월입니다. [3]\n\n#### 아카시아봉봉 대표 제품\n- [아카시아봉봉 돌아기장난감 소근육발달 아기 원목 장난감 기차 도형끼우기](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7230599913&tr=aitab)\n\n**기차 모양에 도형을 끼우는** 놀이로, 손가락을 움직이는 소근육 발달에 초점을 둔 제품이에요. 최소 사용 연령은 36개월입니다. [4]\n\n#### 무쉬 대표 제품\n- [무쉬 아기 도형 끼우기 원목 스태커 퍼즐 놀이 장난감](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12907885757&tr=aitab)\n\n**도형을 쌓아 올리는** 놀이 장난감이에요. 최소 사용 연령은 24개월입니다. [5]\n\n### 그 외 추천 원목 장난감\n- [숲소리 블럭 영유아블럭 22P 원목블럭장난감 원목장난감 원목퍼즐 원목교구 원목블럭](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4658284467&tr=aitab)\n- [boby 몬테소리 교구 원목 2in1 넣기 박스 서랍 가베 아기 유아 장난감 소근육](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5953028264&tr=aitab)\n- [숲소리 장난감자동차 도형자동차 3종 원목블럭장난감 원목장난감 원목퍼즐 원목교구 원목블럭](https://product.shopping.naver.co",
+  "naver_briefing": "원목 장난감으로 유명한 브랜드로는 숲소리, 하페, 플랜토이즈(PlanToys), Grimm’s(그림스), 텐더리프 토이즈 등이 언급되고 있습니다.[1] [2]\n\n### 원목 장난감 브랜드 특징 비교[1] [2]\n\n| 브랜드 | 주요 특징 | 관련 제품/정보 |\n|---|---|---|\n| 숲소리 | 친환경 원목 장난감 지향, 안전성 강조 | 두더지 가족찾기 (46,400원), 15개월 이상 권장 |\n| 하페 | 원목 장난감으로 유명, 마감 깔끔 | 주방놀이 (베이직 모델 128,000원) |\n| 플랜토이즈 (PlanToys) | 함께 언급된 브랜드 중 하나 | - |\n| Grimm’s (그림스) | 함께 언급된 브랜드 중 하나 | - |\n| 텐더리프 토이즈 | 영국 설립, 상상력과 창의력 자극하는 교육적 제품 | - |\n\n### 기타 원목/교육용 장난감 정보\n* 고려베이비는 원목 소재 완구를 주로 만들며, 소근육 발달에 도움이 되는 제품들이 있습니다.[3] [6]\n* 이케아의 릴라보(LILLABO) 시리즈는 원목 기찻길로 알려져 있으며, 기본 세트부터 추가 구매가 가능합니다.[5] [8]\n* 원목 장난감은 물에 오래 닿으면 변형될 수 있으므로 젖은 천으로 닦고 바로 말려주는 관리가 필요합니다.[6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "ihomechinabuy.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 5
+   },
+   {
+    "domain": "jungtoys.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ibabynews.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "lifeforoneday.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   },
+   {
+    "domain": "shopping.naver.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "jungtoys.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kca.go.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "oxfordtoy.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ibabynews.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "jungtoys.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "lifeforoneday.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "jungtoys.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "ibabynews.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "ihomechinabuy.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

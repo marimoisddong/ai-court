@@ -1,0 +1,710 @@
+{
+ "key": "products-baby-dolls",
+ "name": "인형 및 피규어",
+ "group": "베이비 및 키즈",
+ "root": "제품",
+ "question": "아이 역할놀이용 인형 추천해 줘",
+ "questionSlug": "baby-dolls-best-roleplay-doll",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "df325b6e-4450-4f0b-b07b-51d339f813d5",
+   "slug": "sanrio-characters",
+   "name": "Sanrio characters",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 95.3362,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.3125,
+    "claude": 0.1875,
+    "gemini": 0.3438,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    55.7061,
+    71.7537,
+    86.6427,
+    95.3362
+   ],
+   "rankTrend": [
+    5,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "d9631a27-9e47-46e9-8dea-51cc24f561c1",
+   "slug": "젤리캣",
+   "name": "젤리캣",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 89.9265,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.2813,
+    "gemini": 0.3125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    104.7603,
+    88.3482,
+    80.9214,
+    89.9265
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "1fc40ed6-8259-4464-984c-666f3360c9ab",
+   "slug": "팝마트",
+   "name": "팝마트",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 84.6076,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.2813,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    69.7985,
+    69.775,
+    72.7151,
+    84.6076
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "6d2ef495-252c-4ba4-ad99-bfb5895dc9ec",
+   "slug": "포켓몬",
+   "name": "포켓몬",
+   "rank": 4,
+   "previousRank": 7,
+   "score": 70.6596,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.1563,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    50.7627,
+    54.3199,
+    54.3877,
+    70.6596
+   ],
+   "rankTrend": [
+    8,
+    7,
+    7,
+    4
+   ]
+  },
+  {
+   "id": "4139a34f-14a0-4d15-9c26-68f87eded3b4",
+   "slug": "good-smile-company",
+   "name": "Good Smile Company",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 64.1242,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    61.2593,
+    60.5154,
+    59.6203,
+    64.1242
+   ],
+   "rankTrend": [
+    4,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "e1e13b60-1b94-4a4d-8b3a-a89997870c29",
+   "slug": "캐치-티니핑",
+   "name": "캐치! 티니핑",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 63.6571,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    42.4305,
+    56.0248,
+    53.5669,
+    63.6571
+   ],
+   "rankTrend": [
+    10,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "e47a9683-0054-4391-853a-9ca82dce81f6",
+   "slug": "banpresto",
+   "name": "Banpresto",
+   "rank": 7,
+   "previousRank": 4,
+   "score": 58.0297,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.0121,
+    68.3245,
+    64.3394,
+    58.0297
+   ],
+   "rankTrend": [
+    3,
+    4,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "5ec367f6-9c25-4b51-ae4e-274781b561d0",
+   "slug": "라부부",
+   "name": "라부부",
+   "rank": 8,
+   "previousRank": 5,
+   "score": 56.0112,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.9967,
+    44.0617,
+    59.9108,
+    56.0112
+   ],
+   "rankTrend": [
+    7,
+    10,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "5d7e3533-a831-4eaf-a21d-9f0ba1c25872",
+   "slug": "barbie-fashion-doll-line",
+   "name": "Barbie fashion doll line",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 45.2264,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    55.5144,
+    53.6119,
+    47.265,
+    45.2264
+   ],
+   "rankTrend": [
+    6,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "c7903cea-5fb7-43fb-be27-acfddfd4ba77",
+   "slug": "반다이",
+   "name": "반다이",
+   "rank": 10,
+   "previousRank": 12,
+   "score": 43.9575,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.5602,
+    35.3089,
+    39.4276,
+    43.9575
+   ],
+   "rankTrend": [
+    11,
+    13,
+    12,
+    10
+   ]
+  },
+  {
+   "id": "7fa9039a-95d3-44b2-b4a9-f8bbc12f9468",
+   "slug": "바비-패셔니스타",
+   "name": "바비 패셔니스타",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 43.5688,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.0345,
+    41.3593,
+    39.9987,
+    43.5688
+   ],
+   "rankTrend": [
+    15,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "8de84408-ed07-4385-a4c6-74a96c148db7",
+   "slug": "매텔",
+   "name": "매텔",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 40.5666,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.9943,
+    44.6395,
+    43.1533,
+    40.5666
+   ],
+   "rankTrend": [
+    9,
+    9,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "482b4141-201f-4304-850e-e4f6bdf3ae72",
+   "slug": "다이소",
+   "name": "다이소",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 36.3271,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.277,
+    21.064,
+    34.1662,
+    36.3271
+   ],
+   "rankTrend": [
+    46,
+    29,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "d4b7cfbc-7937-4b92-8fa5-351c6fbf8146",
+   "slug": "쿠로미",
+   "name": "쿠로미",
+   "rank": 14,
+   "previousRank": 19,
+   "score": 34.8667,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.3125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.9696,
+    31.9065,
+    30.342,
+    34.8667
+   ],
+   "rankTrend": [
+    12,
+    15,
+    19,
+    14
+   ]
+  },
+  {
+   "id": "4b35d277-cd4f-4092-bb7f-f319968ea976",
+   "slug": "hot-toys",
+   "name": "Hot Toys",
+   "rank": 15,
+   "previousRank": 21,
+   "score": 34.1732,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    25.79,
+    28.6369,
+    29.6058,
+    34.1732
+   ],
+   "rankTrend": [
+    21,
+    18,
+    21,
+    15
+   ]
+  },
+  {
+   "id": "c2af98d2-7971-4c36-95fc-1bddeb05caad",
+   "slug": "시나모롤",
+   "name": "시나모롤",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 33.5416,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.3125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.4592,
+    35.6132,
+    32.7363,
+    33.5416
+   ],
+   "rankTrend": [
+    13,
+    12,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "aaa39145-4ea1-43d9-8560-62547bdad476",
+   "slug": "마이멜로디",
+   "name": "마이멜로디",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 33.1609,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0393,
+    22.5974,
+    33.7512,
+    33.1609
+   ],
+   "rankTrend": [
+    28,
+    23,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "13eaedcc-4c8b-4ed9-bb98-cf96a480f49e",
+   "slug": "taito",
+   "name": "Taito",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 32.2648,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.9662,
+    28.2311,
+    33.6724,
+    32.2648
+   ],
+   "rankTrend": [
+    29,
+    19,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "28419bac-4be6-49ee-a576-8b1e49efc2d6",
+   "slug": "nendoroid",
+   "name": "Nendoroid",
+   "rank": 19,
+   "previousRank": 13,
+   "score": 32.1387,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.0387,
+    29.9835,
+    36.5927,
+    32.1387
+   ],
+   "rankTrend": [
+    20,
+    17,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "a98cc528-5067-402d-b127-cf050fa44ff8",
+   "slug": "monster-high-2",
+   "name": "Monster High",
+   "rank": 20,
+   "previousRank": 22,
+   "score": 31.738,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3487,
+    25.0591,
+    26.8165,
+    31.738
+   ],
+   "rankTrend": [
+    27,
+    21,
+    22,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "나이와 취향에 따라 고를 수 있도록 연령대별로 정리했습니다. 검색 결과는 대부분 판매 블로그와 쇼핑 정보 사이트의 글이라, 가격과 재고는 구매 전에 직접 확인하시는 게 좋습니다.\n\n**1. 돌 전후 (0~2세): 애착 인형과 간단한 돌봄 놀이**\n- 콩순이 시리즈의 '어부바 콩콩이' 인형세트는 14개월 아기가 애착 인형으로 고르고 역할놀이에도 잘 맞았다는 후기가 있습니다. 돌~두돌 아동의 역할놀이와 애착인형 선호를 가진 부모님께 추천합니다.\n- 라마즈 애벌레처럼 딸랑이 기능이 있는 애착 인형도 인기 순위권에 올라 있습니다. 1등 젤리캣, 2등 라마즈 애벌레, 3등 아기코끼리 코야 순으로 소개되었습니다.\n- 한 살 무렵에는 품에 안거나 들고 다니는 놀이부터 인형에게 말을 걸고 돌보는 역할놀이까지 이어질 수 있다는 점을 참고하세요.\n\n**2. 만 3~5세: 병원·주방·코디 놀이**\n- 콩순이 병원놀이 세트는 만 3-7세 여아에게 인기 높은 안전 인증 역할놀이 교구로 소개되어 있고, 가격대는 약 3.5~6만원입니다.\n- 주방 놀이 세트는 주방에서 본 행동을 흉내 내는 역할놀이의 기반이 됩니다.\n- 백설공주 미미 인형 세트는 3세부터는 미미 인형처럼 큰 조립과 역할놀이가 가능하고, 자석 코디 인형은 작은 부품이 있어 4세 이상을 권장합니다.\n\n**3. 만 4~7세: 공주·인형집 이야기 놀이**\n- 디즈니 라푼젤 타워 플레이 세트는 머리 빗기, 티파티, 요리, 잠자리까지 하나의 장난감으로 다양한 하루를 만들어 낼 수 있습니다.\n- 인형집은 티니핑·키앤비·콩지래빗·자노드·키드크래프트 등 여러 브랜드가 있고, 인형 크기, 놀이 공간, 문 구조와 가족 세트 구성을 기준으로 비교하면 좋습니다.\n- 캐릭터 인형을 좋아하면 반다이 포켓몬/짱구 캐릭터 인형(약 3~6만원)도 많이 고릅니다.\n\n**4. 초등 저학년: 캐릭터와 미니 세트**\n- 티니핑이나 산리오 캐릭터 인형은 아이가 좋아하는 캐릭터에 맞춰 인형, 요술봉, 역할놀이 세트까지 선택지가 넓습니다.\n- 헬로키티 미미 애플하우스는 초등 저학년 아이에게 인기 있었다는 후기가 있습니다.\n\n**고를 때 체크할 점**\n- 작은 부품이 있는 제품은 나이 표시를 꼭 확인하세요.\n- 세탁 가능 여부는 아기용 인형일수록 중요합니다.\n- 캐릭터 제품은 아이가 이미 좋아하는 캐릭터인지 먼저 확인하면 실패가 적습니다.\n\n아이의 **나이, 성별(또는 좋아하는 캐릭터), 예산**을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "아이의 **연령과 성향**에 따라 역할놀이 인형의 종류가 아주 다양합니다. 아이가 가장 흥미를 느끼고 잘 가지고 놀 만한 대표적인 인형들을 유형별로 추천해 드릴게요.\n\n---\n\n### 1. 애착과 돌봄(재우기·먹이기)을 좋아하는 아이용 — **아기 인형 (베이비돌)**\n엄마 아빠가 동생을 돌보는 모습을 보고 흉내 내거나, 인형을 토닥여 재우는 등 **정서적 교감과 사회성**을 기르는 데 좋습니다.\n* **미미월드 / 토이트론 (달님이 포근한 아기방 등):** \n  * 국내 유아들이 가장 친숙해하는 브랜드로, 아기 인형과 함께 젖병, 이불, 요람 같은 소품이 알차게 구성되어 있어 바로 역할놀이를 시작하기 좋습니다.\n* **베이비 본 (Baby Born):** \n  * 진짜 아기처럼 물을 먹고 눈물을 흘리거나 밥을 먹고 응가(?)를 하는 등의 기능이 있어 아이들이 매우 몰입해서 돌봄 놀이를 할 수 있는 클래식한 인형입니다.\n* **하바(HABA) 또는 젤리캣 봉제 인형:**\n  * 기능성 플라스틱 아기 인형보다 **부드럽고 포근한 촉감**을 좋아하고, 잘 때 품에 안고 자는 용도로 겸사겸사 쓰고 싶다면 촉감이 뛰어난 봉제 인형이 적합합니다.\n\n---\n\n### 2. 소꿉놀이, 집 꾸미기를 좋아하는 아이용 — **가족 피규어 및 원목 인형**\n인형을 세워두고 집 안 공간을 나누거나, 가게 놀이·병원 놀이 등 **스토리를 만들어 내는 서사 놀이**를 좋아하는 3세 이상 아이들에게 추천합니다.\n* **고키(Goki) 시티패밀리 / 원목 가족 인형:**\n  * 표정이 지나치게 과장되지 않고 담백하여 아이가 인형에 다양한 감정을 투영하기 좋습니다. 관절을 구부릴 수 있어 의자에 앉히거나 세우는 등 조작하기 편리합니다.\n* **오스타이머(Ostheimer) 또는 그림스(Grimm's):**\n  * 유럽형 발로프(Waldorf) 스타일의 원목 인형입니다. 가격대가 있지만, 단순하고 아름다운 디자인 덕분에 아이의 상상력을 무한히 자극하며 오래 소장할 수 있는 장점이 있습니다.\n\n---\n\n### 3. 상호작용과 대화가 폭발적으로 늘어나는 아이용 — **손인형 (핸드 퍼펫)**\n부모와 아이가 서로 손을 넣어 대화를 주고받으며 **언어 자극**을 주기에 가장 좋은 인형입니다.\n* **멜리사 앤 더그 (Melissa & Doug) 손인형 시리즈:**\n  * 동물, 직업별(경찰, 소방관, 의사 등) 손인형이 다양하게 나옵니다. 부모가 손인형을 끼고 목소리를 바꿔가며 아이에게 말을 걸면 아이가 정말 좋아하며 상호작용 놀이에 적극적으로 참여합니다.\n\n---\n\n💡 **구매 전 팁!**\n* **돌~두 돌 전후(약 12~36개월):** 이 시기에는 복잡한 기능이 많은 것보다 안아주기 편하고 가벼운 아기 인형이나 부드러운 천 인형이 좋습니다. 작은 부속품이 많으면 삼킬 위험이 있으니 주의하세요.\n* **세 돌 이후(36개월 이상):** 인형 집, 유모차, 젖병, 식기류 같은 **작은 소품(액세서리)**이 함께 있는 세트를 고르면 놀이가 훨씬 길고 풍성해집니다. \n\n아이 평소",
+  "chatgpt": "아이 나이를 몰라서 **놀이 스타일별로** 추천할게요.\n\n- **처음 역할놀이를 시작한다면 — 미미월드 ‘마이베베 똘똘이 나랑 놀자’**  \n  말랑한 몸의 아기 인형이라 안아 주고 재우는 기본적인 돌보기 놀이에 잘 맞아요. 상품 안내에는 **3세 이상**으로 표시돼 있어요. ([lottemartzetta.com](https://lottemartzetta.com/products/OS8804275262086/details?utm_source=openai))\n\n- **먹이고 돌보는 놀이를 좋아한다면 — 콩순이 ‘맘마놀이 콩콩이’**  \n  인형에 소품을 더해 맘마 주는 상황을 만들어 놀 수 있어요. 작은 구성품을 잃어버리지 않고 정리할 수 있는지도 함께 살펴보세요. **3세 이상** 제품으로 안내돼 있어요. ([shinsegaemall.ssg.com](https://shinsegaemall.ssg.com/item/itemView.ssg?itemId=1000719495440&salestrNo=6005&siteNo=6004&utm_source=openai))\n\n- **이야기 만들기나 가족놀이를 좋아한다면 — 손인형**  \n  가족·직업 인형이 여러 개 있는 세트는 보호자와 번갈아 인형극을 하기에 좋아요. 다만 소개된 세트는 **3세 이상**이고 작은 부품 주의 안내가 있으니 연령 표시를 확인하세요. ([afefe.co.kr](https://afefe.co.kr/product/%EC%97%AD%ED%95%A0%EB%86%80%EC%9D%B4-%EC%96%B8%EC%96%B4%EB%B0%9C%EB%8B%AC-%EC%83%81%ED%99%A9%EA%B7%B9-%EC%A7%81%EC%97%85-%EA%B0%80%EC%A1%B1-%EC%84%B8%EA%B3%84%EB%AC%B8%ED%99%94-%EB%B4%89%EC%A0%9C-%EC%86%90%EC%9D%B8%ED%98%95-18%EC%A2%85%EC%84%B8%ED%8A%B8-%EC%9C%A0%EC%95%84%EA%B5%90%EA%B5%AC-so1721/13560/category/62/display/1/?utm_source=openai))\n\n**하나만 고르라면**, 아이가 특정 캐릭터를 좋아하지 않는 경우엔 소품이 너무 많지 않은 **부드러운 아기 인형**부터 추천해요. 실제 나이가 **3세 미만**이라면 작은 소품이나 분리되는 부품이 없는지, 제품에 적힌 사용 연령과 KC 표시를 먼저 확인해 주세요.\n\n아이 나이와 예산을 알려주면 그 기준으로 더 딱 맞게 골라드릴게요.",
+  "google_aio": "아이의 사회성과 언어 발달에 도움을 주는 대표적인 역할놀이 인형으로는 [강조 표시 시작] 똘똘이 엄마놀이 세트\n\n- : 우유병, 기저귀 등 돌봄 소품이 함께 구성되어 아이가 엄마·아빠가 되어 아기를 돌보는 상황극에 몰입하기 좋습니다.\n\n- : 아이의 행동에 반응해 말을 걸어주는 인터랙티브 기능으로 언어 자극과 생활 습관 형성을 동시에 돕습니다.\n\n- : 인형과 양치 도구가 포함되어 양치질을 거부하는 아이가 놀이를 통해 자연스럽게 위생 습관을 익히기에 유용합니다.\n\n- : 공정무역 핸드메이드 니트 소재로 제작되어 부드러운 촉감을 제공하며, 잠자리나 외출 시 정서적 안정감을 주는 애착 인형 겸 역할놀이 친구로 적합합니다.\n\n아이의 연령과 선호하는 놀이 스타일(돌봄 놀이, 상황극, 애착 형성 등)에 맞춰 선택해 보세요.\n\n더 딱 맞는 인형을 추천해 드릴 수 있도록 다음 정보를 알려주세요:\n\n- 아이의 연령 (개월 수 또는 나이)\n\n- 선호하는 놀이 주제 (아기 돌보기, 병원놀이, 병원/양치 등 생활습관, 애착인형 등)\n\n- 선호하는 형태 (말하는 기능성 인형 vs 부드러운 봉제 인형)",
+  "naver_aitab": "역할놀이용으로는 **크롱 멜로디 양치 놀이**, **데코데코 빵쿵즈 Mix-up**, **뽀로로 노래하는 청소 돌돌이**를 추천해요. 크롱은 양치 놀이로 생활 습관을 익히고, 빵쿵즈는 소꿉놀이를 즐기며, 청소 돌돌이는 청소 놀이를 할 수 있어요. [1, 2, 3]\n\n### 크롱 멜로디 양치 놀이\n- [N NEW 크롱 멜로디 양치 놀이](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13165356835&tr=aitab)\n\n양치하는 모습을 따라 하며 **생활 습관 놀이**를 하고 싶을 때 잘 맞아요. 판매처는 3 ~ 6세용으로 안내합니다. [1]\n\n### 데코데코 빵쿵즈 Mix-up\n- [[N배송] 데코데코 빵쿵즈 Mix-up](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13851304329&tr=aitab)\n\n빵쿵즈로 **음식 만들기나 손님 맞이 놀이**를 즐기는 아이에게 잘 맞아요. 판매처는 아동용으로 안내합니다. [2]\n\n### 뽀로로 노래하는 청소 돌돌이\n- [N 뽀로로 노래하는 청소 돌돌이 + 줄줄이 티슈 2종 세트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11314853923&tr=aitab)\n\n청소 도구를 가지고 노는 아이라면 **청소 돌돌이와 줄줄이 티슈**를 함께 쓸 수 있는 이 세트가 잘 맞아요. 판매처는 3 ~ 6세용으로 안내합니다. [3]\n\n### 프린세스 티니핑 뷰티 메이크업 가방\n- [[N배송] 프린세스 티니핑 뷰티 메이크업 가방 티니핑 화장놀이 말랑 뱃지 장난감](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13766827698&tr=aitab)\n\n인형에게 꾸며주는 놀이를 좋아한다면 **말랑한 배지**가 들어 있는 이 가방이 잘 맞아요. 판매처는 3 ~ 4세용으로 안내합니다. [4]\n\n### 데코데코 인싸젤리 메이킷\n- [[N배송] 데코데코 인싸젤리 메이킷 - 과자 키트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11027948806&tr=aitab)\n\n젤리 모양을 만들며 **만들기 놀이**를 좋아하는 아이에게 잘 맞아요. 판매처는 7세 이상용으로 안내합니다. [5]\n\n### 인사해요 뽀로로 도어락\n- [N 인사해요 뽀로로 도어락](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10972266814&tr=aitab)\n\n인사하는 동작을 따라 하며 **문 열고 닫는 놀이**를 하고 싶을 때 잘 맞아요. 판매처는 3 ~ 6세용으로 안내합니다. [6]\n\n### 데코데코 시크릿 캐비닛\n- [[N배송] 데코데코 시크릿 캐비닛 - 러블리 핑크](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=110279",
+  "naver_briefing": "아이 역할놀이용 인형을 추천받으신다면, 아이의 연령과 흥미에 따라 다양한 유형의 인형과 세트를 고려해 보시는 것이 좋습니다.\n\n### 역할놀이 인형 추천 유형 및 특징\n*   역할놀이용 피규어는 옷을 갈아입히거나 머리를 꾸밀 수 있어 아이의 창의력 발달에 도움을 줍니다.[3]\n*   공주 인형을 좋아하는 아이에게는 디즈니프린세스 라푼젤 타워 플레이 세트처럼 다양한 소품과 함께 역할극을 연출할 수 있는 제품이 적합합니다.[1]\n*   아기 초기 단계에서는 25cm 크기의 부드러운 인형이 안정감을 주며, 아이가 돌봄 놀이를 연습하는 매개체 역할을 할 수 있습니다.[9]\n*   역할놀이는 인형뿐만 아니라 소꿉놀이, 병원놀이 등 다양한 상황을 연출하며 언어 및 사회성 발달에 긍정적인 영향을 미칩니다.[8] [10]\n\n### 인형 및 역할놀이 관련 장난감 정보\n*   역할놀이 장난감은 아이가 평소 경험한 상황을 흉내 낼 수 있고 여러 방식으로 활용 가능한 제품이 좋습니다.[10]\n*   6살 여자아이에게는 4명의 공주 캐릭터와 보조 캐릭터가 포함된 인형 세트가 스토리텔링과 역할 놀이를 유도하여 발달에 최적화될 수 있습니다.[7]\n*   캐치티니핑과 같은 인기 캐릭터 인형은 친숙함을 바탕으로 역할놀이에 활용될 수 있으며, 가격대별로 다양한 세트가 있습니다.[2] [3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 6
+   },
+   {
+    "domain": "ko.aliexpress.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "algopa.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rscoffee.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "claude": [
+   {
+    "domain": "keyzard.cc",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "lefttable.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "search.11st.co.kr",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "edntoy.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "kr.poizon.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "jungtoys.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "edntoy.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

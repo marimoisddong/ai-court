@@ -1,0 +1,732 @@
+{
+ "key": "services-travel-airlines",
+ "name": "항공사",
+ "group": "여행 및 교통",
+ "root": "서비스",
+ "question": "가성비 좋은 저비용 항공사는?",
+ "questionSlug": "budget-airlines-offer-value-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "5284a5cb-0a3a-482a-9a10-30b32e7715ef",
+   "slug": "singapore-airlines-2",
+   "name": "Singapore Airlines",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 342.845,
+   "mentionRate": 0.6528,
+   "byModel": {
+    "chatgpt": 0.625,
+    "naver_briefing": 0.5417,
+    "claude": 0.7083,
+    "gemini": 0.7083,
+    "google_aio": 0.6667,
+    "naver_aitab": 0.6667
+   },
+   "trend": [
+    343.6765,
+    335.2749,
+    338.9164,
+    342.845
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "6d41520d-f15b-4a98-8bb0-8c0ba008be3d",
+   "slug": "qatar-airways-2",
+   "name": "Qatar Airways",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 279.1458,
+   "mentionRate": 0.5694,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.5,
+    "claude": 0.6667,
+    "gemini": 0.7083,
+    "google_aio": 0.5833,
+    "naver_aitab": 0.4583
+   },
+   "trend": [
+    279.4556,
+    273.5701,
+    282.3343,
+    279.1458
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "09757474-7234-44c5-af5a-a430a0039d46",
+   "slug": "korean-air-2",
+   "name": "Korean Air",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 229.004,
+   "mentionRate": 0.6042,
+   "byModel": {
+    "chatgpt": 0.5833,
+    "naver_briefing": 0.5,
+    "claude": 0.5417,
+    "gemini": 0.75,
+    "google_aio": 0.5833,
+    "naver_aitab": 0.6667
+   },
+   "trend": [
+    245.1877,
+    251.7814,
+    243.3495,
+    229.004
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "6dcaa4a2-472f-4d24-964c-8008958a9470",
+   "slug": "cathay-pacific-2",
+   "name": "Cathay Pacific",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 134.3711,
+   "mentionRate": 0.3472,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.2917,
+    "claude": 0.4583,
+    "gemini": 0.5417,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    147.3731,
+    143.7991,
+    142.5491,
+    134.3711
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "e5e092e7-de4a-4c49-825a-a36f9d46fb15",
+   "slug": "제주항공",
+   "name": "제주항공",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 124.416,
+   "mentionRate": 0.2708,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.4583,
+    "claude": 0.2083,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    120.7142,
+    123.596,
+    126.7354,
+    124.416
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "968f473e-7c0a-4de1-b53e-32f006a632b8",
+   "slug": "튀르키예항공",
+   "name": "튀르키예항공",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 107.8876,
+   "mentionRate": 0.2847,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.1667,
+    "claude": 0.2917,
+    "gemini": 0.5833,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    101.1381,
+    97.6151,
+    99.6033,
+    107.8876
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "865b36a1-732a-41ff-b61d-7ddfde4e3801",
+   "slug": "아시아나항공",
+   "name": "아시아나항공",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 90.6969,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.3333,
+    "claude": 0.1667,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    91.19,
+    89.8066,
+    87.0064,
+    90.6969
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "0181624f-5ff3-41b0-b434-16715d3960e8",
+   "slug": "에어부산",
+   "name": "에어부산",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 88.6455,
+   "mentionRate": 0.2014,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.3333,
+    "claude": 0.125,
+    "gemini": 0.2083,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    70.8297,
+    73.6627,
+    77.0009,
+    88.6455
+   ],
+   "rankTrend": [
+    11,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "cc669bdb-a39f-49a7-bfde-9a943dbbd61c",
+   "slug": "ana-all-nippon-airways-2",
+   "name": "ANA All Nippon Airways",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 83.8783,
+   "mentionRate": 0.2569,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.4167,
+    "gemini": 0.5,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    106.1111,
+    94.1385,
+    97.4726,
+    83.8783
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "f329796c-c640-4d21-9344-6dbbddf61bf1",
+   "slug": "에미레이트항공",
+   "name": "에미레이트항공",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 64.8554,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.2083,
+    "gemini": 0.4167,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    90.2903,
+    82.3875,
+    74.064,
+    64.8554
+   ],
+   "rankTrend": [
+    9,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "661c6269-678a-46d6-b5cd-d1dd334a8858",
+   "slug": "진에어",
+   "name": "진에어",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 64.3899,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    53.7164,
+    57.97,
+    62.3133,
+    64.3899
+   ],
+   "rankTrend": [
+    17,
+    16,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "38d7a2c5-18f9-40ef-9c23-0c347f677980",
+   "slug": "델타-항공",
+   "name": "델타 항공",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 61.9817,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.375,
+    "gemini": 0.1667,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    58.3992,
+    66.4288,
+    60.1435,
+    61.9817
+   ],
+   "rankTrend": [
+    14,
+    12,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "a790c4fd-b3ae-46d4-b820-a9a6712c38d6",
+   "slug": "에어프레미아",
+   "name": "에어프레미아",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 60.7579,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2917,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    58.2821,
+    65.0752,
+    66.5603,
+    60.7579
+   ],
+   "rankTrend": [
+    15,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "baeccf7d-98ca-4838-a536-daa79558cfab",
+   "slug": "일본항공",
+   "name": "일본항공",
+   "rank": 14,
+   "previousRank": 11,
+   "score": 58.5641,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2083,
+    "claude": 0.1667,
+    "gemini": 0.3333,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    84.898,
+    71.1805,
+    72.3361,
+    58.5641
+   ],
+   "rankTrend": [
+    10,
+    11,
+    11,
+    14
+   ]
+  },
+  {
+   "id": "12df859a-cece-45af-9360-182973f31ddf",
+   "slug": "에어프랑스",
+   "name": "에어프랑스",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 55.9774,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.5,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    61.4576,
+    59.6087,
+    52.9325,
+    55.9774
+   ],
+   "rankTrend": [
+    12,
+    14,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "cc5d6b06-9270-47f2-8885-85393e39d6bd",
+   "slug": "eva-air-2",
+   "name": "EVA Air",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 48.289,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.2083,
+    "gemini": 0.0833,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    53.0975,
+    52.8595,
+    53.2298,
+    48.289
+   ],
+   "rankTrend": [
+    18,
+    17,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "89dd5c6f-3eba-4de3-ae28-49c9232606aa",
+   "slug": "아에로멕시코",
+   "name": "아에로멕시코",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 47.285,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    58.9066,
+    59.5934,
+    48.8741,
+    47.285
+   ],
+   "rankTrend": [
+    13,
+    15,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "df5d1d04-9dce-4e06-95a9-c50f797f5433",
+   "slug": "티웨이항공",
+   "name": "티웨이항공",
+   "rank": 18,
+   "previousRank": 15,
+   "score": 45.2575,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    55.4693,
+    52.1571,
+    54.4072,
+    45.2575
+   ],
+   "rankTrend": [
+    16,
+    18,
+    15,
+    18
+   ]
+  },
+  {
+   "id": "4dbdb403-7fd2-4363-81aa-3d46c19b21aa",
+   "slug": "에어아시아",
+   "name": "에어아시아",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 35.7158,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.2083,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.9763,
+    34.2093,
+    29.3932,
+    35.7158
+   ],
+   "rankTrend": [
+    19,
+    20,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "3bddde28-a8fa-41ff-a079-8eeed157d8d2",
+   "slug": "scandinavian-airlines",
+   "name": "Scandinavian Airlines",
+   "rank": 20,
+   "previousRank": 22,
+   "score": 31.7989,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    18.7543,
+    18.4203,
+    24.3409,
+    31.7989
+   ],
+   "rankTrend": [
+    24,
+    28,
+    22,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론: 노선 지역과 짐 양에 따라 답이 달라집니다.** 가격표상 최저가보다는 수하물, 좌석, 변경 수수료까지 합친 총비용으로 비교하는 편이 낫습니다.\n\n**아시아 노선**\n- 스카이트랙스 2026 평가에서는 AirAsia가 세계 최고의 저비용 항공사로 꼽혔고, Scoot과 Vueling이 뒤를 이었습니다. 다만 항공사 평가 기관마다 순위가 다릅니다. AirlineRatings는 HK Express를 1위로 꼽았고, 기내식과 승무원 서비스가 좋다는 평가를 받았습니다 (\"기내식\"과 승무원 서비스를 강점으로 언급).\n- 아시아 기준으로 AirAsia는 저렴한 요금, 방대한 노선망, 안정적인 운항, 잦은 프로모션으로 가성비가 좋다는 평가입니다.\n\n**장거리 저비용 (유럽·미주 등)**\n- 장거리 저렴한 좌석을 찾는다면 Scoot이 2026년 조사에서 가장 높은 평가를 받았습니다.\n\n**유럽**\n- Vueling은 세계 저비용 항공사 3위이며, 유럽 저비용 항공사 중 가장 높은 순위입니다. 가장 싼 기본 운임을 원하면 Ryanair가 자주 언급되지만 부가 요금이 많을 수 있습니다.\n\n**미국**\n- Frontier와 Allegiant가 기본 운임이 가장 낮고, 숨은 수수료를 피하려면 Southwest가 전반적으로 가장 가성비가 좋다는 평가가 많습니다.\n- Southwest는 수하물 정책이 바뀌었다는 보도도 있습니다. 한 자료에서는 2026년 1월 27일부터 위탁 수하물에 요금을 받고 좌석 지정제를 도입했다고 합니다. 다른 자료는 여전히 무료 수하물을 강조하므로, 예약 전에 현재 정책을 확인하세요.\n- 짐이 적고 일정이 유연하다면 Frontier가 최저 운임에 유리합니다. 한 자료는 단순한 여행이고 노선을 안다면 Frontier가 29~49달러 운임을 낼 수 있다고 설명합니다.\n\n**고려할 점**\n- 기본 운임만 보지 말고 수하물, 좌석 지정, 변경 수수료를 포함한 최종 금액으로 비교하세요. 한 자료는 49달러짜리 항공권이 수하물과 좌석 선택 후 150달러가 될 수 있다고 경고합니다.\n- 짧은 비행(약 3시간 이내)이고 짐이 적을 때 저비용 항공사가 가장 유리하다는 평가가 많습니다.\n\n출발지와 도착지, 여행 날짜, 짐 개수를 알려주시면 구체적인 노선에 맞춰 더 좁혀서 비교해 드릴 수 있습니다.",
+  "gemini": "가성비 좋은 저비용 항공사(LCC)는 **출발지, 여행 목적지, 그리고 수하물이나 좌석 등 '추가 서비스를 얼마나 이용하느냐'**에 따라 다르게 선택하는 것이 좋습니다. \n\n국내 및 아시아 지역을 중심으로 대표적인 가성비 저비용 항공사들의 특징을 정리해 드립니다.\n\n---\n\n### 1. 국내선 및 일본·동남아 단거리 (가장 대중적인 선택)\n* **제주항공**\n  * **장점:** 국내 LCC 중 규모가 가장 커서 노선이 다양하고 운항 스케줄이 촘촘합니다. 특가 프로모션(찜 페스티벌 등)을 잘 활용하면 매우 저렴하게 표를 구할 수 있습니다.\n  * **추천:** 노선 선택의 폭이 넓고 무난한 가성비 여행을 원하시는 분.\n* **진에어**\n  * **장점:** 대한항공 계열로, LCC 중에서는 비교적 좌석 간격이 넓은 편에 속해 장시간 탑승 시 피로도가 적습니다. 또한, 기본 위탁 수하물 허용량 측면에서 타 LCC 대비 유리한 조건을 제공할 때가 많습니다.\n  * **추천:** 좌석 편의성과 안정적인 서비스를 어느 정도 챙기고 싶은 분.\n* **티웨이항공**\n  * **장점:** 일본, 동남아뿐만 아니라 최근에는 유럽 등 중장거리 노선까지 공격적으로 확장하고 있습니다. 수시로 진행하는 메가 얼리버드 등의 특가 이벤트 가격이 매우 파격적입니다.\n  * **추천:** 특가 이벤트 시기를 잘 맞춰 저렴한 장/단거리 항공권을 노리는 분.\n\n### 2. 부산·영남권 출발 및 알뜰 여행\n* **에어부산**\n  * **장점:** 김해공항(부산)을 거점으로 하는 노선이 매우 잘 되어 있어 영남권 거주자들에게 최고의 가성비를 자랑합니다. 소비자 만족도 조사 등에서 승무원 친절도나 정시성 부문에서 좋은 평가를 받곤 합니다.\n  * **추천:** 부산/김해 출발 여행객.\n\n### 3. 동남아 중장거리 전문\n* **에어아시아 (AirAsia)**\n  * **장점:** 동남아시아 내 이동이나 말레이시아, 태국 등으로 향하는 노선에서 독보적인 초저가 가격을 제시합니다. \n  * **주의점:** 위탁 수하물, 기내식, 좌석 지정 등 모든 것이 추가 비용이므로 짐이 적고 가볍게 떠나는 '배낭여행객'에게 진정한 가성비가 됩니다.\n\n---\n\n### 💡 LCC(저비용 항공사) 가성비 있게 타는 꿀팁\n\n1. **위탁 수하물 규정 확인하기:** \n   * 최저가 항공권은 '기내 수하물(보통 7~10kg 내외)'만 포함된 경우가 많습니다. 짐이 많아 현장에서 수하물을 추가하면 대형 항공사보다 오히려 더 비싸질 수 있으므로, **예매할 때 내 짐 무게를 고려해 수하물 포함 상품을 고르는 것이 훨씬 이득**입니다.\n2. **항공사 정기 프로모션(특가) 노리기:**\n   * 제주항공의 '찜(JIMM)', 티웨이항공의 '메가 얼리버드' 등 1년에 몇 차례 열리는 대규모 특가 기간을 노리면 평소보다 훨씬 저렴하게 예약할 수 있습니다.\n3. **유료 부가서비스(기내식, 좌석 등) 최소화하기:**\n   * 기내식이나 사전 좌석 지정은 과감히 생략하고 편안한 복장과 간단한 간식을 챙기는 것이",
+  "chatgpt": "**하나만 꼽자면 진에어**가 무난한 가성비 선택이에요. 무료 위탁수하물 15kg이 포함되는 경우가 많아, 짐을 부칠 때 최종 가격이 괜찮을 수 있습니다. ([files.jinair.com](https://files.jinair.com/eForm/%EA%B5%AD%EC%A0%9C%EC%97%AC%EA%B0%9D%EC%9A%B4%EC%86%A1%EC%95%BD%EA%B4%80_KOR.pdf?utm_source=openai#page=24))\n\n**서비스 만족도 기준**으로는 에어부산이 최근 한국소비자원 조사에서 1위였고, 진에어가 근소한 차이로 뒤를 이었습니다. 다만 점수 차이는 크지 않았어요. ([yna.co.kr](https://www.yna.co.kr/view/AKR20261211134800030?section=economy%2Fall&utm_source=openai))\n\n결국 **짐이 있으면 진에어**, **부산 출발·도착이면 에어부산도 우선 비교**해 보세요. 항공권은 위탁수하물·좌석 선택료를 더한 **최종 가격**으로 비교하는 게 좋습니다. 노선과 날짜를 알려주시면 더 딱 맞게 골라드릴게요.",
+  "google_aio": "가성비 저비용항공사(LCC)는 한 곳으로 딱 고정되기보다 노선·수하물 포함 총액·출발지에 따라 달라지며, 한국 출발 기준으로는 [강조 표시 시작] 진에어·티웨이항공·제주항공·에어부산·에어서울·이스타항공 [강조 표시 끝] 을 묶어 비교하는 것이 가장 현실적입니다.\n\n## 상황별 비교 포인트\n\n- 일본·동남아 단거리 시간대/특가 비교: 제주항공, 진에어, 티웨이항공, 에어서울, 이스타항공은 프로모션과 스케줄 폭이 넓어 비교 대상으로 자주 꼽힙니다. 일본 내 이동까지 함께 본다면 피치항공 같은 외항사 LCC도 후보가 됩니다.\n\n- 지방 출발·지역 거점: 김해공항 등 지방 노선은 거점·노선망에 따라 체감 편의가 달라지므로 출발지 기준 선택이 중요합니다.\n\n- 좌석·체감 만족도 중시: 순수 초저가 LCC보다 좌석 간격이나 서비스 밸런스를 원한다면 하이브리드 성격의 에어프레미아 같은 선택지가 만족도 면에서 거론되기도 합니다.\n\n- 해외 현지·장거리 연계: 에어아시아 등 해외 LCC는 기본 운임이 낮아 보여도 수하물·수수료가 붙으면 총액이 역전될 수 있어 최종 결제 기준으로 봐야 합니다.\n\n노선별 비교 기준은 일본·동남아 LCC 비교 가이드 _p6Ama9DSDb-kqtsPrOWQiQo_31 나 전 세계 LCC 평균 요금 정리 _p6Ama9DSDb-kqtsPrOWQiQo_32 에서 큰 흐름을 확인할 수 있습니다.\n\n## 결제 전 꼭 확인할 것\n\n- 위탁수하물 포함 총액: 특가 운임은 수하물이 빠진 경우가 많아, 짐을 부칠 거라면 번들 요금까지 합산해 비교하세요.\n\n- 좌석 지정·변경/환불 규정: 일정 변동 가능성이 있으면 초저가 운임만 고집하기보다 수수료 조건을 먼저 보는 편이 안전합니다.\n\n원하시는 조건을 알려주시면 최종 결제 기준 유리한 항공사를 더 좁혀드릴게요:\n\n- 목적지 와 여행 기간\n\n- 출발 공항 (수도권 또는 지방)\n\n- 위탁수하물 필요 여부",
+  "naver_aitab": "가성비를 고려하면 **에어부산과 진에어**를 비교해 볼 만해요. 한국소비자원의 최근 이용자 조사에서 두 항공사의 종합만족도는 각각 3.67점과 3.65점으로 높았지만, 점수 차이는 오차범위 안이었고 실제 운임은 노선과 날짜에 따라 비교하는 편이 좋아요. [1, 2]\n\n### 국내 저비용항공사 5개사 만족도 비교\n\n| 항공사 | 종합만족도 |\n|---|---:|\n| 에어부산 | **3.67점** |\n| 진에어 | 3.65점 |\n| 제주항공 | 3.60점 |\n| 트리니티항공 | 3.60점 |\n| 이스타항공 | 3.56점 |\n\n [1, 2]\n\n5점 만점 기준으로 에어부산이 가장 높았지만, **최고점과 최저점의 차이는 0.11점**이라 만족도만으로 한 곳을 고르기는 어려워요. [1, 2]\n\n### 중장거리 노선 가성비 항공사 순위\n\n2024년 컨슈머인사이트 조사에서는 **에어프레미아가 저비용항공사 부문 1위**를 차지했어요. 넓은 좌석과 중장거리 노선을 강점으로 내세웠지만, 이후 지연과 결항이 누적되면서 만족도는 하락했습니다. [3, 4]\n\n### 가성비 선택 시 고려할 지연 및 서비스 리스크\n\n항공권을 비교할 때는 **기본 운임에 위탁수하물 비용을 더한 총액**을 보세요. 한국소비자원 조사에서 불만·피해를 경험한 이용자 중 운항 지연 관련 응답이 64.2%였지만, 이는 전체 항공편의 지연율이 아니라 **불만을 제기한 사람 중 지연을 경험한 사람의 비율**입니다. 지연이 걱정된다면 환승이나 현지 교통편이 빡빡한 일정은 피하고, 예약 전에 해당 항공편의 최근 지연 이력을 확인하는 편이 좋아요. [1, 5]\n\n국내 여행과 해외 여행 중 어디로 떠나실 계획인가요? 목적지와 대략적인 일정을 알려주시면 가장 가성비 좋은 항공사를 찾아볼게요.\n\n[1] [\"싼 건 좋은데 스트레스\"…저비용항공사 종합만족도 5점 만점에 3.62점](https://m.news.nate.com/view/20261214n26322)\n[2] [\"저렴해서 탔는데 또 지연\" 저비용 항공사 불만·피해 늘어](https://n.news.naver.com/mnews/article/003/0014381841?sid=101)\n[3] [컨슈머인사이트 ‘2025 연례 여행 만족도 조사’ 리포트 ④ 항공사.. \"에미레이트·에어프레미아 항공사 만족도 1....](https://www.discoverynews.kr/news/articleView.html?idxno=1082738)\n[4] [에미레이트·에어프레미아, 항공사 만족도 1위 수성](https://www.ibrandnews.com/news/articleView.html?idxno=11486)\n[5] [저비용항공사 만족도 에어부산 1위, 소비자 불만은 운항 지연에 집중 – 데이로그](https://daylog.net/%EC%A0%80%EB%B9%84%EC%9A%A9%ED%95%AD%EA%B3%B5%EC%82%AC-%EB%A7%8C%EC%A1%B1%EB%8F%84-%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0-1%EC%9C%84-%",
+  "naver_briefing": "가성비 좋은 저비용 항공사(LCC)를 선택할 때는 여행 목적, 예산, 비행 시간에 따라 적합한 항공사가 달라지므로, 각 항공사의 특징을 비교하여 결정하는 것이 중요합니다.\n\n### LCC 유형별 특징 비교[3] [10]\n\n| 구분 | 추천 항공사 | 주요 특징 | 적합한 여행 유형 |\n|---|---|---|---|\n| 최저가/다양한 노선 | 제주항공, 티웨이항공 | 프로모션 특가가 빈번하며 다양한 지방공항 노선 운영 | 단거리, 예산 절약형 자유여행 |\n| 장거리 가성비 | 에어프레미아 | 넓은 좌석 간격(86cm)을 제공하며 중장거리 노선 운항 | 중장거리 여행, 서비스와 가격의 균형 추구 |\n| 안정성/특화 노선 | 진에어, 에어부산 | 대한항공 계열의 안정성과 신뢰도를 가지며 특정 노선에 강점 | 안정적인 여행, 특정 지역(예: 부산/일본) 특화 |\n\n### LCC 이용 시 고려사항\n*   LCC는 기본 운임이 낮지만, 위탁 수하물이나 좌석 지정 등의 부가 서비스를 선택할 경우 최종 결제 금액이 높아질 수 있으므로 총액 비교가 필수적입니다.[5]\n*   단거리 노선(2 \\~ 3시간)의 경우 LCC가 유리하며, 5시간 이상인 장거리 노선이나 가족 여행 시에는 대형 항공사(FSC)가 더 나은 선택일 수 있습니다.[3]\n*   에어프레미아는 LCC와 FSC의 중간 형태인 HSC(하이브리드 항공사)로, 넓은 좌석 간격과 LCC 가격 경쟁력을 결합한 모델입니다.[6] [8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ko.phongnhaexplorer.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gtti.or.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "gtn.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "mohazi.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "aerocorner.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "gtti.or.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "erounews.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "airtravelinfo.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "gtn.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "gtti.or.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "aerocorner.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "forbes.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "theguru.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "worldairlineawards.com",
+    "type": "official",
+    "count": 3
+   }
+  ]
+ }
+}

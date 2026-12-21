@@ -1,0 +1,747 @@
+{
+ "key": "products-home-mattresses",
+ "name": "매트리스",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "가장 좋은 매트리스는?",
+ "questionSlug": "mattresses-overall-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "1873bdbc-ef43-4890-b00c-fb6771771982",
+   "slug": "템퍼",
+   "name": "템퍼",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 144.4396,
+   "mentionRate": 0.2188,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.1563,
+    "claude": 0.25,
+    "gemini": 0.375,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    137.3343,
+    147.5847,
+    145.4121,
+    144.4396
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "037e029e-4a4b-4162-a5ef-3ff4245bdf42",
+   "slug": "시몬스",
+   "name": "시몬스",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 131.5799,
+   "mentionRate": 0.2031,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.375,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    130.2552,
+    130.7795,
+    134.2845,
+    131.5799
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "12a52b81-2a22-4210-9e8d-e0762384ea53",
+   "slug": "에이스침대",
+   "name": "에이스침대",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 104.0398,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.25,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    99.4306,
+    103.1438,
+    103.8454,
+    104.0398
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "c9c8a315-8efe-49d7-a934-54d9fcce9eb0",
+   "slug": "지누스",
+   "name": "지누스",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 79.2249,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.0938,
+    "gemini": 0.375,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    96.6635,
+    80.0189,
+    82.4746,
+    79.2249
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "0875cc3e-72d8-4833-ba69-418e9e94186b",
+   "slug": "씰리-sealy",
+   "name": "씰리 (Sealy)",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 74.0402,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.2188,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    57.065,
+    65.8209,
+    75.7615,
+    74.0402
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "660ef683-25f3-496d-97d2-69edddb6b851",
+   "slug": "일룸",
+   "name": "일룸",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 50.2409,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    55.6353,
+    56.8381,
+    54.1462,
+    50.2409
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "e50b22c0-5ba5-41f6-95df-2b6fc8a141c7",
+   "slug": "삼분의일",
+   "name": "삼분의일",
+   "rank": 7,
+   "previousRank": 11,
+   "score": 32.3392,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.3109,
+    26.23,
+    28.4847,
+    32.3392
+   ],
+   "rankTrend": [
+    11,
+    12,
+    11,
+    7
+   ]
+  },
+  {
+   "id": "2a0b3fd2-baae-4715-b536-0fe09243aa9d",
+   "slug": "라클라우드",
+   "name": "라클라우드",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 31.5858,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.9971,
+    38.3905,
+    36.2461,
+    31.5858
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "19ae8aea-6068-43bd-8892-6e839aa75480",
+   "slug": "퀵슬립-q4",
+   "name": "퀵슬립 Q4",
+   "rank": 9,
+   "previousRank": 12,
+   "score": 31.5712,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7547,
+    22.6932,
+    27.5712,
+    31.5712
+   ],
+   "rankTrend": [
+    25,
+    15,
+    12,
+    9
+   ]
+  },
+  {
+   "id": "30bf6547-6b54-41ba-8ec6-282a8b82d120",
+   "slug": "퀵슬립",
+   "name": "퀵슬립",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 26.2368,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.5804,
+    29.9101,
+    28.8079,
+    26.2368
+   ],
+   "rankTrend": [
+    9,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "bb1d916a-4329-42dc-9dab-a77f7197b1cd",
+   "slug": "베스트슬립",
+   "name": "베스트슬립",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 24.9878,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    35.1642,
+    32.83,
+    29.3726,
+    24.9878
+   ],
+   "rankTrend": [
+    10,
+    9,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "2635ad40-009f-4dd8-a5a4-45aebf63487a",
+   "slug": "지누스-그린티-메모리폼-매트리스",
+   "name": "지누스 그린티 메모리폼 매트리스",
+   "rank": 12,
+   "previousRank": 16,
+   "score": 24.8113,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8206,
+    25.0613,
+    19.8533,
+    24.8113
+   ],
+   "rankTrend": [
+    17,
+    13,
+    16,
+    12
+   ]
+  },
+  {
+   "id": "e4f91e41-3c18-4655-bdbc-767fc823efd4",
+   "slug": "마스슬립",
+   "name": "마스슬립",
+   "rank": 13,
+   "previousRank": 8,
+   "score": 23.7146,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.2601,
+    33.9209,
+    29.5787,
+    23.7146
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    13
+   ]
+  },
+  {
+   "id": "f7ac8411-128e-433e-b1c1-aced61bb2e50",
+   "slug": "엘라비아-c3",
+   "name": "엘라비아 C3",
+   "rank": 14,
+   "previousRank": 27,
+   "score": 21.3485,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    8.8245,
+    14.5745,
+    21.3485
+   ],
+   "rankTrend": [
+    null,
+    64,
+    27,
+    14
+   ]
+  },
+  {
+   "id": "7715efc2-b3cf-4307-997a-de1608be6549",
+   "slug": "수면밀도",
+   "name": "수면밀도",
+   "rank": 15,
+   "previousRank": 28,
+   "score": 20.8372,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    22.4928,
+    20.9045,
+    14.3221,
+    20.8372
+   ],
+   "rankTrend": [
+    16,
+    17,
+    28,
+    15
+   ]
+  },
+  {
+   "id": "b10f8a5d-d0e9-4d1a-9b50-4d8e47fd8e46",
+   "slug": "helix-midnight-luxe",
+   "name": "Helix Midnight Luxe",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 19.9478,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1914,
+    21.0468,
+    19.9478,
+    19.9478
+   ],
+   "rankTrend": [
+    18,
+    16,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "19183c7d-6ad6-4429-8d5f-ffd227b496bb",
+   "slug": "이케아",
+   "name": "이케아",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 19.75,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1783,
+    29.1132,
+    18.6478,
+    19.75
+   ],
+   "rankTrend": [
+    15,
+    11,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "e8ed42a4-54c2-465f-91f2-a8877111de2c",
+   "slug": "n32",
+   "name": "N32",
+   "rank": 18,
+   "previousRank": 13,
+   "score": 18.5335,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6555,
+    18.3452,
+    22.2122,
+    18.5335
+   ],
+   "rankTrend": [
+    37,
+    21,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "662ecd8f-4e94-47bf-9b75-58faa3d66935",
+   "slug": "kurua",
+   "name": "KURUA",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 17.7557,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.0502,
+    16.6044,
+    18.9587,
+    17.7557
+   ],
+   "rankTrend": [
+    12,
+    22,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "ddbeadcb-c4f0-427c-a967-a3c373b6777c",
+   "slug": "슬로우베드-slou-bed",
+   "name": "슬로우베드 (SLOU BED)",
+   "rank": 20,
+   "previousRank": 15,
+   "score": 17.3264,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    24.8635,
+    24.3515,
+    19.9203,
+    17.3264
+   ],
+   "rankTrend": [
+    14,
+    14,
+    15,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**한 가지로 정하기는 어렵습니다.** 다만 여러 리뷰 매체의 2026년 평가를 보면 몇 가지 제품이 반복해서 상위에 올라 있습니다. 모두 미국 시장 기준이라, 한국에서는 구매 가능 여부와 가격을 따로 확인하셔야 합니다.\n\n**매체별 종합 추천 (2026)**\n- **Helix Midnight Luxe**: 여러 매체가 종합 1위로 꼽았습니다. Sleepopolis는 중간 정도의 단단함이 다양한 사람에게 잘 맞는다는 점을 이유로 들었고, Mattress Nerd는 압력 완화 능력과 척추 정렬 지지력을 강점으로 봤습니다.\n- **Nectar 계열**: Mattress Clarity는 냉감, 움직임 차단, 고객 서비스 등에서 높은 점수를 받아 Nectar Classic을 최고로 골랐습니다. AARP는 Nectar Luxe Hybrid를 1위로 꼽았습니다.\n- **Saatva Classic**: 고급형 제품으로, 전반적인 성능이 뛰어나 가장 편안한 매트리스로 평가받았습니다. TechRadar도 호텔급 품질을 강조하며 최고 제품으로 꼽았습니다.\n- **Leesa Sapira Chill**: 하이브리드 부문 추천 제품입니다.\n- **DreamCloud Classic Hybrid**: 가성비 부문에서 자주 등장합니다.\n- **Amerisleep AS3**: Sleep Junkie는 50개 이상을 테스트한 뒤 이 제품을 최고로 꼽았습니다.\n\n**수면 자세에 따른 선택 기준**\n- **옆으로 자는 경우**: 압력 완화가 잘 되는 중간 정도 단단함의 제품이 맞습니다. Helix Midnight Luxe나 Leesa Sapira Chill이 대표적입니다.\n- **뒤로 자는 경우**: 허리 지지가 중요하므로 하이브리드나 중간 이상의 단단함을 고려하세요.\n- **엎드려 자는 경우**: 단단한 쪽이 허리 처짐을 줄여 주므로 단단한 제품이 적합합니다.\n- **허리 통증이 있는 경우**: Helix Midnight Luxe, Bear Elite Hybrid 등이 추천 목록에 있습니다.\n- **더운 체질**: 통기성과 냉감 소재를 가진 제품을 보세요.\n- **무게가 많이 나가는 경우**: 내구성과 지지력이 높은 제품을 골라야 합니다.\n\n**참고할 점**\n- 매트리스는 체형과 취향 차이가 커서, 가능하면 직접 누워 보거나 체험 기간(시험 사용 기간)이 긴 제품을 고르는 것이 좋습니다. AARP 목록에도 365일 체험 기간과 평생 보증을 제공하는 제품이 소개되어 있습니다.\n- 위 제품들은 대부분 미국 브랜드이고 한국 정식 판매가 제한적일 수 있습니다. 한국에서 살 수 있는 국내 브랜드 중에서 찾는다면, 원하는 자세와 경도(단단함 정도)를 알려주시면 그 기준에 맞춰 다시 골라 드리겠습니다.",
+  "gemini": "\"가장 좋은 매트리스\"는 모든 사람에게 동일하지 않으며, **개인의 체형, 수면 자세(옆으로 누워 자는지, 똑바로 누워 자는지), 허리 통증 여부, 그리고 예산**에 따라 완전히 달라집니다. \n\n다만, 대중적으로 뛰어난 기술력과 만족도를 자랑하는 대표적인 프리미엄 브랜드들과 가성비 브랜드들을 목적에 따라 분류해 드리니 참고해 보세요.\n\n---\n\n### 1. 프리미엄 & 전통의 강자 (예산 100만 원 이상)\n*   **시몬스 (SIMONS):** \n    *   **특징:** 한국인들이 가장 선호하는 고급 브랜드 중 하나로, 독자적인 포켓스프링 기술을 사용합니다. 부드러우면서도 몸을 세밀하게 받쳐주는 '흔들리지 않는 편안함'이 강점입니다. 호텔 같은 안락함을 원할 때 좋습니다.\n*   **에이스침대 (ACE BED):** \n    *   **특징:** 한국인의 체형에 맞춘 단단하고 안정적인 지지력이 특징입니다. 허리를 잘 잡아주는 매트리스를 찾는 이들에게 꾸준한 신뢰를 얻고 있습니다.\n*   **템퍼 (TEMPUR):** \n    *   **특징:** NASA 기술에서 유래한 최고급 메모리폼 매트리스의 대명사입니다. 몸의 곡선대로 폼이 부드럽게 감싸 안으며 체압을 완벽하게 분산시켜 주기 때문에, 관절 압박이나 허리 통증으로 뒤척임이 많은 분들에게 극상의 편안함을 줍니다.\n\n### 2. 수면 연구 기반 브랜드 & 메모리폼/하이브리드 (예산 50~100만 원대)\n*   **삼분의일:** \n    *   **특징:** 수면 전문 연구를 바탕으로 제작된 국내 브랜드로, 체압 분산과 탄탄한 지지력의 밸런스가 좋습니다. \n*   **지누스 / 엘라비아 / 마가렛 등:** \n    *   **특징:** 합리적인 가격대에 우수한 쿠션감과 독립 스프링, 메모리폼을 조합한 하이브리드 제품을 선보입니다. 특히 엘라비아나 지누스는 가성비와 실속을 모두 챙길 수 있어 온라인에서 평이 매우 좋습니다.\n\n---\n\n### 💡 나에게 맞는 매트리스를 고르는 꿀팁\n\n1.  **수면 자세에 따른 경도 선택**\n    *   **옆으로 누워 자는 사람:** 어깨와 골반이 눌리기 때문에 너무 딱딱한 것보다 **적당히 푹신한(미디엄/소프트)** 폼이나 유로탑 형태가 좋습니다.\n    *   **똑바로 누워 자는 사람 / 허리가 아픈 사람:** 허리가 푹 꺼지면 통증이 심해지므로 **탄탄한 지지력(미디엄 하드/하드)**을 가진 제품이 유리합니다.\n2.  **가능하다면 '직접 체험' 해보기**\n    *   매트리스는 스펙만 보고 구매하기보다, 브랜드별 쇼룸(시몬스 맨션, 템퍼 매장 등)이나 30일 무료 체험 서비스가 제공되는 제품을 활용해 **최소 15~20분 이상 직접 누워보고** 고르는 것이 실패 확률을 가장 낮추는 방법입니다.",
+  "chatgpt": "**딱 하나를 꼽기보다는, 직접 누웠을 때 편한 매트리스가 가장 좋습니다.** 한국에서 고르신다면 우선 **미디엄~미디엄펌 정도의 독립스프링 또는 하이브리드형**을 매장에서 시험해보는 걸 추천해요. 다만 옆으로 주로 자거나 체형이 가벼우면 조금 더 부드러운 쪽, 엎드려 자거나 단단한 느낌을 선호하면 더 탄탄한 쪽이 맞을 수 있습니다. 브랜드의 ‘소프트·레귤러·하드’ 구분도 참고는 되지만, 실제로 누워보는 게 중요해요. ([youtube.com](https://www.youtube.com/watch?v=zdLbSg6giKc&utm_source=openai))\n\n매장에서는 **평소 자는 자세로 10분 정도 누워보고**, 어깨나 엉덩이가 눌리거나 허리가 뜨는 느낌이 없는지 확인하세요. 예산, 주로 자는 자세, 원하는 크기를 알려주시면 후보를 더 좁혀드릴게요.",
+  "google_aio": "정답은 내 체형·수면 자세·선호하는 지지력에 맞는 제품이며, 국내에서는 [강조 표시 시작] 시몬스·에이스침대·템퍼 [강조 표시 끝] 같은 브랜드가 인지도와 평판 면에서 자주 꼽힙니다.\n\n## 소재별로 먼저 고르는 기준\n\n- 독립·포켓 스프링: 뒤척일 때 흔들림이 적고 탄성이 살아 있어, 잠버릇이 있거나 둘이 함께 쓰는 침대에 무난합니다.\n\n- 메모리폼 : 몸의 굴곡을 감싸며 체압을 분산해 주어, 어깨·골반 배김이 덜하고 소음·진동이 거의 없습니다.\n\n- 라텍스: 반발력이 있으면서 쿠션감을 주는 편으로, 항균성이나 탄탄한 감촉을 선호할 때 비교됩니다.\n\n## 고를 때 꼭 볼 체크포인트\n\n- 직접 누워보기: 매장에서 최소 10~15분씩 평소 자는 자세(정자세·옆으로 누운 자세)로 누워 허리가 뜨거나 과하게 꺼지지 않는지 확인하는 게 가장 정확합니다.\n\n- 교체 주기와 관리: 보통 8~10년 안팎을 기준으로 보지만, 습기·통풍 관리와 방수 커버 사용 여부에 따라 체감 수명이 달라집니다.\n\n더 구체적으로 좁혀드리려면 아래 정보를 알려주세요.\n\n- 예산대 와 침대 크기 (싱글/퀸/킹 등)\n\n- 선호하는 느낌 (탄탄함, 푹신함, 흔들림 적은 타입)\n\n- 사용 인원 (1인용, 커플/가족 공용)",
+  "naver_aitab": "가장 좋은 매트리스는 **수면 자세와 선호하는 쿠션감에 맞는 제품**이에요. 중간 정도의 단단함을 원한다면 수면밀도 허리 환자용 매트리스, 단단한 제품을 원한다면 올바른침대 바른 허리 매트리스를 살펴볼 만합니다. [1, 2]\n\n### 수면밀도 허리환자용 매트리스\n- [[수면밀도] 허리 환자가 만든 매트리스 (허리에 좋은 침대) 미디엄 하드 싱글 S](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7322162980&tr=aitab)\n\n**중간 정도의 단단함**을 원할 때 살펴볼 만해요. 메모리폼과 독립형 스프링을 함께 사용한 제품으로, 두께는 28cm입니다. [1]\n\n### 르메르 호텔 매트리스\n- [르메르 호텔 매트리스 신혼 침대 유로탑 허리 단단함 사이즈](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13402657519&tr=aitab)\n\n**쿠션감 선택 폭이 넓은 제품**을 찾는다면 살펴볼 만해요. 부드러운 타입부터 단단한 타입까지 선택할 수 있고, 라돈 안전 인증을 받은 제품입니다. [3]\n\n### 올바른침대 바른 허리 매트리스\n- [올바른침대 허리 건강에 좋은 바른 허리 매트리스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12332207098&tr=aitab)\n\n**단단한 쿠션감**을 선호한다면 이 제품이 잘 맞을 수 있어요. 메모리폼과 독립형 스프링을 함께 사용했고, 방수 기능도 갖췄습니다. [2]\n\n### 그 외 추천 매트리스\n- [(N)베드리움 허리에 좋은 릴렉서 허리특허 유로탑 매트리스 경도선택](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2951951247&tr=aitab)\n- [엘라비아 척추지지 뉴C4 유로탑 매트리스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5712960019&tr=aitab)\n- [오가닉코튼 허리에 좋은 침대 바닥 매트리스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13660786974&tr=aitab)\n- [더푹 3단 접이식 매트리스 1인용 바닥 침대 단단한 원룸 싱글 수면 매트 어반스트라이프](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4786190402&tr=aitab)\n- [꿀잠 롤팩 침대 매트리스 슈퍼싱글 바닥 1인용 수면매트 아그네스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=283673597&tr=aitab)\n- [스벤하우스 롤팩 유로탑 독립 포켓 침대 매트리스 SS/Q](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=1387190",
+  "naver_briefing": "가장 좋은 매트리스는 개인의 체형, 수면 자세, 선호하는 지지감에 따라 다르므로, 여러 제품을 직접 누워보고 결정하는 것이 중요합니다.[5] [10]\n\n### 매트리스 선택 시 고려 사항\n*   지지력과 쿠션감의 균형이 중요하며, 무조건 단단하거나 푹신한 것이 정답은 아닙니다.[3] [6]\n*   허리 건강을 위해서는 너무 푹신하거나 너무 단단하기보다 중간 정도의 지지력을 가진 매트리스가 개선에 도움이 될 수 있습니다.[6]\n*   수면 자세에 따라 필요한 지지감이 다르므로, 옆으로 자는 분은 어깨와 골반 압박을, 바로 누워 자는 분은 허리와 골반의 안정적인 지지감을 확인해야 합니다.[3] [6]\n*   스프링, 메모리폼, 하이브리드 등 소재별 특징이 있으며, 메모리폼은 체온과 압력에 반응해 몸의 굴곡을 따라 변형되는 것이 특징입니다.[2] [6]\n\n### 매트리스 종류별 특징 비교[2] [6]\n| 매트리스 종류 | 주요 특징 | 추천 대상 |\n| :--- | :--- | :--- |\n| 스프링 매트리스 | 탄력적인 느낌과 몸을 움직이기 편한 사용감 제공 | 탄력적인 지지감을 선호하는 분 |\n| 메모리폼 매트리스 | 체온과 압력에 반응하여 몸의 굴곡을 따라 변형됨 | 몸을 감싸주는 느낌을 선호하는 분 |\n| 하이브리드 매트리스 | 스프링의 탄력과 폼의 밀착감을 함께 느낄 수 있음 | 두 가지 장점을 함께 원하는 분 |\n\n### 구매 전 확인 팁\n*   매트리스 매장에서는 평소 사용하는 베개와 비슷한 높이의 베개를 사용하며, 바로 누웠다가 옆으로 돌아누워보는 등 실제 수면 자세로 충분히 체험해 보는 것이 좋습니다.[2] [5]\n*   매트리스의 가격은 원단, 내장재, 스프링 구조, 제조 공정 등 다양한 요소에 의해 결정되므로, 가격보다는 자신에게 맞는 편안함을 기준으로 선택해야 합니다.[5]\n*   체중과 체형에 맞는 지지력을 확인하고, 부부가 함께 사용할 경우 서로의 움직임이 얼마나 전달되는지도 확인하는 것이 좋습니다.[6] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "store.hanssem.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "store.hanssem.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "ikea.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "kr.tempur.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "luxninemall.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "store.hanssem.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "blog.3boon1.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "brikorea.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "reviewpro.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "blog.3boon1.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   }
+  ]
+ }
+}

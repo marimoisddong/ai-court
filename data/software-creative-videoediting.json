@@ -1,0 +1,762 @@
+{
+ "key": "software-creative-videoediting",
+ "name": "영상 편집 소프트웨어",
+ "group": "크리에이티브 및 디자인",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 영상 편집 소프트웨어는?",
+ "questionSlug": "video-editing-software-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "a73f3d0a-26c4-455e-843d-80ca4bf6b576",
+   "slug": "캡컷",
+   "name": "캡컷",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 433.6977,
+   "mentionRate": 0.9097,
+   "byModel": {
+    "chatgpt": 0.8333,
+    "naver_briefing": 0.9583,
+    "claude": 1,
+    "gemini": 0.875,
+    "google_aio": 0.9167,
+    "naver_aitab": 0.875
+   },
+   "trend": [
+    403.4037,
+    413.6499,
+    424.8878,
+    433.6977
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "6d88863b-de41-45b0-a7b2-e00d3ef33ab7",
+   "slug": "다빈치-리졸브",
+   "name": "다빈치 리졸브",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 257.9258,
+   "mentionRate": 0.5,
+   "byModel": {
+    "chatgpt": 0.5833,
+    "naver_briefing": 0.5,
+    "claude": 0.5,
+    "gemini": 0.5833,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.4167
+   },
+   "trend": [
+    256.3134,
+    252.3114,
+    254.5686,
+    257.9258
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "bc471af3-a232-4820-ac3f-a848b81d8d2a",
+   "slug": "adobe-premiere-pro-2",
+   "name": "Adobe Premiere Pro",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 147.6636,
+   "mentionRate": 0.3333,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.3333,
+    "claude": 0.4167,
+    "gemini": 0.375,
+    "google_aio": 0.3333,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    169.1416,
+    157.551,
+    158.6022,
+    147.6636
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "26386c8a-724d-4d9f-a1e3-76bda22592a9",
+   "slug": "브루",
+   "name": "브루",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 139.4258,
+   "mentionRate": 0.2847,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.2917,
+    "claude": 0.3333,
+    "gemini": 0.2917,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    114.3443,
+    123.7017,
+    130.8858,
+    139.4258
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "12875c43-bb85-41fa-ad5e-b455d36eb45f",
+   "slug": "필모라",
+   "name": "필모라",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 125.5685,
+   "mentionRate": 0.3889,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.4583,
+    "gemini": 0.6667,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.5417
+   },
+   "trend": [
+    160.3314,
+    150.7961,
+    131.0198,
+    125.5685
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "cfe9036d-0ae1-460b-a614-e7676d89a8a5",
+   "slug": "clipchamp",
+   "name": "Clipchamp",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 119.9879,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.375,
+    "claude": 0.4583,
+    "gemini": 0.5,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    135.5344,
+    129.5003,
+    127.4801,
+    119.9879
+   ],
+   "rankTrend": [
+    5,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "56904c68-7609-448d-8b0a-0a77cb88ad66",
+   "slug": "shotcut-2",
+   "name": "Shotcut",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 118.2386,
+   "mentionRate": 0.2431,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.25,
+    "claude": 0.375,
+    "gemini": 0.1667,
+    "google_aio": 0.25,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    122.6283,
+    116.3648,
+    117.3497,
+    118.2386
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "e2406c86-ff16-405d-808b-adf5e4033a79",
+   "slug": "imovie-2",
+   "name": "iMovie",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 102.2424,
+   "mentionRate": 0.2708,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.625,
+    "gemini": 0.25,
+    "google_aio": 0.5,
+    "naver_aitab": 0
+   },
+   "trend": [
+    91.146,
+    97.1195,
+    92.4878,
+    102.2424
+   ],
+   "rankTrend": [
+    9,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "95f22dcd-3c8b-4c17-bb69-f869f9d0aa86",
+   "slug": "vllo",
+   "name": "VLLO",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 84.6643,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    92.2192,
+    87.3233,
+    88.2488,
+    84.6643
+   ],
+   "rankTrend": [
+    8,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "8a6ae193-0814-4280-beb8-7ef44e91255a",
+   "slug": "final-cut-pro-2",
+   "name": "Final Cut Pro",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 68.8373,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0417,
+    "claude": 0.2917,
+    "gemini": 0.2083,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    88.261,
+    81.3018,
+    74.9598,
+    68.8373
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "d407b7b6-1151-4b5b-92a8-dd02fe4c2f9c",
+   "slug": "vsdc",
+   "name": "VSDC",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 55.6468,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    48.4418,
+    50.2708,
+    53.5512,
+    55.6468
+   ],
+   "rankTrend": [
+    12,
+    12,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "a30ccf13-afc8-4a4b-a8e2-5c3104b94dae",
+   "slug": "kdenlive",
+   "name": "Kdenlive",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 42.1687,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.4554,
+    34.096,
+    42.8547,
+    42.1687
+   ],
+   "rankTrend": [
+    17,
+    14,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "dd12371a-42bc-4e4a-9bcf-92108c97cdd9",
+   "slug": "openshot-2",
+   "name": "OpenShot",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 33.1849,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    32.5012,
+    38.2231,
+    32.0926,
+    33.1849
+   ],
+   "rankTrend": [
+    15,
+    13,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "77ad5272-c325-42ef-ad77-bf3b2df3db81",
+   "slug": "키네마스터",
+   "name": "키네마스터",
+   "rank": 14,
+   "previousRank": 17,
+   "score": 32.7743,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    29.9054,
+    31.8835,
+    29.1906,
+    32.7743
+   ],
+   "rankTrend": [
+    16,
+    16,
+    17,
+    14
+   ]
+  },
+  {
+   "id": "14bd05a1-855b-49e6-afaf-152c768617cf",
+   "slug": "inshot-2",
+   "name": "InShot",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 32.4751,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.7001,
+    30.0415,
+    32.8814,
+    32.4751
+   ],
+   "rankTrend": [
+    14,
+    17,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "b12ac9c6-723f-415f-ab3e-610cc9f8ebb7",
+   "slug": "곰믹스",
+   "name": "곰믹스",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 30.4293,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    35.9425,
+    24.0657,
+    32.066,
+    30.4293
+   ],
+   "rankTrend": [
+    13,
+    18,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "8b5f49ba-b4de-4f30-b58f-0a495da38c4f",
+   "slug": "vn",
+   "name": "VN",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 28.6714,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.6875,
+    21.7287,
+    25.9599,
+    28.6714
+   ],
+   "rankTrend": [
+    22,
+    20,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "d42a5839-cb3b-4a16-b570-4b2d41bd0948",
+   "slug": "로스리스컷",
+   "name": "로스리스컷",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 26.2983,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.5394,
+    32.8143,
+    26.3952,
+    26.2983
+   ],
+   "rankTrend": [
+    18,
+    15,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "0d9bc65f-6566-46f2-9d16-e28d8a131335",
+   "slug": "곰믹스10",
+   "name": "곰믹스10",
+   "rank": 19,
+   "previousRank": 12,
+   "score": 26.1215,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    63.5885,
+    56.2894,
+    43.4607,
+    26.1215
+   ],
+   "rankTrend": [
+    11,
+    11,
+    12,
+    19
+   ]
+  },
+  {
+   "id": "4c321daf-1ede-4c55-a876-09f9708c8ac7",
+   "slug": "movavi-video-editor",
+   "name": "Movavi Video Editor",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 23.2643,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0461,
+    22.5454,
+    21.6018,
+    23.2643
+   ],
+   "rankTrend": [
+    20,
+    19,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가장 많이 추천되는 답은 **다빈치 리졸브(DaVinci Resolve)**이지만, 어떤 작업을 하느냐에 따라 달라집니다. 2026년 기준 여러 리뷰를 종합하면 이렇습니다.\n\n**1. 대부분의 사용자: 다빈치 리졸브**\n- 무료 버전만으로도 전문가급 편집, 색보정, 오디오 기능을 쓸 수 있다는 평가가 많습니다. 무료 버전으로 4K 해상도를 워터마크 없이 내보낼 수 있습니다.\n- 유료 스튜디오 버전은 일회성 구매이며 약 295달러입니다. 구독료가 없다는 점이 장점으로 꼽힙니다.\n- 단점은 학습 곡선이 있다는 점입니다. 돈을 아끼면서 배울 의지가 있는 사람에게 가장 많은 것을 주는 도구라는 평가가 있습니다.\n\n**2. 업계 표준·팀 작업: 어도비 프리미어 프로**\n- 클라이언트 작업이나 다른 어도비 앱과 함께 쓰는 전문 작업자에게 최적이라는 평가가 있습니다.\n- 가격은 단일 앱 월 22.99달러이며 구독형입니다.\n- 광고 대행사와 방송 환경에서 여전히 업계 표준으로 꼽힙니다.\n\n**3. Mac 사용자: 파이널 컷 프로**\n- Mac 전용 크리에이터에게 적합하며 가격은 한 번에 299달러입니다. Mac을 쓰는 1인 크리에이터에게 가장 빠른 작업 환경이라는 평가도 있습니다.\n\n**4. 숏폼·SNS 영상, 휴대폰 편집: 캡컷(CapCut)**\n- 모바일과 숏폼 분야에서 큰 차이로 1위라는 평가가 많습니다. 초보자도 쉽게 쓸 수 있습니다.\n\n**5. 입문자·무료 Mac 사용자: iMovie, Clipchamp, Filmora**\n- Apple 기기에서는 iMovie, Windows에서는 Clipchamp, 어느 쪽이든 Filmora가 학습 부담이 가장 낮습니다.\n\n**6. 음성·인터뷰 중심 영상: Descript**\n- 텍스트 기반으로 편집하는 방식이라 팟캐스트, 인터뷰, 튜토리얼처럼 말하는 내용이 중심인 영상에 맞습니다.\n\n**정리**\n- 비용을 아끼면서 실력을 키우고 싶다면 → 다빈치 리졸브\n- 이미 어도비 구독을 쓰거나 팀 협업이 중요하다면 → 프리미어 프로\n- Mac에서 빠른 작업이 중요하다면 → 파이널 컷 프로\n- 유튜브 쇼츠·틱톡 등 짧은 영상이 주라면 → 캡컷\n\n원하시는 영상 종류(유튜브 장편, 쇼츠, 강의 등)와 사용하는 운영체제(Windows, Mac, 모바일)를 알려주시면 더 구체적으로 골라드릴 수 있습니다.",
+  "gemini": "\"가장 좋은\" 영상 편집 소프트웨어는 사용자의 **편집 목적, 예산, 그리고 사용하는 기기(OS)**에 따라 다릅니다. 절대적인 하나의 정답보다는 목적별로 가장 뛰어난 평가를 받는 프로그램들은 다음과 같습니다.\n\n---\n\n### 1. 전문가 및 영화 제작용 (올인원/최고 성능)\n* **다빈치 리졸브 (DaVinci Resolve)**\n  * **특징:** 편집(Cut/Edit), 색보정(Color), 시각효과(Fusion), 오디오(Fairlight) 기능이 하나의 프로그램 안에서 강력하게 통합되어 있습니다. \n  * **장점:** **무료 버전의 성능이 매우 뛰어납니다.** 웬만한 유료 프로그램보다 강력한 색보정 기능을 제공하며 워터마크가 없습니다. 유료 버전(Studio)은 일회성 구매라 구독료 부담이 없습니다.\n  * **추천 대상:** 고퀄리티 영상 제작을 원하거나, 색보정 능력을 중요하게 생각하는 분, 장기적으로 제대로 편집을 배우고 싶은 분. (단, 진입 장벽이 다소 높습니다.)\n\n### 2. 업계 표준 및 방송/외주 작업용\n* **어도비 프리미어 프로 (Adobe Premiere Pro)**\n  * **특징:** 미디어 업계와 유튜브 편집 시장에서 가장 널리 쓰이는 표준 프로그램입니다.\n  * **장점:** 애프터 이펙트(After Effects), 포토샵 등 어도비 크리에이티브 클라우드(CC) 제품군과의 연동성이 완벽합니다. 방대한 플러그인, 템플릿, 그리고 AI 기반 기능(자동 자막 생성, 오디오 정리 등)이 매우 편리합니다.\n  * **추천 대상:** 취업, 프리랜서 외주, 팀 협업 등 상업적 목적을 가진 분, 혹은 어도비 생태계를 이미 사용하는 분. (단, 월 구독형 요금제)\n\n### 3. 맥(Mac) 전용 최고의 프로그램\n* **애플 파이널 컷 프로 (Final Cut Pro)**\n  * **특징:** 맥OS에 최적화된 전문가용 프로그램입니다.\n  * **장점:** '마그네틱 타임라인' 방식을 사용하여 직관적이고 편집 속도가 매우 빠릅니다. 애플 실리콘(M시리즈 칩셋) 맥북에서 압도적인 렌더링 속도와 부드러운 작동을 보여줍니다. 프리미어와 달리 **한 번 구매하면 평생 사용**할 수 있습니다.\n  * **추천 대상:** 맥(Mac)이나 아이패드를 주력으로 사용하는 크리에이터.\n\n### 4. 숏폼 및 초보자/입문자용 (빠르고 쉬운 편집)\n* **캡컷 (CapCut)**\n  * **특징:** 스마트폰과 PC 모두 지원하는 트렌디한 편집 프로그램입니다.\n  * **장점:** 자동 자막 생성, 다양한 밈(Meme) 효과, 트렌디한 템플릿이 무료로 풍부하게 제공되어 누구나 몇 번의 클릭만으로 화려한 영상을 만들 수 있습니다.\n  * **추천 대상:** 릴스, 숏츠, 틱톡 같은 숏폼 콘텐츠를 빠르게 제작하려는 초보자.\n* **필모라 (Wondershare Filmora)**\n  * **특징:** 직관적인 UI를 가진 유료/구독형 초·중급자용 편집기입니다.\n  * **장점:** 프리미어와 다빈치 리졸브보다 배우기 훨씬 쉽고, 자",
+  "chatgpt": "**하나만 고르라면 다빈치 리졸브(DaVinci Resolve)**를 추천해요. 무료 버전만으로도 편집·색보정·효과·오디오 작업을 폭넓게 할 수 있어, 입문부터 전문 작업까지 두루 쓰기 좋습니다. 다만 기능이 많은 만큼 처음엔 조금 복잡할 수 있어요. ([blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve?utm_source=openai))\n\n용도별로는 이렇게 고르면 됩니다.\n\n- **쇼츠·릴스·틱톡을 쉽고 빠르게:** CapCut\n- **색보정과 전문적인 후반 작업, 가성비:** DaVinci Resolve\n- **Adobe 앱과 연동하거나 협업 중심:** Premiere Pro ([adobe.com](https://www.adobe.com/products/premiere/editing-and-trimming.html?utm_source=openai))\n- **맥에서 편하고 빠른 편집:** Final Cut Pro ([apple.com](https://www.apple.com/final-cut-pro/?utm_source=openai))\n\n처음 시작한다면 **무료 다빈치 리졸브**로 해보고, 주로 세로형 짧은 영상을 만든다면 **CapCut**부터 써보는 걸 권해요. PC가 윈도우인지 맥인지, 어떤 영상을 만들 건지 알려주시면 하나로 딱 골라드릴게요.",
+  "google_aio": "전문가용 워크플로 기준으로는 [강조 표시 시작] Adobe Premiere Pro\n\n어떤 환경에서 무엇을 만드느냐에 따라 체감 만족도가 크게 달라집니다.\n\n## 용도별 대표 선택지\n\n- 전문가·협업·상업 작업 — : 애프터 이펙트 등 다른 크리에이티브 툴과 이어지는 작업 흐름과 범용성이 강점입니다.\n\n- 색 보정·오디오·고성능 무료 기반 — : 무료 버전으로도 색 보정과 후반 작업의 완성도가 높아 장기적으로 확장하기 좋습니다.\n\n- Mac 최적화 — / iMovie: 애플 기기에서 렌더링과 조작감이 매끄럽고, 가벼운 컷 편집이나 기본기는 iMovie로도 충분합니다.\n\n- 숏폼·템플릿·빠른 완성 — CapCut / Canva: 릴스·쇼츠용 템플릿과 자막·효과 조합이 빨라 입문 단계에서 진입 장벽이 낮습니다.\n\n- 모바일 중심 한국어 편집 — VLLO: 스마트폰에서 바로 자르고 붙이기 편하지만, 세밀한 다중 트랙 작업이나 추출 과정은 데스크톱보다 답답할 수 있습니다.\n\n## 고를 때 볼 기준\n\n- 학습 곡선 vs 확장성: 쉽게 시작할 수 있는 툴은 초반 속도가 빠르지만, 나중엔 기능 한계에 부딪힐 수 있습니다.\n\n- 결제 방식: 월 구독형인지, 일회성/무료 범위가 어디까지인지 먼저 확인하는 편이 좋습니다.\n\n- 기기·저장공간 : 4K 다중 트랙이나 AI 기능을 쓰면 GPU 성능과 여유 공간이 체감 속도를 좌우합니다.\n\n초보자 관점에서 주요 영상 편집 프로그램의 특징과 차이를 한눈에 비교해 보려면 아래 영상을 참고해 보세요:\n\n내 상황에 더 잘 맞는 후보를 좁히려면 아래 정보를 알려주세요:\n\n- 사용 기기 (Windows PC, Mac, iPad, 스마트폰)\n\n- 주요 영상 형태 (유튜브 롱폼, 숏폼, 브이로그, 광고·모션)\n\n- 예산 선호 (무료, 일회성 결제, 구독)",
+  "naver_aitab": "**가장 좋은 소프트웨어는 하나로 정하기 어렵고, 편집 목적에 따라 달라요.** 전문적인 편집과 협업이 중요하다면 **어도비 프리미어 프로**, 무료로 시작하면서 색보정에 힘을 주고 싶다면 **다빈치 리졸브**, 초보자가 숏폼을 만든다면 **캡컷**을 추천합니다. [1, 2, 3]\n\n### 사용 목적별 추천 소프트웨어 비교\n\n| 사용 목적 | 추천 소프트웨어 | 선택 이유 |\n|---|---|---|\n| 전문 편집·협업 | 어도비 프리미어 프로 | 다양한 편집 기능과 협업 환경 |\n| 색보정 중심 | 다빈치 리졸브 | 색보정 기능과 무료 버전 |\n| 숏폼 제작 | 캡컷 | 초보자가 접근하기 쉬운 편집 환경 |\n| 간단한 영상 제작 | 필모라 | 비교적 간단한 편집 기능 |\n| 맥에서 장기 사용 | 파이널 컷 프로 | 맥 전용, 1회 구매 방식 |\n\n [1, 2, 3, 4]\n\n### 주요 소프트웨어별 특징과 가격 정책\n\n#### 어도비 프리미어 프로\n\n윈도우와 맥에서 모두 쓸 수 있고, **애프터 이펙트와 연동해 시각 효과를 작업하기 좋아요.** 2024년 9월 자료 기준 월 20.99달러부터이며, 2025년 11월 자료에는 연간 약 30만 원으로 소개돼 있어요. 구독료가 부담된다면 무료 버전부터 써보는 편이 좋습니다. [1, 5, 2]\n\n#### 다빈치 리졸브\n\n**무료 버전으로도 편집과 색보정을 시작할 수 있어요.** 색보정뿐 아니라 오디오 편집과 영상 합성 기능도 갖췄지만, 그래픽 카드 성능이 중요하고 처음에는 기능이 많아 복잡하게 느껴질 수 있습니다. [2]\n\n#### 캡컷\n\n**스마트폰으로 찍은 영상을 짧은 영상으로 만들 때** 접근하기 쉬워요. 2026년 12월 자료에서는 캡컷 프로를 AI 영상 편집 프로그램 중 하나로 소개합니다. [1, 3]\n\n#### 필모라\n\n**복잡한 기능보다 간단한 편집이 우선일 때** 살펴볼 만해요. 2026년 12월 자료에서는 필모라 14를 AI 영상 편집 프로그램 중 하나로 소개합니다. [1, 3]\n\n#### 파이널 컷 프로\n\n**맥을 오래 쓸 계획이라면** 1회 구매 방식이 장기적으로 유리할 수 있어요. 2025년 11월 자료 기준 43만 원이며, 윈도우에서는 사용할 수 없습니다. [2, 5]\n\n주로 어떤 영상을 편집하실 예정인가요? (브이로그, 유튜브 롱폼, 숏폼, 단순 편집) 용도와 생각하시는 예산 범위를 알려주시면 그에 맞는 소프트웨어를 추천해 드릴게요.\n\n[1] [최고의 비디오 편집 소프트웨어](https://toktok.io/best-video-editing-software/)\n[2] [🎬 영상 편집 소프트웨어 선택과워크플로우 최적화 완벽 가이드](https://www.jaenung.net/tree/40793)\n[3] [2026 AI 영상 제작 프로그램 Top 3 비교 (캡컷 vs 필모라 vs 프리미어) – MakeTimeLab](https://maketimelab.com/2026-ai-%EC%98%81%EC%83%81-%EC%A0%9C%EC%9E%91-%ED%94%84%EB%A1%9C",
+  "naver_briefing": "가장 좋은 영상 편집 소프트웨어는 사용자의 경험 수준, 편집 목적, 그리고 원하는 기능의 깊이에 따라 달라지므로, 각 요구사항에 맞는 도구를 선택하는 것이 중요합니다.\n\n### 편집 목적 및 수준별 추천 소프트웨어 비교[1] [5]\n\n| 소프트웨어 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| DaVinci Resolve | 강력한 색보정 및 VFX 기능, 종합 편집 가능 | 영화 느낌의 고품질 색보정 및 정밀 시각효과 작업이 주를 이루는 상급자 |\n| Adobe Premiere Pro | 업계 표준, 정밀한 레이어 작업 및 협업 기능 | 정교한 레이어 작업이 필요한 상업 영상 전문가 |\n| CapCut PC | 숏폼 및 일상 영상에 최적화, 자동 자막 기능 우수 | 숏폼이나 브이로그 편집에 시간 대비 효율을 원하는 일반 사용자 |\n| Shotcut | 오픈소스, 라이선스 제약 없이 완전한 자유도 제공 | 광고나 결제 유도 없이 순수하게 편집하고 싶은 사용자 |\n| Kling AI | AI 기반 장면 생성 및 수정, 복잡한 수동 편집 감소 | AI를 활용하여 동영상 제작 및 편집을 쉽게 시작하고 싶은 초보자 |\n\n### 소프트웨어별 주요 특징 요약\n\n*   AI 기반 도구들은 긴 영상을 스캔하여 하이라이트를 추출하거나, 텍스트를 편집하듯 영상을 다듬는 기능을 제공하여 편집 속도를 높여 줍니다.[2]\n*   전문가용 소프트웨어는 세밀한 프레임 컷 편집, 고도화된 색보정, 다중 트랙 워크플로 등을 지원하는 반면, 입문자용 도구는 직관적인 인터페이스와 템플릿을 제공합니다.[1] [8]\n*   일부 프로그램은 무료 버전으로도 기본적인 편집이 가능하지만, 고급 기능이나 워터마크 제거 등을 위해서는 유료 구독이나 구매가 필요할 수 있습니다.[3] [8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gomlab.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "lovage.storyhauz.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "capcut.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "fennel.storyhauz.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "lovage.storyhauz.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "vrew.ai",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "movavi.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "filmora.wondershare.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gomlab.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "morphic.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "canva.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "blackmagicdesign.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "capcut.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "adobe.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "vrew.ai",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

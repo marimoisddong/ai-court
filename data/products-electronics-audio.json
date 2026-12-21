@@ -1,0 +1,742 @@
+{
+ "key": "products-electronics-audio",
+ "name": "오디오 및 헤드폰",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "가장 좋은 노이즈 캔슬링 헤드폰은?",
+ "questionSlug": "noise-cancelling-headphones-available-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "34f2c3df-b23c-4e5e-887f-d5d8c45401ba",
+   "slug": "apple-airpods-pro-3-2",
+   "name": "Apple AirPods Pro 3",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 143.0603,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.375,
+    "claude": 0.4583,
+    "gemini": 0.1667,
+    "google_aio": 0.3333,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    109.368,
+    124.1915,
+    132.6815,
+    143.0603
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "704ad0eb-e443-42f2-8102-b62ccc6e1527",
+   "slug": "samsung-galaxy-buds-4-pro-2",
+   "name": "Samsung Galaxy Buds 4 Pro",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 135.5712,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.4167,
+    "naver_briefing": 0.3333,
+    "claude": 0.3333,
+    "gemini": 0.1667,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    115.7005,
+    127.3029,
+    131.5846,
+    135.5712
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "2438521f-670c-47d4-9d0a-aace9b951867",
+   "slug": "소니-wh-1000xm6",
+   "name": "소니 WH-1000XM6",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 121.985,
+   "mentionRate": 0.2222,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.25,
+    "claude": 0.3333,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    105.9242,
+    106.3722,
+    111.1966,
+    121.985
+   ],
+   "rankTrend": [
+    3,
+    3,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "28be2d3c-fa21-4db2-9608-7d94ad90fc5d",
+   "slug": "sony-wf-1000xm6-2",
+   "name": "Sony WF-1000XM6",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 121.5592,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.2917,
+    "claude": 0.3333,
+    "gemini": 0.2083,
+    "google_aio": 0.2083,
+    "naver_aitab": 0
+   },
+   "trend": [
+    81.749,
+    100.2524,
+    115.3127,
+    121.5592
+   ],
+   "rankTrend": [
+    4,
+    4,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "d609af77-008d-41fa-a592-84bd60918456",
+   "slug": "bose-quietcomfort-ultra-headphones-2nd-gen",
+   "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 91.5767,
+   "mentionRate": 0.2153,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2917,
+    "claude": 0.1667,
+    "gemini": 0.2083,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    80.1785,
+    93.9929,
+    90.7322,
+    91.5767
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "7ab4a3f3-bfc8-4dd5-9cfc-a694e519b582",
+   "slug": "샥즈-오픈런-프로-2",
+   "name": "샥즈 오픈런 프로 2",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 77.027,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    73.2474,
+    64.1772,
+    72.1233,
+    77.027
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "a54e0b90-c72b-4aca-aa23-1977dffb9233",
+   "slug": "bose-quietcomfort-ultra-earbuds-2nd-gen-2",
+   "name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 74.744,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    70.9768,
+    75.0842,
+    76.6013,
+    74.744
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "8db602c4-3623-4612-9e2e-839f616291bd",
+   "slug": "sennheiser-hd-800-s-2",
+   "name": "Sennheiser HD 800 S",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 44.9687,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.5926,
+    33.8273,
+    40.9687,
+    44.9687
+   ],
+   "rankTrend": [
+    9,
+    11,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "358ba21e-45a5-4d86-8d30-bed874fdaddd",
+   "slug": "앤커-p31i",
+   "name": "앤커 P31i",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 39.6661,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.4167
+   },
+   "trend": [
+    16.6889,
+    27.5672,
+    35.206,
+    39.6661
+   ],
+   "rankTrend": [
+    35,
+    14,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "5d010424-5fda-4b82-a6c4-c6708ef42386",
+   "slug": "airpods-max-2",
+   "name": "AirPods Max 2",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 38.4693,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    29.4984,
+    33.4503,
+    35.4088,
+    38.4693
+   ],
+   "rankTrend": [
+    12,
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "f77a0f48-b969-441f-a97c-dcf6932d54d9",
+   "slug": "갤럭시-버즈-3-fe",
+   "name": "갤럭시 버즈 3 FE",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 35.9759,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    18.1295,
+    25.0839,
+    37.3299,
+    35.9759
+   ],
+   "rankTrend": [
+    27,
+    18,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "09e5ac70-9ee0-4d40-8b4b-efb7f4a20364",
+   "slug": "sony-wf-1000xm5-2",
+   "name": "Sony WF-1000XM5",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 35.1613,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.6828,
+    34.1835,
+    34.3155,
+    35.1613
+   ],
+   "rankTrend": [
+    13,
+    9,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "96722ced-3f1f-49ad-a538-e52a7626492a",
+   "slug": "sennheiser-hdb-630-2",
+   "name": "Sennheiser HDB 630",
+   "rank": 13,
+   "previousRank": 16,
+   "score": 31.1496,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    35.5728,
+    36.6421,
+    32.0354,
+    31.1496
+   ],
+   "rankTrend": [
+    10,
+    8,
+    16,
+    13
+   ]
+  },
+  {
+   "id": "b3fa4ba1-71b9-4ce9-8060-55d97b835f92",
+   "slug": "qcy-ht08",
+   "name": "QCY HT08",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 30.694,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.2083,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.8975,
+    20.0024,
+    32.694,
+    30.694
+   ],
+   "rankTrend": [
+    17,
+    23,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "9dbbb50f-75fe-4dca-b516-b116c1c97183",
+   "slug": "앤커-사운드코어-리버티5",
+   "name": "앤커 사운드코어 리버티5",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 30.2794,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    30.1038,
+    31.1582,
+    31.9959,
+    30.2794
+   ],
+   "rankTrend": [
+    11,
+    13,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "1d4e2cf6-1c83-4c6a-9186-b301c4d50203",
+   "slug": "beats-powerbeats-pro-2-2",
+   "name": "Beats Powerbeats Pro 2",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 29.984,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.7641,
+    26.3343,
+    25.6043,
+    29.984
+   ],
+   "rankTrend": [
+    20,
+    15,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "fa815b0d-af23-4a69-9990-93f6bad062cf",
+   "slug": "브리츠-musepop3",
+   "name": "브리츠 MUSEPOP3",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 26.3152,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.2917,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5967,
+    23.116,
+    24.3262,
+    26.3152
+   ],
+   "rankTrend": [
+    25,
+    20,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "bbb97a90-0ba2-43b6-9fd6-dbe40e3c2a38",
+   "slug": "qcy-ht16",
+   "name": "QCY HT16",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 25.1384,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9457,
+    16.8854,
+    23.9242,
+    25.1384
+   ],
+   "rankTrend": [
+    31,
+    33,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "4878e53e-4fe9-4e65-b2e8-a4b8762c8502",
+   "slug": "샥즈-오픈런-에어-2",
+   "name": "샥즈 오픈런 에어 2",
+   "rank": 19,
+   "previousRank": 13,
+   "score": 24.7754,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    27.817,
+    25.0953,
+    33.9123,
+    24.7754
+   ],
+   "rankTrend": [
+    14,
+    17,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "50837f53-e2d6-40e3-8dac-f628cbb9512f",
+   "slug": "qcy-멜로버즈-프로-플러스",
+   "name": "QCY 멜로버즈 프로 플러스",
+   "rank": 20,
+   "previousRank": 28,
+   "score": 24.3342,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    9.6938,
+    15.4707,
+    15.375,
+    24.3342
+   ],
+   "rankTrend": [
+    54,
+    34,
+    28,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론부터 말하면 \"최고\"는 기준에 따라 달라집니다.** 2026년 리뷰들을 종합하면 대부분의 사람에게는 소니 WH-1000XM6가 가장 무난한 선택이고, 순수 노이즈 캔슬링 성능만 보면 보스와 애플 제품이 자주 거론됩니다.\n\n**종합 추천 (전반적 성능)**\n- **소니 WH-1000XM6**: 여러 매체가 전반적 1위로 꼽았습니다. What Hi-Fi는 이 제품을 가장 많은 사람에게 맞는 올라운더로 평가했고, 샘플 리뷰 기준으로 배터리는 약 30시간 수준입니다. 최상급 ANC, 30시간 배터리, 멀티포인트 연결, 그리고 접을 수 있는 디자인을 갖췄다는 점도 강점으로 언급됩니다. RTINGS는 이 제품을 테스트한 오버이어 헤드폰 중 최고로 꼽았습니다.\n\n**노이즈 캔슬링 성능 위주**\n- **보스 QuietComfort Ultra 헤드폰 (2세대)**: Rolling Stone은 지금까지 테스트한 모델 중 노이즈 캔슬링이 가장 뛰어나다고 평가했습니다. 여러 소음 대역을 고르게 줄이며, 앱에서 ANC 단계를 10단계까지 설정할 수 있습니다. 착용감이 편하다는 평도 많습니다.\n- **애플 AirPods Max 2**: 아이폰·맥 사용자에게 적합합니다. TechRadar는 ANC와 공간 음향 성능을 최우선으로 본다면 이 제품이 최선이라고 했지만, 아이폰 사용자를 전제로 한 평가입니다. 안드로이드 사용자에게는 보스 제품을 권했습니다.\n\n**예산별 선택**\n- **10만 원대 이하 / 보급형**: 소니 WH-CH730N이 약 180달러에 정가가 책정되어 있지만, 세일 때는 100달러 수준이며 ANC를 켜고 최대 50시간 사용할 수 있다고 소개됩니다. 가성비 면에서는 앤커 사운드코어 Space Q45도 중저가 중 최고로 꼽혔습니다.\n- **오디오 애호가**: 젠하이저 HDB 630이 음질 중심으로 추천되었습니다.\n\n**고르는 기준**\n- 지하철·비행기 등 저주파 소음을 가장 많이 줄이고 싶다면 보스나 소니 상위 모델이 유리합니다.\n- 아이폰을 쓰신다면 AirPods Max 2, 안드로이드를 쓰신다면 소니나 보스가 대체로 무난합니다.\n- 착용 시간이 길다면 편안함을 우선으로 보세요.\n\n실제 가격은 할인 폭이 커서 구매 시점에 따라 차이가 큽니다. 사용하시는 기기(아이폰/안드로이드)와 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "가장 좋은 노이즈 캔슬링 헤드폰은 사용자의 **우선순위(성능, 착용감, 가격, 생태계 등)**에 따라 다를 수 있습니다. 객관적인 성능과 사용자 평가를 바탕으로 가장 추천되는 대표 모델들을 정리해 드립니다.\n\n---\n\n### 1. 종합 1위 & 최강의 노이즈 캔슬링: **소니 WH-1000XM6**\n* **특징:** 현재 시장에서 가장 압도적인 액티브 노이즈 캔슬링(ANC) 성능과 뛰어난 다기능성을 자랑하는 플래그십 모델입니다.\n* **장점:** \n  * 저주파(비행기 엔진, 지하철 주행음)부터 고주파 소음까지 빈틈없이 차단합니다.\n  * LDAC 고음질 코덱 지원 및 균형 잡힌 뛰어난 사운드\n  * 멀티포인트 지원, 최대 30시간의 긴 배터리 및 접이식 구조 부활로 휴대성 향상\n* **추천 대상:** 가장 조용한 환경을 원하며, 음질과 편의성 모두 놓치고 싶지 않은 분\n\n### 2. 착용감과 편안함의 정점: **보스 콰이어트컴포트 울트라 헤드폰 (2세대, Bose QuietComfort Ultra Headphones Gen 2)**\n* **특징:** 소니와 어깨를 나란히 하는 강력한 노이즈 캔슬링 성능을 갖추고 있으면서, **착용감** 면에서 극찬을 받는 모델입니다.\n* **장점:**\n  * 장시간 착용해도 귀나 정수리가 아프지 않은 뛰어난 인체공학적 설계\n  * 몰입형 오디오(Spatial Audio) 기능 강화 및 USB-C 유선 오디오 지원\n  * 물리 버튼과 터치 조작의 조화로 직관적인 사용성\n* **추천 대상:** 헤드폰을 오래 착용하면 귀가 쉽게 피로해지거나 편안함을 최우선으로 생각하는 분\n\n### 3. 애플 유저를 위한 최고의 선택: **애플 에어팟 맥스 2 (Apple AirPods Max 2)**\n* **특징:** 애플 에코시스템에 완벽하게 통합되는 프리미엄 알루미늄 디자인의 헤드폰입니다.\n* **장점:**\n  * 강력한 H2 칩을 바탕으로 한 우수한 적응형 노이즈 캔슬링 및 업계 최고 수준의 주변 소음 듣기(Transparency) 모드\n  * 애플 기기 간 매끄러운 자동 전환(멀티포인트) 및 개인 맞춤형 공간 음향\n  * USB-C 포트 도입으로 충전 및 고음질 유선 청취 용이\n* **추천 대상:** 아이폰, 아이패드, 맥북 등 Apple 기기를 메인으로 사용하는 분\n\n### 4. 가성비 & 실속형 모델\n* **소니 WH-1000XM4C / 앤커 사운드코어 스페이스 시리즈 (Space 2 등):** 플래그십 모델의 가격이 부담스러울 때 대안이 되는 제품들입니다. 노이즈 캔슬링 성능과 음질의 타협점을 잘 찾아 예산을 아끼면서도 높은 만족도를 줍니다.\n\n---\n\n### 💡 요약 가이드\n* **성능과 다기능이 최우선이라면:** 👉 **소니 WH-1000XM6**\n* **착용감과 편안함이 최우선이라면:** 👉 **보스 콰이어트컴포트 울트라 (2세대)**\n* **애플 기기 생태계와 디자인을 포기할 수 없다면:** 👉 **애플 에어팟 맥스 2**",
+  "chatgpt": "**하나만 고르라면 소니 WH‑1000XM6**를 추천해요. 노이즈 캔슬링, 음질, 통화 품질, 기능을 두루 갖춘 가장 균형 잡힌 선택으로 평가받고 있습니다. ([rtings.com](https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling?utm_source=openai))\n\n- **차음과 편안함을 특히 중시한다면:** 보스 QuietComfort Ultra Headphones 2세대도 강력한 후보예요. 장시간 착용감이 장점입니다. ([rtings.com](https://www.rtings.com/headphones/reviews/best/by-feature/noise-cancelling?utm_source=openai))\n- **짧게 말하면:** 무난한 만능형은 **소니**, 착용감 우선이면 **보스**.\n\n다만 헤드폰은 귀 모양과 머리 압박감에 따라 만족도가 달라질 수 있으니, 가능하면 매장에서 직접 써보고 결정하세요.",
+  "google_aio": "가장 무난하게 꼽히는 1순위는\n\n## 대표 플래그십 추천\n\n- 소니 WH-1000XM6: 균형 잡힌 올라운더\n\n  - 장점: Wirecutter와 What Hi-Fi? 등 다수 매체에서 종합 1위로 꼽히며, QN3 프로세서 기반의 적응형 ANC·LDAC 지원·접이식 휴대성이 강점입니다.\n\n  - 단점: 플래그십 가격대(국내 온라인 실구매가 40만 원대 중반 형성 사례)가 부담스럽고, 유선 디지털 연결 편의성 면에선 호불호가 갈릴 수 있습니다.\n\n- 보스 콰이어트컴포트 울트라 헤드폰 2세대: 묵직한 차음과 착용감 중심\n\n  - 장점: 저음역 엔진 소음을 눌러주는 성향과 착용감·통화 품질에서 높은 평가를 받고, 시네마 모드 및 USB-C 유선 오디오 지원이 돋보입니다.\n\n  - 단점: 배터리 시간은 소니 플래그십 대비 짧은 편(약 24~30시간대 언급)이며, LDAC 미지원이 아쉽습니다.\n\n- 애플 에어팟 맥스 2: 아이폰·맥 생태계 특화\n\n  - 장점: 업그레이드된 칩 기반의 강력한 ANC와 자연스러운 주변음 허용 모드가 강점으로 꼽힙니다.\n\n  - 단점: 상대적으로 묵직한 착용감과 높은 가격대가 진입장벽입니다.\n\n## 음질·가성비 대안\n\n- 젠하이저 HDB 630: RTINGS 등에서 사운드 튜닝과 EQ 커스터마이징 완성도로 주목받지만, 초저역 차음은 소니·보스 최상위권보다 다소 약할 수 있습니다.\n\n- 앤커 사운드코어 스페이스 Q45이 제품의 상세 페이지로 이동합니다.: 예산 부담을 줄이면서 출퇴근·카페 소음을 어느 정도 막고 싶을 때 실속 있는 선택지입니다.",
+  "naver_aitab": "**보스 QC 울트라 헤드폰 2세대**를 추천해요. 노이즈 캔슬링과 음질을 고려한 선택지로, 배터리는 30시간 사용 가능합니다. **애플 에어팟 맥스 2**는 주변음 허용 모드가 특징이지만 배터리는 20시간이고, **보스 QC 헤드폰**은 배터리가 24시간으로 더 짧아요. [1, 2, 3]\n\n### 보스 QC 울트라 헤드폰 2세대\n- [N배송 [공식] [BOSE] 보스 QC 울트라 헤드폰 2세대](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12615791193&tr=aitab)\n\n전용 앱을 지원하고, **15분 충전으로 3시간** 사용할 수 있어요. 소음 차단과 음악 감상을 함께 중시한다면 우선 살펴볼 만합니다. [1]\n\n### 애플 에어팟 맥스 2\n- [애플 에어팟 맥스 2 블루투스 무선 헤드폰](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13262926223&tr=aitab)\n\n**주변음 허용 모드**가 있어 헤드폰을 벗지 않고도 주변 소리를 들을 수 있어요. 다만 본체 무게가 386.2g으로, 비교한 후보 중 가장 무겁습니다. [2]\n\n### 보스 QC 헤드폰\n- [N배송 [공식] [BOSE] 보스 QC 헤드폰](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11667887842&tr=aitab)\n\n**15분 충전으로 2시간 30분** 사용할 수 있어요. 울트라 2세대보다 배터리 사용 시간은 짧지만, 급속 충전이 필요할 때 고려할 만합니다. [3, 1]\n\n### 앤커 사운드코어 스페이스원 프로\n- [앤커 사운드코어 스페이스원 프로 노이즈캔슬링 무선헤드폰 A3062](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11559045796&tr=aitab)\n\n**두 기기에 동시에 연결**할 수 있고, 배터리는 60시간입니다. 접이식 보관과 파우치가 포함돼 있어 여러 기기를 쓰면서 휴대성도 챙기고 싶을 때 잘 맞아요. [4]\n\n### 필립스 LDAC ANC 헤드셋\n- [필립스 LDAC ANC 노이즈캔슬링 무선 블루투스 헤드셋 TAH8000](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12628820822&tr=aitab)\n\n**배터리 70시간**으로 비교 제품 중 가장 길어요. LDAC을 지원하고 3.5mm 단자도 있어, 충전 없이 오래 쓰거나 유선으로 연결하고 싶을 때 살펴볼 만합니다. [5]\n\n### 젠하이저 엑센텀 플러스\n- [[N배송] 젠하이저 ACPAEBT 엑센텀 플러스 블루투스 무선 헤드폰 블랙](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10102625412&tr=aitab)\n\n**10분 충전으로 5시간** 사용할 수 있고, 배터리는 50시간입니다. 여러 기기에 연결",
+  "naver_briefing": "가장 좋은 노이즈 캔슬링 헤드폰은 사용 환경과 우선순위에 따라 달라지므로, 본인의 필요에 맞춰 선택하는 것이 중요합니다.\n\n### 주요 헤드폰 비교[7] [9]\n| 모델명 | 주요 특징 | 노이즈 캔슬링 성능 | 배터리 (ANC ON) |\n|---|---|---|---|\n| 소니 WH-1000XM6 | 정교한 노캔, 고음질, 통화 품질 우수 | 매우 우수 (지하철, 비행기 저음 차단) | 최대 30시간 |\n| 보스 QC 울트라 | 최강의 착용감, 저음역 소음 차단 탁월 | 매우 우수 (묵직한 저음 소음 차단) | 최대 24 \\~ 30시간 |\n| 앤커 스페이스 Q45 | 압도적인 가성비, 긴 배터리 | 준수함 (조용한 곳/카페 적합) | 최대 50시간 |\n| 바워스앤윌킨스 PX8 S2 | 고급스러운 마감, 음질 집중 | 우수함 (소니 대비 상대적 열세) | 최대 30시간 |\n\n### 선택 시 고려 사항\n*   노이즈 캔슬링 성능은 지하철이나 비행기 같은 **일정한 저주파 소음**을 줄이는 데 강하며, 사람 목소리 같은 **불규칙한 소음**은 덜 줄어들 수 있습니다.[2] [6]\n*   장시간 사용 시에는 무게, 헤드밴드 압박감, 이어패드 크기 등 **착용감**을 꼼꼼히 확인해야 합니다.[6] [7]\n*   음질은 개인차가 크므로, 저음의 묵직함을 선호하는지, 보컬과 악기의 분리감이 선명한 소리를 선호하는지 **음악 취향**을 기준으로 판단하는 것이 좋습니다.[6]\n*   소니 WH-1000XM6와 같이 최신 플래그십 모델은 LDAC와 같은 고음질 코덱을 지원하지만, 아이폰에서는 LDAC 사용이 불가능할 수 있습니다.[1] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "sakamaka.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "recordingnow.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "bose.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "techgearlab.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "sakamaka.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "whathifi.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 5
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rtings.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "whathifi.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   }
+  ]
+ }
+}

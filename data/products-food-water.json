@@ -1,0 +1,737 @@
+{
+ "key": "products-food-water",
+ "name": "생수",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "물맛 좋은 생수 브랜드 추천해 줘",
+ "questionSlug": "food-water-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "89a6190e-81f0-41aa-af47-8cfd08e148d2",
+   "slug": "삼다수",
+   "name": "삼다수",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 172.6142,
+   "mentionRate": 0.4583,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.4375,
+    "claude": 0.6875,
+    "gemini": 0.5625,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    160.4382,
+    176.3048,
+    173.1994,
+    172.6142
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "017225a8-7b1b-4c4c-a9ab-5bf154af65be",
+   "slug": "evian-2",
+   "name": "Evian",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 112.4515,
+   "mentionRate": 0.3646,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.4375,
+    "claude": 0.375,
+    "gemini": 0.3125,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    96.8661,
+    109.8739,
+    116.9954,
+    112.4515
+   ],
+   "rankTrend": [
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "d1dce68b-172f-4076-ac1c-b563b4dc45b5",
+   "slug": "농심-백산수",
+   "name": "농심 백산수",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 107.7042,
+   "mentionRate": 0.375,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.375,
+    "claude": 0.5625,
+    "gemini": 0.5,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    117.4014,
+    127.0869,
+    108.8504,
+    107.7042
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "03ee7963-8552-4781-a109-c35e8dc9fe31",
+   "slug": "스파클-생수",
+   "name": "스파클 생수",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 51.249,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.3125,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    57.2697,
+    45.5215,
+    52.4627,
+    51.249
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "de4544c6-9c7c-4598-92b1-fd8fef347864",
+   "slug": "아이시스-8-0",
+   "name": "아이시스 8.0",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 49.4393,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    26.8355,
+    32.4458,
+    48.9123,
+    49.4393
+   ],
+   "rankTrend": [
+    8,
+    8,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "77126ab3-93a3-4546-bade-fe8f0f5f1c86",
+   "slug": "노브랜드-미네랄워터",
+   "name": "노브랜드 미네랄워터",
+   "rank": 6,
+   "previousRank": 10,
+   "score": 34.4507,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5149,
+    20.7427,
+    25.7039,
+    34.4507
+   ],
+   "rankTrend": [
+    13,
+    13,
+    10,
+    6
+   ]
+  },
+  {
+   "id": "ea16f524-3212-4939-a628-52831deaf209",
+   "slug": "제주용암수",
+   "name": "제주용암수",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 34.3252,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.9848,
+    39.7985,
+    36.0336,
+    34.3252
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "cb612857-1ab6-4b8e-b39d-c0ea16b04e8c",
+   "slug": "평창수",
+   "name": "평창수",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 32.0639,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1415,
+    30.1538,
+    29.9847,
+    32.0639
+   ],
+   "rankTrend": [
+    11,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "965fe33f-b74b-4edd-9daf-ee7a0ee816ab",
+   "slug": "동원샘물",
+   "name": "동원샘물",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 30.0724,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    23.4792,
+    32.4528,
+    32.1225,
+    30.0724
+   ],
+   "rankTrend": [
+    10,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "b6f907f6-7db7-43bb-adc3-734be669ea95",
+   "slug": "피지워터",
+   "name": "피지워터",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 28.6942,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6425,
+    18.7224,
+    23.5592,
+    28.6942
+   ],
+   "rankTrend": [
+    15,
+    14,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "67526373-a2a5-4ca2-9c92-a52bcf94621e",
+   "slug": "아이시스",
+   "name": "아이시스",
+   "rank": 11,
+   "previousRank": 7,
+   "score": 27.3263,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.5259,
+    40.0652,
+    34.6827,
+    27.3263
+   ],
+   "rankTrend": [
+    6,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "f4108fc4-e728-4496-b270-7f8c86f8aeb2",
+   "slug": "석수-무라벨",
+   "name": "석수 무라벨",
+   "rank": 12,
+   "previousRank": 18,
+   "score": 24.8217,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0146,
+    15.9652,
+    18.1331,
+    24.8217
+   ],
+   "rankTrend": [
+    35,
+    20,
+    18,
+    12
+   ]
+  },
+  {
+   "id": "7c94e71d-2a28-4f94-8a15-e331480a82e8",
+   "slug": "탐사수",
+   "name": "탐사수",
+   "rank": 13,
+   "previousRank": 20,
+   "score": 22.7752,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4443,
+    16.822,
+    17.0458,
+    22.7752
+   ],
+   "rankTrend": [
+    17,
+    19,
+    20,
+    13
+   ]
+  },
+  {
+   "id": "d869bae2-6551-427c-b47a-6789a26632af",
+   "slug": "강원평창수",
+   "name": "강원평창수",
+   "rank": 14,
+   "previousRank": 21,
+   "score": 21.6896,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    16.412,
+    15.2168,
+    15.368,
+    21.6896
+   ],
+   "rankTrend": [
+    18,
+    21,
+    21,
+    14
+   ]
+  },
+  {
+   "id": "20639d88-1b58-4588-ae93-8db914c93e46",
+   "slug": "커클랜드-시그니춰-먹는샘물",
+   "name": "커클랜드 시그니춰 먹는샘물",
+   "rank": 15,
+   "previousRank": 24,
+   "score": 21.6568,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    10.3672,
+    11.826,
+    12.8323,
+    21.6568
+   ],
+   "rankTrend": [
+    27,
+    25,
+    24,
+    15
+   ]
+  },
+  {
+   "id": "e2b2d692-82cd-45be-873c-bdbaf7d1e571",
+   "slug": "탐사-샘물",
+   "name": "탐사 샘물",
+   "rank": 16,
+   "previousRank": 12,
+   "score": 19.9939,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.9631,
+    18.6696,
+    23.0892,
+    19.9939
+   ],
+   "rankTrend": [
+    7,
+    15,
+    12,
+    16
+   ]
+  },
+  {
+   "id": "a021f946-f484-437f-962a-3993783311b6",
+   "slug": "몽베스트",
+   "name": "몽베스트",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 19.7798,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    22.2296,
+    17.7345,
+    22.8707,
+    19.7798
+   ],
+   "rankTrend": [
+    12,
+    16,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "e06ed720-b36d-43bb-b6f2-3cb56036acf0",
+   "slug": "사랑해300-해양심층수",
+   "name": "사랑해300 해양심층수",
+   "rank": 18,
+   "previousRank": 15,
+   "score": 19.7054,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.3125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.4459,
+    21.0627,
+    20.2323,
+    19.7054
+   ],
+   "rankTrend": [
+    14,
+    12,
+    15,
+    18
+   ]
+  },
+  {
+   "id": "7a1bd566-28dc-49ca-a0ed-4f53237848bb",
+   "slug": "아이시스-eco",
+   "name": "아이시스 ECO",
+   "rank": 19,
+   "previousRank": 27,
+   "score": 16.7436,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6751,
+    5.3834,
+    11.753,
+    16.7436
+   ],
+   "rankTrend": [
+    36,
+    49,
+    27,
+    19
+   ]
+  },
+  {
+   "id": "54b3c0b2-0f9d-4d80-b3fd-68e78ec4eff1",
+   "slug": "홈플러스-시그니처-무라벨-맑은-샘물-2l",
+   "name": "홈플러스 시그니처 무라벨 맑은 샘물 2L",
+   "rank": 20,
+   "previousRank": 30,
+   "score": 16.3168,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.4767,
+    3.8927,
+    9.7167,
+    16.3168
+   ],
+   "rankTrend": [
+    59,
+    65,
+    30,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "브랜드평판 순위는 인기와 화제성을 반영한 것이라 맛 자체를 평가한 자료는 아니에요. 그래도 참고할 만한 자료와 커뮤니티 후기를 함께 정리하면 다음과 같습니다.\n\n**1. 제주삼다수**\n2026년 7월 생수 브랜드평판 조사에서도 1위를 지켰고, 국내에서 가장 대중적인 생수입니다. 커뮤니티에서도 한국 생수 시장의 대표 주자로 꼽히며, 무난하고 깔끔한 맛을 원하는 분께 가장 안전한 선택이에요.\n\n**2. 백산수**\n2026년 7월 조사에서 2위에 올랐고, 성장세가 두드러졌어요. 후기에서는 살짝 묵직하면서도 고급스러운 목넘김이라는 평가가 많습니다. 부드럽고 묵직한 맛을 선호하는 분께 맞아요.\n\n**3. 아이시스 8.0**\npH 8.0의 약알칼리성 생수로, 커뮤니티에서는 은은한 단맛이 있어서 물맛이 좋다는 반응이 많습니다. 맛에 민감한 분들이 \"물이 이렇게 맛있을 수 있나\" 하고 놀라는 경우가 있다고 해요.\n\n**4. 평창수**\n맑고 청량한 맛으로 호불호가 적어서, 여러 사람이 같이 마실 때 무난한 선택입니다.\n\n**5. 지리산수**\n자극 없이 순하고 부드러워서 매일 마시기 편하다는 평가가 있어요. 강한 개성보다는 순한 맛을 원하는 분께 적합합니다.\n\n**참고 팁**\n- 같은 브랜드라도 생산 지역과 수원에 따라 맛 차이가 느껴질 수 있어요.\n- 맛은 개인차가 커서, 가능하면 500ml 소용량 묶음을 여러 종류로 사 보고 직접 비교해 보시는 걸 추천합니다.\n- 단맛이 도는 물을 원하면 아이시스 8.0, 깔끔하고 가벼운 맛은 평창수나 삼다수, 묵직한 목넘김은 백산수가 잘 맞아요.\n\n원하시는 맛 스타일(부드러움, 깔끔함, 단맛, 가성비 등)을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "물맛은 개인의 취향(목넘김, 단맛, 청량감, 미네랄의 무게감 등)에 따라 다르게 느껴지지만, 대중들과 워터 소믈리에들에게 꾸준히 좋은 평가를 받는 대표적인 생수 브랜드들을 정리해 드립니다. \n\n---\n\n### 1. 대중성과 호불호 없는 베스트셀러\n* **제주 삼다수**\n  * **특징:** 국내 생수 시장 부동의 1위. 제주 화산암반수로 만들어져 목넘김이 매우 부드럽고 깔끔합니다. \n  * **이런 분에게 추천:** 특유의 냄새나 맛이 전혀 없는 가장 표준적이고 깨끗한 물을 원하시는 분. 단일 수원지에서 엄격하게 관리되어 신뢰도가 높습니다.\n* **농심 백산수**\n  * **특징:** 백두산 천문봉 훕루수(자연 용천수)를 수원지로 하는 생수입니다. 화산암반층을 거쳐 올라와 실리카 등 유익한 미네랄이 풍부하게 함유되어 있습니다.\n  * **이런 분에게 추천:** 약간의 무게감과 함께 고급스러운 풍미를 선호하시는 분.\n\n### 2. 은은한 단맛과 청량감이 좋은 물\n* **롯데칠성 아이시스 8.0**\n  * **특징:** pH 8.0의 약알칼리성 생수입니다. 마실 때 입안에 부드럽게 감기며 은은한 단맛이 느껴진다는 평이 많습니다. \n  * **이런 분에게 추천:** 맹물 비린내에 민감하거나, 마시고 나서 청량감과 산뜻함을 느끼고 싶은 분. *(참고: 수원지에 따라 미세한 맛 차이가 있을 수 있습니다.)*\n* **강원평창수**\n  * **특징:** 오대산 국립공원 인근의 깨끗한 수원지를 둔 생수로, 깔끔하고 마시기 편안합니다. 각종 물맛 품평회에서도 상위권을 자주 차지합니다.\n  * **이런 분에게 추천:** 튀지 않고 무난하면서도 맑은 목넘김을 좋아하시는 분.\n\n### 3. 가성비와 맛을 모두 잡은 실속형\n* **풀무원샘물 (또는 풀무원 퓨어/워터루틴)**\n  * **특징:** 깔끔한 수질 관리와 합리적인 가격으로 인기가 높습니다. (코스트코의 '커클랜드 시그니춰 먹는샘물'과 동일한 수원지 공장을 공유하여 가성비 갓생수로 꼽히기도 합니다.)\n  * **이런 분에게 추천:** 매일 대량으로 마시기 좋으면서도 수질과 맛이 안정적인 생수를 찾는 분.\n\n---\n\n💡 **Tip (나에게 맞는 물 찾는 법):**\n* **부드럽고 목넘김이 편한 물:** 제주 삼다수, 강원평창수\n* **약간의 단맛과 청량감이 있는 물:** 아이시스 8.0\n* **미네랄의 묵직한 구조감을 선호하는 물:** 백산수\n\n처음에는 500mL짜리 소용량으로 몇 가지를 구매해 직접 블라인드 테스트처럼 마셔보시면 본인 입맛에 가장 잘 맞는 브랜드를 쉽게 찾으실 수 있습니다.",
+  "chatgpt": "물맛은 취향 차이가 있지만, **깔끔하고 부담 없는 맛**을 원하면 **제주삼다수**부터 추천해요. 칼슘·마그네슘 함량이 비교적 낮은 편이라 산뜻하고 부드러운 쪽으로 소개돼요. ([m.ekdp.com](https://m.ekdp.com/product/items_view.do?s=371&utm_source=openai))\n\n- **제주삼다수** — 깔끔하고 가벼운 맛을 선호할 때\n- **백산수** — 삼다수보다 미네랄감이 조금 더 느껴지는 물을 찾을 때. 농심은 목넘김이 부드럽고 맛의 균형이 좋다고 소개해요. ([brand.nongshim.com](https://brand.nongshim.com/baeksansoo/main/index?utm_source=openai))\n- **강원평창수** — 칼슘 함량이 앞의 두 제품보다 높은 편이라, 조금 더 묵직한 느낌의 물을 선호한다면试해볼 만해요. ([gsshop.com](https://www.gsshop.com/prd/prd.gs?lsectid=1660602&lseq=405302&prdid=1062972857&rank=11&sectid=1660602&utm_source=openai))\n\n**하나만 고르라면 삼다수**, 미네랄감 있는 쪽도 궁금하면 백산수를 같이 사서 차갑게 비교해 보세요.",
+  "google_aio": "물맛은 물속에 녹아 있는\n\n국내외에서 물맛과 수질로 평가받는 대표적인 생수 브랜드들을 취향별로 추천해 드립니다.\n\n## 1. 깔끔하고 부드러운 목넘김 (연수·저미네랄)\n\n한국인이 가장 선호하는 스타일로, 이질감 없이 가볍고 깔끔하게 넘어가 일상 음용수나 차·커피를 내릴 때 좋습니다.\n\n- 제주삼다수: 화산암반수로 경도가 약 20~25mg/L 수준으로 낮아 목넘김이 매우 부드럽고 깔끔하며, 단일 수원지로 품질이 일정합니다.\n\n- 농심 백산수: 백두산 천지 아래 화산암반층을 거친 물로, 삼다수와 비슷한 낮은 경도(20~25mg/L)를 지녀 잡미 없이 순한 맛을 자랑합니다.\n\n- 롯데 아이시스 8.0: pH 8.0의 약알칼리성 천연암반수로, 깔끔하면서도 은은한 단맛이 느껴진다는 평이 많습니다.\n\n## 2. 청량감과 미네랄의 조화 (중경수)\n\n연수의 부드러움과 경수의 묵직함 사이에서 균형을 잡은 물로, 식사와 함께 마시거나 갈증 해소용으로 적합합니다.\n\n- 하이트진로 석수: 경도 75~150mg/L의 암반대수층 지하수로, 부드러운 목넘김과 적당한 미네랄감이 조화를 이룹니다.\n\n- 동원샘물: 국제식음료품평회(ITI) 블라인드 테스트에서 최고 등급인 '3스타'를 수상했으며, 풍부한 미네랄 덕분에 청량한 뒷맛이 특징입니다.\n\n- 몽베스트: 경기도 포천 국망봉 화강암반수로, 국제식음료품평회 수상 이력과 함께 묵직하면서도 깔끔한 미네랄 밸런스로 인기가 높습니다.\n\n## 3. 진한 미네랄 풍미와 바디감 (경수·프리미엄)\n\n칼슘과 마그네슘 함량이 높아 물 자체의 묵직한 무게감과 톡 쏘는 듯한 미네랄 맛을 선호할 때 선택하기 좋습니다.\n\n- 에비앙 천연광천수: 프랑스 알프스 만년설이 15년 이상 빙하 퇴적층을 거친 경수(경도 약 270~304mg/L)로, 칼슘과 마그네슘이 풍부해 묵직한 바디감이 돋보입니다.\n\n- 이찌후지: 일본 후지산 화산빙하수를 취수한 프리미엄 미네랄 워터로, 청량하면서도 깊은 감칠맛을 선호하는 분들께 추천합니다.\n\n## 💡 내 입맛에 맞는 생수 고르는 팁\n\n- 라벨 뒷면 확인: 제품 뒷면의 무기물질 함량(칼슘, 마그네슘, 칼륨 등) 수치가 낮을수록 가볍고 부드러우며, 수치가 높을수록 묵직하고 개성 있는 맛을 냅니다.\n\n- 동일 수원지 참고: 가성비와 물맛을 동시에 챙기고 싶다면 라벨 뒷면의 제조원과 수원지 주소를 확인해 보시기 바랍니다.\n\n선호하시는 물맛 스타일(가볍고 깔끔한 맛 vs 미네랄감이 느껴지는 묵직한 맛)이나 주된 용도(일상 음용, 아이 분유·차 우리기, 운동 후 수분 보충 등)를 알려주시면 딱 맞는 브랜드와 용량 구성을 추천해 드릴게요.",
+  "naver_aitab": "여러 네이버 대표 카페의 의견을 종합하면, **삼다수**는 깔끔한 맛으로 선호되고 **백산수와 몽베스트**도 물맛에 예민한 이용자들이 즐겨 찾는 브랜드예요. **아쿠아피나와 다사니**는 가볍고 부드러운 정제수로 소개되지만, 물맛은 개인차가 있어요. [1, 2]\n\n### 한국인 입맛에 맞는 깔끔한 생수 브랜드 특징\n\n삼다수는 카페 이용자들이 **잡미가 적고 깔끔하다**고 평가했어요. 백산수와 몽베스트는 물맛에 예민한 이용자들이 즐겨 찾는 브랜드로 언급됩니다. 아쿠아피나와 다사니는 미네랄 특유의 묵직한 맛이 적고 목 넘김이 부드럽다는 평가가 있어요. [1, 2]\n\n### 수원지와 미네랄 함량에 따른 물맛 차이\n\n삼다수는 제주 조천읍, 백산수는 백두산 내두천을 수원지로 소개해요. **칼슘과 마그네슘이 상대적으로 적은 연수**는 부드럽게 느껴질 수 있고, **칼슘과 마그네슘이 많은 경수**는 입안에서 묵직하거나 텁텁하게 느껴질 수 있습니다. 다만 미네랄 함량이 높다고 해서 더 안전하거나 품질이 우수한 것은 아니에요. [3, 4]\n\n평소 선호하시는 물맛이 있으신가요? (깔끔한 맛, 부드러운 맛, 미네랄이 있는 맛) 취향을 알려주시면 더 입맛에 맞는 브랜드로 추천해 드릴게요.\n\n[1] [생수 어떤걸 선호하세요??](https://cafe.naver.com/skybluezw4rh/13557247?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoic2t5Ymx1ZXp3NHJoIiwiYXJ0aWNsZUlkIjoxMzU1NzI0NywiY2FmZVR5cGUiOiJDQUZFX1VSTCIsImlzc3VlZEF0IjoxNzk3NjkzNTQzMzgxfQ.9_l6MPvIkY0WZLDP7CBy8aqfvQ8BTHWBeSlJDLwvAnw)\n[2] [다낭 여행 필수! 한국인 입맛에 딱 맞는 안전한 생수 브랜드 완벽 가이드](https://cafe.naver.com/warcraftgamemap/3534729?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoid2FyY3JhZnRnYW1lbWFwIiwiYXJ0aWNsZUlkIjozNTM0NzI5LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTc2OTM1NDMzODB9.gtiOX-K2A5raeDeqzWUOsVHcq_5S3022DA9IJmCKrYw)\n[3] [삼다수가 1등인 줄 알았는데, 생수 수원지·미네랄 순위 보니 분위기가 달랐다](https://blog.naver.com/glowtable/224516056517)\n[4] [같은 수원지의 생수인데 가격은 왜 다를까?｜삼다수·백산수·아이시스·노브랜드 가격과 성분 비교](https://blog.naver.com/hachoi9112/224516086985)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수",
+  "naver_briefing": "물맛이 좋은 생수를 선택하는 기준은 개인의 취향과 필요에 따라 다르며, 미네랄 함량, 수원지, 가격 등을 종합적으로 고려하는 것이 좋습니다.\n\n### 생수 브랜드별 특징 비교[1] [3]\n\n| 브랜드 | 주요 특징 | 맛의 경향 | 추천 상황 |\n|---|---|---|---|\n| 삼다수, 제주퓨어워터 | 제주 화산암반수, 안정적 수질 관리 | 부드럽고 깔끔함 | 일상 음용, 누구에게나 |\n| 에비앙 | 프랑스 알프스 경수, 높은 미네랄 함량 | 묵직하고 날카로움 | 차갑게 마실 때, 식사 중 |\n| 백산수, 강원평창수, 아이시스 | 무난하고 깔끔한 중간 포지션 | 상쾌하거나 무난함 | 가성비, 일상용 |\n| 제주 용암수 | 약알칼리성, 희귀 미네랄 포함 | 묵직하고 특이함 | 커피, 차 우릴 때 |\n\n### 생수 선택 시 고려 사항\n\n*   물맛은 개인의 취향에 따라 다를 수 있으며, 미네랄 함량과 경도 차이를 통해 맛의 차이를 인지할 수 있습니다.[2] [4]\n*   미네랄이 적은 연수는 부드럽고 깔끔하게 느껴지는 경향이 있으며, 미네랄이 높은 경수는 묵직한 맛을 낼 수 있습니다.[2] [4]\n*   수질 관리가 엄격하고 수원지가 명확한 제품을 선택하는 것이 신뢰도를 높이는 방법 중 하나입니다.[10]\n*   가격적인 측면에서는 스파클이나 동원샘물 무라벨 등이 비교적 낮은 가격대를 형성하고 있습니다.[4] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "asiae.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "consumer.go.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "womansense.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "hometex.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "picjjang.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "arca.live",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "womansense.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "ekdp.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gsshop.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ]
+ }
+}

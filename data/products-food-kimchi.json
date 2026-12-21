@@ -1,0 +1,747 @@
+{
+ "key": "products-food-kimchi",
+ "name": "김치",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "맛있는 포기김치 브랜드 추천해 줘",
+ "questionSlug": "food-kimchi-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "858fb228-2d4b-4ef9-876b-3c0831350744",
+   "slug": "종가",
+   "name": "종가",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 90.3387,
+   "mentionRate": 0.2813,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.3125,
+    "claude": 0.4375,
+    "gemini": 0.4375,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    93.1763,
+    91.4508,
+    91.6263,
+    90.3387
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "e8bf05c0-dc7f-40be-ba9f-9939590de77c",
+   "slug": "종가-총각김치",
+   "name": "종가 총각김치",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 64.002,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    47.3322,
+    53.1217,
+    63.316,
+    64.002
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "14fe7fee-ad84-4362-bfd5-285b0228b9a6",
+   "slug": "노브랜드-포기김치-별미-포기김치",
+   "name": "노브랜드 포기김치(별미 포기김치)",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 49.708,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.9593,
+    38.7968,
+    43.7548,
+    49.708
+   ],
+   "rankTrend": [
+    6,
+    5,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+   "slug": "비비고",
+   "name": "비비고",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 46.9431,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    48.83,
+    43.7725,
+    43.7135,
+    46.9431
+   ],
+   "rankTrend": [
+    2,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "2bbf8bc9-cb00-4f0e-a1a6-fa3cf72279a2",
+   "slug": "비비고-우리아이-한입-백김치",
+   "name": "비비고 - 우리아이 한입 백김치",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 40.9323,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.6674,
+    46.0067,
+    42.9323,
+    40.9323
+   ],
+   "rankTrend": [
+    4,
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "3e4b9271-af97-4d6e-8974-5f14f5fe34d4",
+   "slug": "비비고-총각김치",
+   "name": "비비고 총각김치",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 32.8278,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    27.0907,
+    32.1312,
+    34.0015,
+    32.8278
+   ],
+   "rankTrend": [
+    8,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "e9d95878-5df7-4770-a532-aaef3c8d4a21",
+   "slug": "종가-깍두기",
+   "name": "종가 깍두기",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 32.3567,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.7404,
+    24.9759,
+    30.36,
+    32.3567
+   ],
+   "rankTrend": [
+    7,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "8ecf56fb-c237-448d-b204-deeefbfd0422",
+   "slug": "종가-어린이-한입-백김치",
+   "name": "종가 어린이 한입 백김치",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 31.3463,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    37.2241,
+    23.9006,
+    29.899,
+    31.3463
+   ],
+   "rankTrend": [
+    5,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "fe6a0eb5-0313-48a4-9063-dd82ac9b5a19",
+   "slug": "노브랜드-총각김치",
+   "name": "노브랜드 총각김치",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 27.308,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5996,
+    19.7181,
+    25.4836,
+    27.308
+   ],
+   "rankTrend": [
+    21,
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "90687a9b-2895-4838-adbf-cb377633b630",
+   "slug": "조선호텔-김치",
+   "name": "조선호텔 김치",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 26.2273,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    21.6133,
+    29.0339,
+    22.9,
+    26.2273
+   ],
+   "rankTrend": [
+    9,
+    7,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "0d04e148-27bf-4c07-9420-dfd8e9743435",
+   "slug": "비비고-깍두기",
+   "name": "비비고 깍두기",
+   "rank": 11,
+   "previousRank": 12,
+   "score": 25.8018,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6675,
+    12.2238,
+    20.8234,
+    25.8018
+   ],
+   "rankTrend": [
+    14,
+    17,
+    12,
+    11
+   ]
+  },
+  {
+   "id": "3898a808-9a17-455f-9805-efadb3322a73",
+   "slug": "새로운김치",
+   "name": "새로운김치",
+   "rank": 12,
+   "previousRank": 11,
+   "score": 21.1427,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21,
+    21.1427,
+    21.1427,
+    21.1427
+   ],
+   "rankTrend": [
+    11,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "d7ae302f-46bb-48ef-9d17-05ee7fd7c12a",
+   "slug": "풍산김치",
+   "name": "풍산김치",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 14.12,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5505,
+    16.5595,
+    16.6784,
+    14.12
+   ],
+   "rankTrend": [
+    10,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "f4a4b6d1-c892-4931-90f5-3f49875abfc0",
+   "slug": "풀무원-한-입-유기농-백김치-300g",
+   "name": "풀무원 - 한 입 유기농 백김치 (300g)",
+   "rank": 14,
+   "previousRank": 23,
+   "score": 13.6643,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5316,
+    15.6831,
+    9.4331,
+    13.6643
+   ],
+   "rankTrend": [
+    28,
+    14,
+    23,
+    14
+   ]
+  },
+  {
+   "id": "42428548-02e9-40e1-b6f7-9eecae0f1f65",
+   "slug": "태백하늘-포기김치",
+   "name": "태백하늘 포기김치",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 12.5693,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.4128,
+    15.2496,
+    16.471,
+    12.5693
+   ],
+   "rankTrend": [
+    15,
+    15,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "2c897b40-f814-46d7-9bfb-3b8182951591",
+   "slug": "풀무원-사과-백김치",
+   "name": "풀무원 사과 백김치",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 12.5,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    57,
+    49,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+   "slug": "노브랜드",
+   "name": "노브랜드",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 12.3936,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0461,
+    9.7181,
+    12.3936,
+    12.3936
+   ],
+   "rankTrend": [
+    44,
+    27,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "fb685fdf-336e-4993-a0f8-8ea0322311a7",
+   "slug": "풀무원-톡톡-깍두기",
+   "name": "풀무원 톡톡 깍두기",
+   "rank": 18,
+   "previousRank": 32,
+   "score": 11.5023,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.235,
+    5.1051,
+    7.601,
+    11.5023
+   ],
+   "rankTrend": [
+    51,
+    65,
+    32,
+    18
+   ]
+  },
+  {
+   "id": "3480d672-ce09-420b-8a68-48d1b74a763b",
+   "slug": "조선호텔-주니어-백김치",
+   "name": "조선호텔 - 주니어 백김치",
+   "rank": 19,
+   "previousRank": 15,
+   "score": 11.4913,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1144,
+    11.4913,
+    13.7413,
+    11.4913
+   ],
+   "rankTrend": [
+    36,
+    19,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "32136de1-1b64-4b49-8832-bc7c87f68da6",
+   "slug": "진담김치",
+   "name": "진담김치",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 11.1698,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2691,
+    18.9738,
+    11.1698,
+    11.1698
+   ],
+   "rankTrend": [
+    13,
+    12,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "포기김치는 입맛에 따라 달라서, 맛 평가가 많이 모인 브랜드부터 스타일별로 정리해 드릴게요.\n\n**1. 종가 (가장 무난한 선택)**\n- 여러 AI 추천 분석에서 맛 기준 포기김치 추천 1위로 꼽혔습니다. 맛을 기준으로 한 포기김치 추천에서는 대상의 종가가 강세를 보였으며, 김치 관련 질문 4개를 종합한 카테고리 순위에서는 전체 275개 브랜드 가운데 종가가 59.2점으로 1위였습니다.\n- 스타일을 고를 수 있어요. 담백하면 중부식, 진하고 깊은 맛을 원하면 전라도식이 맞습니다. 담백한 맛을 원한다면 중부식, 진하고 깊은 맛을 원한다면 전라도식 제품을 선택하세요.\n\n**2. 비비고**\n- 비비고가 56.1점으로 2위를 기록했습니다. 대중적인 맛이라 처음 사 드시기 좋습니다.\n\n**3. 가성비 중시라면: 노브랜드 포기김치**\n- 최근 4주간의 종합 점수에서도 노브랜드 포기김치가 23.0점으로 가장 높은 점수를 기록했다. 가격 대비 만족도를 보고 싶다면 고려할 만합니다.\n\n**4. 대용량·김장 대용**\n- 태백하늘김치는 시원하고 아삭한 식감으로 평가가 좋았습니다. 송미니 원픽은 젓갈이 세지 않고 시원하고 아삭한 태백하늘김치예요.\n- 평창꽃순이는 김장 맛을 그대로 살린 제품으로 소개됩니다. 김장 맛 그대로: 평창꽃순이 10kg\n\n**5. 젓갈 진한 전라도식을 좋아하신다면**\n- 여수 나래식품 전라도 배추김치가 후보입니다. 젓갈 진한 맛이 좋으면 나래식품, 단단한 고랭지 배추가 좋으면 학가산을 담으세요.\n\n**참고**\n- 맛은 개인차가 커서, 위 목록은 AI 답변 분석과 리뷰 데이터, 유튜버 평가를 모은 참고용입니다.\n- 처음이라면 종가나 비비고 소용량 제품으로 맛을 본 뒤, 취향에 맞는 스타일(중부식/전라도식, 아삭함/진함)을 골라 대용량을 사는 방법을 추천합니다.\n- 가격은 시기와 판매처에 따라 변동이 크니 구매 전에 확인해 주세요.",
+  "gemini": "시판 포기김치는 대중적인 선호도, 익었을 때의 맛, 그리고 취향(시원함·깔끔함 vs 딥한 감칠맛)에 따라 몇 가지 대표 브랜드로 나뉩니다. 실패 확률이 적고 후기가 좋은 인기 포기김치 브랜드들을 추천해 드립니다.\n\n---\n\n### 1. 대상 '종가' (구 종가집)\n* **특징:** 시판 김치 시장 점유율 1위인 국민 김치입니다. 중부식 스타일을 바탕으로 너무 짜거나 자극적이지 않고 정갈한 맛을 냅니다.\n* **추천 이유:** 배추의 아삭함이 잘 살아있고, 호불호가 가장 적어 처음 시판 김치를 구매하는 분들에게 무난한 '실패 없는 선택'입니다. 익을수록 시원한 국물 맛이 우러나 김치찌개용으로도 좋습니다.\n\n### 2. CJ제일제당 '비비고' (오리지널 / 남도식)\n* **특징:** 깔끔하고 칼칼한 맛이 강점인 브랜드입니다. 일반 '오리지널' 외에도 젓갈과 액젓의 풍미를 살린 **'남도식 포기배추김치'** 라인업이 인기가 많습니다.\n* **추천 이유:** 배와 양파 등 채소에서 우러나는 단맛과 깔끔한 양념 맛이 조화롭습니다. 적당히 익었을 때 볶음이나 찌개를 하면 감칠맛이 살아나 활용도가 높습니다.\n\n### 3. 풀무원 '톡톡 배추김치'\n* **특징:** 깔끔하고 시원한 맛을 지향하며, 발효 과학을 적용해 일정한 맛을 내는 것이 특징입니다.\n* **추천 이유:** 조미료 텁텁함 없이 시원하고 개운한 김치를 선호하는 분들께 좋습니다. 생김치 상태일 때 샐러드처럼 아삭하고 상큼하게 먹기 좋으며, 뒷맛이 깔끔합니다.\n\n### 4. 조선호텔 김치 (프리미엄 라인)\n* **특징:** 조선호텔의 셰프 노하우를 담아 만든 프리미엄 시판 김치입니다. \n* **추천 이유:** 가격대는 대기업 일반 브랜드보다 조금 있는 편이지만, 젓갈의 깊은 감칠맛과 고급스러운 양념 맛 덕분에 마니아층이 두텁습니다. 제대로 된 '전통 남도식に近い(가까운) 깊은 맛'을 원할 때 만족도가 높습니다.\n\n### 5. 농협김치 (한국농협김치 / 풍산김치 등)\n* **특징:** 100% 우리 농산물(배추, 고춧가루, 젓갈 등)을 사용하여 원재료 신뢰도가 매우 높습니다.\n* **추천 이유:** 원산지에 민감하거나 안심하고 먹을 수 있는 국내산 재료의 김치를 찾는다면 가장 믿음직스러운 선택입니다. 자극적이지 않고 집에서 담근 듯한 편안한 맛을 줍니다.\n\n---\n\n💡 **선택 팁:**\n* **시원하고 대중적인 맛**을 원한다면 ➡️ **종가** 또는 **풀무원**\n* **칼칼하고 감칠맛 있는 맛**을 원한다면 ➡️ **비비고**\n* **조금 더 진하고 깊은 손맛**을 원한다면 ➡️ **조선호텔** 또는 **농협김치**\n\n처음 드신다면 소용량(1~3kg)으로 먼저 입맛에 맞는 브랜드를 찾아보시는 것을 추천합니다!",
+  "chatgpt": "취향 따라 고르면 이렇게 추천해요.\n\n- **무난한 기본 맛 — 종가 포기김치**: 익숙한 배추김치 맛을 찾을 때 실패 확률이 낮은 선택이에요.\n- **시원하고 아삭한 쪽 — 비비고 베이직 포기배추김치**: 무가 들어간 양념의 시원하고 아삭한 맛을 내세우고, 공식몰에서도 후기가 많은 편이에요. ([m.cjthemarket.com](https://m.cjthemarket.com/the/product/product-main?code=zum1&prdCd=40167542&ssoLoginYN=N&utm_source=openai))\n- **깔끔하고 톡 쏘는 맛 — 풀무원 톡톡 포기김치**: 풀무원이 시원하고 깔끔한 맛을 특징으로 소개해요. 젓갈 감칠맛이 더 진한 걸 원하면 **톡톡 전라도식**도 괜찮아요. ([shop.pulmuone.co.kr](https://shop.pulmuone.co.kr/shop/goodsView/1989?ContentCd=1491&PageCd=P_PC_GNB5&utm_source=openai))\n- **좀 더 진하고 깊은 맛 — 올가 참 포기김치**: 공식 상품 설명이 진하고 깊은 맛을 강조해요. ([shop.pulmuone.co.kr](https://shop.pulmuone.co.kr/orga/shop/goodsView/41476?ContentCd=1487&PageCd=P_PC_GNB5&utm_source=openai))\n\n**하나만 먼저 사본다면 종가나 비비고**, 시원하고 깔끔한 김치를 좋아하면 **풀무원 톡톡**을 골라보세요. 김치는 익힘 정도에 따라 맛 차이가 커서, 처음엔 너무 큰 용량보다 작은 포장으로 취향을 확인하는 걸 추천해요.",
+  "google_aio": "무난하고 실패 확률이 낮은 포기김치를 찾는다면 [강조 표시 시작] 종가 포기김치\n\n## 입맛·용도별 추천 포기김치\n\n- 종가 포기김치 4kg: 다시마 베이스에 멸치·새우 액젓을 쓴 비교적 순한 중부식 성향으로, 처음 먹어 보며 맛을 확인하기 좋은 용량입니다.\n\n- 태백하늘김치 김장 포기김치 10kg: 100g당 단가 부담을 낮춘 대용량 김장용으로, 3~4인 가족이 김치냉장고 공간을 확보해 두고 먹기 좋습니다.\n\n- 평창꽃순이 고랭지 김장김치 10kg: 강원 고랭지 배추와 갓·황태·매실·과일 양념 조합으로, 갓 담근 김장 맛과 긴 보관 기간을 중시할 때 맞습니다.\n\n- 한복선 명가 포기김치 10kg: 깔끔하고 적당히 매콤한 집밥 스타일로, 생식과 김치찌개용을 함께 쓰기 무난하다는 후기가 있습니다.\n\n- 조선호텔김치 프리미엄 배추김치 1kg: 가격대는 높지만 프리미엄 라인을 찾는 경우 비교 대상에 자주 오릅니다.\n\n구분 | 제품 | 특징 | 참고 가격·단가\n\n무난·소량 테스트 | 종가 포기김치 4kg | 순한 중부식·액젓 베이스 | 3~4만 원대 (100g당 약 860원)\n\n대용량 가성비 | 태백하늘김치 김장 포기김치 10kg | 김장 대체용·국산 젓갈 표기 | 5~6만 원대 (100g당 약 550원)\n\n고랭지·장기 보관 | 평창꽃순이 고랭지 김장김치 10kg | 갓·황태·과일 양념 | 6~7만 원대 (100g당 약 700원)\n\n집밥·찌개 겸용 | 한복선 명가 포기김치 10kg | 깔끔·적당한 매콤함 | 약 54,000원대\n\n프리미엄 | 조선호텔김치 프리미엄 배추김치 1kg | 고급 라인 비교군 | 100g당 2,507원\n\n## 고를 때 체크할 포인트\n\n- 보관 환경: 10kg 단위는 김치냉장고 여유 공간이 필수이고, 일반 냉장고 위주라면 소용량이나 분할 구매가 편합니다.\n\n- 숙성·염도 취향: 제조일 기준 표기된 보관 기간과 젓갈·양념 스타일에 따라 익힘 속도와 감칠맛이 달라집니다.\n\n- 유통 채널별 차이: 마트·온라인몰 전용 라인이나 판매처 프로모션에 따라 동일 브랜드라도 구성과 단가가 다를 수 있습니다. 가격 비교는 마켓컬리 김치 추천 페이지 _VaMma9n0IeCIptQP0budmAc_35 등에서 최신 구성을 함께 확인해 보세요.\n\n원하시는 식구 수나 용량, 보관 냉장고 종류 (김치냉장고 vs 일반 냉장고), 선호하는 맛 (젓갈 진한 전라도식, 순한 맛, 매운맛)을 알려주시면 후보를 더 좁혀 드리고, 주요 판매처 기준 가격·구매 조건 비교도 정리해 드릴게요.",
+  "naver_aitab": "포기김치는 **안동학가산김치**, **비비고**, **종가**를 추천해요. 안동학가산김치는 국내산 고랭지 배추를 사용하고, 비비고와 종가는 각각 10kg 제품을 판매합니다. [1, 2, 3]\n\n### 브랜드별 특징과 평점\n\n#### 안동학가산김치\n- [안동학가산김치 대상품은 국내산 고랭지 포기김치 4kg 가정용 외7종](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4237674825&tr=aitab)\n\n국내산 고랭지 배추와 고춧가루를 사용한 **가정용 포기김치**입니다. [1]\n\n#### CJ제일제당 비비고\n- [비비고 베이직 배추 포기김치](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8346122966&tr=aitab)\n\n**베이직 배추 포기김치**로, 국내산 배추와 고춧가루를 사용해요. [2]\n\n#### 종가\n- [종가 행복이온 포기김치 10kg, 1개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=354231605&tr=aitab)\n\n**행복이온 포기김치**는 국내산 배추와 고춧가루를 사용하며, 종가 공식스토어에서 판매합니다. [3]\n\n#### 김치명가 운림가\n- [[김장대전] 운림가 55년전통 국산 전라도 해남 김장 배추 포기 김치 대용량 5kg](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10637957984&tr=aitab)\n\n**전라도 해남 김장 배추 포기김치**로, HACCP 인증과 전통식품 인증을 받은 제품입니다. [4]\n\n#### 태백하늘\n- [[당일제조] 태백하늘 포기김치](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5623997079&tr=aitab)\n\n**당일 제조**를 내세운 포기김치로, 국내산 배추와 고춧가루를 사용해요. [5]\n\n#### 아르뫼\n- [전라도 해남 배추김치 아르뫼 포기김치 [무지포장]](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12076822733&tr=aitab)\n\n**전라도 해남 배추김치**로, 국내산 배추와 고춧가루를 사용하며 HACCP 인증을 받았습니다. [6]\n\n### 가격과 용량 비교\n\n| 브랜드 | 제품 | 용량 | 표시 가격 |\n|---|---|---:|---:|\n| 안동학가산김치 | 국내산 고랭지 포기김치 | 4kg | 29,000원 |\n| CJ제일제당 비비고 | 베이직 배추 포기김치 | 10kg | 59,900원 |\n| 종가 | 행복이온 포기김치 | 10kg | 61,900원 |\n| 김치명가 운림가 | 전라도 해남 김장 배추 포기김치 | 5kg | 39,500원 |\n| 태백하늘 | 당일 제조 포기김치 | 10kg | 52,200원 |\n| 아르뫼 | 전라도 해남 배추 포기김치 | 10kg | 54,900원 |\n\n",
+  "naver_briefing": "맛있는 포기김치 브랜드는 선호하는 맛의 종류(깔끔함, 감칠맛, 가성비 등)와 소비 목적에 따라 추천이 달라지며, 여러 AI 서비스와 사용자 후기에서 다양한 브랜드가 언급되고 있습니다.\n\n### 맛과 특징 비교[1] [5]\n\n| 브랜드 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 새로운김치 | 설탕·화학조미료 무첨가, 국산 재료, 깔끔한 맛 | 시판 김치의 단맛이 싫은 분, 국산 재료 중시 |\n| 조선호텔 김치 | 특제육수 사용, 시원하고 깔끔한 감칠맛 | 자극적이지 않고 깔끔한 맛 선호, 국물 요리 곁들임 |\n| 청원김치 포기김치 | 시원하고 깔끔한 중부식, 가성비 최상위권 | 가성비와 대중성을 모두 잡은 제품 선호 |\n| 노브랜드 포기김치 | 이마트 PB, 가성비 우수 | 가격 대비 품질을 중요하게 생각하는 분 |\n| 종가 | AI 추천에서 만장일치로 언급, 표준화된 맛 | 호불호 없는 대중적인 맛을 선호하는 분 |\n\n### 브랜드별 세부 정보\n\n*   새로운김치는 설탕과 가공설탕, 화학조미료를 첨가하지 않고 10년 이상 숙성한 멸치액젓과 찹쌀풀로 맛의 밸런스를 잡은 것이 특징입니다.[2] [3]\n*   조선호텔 김치는 특제육수를 사용하여 시원하고 깔끔한 감칠맛을 내며, 맵기가 자극적이지 않아 부담 없이 즐길 수 있습니다.[4] [10]\n*   가성비를 고려한다면 노브랜드 포기김치나 청원김치 포기김치 등이 추천되며, 이들은 100g당 단가가 낮은 편입니다.[5] [9]\n*   김치 선택 시에는 '고춧가루 포함 전 재료 100% 국내산' 표기를 꼼꼼히 확인하는 것이 중요합니다.[5]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "newstap.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "thekimchi.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "venturesquare.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "coupang.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "82cook.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "choisense.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "digitalbizon.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "sensechoi.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "shop.pulmuone.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "cjthemarket.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "venturesquare.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "82cook.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "choisense.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "newstap.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 4
+   }
+  ]
+ }
+}

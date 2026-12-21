@@ -1,0 +1,752 @@
+{
+ "key": "software-productivity-office",
+ "name": "오피스 및 문서 도구",
+ "group": "생산성 및 비즈니스",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 오피스 및 문서 도구는?",
+ "questionSlug": "office-suites-document-tools-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "41439cc2-9183-45b7-8710-8699033b528d",
+   "slug": "마이크로소프트-365",
+   "name": "마이크로소프트 365",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 209.5934,
+   "mentionRate": 0.4167,
+   "byModel": {
+    "chatgpt": 0.4167,
+    "naver_briefing": 0.3333,
+    "claude": 0.4583,
+    "gemini": 0.5,
+    "google_aio": 0.5,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    216.6028,
+    206.9542,
+    203.8159,
+    209.5934
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "456aae33-593a-4094-9b60-0c080f6990c6",
+   "slug": "wps-office-2",
+   "name": "WPS Office",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 138.8157,
+   "mentionRate": 0.3403,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.375,
+    "claude": 0.4583,
+    "gemini": 0.5,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    142.5877,
+    143.0464,
+    133.9162,
+    138.8157
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "4affb924-be1c-4339-94c1-2445cde1f6bc",
+   "slug": "google-docs",
+   "name": "Google Docs",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 136.1791,
+   "mentionRate": 0.3472,
+   "byModel": {
+    "chatgpt": 0.4167,
+    "naver_briefing": 0.25,
+    "claude": 0.3333,
+    "gemini": 0.4167,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    128.6645,
+    120.901,
+    129.925,
+    136.1791
+   ],
+   "rankTrend": [
+    4,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+   "slug": "google-workspace-2",
+   "name": "Google Workspace",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 130.9424,
+   "mentionRate": 0.3333,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.1667,
+    "claude": 0.4583,
+    "gemini": 0.5833,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    137.7188,
+    131.0478,
+    126.3523,
+    130.9424
+   ],
+   "rankTrend": [
+    3,
+    3,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "f60e2b4d-b215-45d3-93be-51e5d666de55",
+   "slug": "google-slides-2",
+   "name": "Google Slides",
+   "rank": 5,
+   "previousRank": 7,
+   "score": 108.8437,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.4583,
+    "naver_briefing": 0.0833,
+    "claude": 0.4167,
+    "gemini": 0.4583,
+    "google_aio": 0.3333,
+    "naver_aitab": 0
+   },
+   "trend": [
+    87.9765,
+    96.1719,
+    102.3377,
+    108.8437
+   ],
+   "rankTrend": [
+    7,
+    6,
+    7,
+    5
+   ]
+  },
+  {
+   "id": "11852761-06de-416e-b0e3-1cb364c8bdce",
+   "slug": "libreoffice-2",
+   "name": "LibreOffice",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 106.4452,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.125,
+    "claude": 0.3333,
+    "gemini": 0.3333,
+    "google_aio": 0.3333,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    113.0604,
+    106.0008,
+    106.6527,
+    106.4452
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "5ae34d84-b51c-43a4-89a2-b5f2e98a2e01",
+   "slug": "powerpoint-2",
+   "name": "PowerPoint",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 104.6026,
+   "mentionRate": 0.2639,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.0833,
+    "claude": 0.25,
+    "gemini": 0.4583,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    89.4368,
+    95.5192,
+    105.4939,
+    104.6026
+   ],
+   "rankTrend": [
+    6,
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "9234e8cb-993b-4dbf-a9b5-a073d8dcb4d8",
+   "slug": "gamma-ai-감마",
+   "name": "Gamma AI (감마)",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 93.577,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.2083,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    86.1081,
+    91.7377,
+    95.2344,
+    93.577
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "0d7c1927-0a0f-4586-92ea-6e16218f5f57",
+   "slug": "word-2",
+   "name": "Word",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 80.1352,
+   "mentionRate": 0.1736,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.2917,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    70.6236,
+    63.6128,
+    80.9718,
+    80.1352
+   ],
+   "rankTrend": [
+    11,
+    13,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "5eef8fe8-6671-4efd-a8d4-083eefecef35",
+   "slug": "캔바-canva",
+   "name": "캔바 (Canva)",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 77.8281,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.2083,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    78.459,
+    80.4914,
+    84.9361,
+    77.8281
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "09036efc-4976-4281-9496-aa331d513e57",
+   "slug": "google-sheets-2",
+   "name": "Google Sheets",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 70.9392,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.0833,
+    "claude": 0.25,
+    "gemini": 0.3333,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    56.1138,
+    64.0697,
+    66.5189,
+    70.9392
+   ],
+   "rankTrend": [
+    13,
+    12,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "ac538cce-366b-4495-af44-ebdc17eebd02",
+   "slug": "pdfgear",
+   "name": "PDFgear",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 65.2338,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    52.7287,
+    58.3747,
+    64.6205,
+    65.2338
+   ],
+   "rankTrend": [
+    16,
+    15,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "b25d897d-876e-49a3-9d7d-8425d4c26b31",
+   "slug": "notion-2",
+   "name": "Notion",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 60.0872,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.25,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    65.7048,
+    65.1023,
+    58.9363,
+    60.0872
+   ],
+   "rankTrend": [
+    12,
+    11,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "3bfde764-83aa-440c-9710-6e22b969a7dc",
+   "slug": "slack-2",
+   "name": "Slack",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 57.4101,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    71.5877,
+    67.5238,
+    61.0575,
+    57.4101
+   ],
+   "rankTrend": [
+    10,
+    10,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "1b1ba0c3-0b64-4eaf-944e-e55e5e58ef73",
+   "slug": "microsoft-excel",
+   "name": "Microsoft Excel",
+   "rank": 15,
+   "previousRank": 13,
+   "score": 57.3225,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.2083,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.2917,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    49.4773,
+    51.4875,
+    61.7547,
+    57.3225
+   ],
+   "rankTrend": [
+    17,
+    18,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "2f351d42-8643-4f94-93b5-e99b90523c1f",
+   "slug": "microsoft-teams-2",
+   "name": "Microsoft Teams",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 56.6787,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.2083,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    53.7142,
+    56.8728,
+    58.4623,
+    56.6787
+   ],
+   "rankTrend": [
+    15,
+    16,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "1d7f0857-34d2-4d7e-8e27-9c064a8ac502",
+   "slug": "onlyoffice-2",
+   "name": "OnlyOffice",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 55.0384,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2083,
+    "claude": 0.2917,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    55.4042,
+    62.3658,
+    58.3188,
+    55.0384
+   ],
+   "rankTrend": [
+    14,
+    14,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "aaa7a18f-02bd-4215-b2c0-7761ad571f3f",
+   "slug": "한컴독스",
+   "name": "한컴독스",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 51.0098,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    46.8806,
+    55.9177,
+    54.9284,
+    51.0098
+   ],
+   "rankTrend": [
+    18,
+    17,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "15a484f4-73e3-4b6c-8e9b-0c3726e5dc69",
+   "slug": "pdf24-creator",
+   "name": "PDF24 Creator",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 41.6314,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    38.9056,
+    39.3967,
+    41.4509,
+    41.6314
+   ],
+   "rankTrend": [
+    21,
+    21,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "718cfc55-2c0e-429a-9d4b-def1ace79872",
+   "slug": "한컴오피스",
+   "name": "한컴오피스",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 39.4018,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    43.4765,
+    43.0481,
+    39.5301,
+    39.4018
+   ],
+   "rankTrend": [
+    19,
+    20,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론부터 말하면 \"가장 좋은\" 도구는 하나로 정해지지 않고, 주로 쓰는 파일 형식과 협업 방식에 따라 달라집니다.** 2026년 기준 여러 비교 자료를 종합하면 다음과 같습니다.\n\n**용도별 추천**\n\n- **Word·Excel 파일을 외부와 자주 주고받는 경우:** Microsoft 365가 무난합니다. Microsoft 365는 DOCX, XLSX, PPTX 형식과의 호환성이 가장 뛰어난데, 이 형식들이 Microsoft 생태계의 것이기 때문입니다. 다만 가격은 자료마다 다르게 제시되는데, 한 자료는 월 사용자당 7달러부터(연간 결제 기준)라고 정리했습니다.\n- **여러 명이 실시간으로 함께 편집하는 경우:** Google Workspace가 강점입니다. 분산된 팀이 공동 편집과 빠른 온보딩을 중시한다면 Google Workspace가 더 나은 선택이라는 평가가 많습니다. 반면 실시간 협업이 가장 중요하다면 Google Workspace가 더 낫다고 봅니다.\n- **비용을 들이지 않고 쓰고 싶은 경우:** LibreOffice가 대표적입니다. 한 자료는 계정이나 광고 없이 쓸 수 있는 가장 완성도 높은 무료 오피스 제품으로 소개합니다. 다만 인터페이스가 다소 구식이라는 평가가 있습니다.\n- **무료이면서 MS 파일 호환성을 원하는 경우:** ONLYOFFICE나 WPS Office를 고려할 만합니다. LibreOffice와 ONLYOFFICE는 무료 오픈소스이며, ONLYOFFICE가 Microsoft 형식 호환성이 더 낫다는 평가가 있습니다. WPS Office는 Microsoft 제품과 비슷한 사용감을 가장 저렴하게 얻을 수 있는 제품으로 소개됩니다.\n- **문서 자동화나 전자서명이 필요한 경우:** Zoho Writer가 맞을 수 있습니다. 한 자료는 Zoho Writer에 자동화와 전자서명 기능이 들어 있다고 설명합니다.\n- **Mac/iPad 중심 환경:** Apple Pages(iWork)를 쓸 수 있습니다. 다만 Apple 기기 위주의 팀에서만 의미가 있다는 조건이 붙습니다.\n\n**참고할 점**\n\n- 순위를 매긴 글들이 서로 다르고, 상당수는 검색 노출을 목적으로 한 비교 글이라 객관성에 한계가 있습니다. 예를 들어 어떤 글은 LibreOffice를 1위로, 다른 글은 WPS Office를 1위로 꼽습니다.\n- 가격도 자료마다 차이가 있으므로 구매 전에 공식 가격 페이지를 확인하세요.\n\n**추천 기준**\n\n가장 많이 주고받는 파일이 Word/Excel인지, 협업이 실시간으로 이루어지는지, 예산이 있는지만 알려주시면 그에 맞춰 더 좁혀서 추천해 드리겠습니다. 개인용인지, 회사·팀용인지도 함께 알려주시면 좋습니다.",
+  "gemini": "가장 좋은 오피스 및 문서 도구는 **사용자의 목적, 예산, 그리고 협업 환경(개인 작업 vs 팀 협업)**에 따라 달라집니다. 현재 가장 널리 쓰이고 추천되는 대표적인 오피스 도구들을 용도별로 정리해 드립니다.\n\n---\n\n### 1. 종합 기능 및 전문성 1위: **Microsoft 365 (MS Office)**\n*   **주요 프로그램:** Word, Excel, PowerPoint, Outlook, Teams\n*   **특징:**\n    *   오랫동안 업계 표준으로 자리 잡은 도구로, 가장 강력하고 복잡한 문서 작성, 대규모 데이터 처리가 가능한 고급 엑셀 함수 및 매크로 기능을 제공합니다.\n    *   최근 AI 기능인 **Copilot**이 통합되어 문서 초안 작성, 데이터 분석 보조 등의 기능을 쓸 수 있습니다.\n*   **추천 대상:** 복잡하고 전문적인 문서/데이터 작업을 하는 직장인, 기업, 기존 MS 포맷(docx, xlsx, pptx) 호환이 완벽해야 하는 사용자.\n\n### 2. 실시간 협업 및 클라우드 중심: **Google Workspace (구글 독스)**\n*   **주요 프로그램:** Google 문서(Docs), 시트(Sheets), 슬라이드(Slides), Drive, Gmail\n*   **특징:**\n    *   웹 브라우저 기반으로 작동하며, 여러 명이 동시에 접속해 문서를 수정하는 **실시간 공동 작업 능력**이 매우 뛰어납니다.\n    *   별도의 저장이나 파일 전달 없이 링크 공유만으로 협업할 수 있어 가볍고 편리합니다. 기본 AI 기능(Gemini)이 내장되어 있습니다.\n*   **추천 대상:** 팀 단위로 아이디어를 실시간 공유하며 일하는 스타트업, 교육계, 원격 근무가 많은 사용자.\n\n### 3. 비용 부담 없는 최고의 무료 대안 (오픈소스): **LibreOffice / OpenOffice**\n*   **주요 프로그램:** Writer(워드), Calc(스프레드시트), Impress(프레젠테이션)\n*   **특징:**\n    *   **완전 무료**이며 오픈소스 기반으로 개인뿐만 아니라 기업에서도 라이선스 비용 없이 자유롭게 쓸 수 있습니다.\n    *   MS 오피스 파일 형식과 상당히 높은 호환성을 가집니다.\n*   **추천 대상:** 구독료(유료) 지출을 원치 않으며, PC에 설치해 쓰는 전통적인 오피스 프로그램이 필요한 개인 및 중소 단체.\n\n### 4. 가볍고 호환성 좋은 가성비 프로그램: **WPS Office**\n*   **주요 프로그램:** Writer, Spreadsheet, Presentation, PDF 도구\n*   **특징:**\n    *   MS 오피스와 UI가 매우 유사하여 별도의 학습 없이 바로 적응할 수 있습니다. \n    *   PC와 모바일 간의 연동성이 좋고 가벼우며, 무료 버전(광고 포함)의 성능이 훌륭합니다. PDF 변환 및 편집 기능이 강점입니다.\n*   **추천 대상:** MS 오피스의 인터페이스가 익숙하지만 무료로 가볍게 사용하고 싶은 사용자",
+  "chatgpt": "**하나만 고르라면 Microsoft 365**를 추천해요. Word·Excel·PowerPoint를 두루 쓰고, 다른 사람과 오피스 파일을 주고받을 때 무난한 범용 선택입니다. ([microsoft.com](https://www.microsoft.com/EN/microsoft-365?utm_source=openai))\n\n다만 주 용도에 따라 더 잘 맞는 도구가 달라요.\n\n- **한글(HWP/HWPX) 문서를 자주 받거나 제출한다면:** **한컴오피스·한컴독스**가 편합니다. 한컴독스 웹에서 HWP·HWPX 편집을 지원해요. ([support.cloud.hancomoffice.com](https://support.cloud.hancomoffice.com/66456000-0565-40a2-9bfb-a396bad360bc?utm_source=openai))\n- **여럿이 문서를 함께 쓰고 수정한다면:** **Google Docs·Sheets·Slides**가 편합니다. 실시간 공동 편집과 변경 이력 기능을 제공하고, 오프라인 편집도 설정할 수 있어요. ([workspace.google.com](https://workspace.google.com/intl/ko_KR/products/docs/?utm_source=openai))\n- **종합 추천:** **MS 365를 기본으로 쓰고, HWP가 오가는 환경이면 한컴을 함께 준비**하는 조합이 실용적입니다.\n\n한글 파일 작업, 팀 협업, 개인용 문서 작성 중 어떤 용도인지 알려주시면 그 기준으로 하나만 딱 골라드릴게요.",
+  "google_aio": "종합 1순위는 [강조 표시 시작] Microsoft 365 [강조 표시 끝] 지만, 실시간 협업 중심이면 Google Workspace\n\n## 상황별 추천 도구\n\n- Microsoft 365\n\n  - 강점 : Excel 매크로·피벗·고급 모델링, 긴 보고서 서식, 데스크톱 앱 완성도 및 기업 보안/컴플라이언스 기준에서 가장 넓게 쓰입니다. 비즈니스 기준 연 약정 월 $7~$22/사용자 수준(Copilot 번들 포함 옵션 별도)으로 안내되며, 자세한 비교는 PCMag 2026 오피스 스위트 리뷰 _lagma_32H4eSwt0P3OP3mAc_35 에서 확인할 수 있습니다.\n\n  - 주의점: 버전 관리·라이선스 구조가 복잡해 소규모 팀에는 과할 수 있습니다.\n\n  - 강점: 브라우저 기반 동시 편집, 공유·검색 편의성, 외부 참석자 회의 진입 장벽이 낮아 원격·클라우드 우선 팀에 적합합니다. 비즈니스 연 약정 월 $7~$22/사용자 선이며, 도입 관점은 구글 워크스페이스 vs MS365 비교 _lagma_32H4eSwt0P3OP3mAc_37 를 참고할 수 있습니다.\n\n  - 주의점: 초대형 스프레드시트 연산이나 오프라인 데스크톱 기능 깊이는 Excel 대비 아쉽습니다.\n\n  - 강점: 문서·위키·데이터베이스·업무 보드를 한곳에 묶어 사내 지식 관리와 프로젝트 추적을 동시에 할 때 강합니다. 유료 플랜은 월 $10/사용자부터 시작합니다.\n\n  - 주의점 : 정교한 인쇄용 레이아웃, 복잡한 수식 시트, 대용량 바이너리 파일(PDF 등) 관리는 전통 오피스를 대체하기 어렵습니다.\n\n  - 강점: 한국 공공기관·학교·거래처의 HWP/HWPX 문서 제출과 편집 호환이 필요할 때 사실상 필수입니다. 가정·학생용 영구 라이선스는 99,000원대부터, 구독형 한컴독스 개인용은 월 4,000원대 수준으로 유통됩니다.\n\n  - 주의점 : 해외 협업·글로벌 표준 포맷 중심 환경에서는 보조 도구로 쓰는 편이 편합니다.\n\n- LibreOffice\n\n  - 강점 : 비용 없이 설치해 쓰는 오픈소스 스위트로, 기본 문서·표·발표 작업과 로컬 보관 위주라면 무난합니다.\n\n  - 주의점: 복잡한 MS 서식·매크로가 섞인 파일은 레이아웃이 틀어질 수 있습니다.\n\n## 빠른 결정 규칙\n\n- 재무·기획·대외 보고서 중심이면 Microsoft 365.\n\n- 동시 수정·외부 공유 속도가 최우선이면 Google Workspace.\n\n- 회의록·가이드·DB 관리가 핵심이면 Notion.\n\n- 국내 관공서 양식이 잦으면 한컴오피스를 병행.\n\n딱 맞는 조합을 좁히려면 아래 정보를 알려주세요:\n\n- 사용 주체 (개인, 소규모 팀, 대기업/기관)\n\n- 주력 작업 (엑셀 분석, 동시 편집, 발표자료, 한글 제출)\n\n- 예산·OS (무료 선호, 구독 가능, Windows/Mac)",
+  "naver_aitab": "**마이크로소프트 365**는 고급 문서·표 계산 작업에, **구글 워크스페이스**는 웹 기반 협업에 적합합니다. 무료 설치형으로는 **리브레오피스**, 모바일과 PDF 작업까지 고려한다면 **WPS 오피스**를 살펴볼 만해요. [1, 2, 3]\n\n### 주요 오피스 도구별 특징과 강점\n\n**마이크로소프트 365**는 워드·엑셀·파워포인트의 고급 기능을 데스크톱 앱에서 사용할 수 있어요. **구글 워크스페이스**는 브라우저에서 문서를 작성하고 여러 사람이 동시에 편집하기 좋습니다. **리브레오피스**는 무료 오픈소스 제품군으로, 문서 파일 자체에 암호를 걸 수 있어요. **WPS 오피스**는 문서·표 계산·발표 자료 제작에 더해 PDF 도구도 제공합니다. [1, 2, 4]\n\n### 사용 목적별 추천 도구 비교\n\n| 사용 목적 | 추천 도구 | 선택 이유 |\n|---|---|---|\n| 고급 표 계산 | 마이크로소프트 365 | 엑셀의 고급 기능 |\n| 웹 기반 협업 | 구글 워크스페이스 | 브라우저 중심의 동시 편집 |\n| 무료 설치형 | 리브레오피스 | 핵심 기능 무료 제공 |\n| 모바일·PDF 작업 | WPS 오피스 | 모바일 앱과 PDF 도구 |\n\n [1, 2, 4, 3]\n\n복잡한 엑셀 모델을 다룬다면 마이크로소프트 365가 더 적합하고, 팀 과제나 보고서를 여러 명이 함께 쓴다면 구글 워크스페이스가 편해요. 무료로 설치해서 쓰고 싶다면 리브레오피스를, 휴대폰에서도 편집하고 PDF도 다룬다면 WPS 오피스를 고려해 보세요. [1, 2, 4, 3]\n\n### 선택 시 고려할 핵심 기준\n\n**기존 파일 형식**을 먼저 확인하세요. 마이크로소프트 365는 기존 문서의 배치와 형식을 유지하는 데 유리하고, 구글 워크스페이스는 파일을 업로드해 편집할 수 있어요. **협업 방식**도 중요합니다. 여러 사람이 동시에 편집해야 한다면 구글 워크스페이스가 편하고, 개인 작업이 중심이라면 리브레오피스처럼 설치형 도구도 고려할 만해요. **비용**은 무료 범위와 필요한 기능의 유료 여부를 함께 비교하는 편이 좋습니다. [5, 6, 4, 2]\n\n주로 어떤 용도(업무 효율화, 협업, 단순 문서 작성)로 사용하실 예정인가요? 생각하시는 예산 범위도 알려주시면 그에 맞는 도구를 추천해 드릴게요.\n\n[1] [최고의 오피스 스위트 소프트웨어: 작업을 간소화하세요 | Lark](https://www.larksuite.com/ko_kr/blog/office-suite-software)\n[2] [WPS 오피스 리뷰: 장단점 및 추천 대상](https://www.wps.com/ko-KR/blog/features-pricing-pros-and-cons-a-complete-guide/)\n[3] [2026년 최고의 무료 안드로이드 오피스 앱 5선](https://www.wps.com/ko-KR/blog/top-5-free-office-apps-for-android/)\n[4] [MS 오피스 무료 대체 프로그램 5종 비교](https://blog.naver.com/cjwjwc/2",
+  "naver_briefing": "가장 좋은 오피스 및 문서 도구는 사용 목적, 선호하는 기능, 그리고 예산에 따라 달라지므로, 각 도구의 특징을 비교하여 본인에게 가장 적합한 것을 선택하는 것이 중요합니다.\n\n### 주요 오피스 도구 비교[1] [3]\n\n| 도구 | 주요 특징 | 적합한 사용자 |\n|---|---|---|\n| Microsoft 365 | MS Office 파일 형식과의 높은 호환성, 강력한 클라우드 및 협업 기능 제공 | 회사나 거래처와 MS Office 파일을 주로 주고받는 직장인 |\n| LibreOffice | 무료 오픈 소스이며, 완전한 오프라인 사용이 가능하고 MS Office와 호환됨 | 비용 부담 없이 설치형 오피스 환경을 원하는 사용자 |\n| Google Docs | 실시간 공동 편집 및 클라우드 기반 협업에 탁월하며 설치가 필요 없음 | 팀원들과 문서를 동시에 편집하며 협업하는 사용자 |\n| WPS Office | 기능, 성능, 사용 편의성의 균형이 잘 잡혀 있으며 PDF 기능이 통합되어 있음 | 일상적인 문서, 스프레드시트, 슬라이드 및 PDF 작업이 주를 이루는 사용자 |\n| OnlyOffice | 가볍고 오픈 소스이며, 고급 협업 기능과 개인정보 보호에 친화적임 | 번거로움 없이 작업을 처리하며 고급 협업 도구를 원하는 사용자 |\n\n### 도구별 세부 고려 사항\n\n*   Microsoft 365는 MS Office 파일의 서식 유지에 가장 강점이 있으며, Teams를 통한 화상회의 및 문서 공유가 용이합니다.[3] [6]\n*   LibreOffice는 광고 없이 모든 핵심 기능을 제한 없이 사용할 수 있는 무료 오픈 소스 대안입니다.[8] [10]\n*   WPS Office는 무료 요금제에서도 친숙한 Microsoft 스타일의 편집 환경과 내장된 PDF 편집 기능을 제공합니다.[9]\n*   Google Docs는 설치 없이 웹에서 바로 사용 가능하며 실시간 협업에 최적화되어 있습니다.[3] [4]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "wps.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "clickup.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "clickup.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "techradar.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "wps.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "guideflow.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "dupple.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "hackceleration.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "rankite.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gamma.app",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "wps.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "gamma.app",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "clickup.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "microsoft.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "microsoft.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "workspace.google.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "support.microsoft.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gamma.app",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

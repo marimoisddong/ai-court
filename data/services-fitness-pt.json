@@ -1,0 +1,717 @@
+{
+ "key": "services-fitness-pt",
+ "name": "PT 스튜디오",
+ "group": "피트니스 및 트레이닝 서비스",
+ "root": "서비스",
+ "question": "여성 전용 PT 스튜디오 추천해 줘",
+ "questionSlug": "fitness-pt-best-facility-type-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "526208f6-309d-48b2-8a48-e31c4e78df1e",
+   "slug": "좋은습관-pt",
+   "name": "좋은습관 PT",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 65.6189,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.3333,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    47.6056,
+    42.3222,
+    56.2197,
+    65.6189
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "613095ab-d94b-4a26-9d3f-e563ffd5e815",
+   "slug": "pt-one",
+   "name": "PT ONE",
+   "rank": 2,
+   "previousRank": 4,
+   "score": 49.1342,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.2083,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    31.3122,
+    30.4606,
+    40.5527,
+    49.1342
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "1e4f428d-e790-4c72-a374-a9ca980ae62c",
+   "slug": "스포애니",
+   "name": "스포애니",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 45.4487,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.2917,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    59.3083,
+    56.1319,
+    43.3538,
+    45.4487
+   ],
+   "rankTrend": [
+    1,
+    1,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "3730943d-8f78-42fd-9d0a-65f5154dee17",
+   "slug": "더채움-pt-studio",
+   "name": "더채움 PT STUDIO",
+   "rank": 4,
+   "previousRank": 2,
+   "score": 45.292,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2083,
+    "claude": 0.2917,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.2473,
+    37.3136,
+    46.8353,
+    45.292
+   ],
+   "rankTrend": [
+    5,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "9fe4ccef-6829-41f1-99c3-2dfda55c657a",
+   "slug": "pt-스튜디오-리온-왕십리점",
+   "name": "PT 스튜디오 리온 (왕십리점)",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 31.6188,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8307,
+    24.6643,
+    29.0839,
+    31.6188
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "3c88d86e-fcc7-46a1-b980-7a8597c51d58",
+   "slug": "무브먼트하우스",
+   "name": "무브먼트하우스",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 30.297,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.015,
+    21.4683,
+    25.1198,
+    30.297
+   ],
+   "rankTrend": [
+    8,
+    8,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "4b5051b5-f5eb-4198-90cf-812cf8bd15a9",
+   "slug": "에이블짐",
+   "name": "에이블짐",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 29.0251,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    17.1055,
+    19.1434,
+    24.0815,
+    29.0251
+   ],
+   "rankTrend": [
+    10,
+    11,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "dca6b95a-673a-4880-ba9d-61b2708a9cd1",
+   "slug": "피지오스튜디오",
+   "name": "피지오스튜디오",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 28.3273,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4796,
+    24.5586,
+    21.8651,
+    28.3273
+   ],
+   "rankTrend": [
+    6,
+    7,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "78ca76d2-c6db-4aa9-bc1e-9440eeace7a1",
+   "slug": "베러모션pt스튜디오-장항점",
+   "name": "베러모션PT스튜디오 장항점",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 23.4178,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5465,
+    19.3316,
+    22.9826,
+    23.4178
+   ],
+   "rankTrend": [
+    52,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "da15eb0a-5628-41a1-9e29-598d9469ac96",
+   "slug": "포그로스",
+   "name": "포그로스",
+   "rank": 10,
+   "previousRank": 7,
+   "score": 21.4599,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.7523,
+    25.8113,
+    24.5871,
+    21.4599
+   ],
+   "rankTrend": [
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "02a5746d-fde3-4905-8a09-0349a1a37680",
+   "slug": "휘트니스피플-우먼",
+   "name": "휘트니스피플 우먼",
+   "rank": 11,
+   "previousRank": 20,
+   "score": 19.804,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5765,
+    8,
+    11.3844,
+    19.804
+   ],
+   "rankTrend": [
+    82,
+    42,
+    20,
+    11
+   ]
+  },
+  {
+   "id": "e32f48e6-16d7-408a-8a81-0907fa703510",
+   "slug": "파프짐-pafgym",
+   "name": "파프짐(PAFGYM)",
+   "rank": 12,
+   "previousRank": 19,
+   "score": 18.75,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    12.5,
+    12.5,
+    18.75
+   ],
+   "rankTrend": [
+    76,
+    21,
+    19,
+    12
+   ]
+  },
+  {
+   "id": "8a7ba6ba-4fbd-4690-ab8f-2ecaf1ab9a5a",
+   "slug": "에이펙스이엠에스-스튜디오",
+   "name": "에이펙스이엠에스 스튜디오",
+   "rank": 13,
+   "previousRank": 11,
+   "score": 15.3927,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    17.25,
+    21.1427,
+    15.3927
+   ],
+   "rankTrend": [
+    30,
+    13,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "7047a54a-dc02-4dd6-bd3e-5a4e39ae94b1",
+   "slug": "운동닥터",
+   "name": "운동닥터",
+   "rank": 14,
+   "previousRank": 23,
+   "score": 13.7609,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.4473,
+    11.6262,
+    10.4748,
+    13.7609
+   ],
+   "rankTrend": [
+    9,
+    23,
+    23,
+    14
+   ]
+  },
+  {
+   "id": "50070f51-c63d-4a21-8552-483482bf3a5f",
+   "slug": "오엘크루-백석역점",
+   "name": "오엘크루 백석역점",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 13.5354,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.8747,
+    17.955,
+    17.955,
+    13.5354
+   ],
+   "rankTrend": [
+    11,
+    12,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "d57d73c9-8c65-40c8-836f-16083b205f08",
+   "slug": "다짐-多gym",
+   "name": "다짐(多Gym)",
+   "rank": 16,
+   "previousRank": 22,
+   "score": 13.2943,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4003,
+    10.4933,
+    10.4933,
+    13.2943
+   ],
+   "rankTrend": [
+    23,
+    28,
+    22,
+    16
+   ]
+  },
+  {
+   "id": "0016b91a-3353-4794-8659-a15ce0c64dff",
+   "slug": "club-pilates-2",
+   "name": "Club Pilates",
+   "rank": 17,
+   "previousRank": 27,
+   "score": 13.2114,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1794,
+    5.2457,
+    9.9957,
+    13.2114
+   ],
+   "rankTrend": [
+    88,
+    88,
+    27,
+    17
+   ]
+  },
+  {
+   "id": "c1b5bc24-834d-4b1e-a5af-f92002a847fb",
+   "slug": "더채움pt스튜디오",
+   "name": "더채움PT스튜디오",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 13.151,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4176,
+    16.8019,
+    13.151,
+    13.151
+   ],
+   "rankTrend": [
+    22,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "1a781c0d-d28d-4ae3-8552-89e134b52083",
+   "slug": "리핏트레이닝센터-의정부-pt-민락점",
+   "name": "리핏트레이닝센터 의정부 PT 민락점",
+   "rank": 19,
+   "previousRank": 45,
+   "score": 12.7157,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2157,
+    7.9657,
+    12.7157
+   ],
+   "rankTrend": [
+    null,
+    160,
+    45,
+    19
+   ]
+  },
+  {
+   "id": "4f8fd2e3-6f1a-4618-90f4-5a716282a33a",
+   "slug": "파프짐",
+   "name": "파프짐",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 12.5771,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7294,
+    7.9794,
+    12.5771,
+    12.5771
+   ],
+   "rankTrend": [
+    48,
+    44,
+    18,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "지역을 알려주시면 더 좁혀 드릴 수 있어요. 검색된 곳은 지역별로 아래와 같습니다. 다만 아래 기사들은 지역 어워즈 형식의 언론 기사라 광고성 성격이 있을 수 있으니, 방문 전 시설과 가격을 직접 확인하시는 게 좋습니다.\n\n**수도권**\n- **공감PT여성전용공간 마곡점 (서울 강서구)**: 여성 회원만 이용하는 프라이빗 시설이고, 영상 기록으로 자세한 피드백을 준다고 소개됩니다. 동시간대 출입 인원을 6명 이하로 제한한다는 운영 방식도 특징입니다.\n- **여성전용 그룹PT 엑서트 위례점 (하남)**: 맞춤형 PT와 필라테스를 함께 운영합니다. 그룹PT 형식이라 1:1보다 비용 부담이 적을 수 있습니다.\n- **쎈 PT 스튜디오 인천도화점 (인천 미추홀구)**: 여성 맞춤 관리와 1대1 지도에 초점을 둔 곳으로 소개됩니다.\n\n**경기·기타 지역**\n- **더채움PTSTUDIO (부천 원미구)**: 대표 경력이 14년이라고 소개됩니다. 한 후기에는 여성전용 PT샵이라 조용하고 편안한 분위기에서 운동할 수 있습니다는 내용이 있고, 개별 샤워실이 있다는 후기도 있습니다.\n- **공주핏 (충남 홍성, 내포신도시)**: 그랑프리 보디빌딩 선수 출신 대표가 직접 설계하는 1:1 다이어트·체형교정·바디프로필 PT를 내세웁니다. 바디프로필이나 체형교정이 목적이라면 볼 만합니다.\n\n**고르실 때 확인할 점**\n- 목적(체중 감량, 체형교정, 바디프로필 등)에 맞는 전문성이 있는지\n- 체험 수업이나 상담이 가능한지\n- 샤워실·락커 등 사적인 공간이 실제로 있는지\n- 후기는 플랫폼 리뷰와 실제 방문 후기를 함께 보는 것이 좋습니다\n\n거주 지역(시·구 단위)과 목적을 알려주시면 가까운 곳 위주로 다시 찾아드릴게요.",
+  "gemini": "여성 전용 PT 스튜디오나 피트니스 센터는 타인의 시선에서 자유롭고, 여성의 신체 구조 및 체형 교정·라인 관리에 맞춘 특화된 프로그램을 제공한다는 장점이 있습니다. \n\n전국 주요 지역에 지점이 있거나 평이 좋은 대표적인 여성 전용 브랜드 및 스튜디오 유형을 정리해 드립니다.\n\n---\n\n### 1. 대형 브랜드 / 체인형 여성 전용 센터\n* **휘트니스피플 우먼 (Fitness People Woman)**\n  * **특징:** 서울 및 수도권 주요 지역(홍대, 신촌, 성수, 수유, 신림 등)에 다수 지점을 운영 중인 대표적인 여성 전용 피트니스입니다. \n  * **장점:** 지상층 위치 및 통창 뷰 등 쾌적한 인테리어를 갖추고 있으며, 다수의 여성 전문 트레이너가 상주하여 세심한 1:1 PT 및 체형 맞춤형 웨이트(힙라인 강화 등)를 지도받을 수 있습니다.\n* **여성전용 피트니스 채움**\n  * **특징:** 100% 여성 전용 공간으로 헬스, 그룹 운동, 1:1 PT를 올인원으로 제공하는 스튜디오입니다.\n  * **장점:** 여성 특화 웨이트 머신과 개별 칸막이 스트레칭존이 있어 눈치 보지 않고 운동할 수 있으며, 매일 제공되는 데일리 루틴 및 기구별 QR 시스템이 있어 초보자도 혼자 운동 방법을 익히기 좋습니다.\n\n---\n\n### 2. 지역별 소규모 프라이빗 PT샵 (추천 유형)\n대형 센터의 복잡함보다 **오직 나만을 위한 프라이빗한 케어**를 원하신다면, 아래와 같은 독립형 PT 스튜디오를 찾는 것이 좋습니다.\n* **여성 전문 트레이너 상주 샵:** 숙대입구 '망고짐/워너핏', 성내동 '유리한운동', 반포 '여운핏' 등 동네마다 경력 있는 여성 트레이너가 운영하거나 1:1 프라이빗 레슨에 특화된 소규모 PT샵들이 인기가 높습니다.\n* **장점:** 회원 개인의 호르몬 주기, 체형 특성(골반 교정, 거북목 등), 산후 체형 관리 등 아주 디테일한 부분까지 맞춤형으로 코칭받을 수 있습니다.\n\n---\n\n### 💡 여성 전용 PT 스튜디오 고를 때 팁\n1. **트레이너 성향 및 경력 확인:** 여성 전용이라 하더라도 내 목표(다이어트, 바디프로필, 통증 케어, 체형 교정 등)에 맞는 전문 자격이나 경험이 풍부한 트레이너인지 상담을 통해 확인하세요.\n2. **탈의실 및 부대시설 컨디션:** 파우더룸, 샤워실, 개별 락커 등 여성 편의시설이 얼마나 깔끔하게 잘 구비되어 있는지도 운동 만족도에 큰 영향을 줍니다.\n3. **위치와 접근성:** PT는 꾸준히 가는 것이 가장 중요하므로 직장이나 집에서 도보로 가깝거나 역세권에 있는 곳을 선택하는 것을 권장합니다. \n\n거주하시는 지역(예: 서울 마포구, 강남구 등)을 알려주시면 **더 가까운 세부 추천 지점**을 안내해 드릴 수 있습니다!",
+  "chatgpt": "어느 지역에서 찾으세요? **시·구나 가까운 역**을 알려주시면 여성 전용 PT 스튜디오를 찾아 비교해 드릴게요. 운동 목표나 예산도 있으면 함께 알려주세요.",
+  "google_aio": "지역이 지정되지 않아 주요 지역과 수업 스타일별로 검증된 여성 전용 PT 스튜디오를 추려보았습니다. 가장 편하게 다닐 수 있는 지역과 운동 목적에 맞춰 골라보세요.\n\n## 1. 입문자 맞춤 & 섬세한 케어 (서울권)\n\n운동이 처음이거나 여성의 신체 리듬, 체형에 맞춘 세심한 지도를 원한다면 아래 스튜디오들을 추천합니다.\n\n- 오늘부터핏 PT: 헬스가 처음인 2030 여성 회원이 주를 이루며, 매 수업 전 생리주기와 당일 컨디션을 체크해 운동 강도를 조절해 주는 것이 특징입니다. 회원권 없이 PT 수업만 운영하며 개인 운동은 24시간 자유롭게 이용할 수 있습니다.\n\n- 여성전용PT 더겟업피티필라테스: 동시간대 1명만 수업하는 완전 프라이빗 스튜디오로, 필라테스 리포머와 웨이트 기구를 결합해 여성 체형 및 힙 라인 디자인에 특화되어 있습니다.\n\n- 여성전용 PT 쓰리핏스튜디오: 헬스·필라테스·파워플레이트를 결합한 30분 집중 PT와 AI 체형 분석을 제공하며, 짧은 시간 안에 고효율 다이어트를 원하는 분들에게 적합합니다.\n\n- 도넛 PT&헬스 스튜디오 여성전용: '헬린이(운동 초보)'와 체형 교정에 특화된 곳으로, 수업 영상과 운동 일지를 기록해 영구 조회할 수 있어 혼자 복습하기 좋습니다.\n\n- 비비드짐 여성전용PT: 장기 재등록 회원이 많은 곳으로, 개개인의 컨디션과 몸 상태를 면밀히 파악해 무리 없는 강도로 꾸준히 관리해 줍니다.\n\n## 2. 필라테스·그룹 수업 병행 및 자유 이용 (서울·경기권)\n\n1:1 PT 외에도 기구 필라테스나 그룹 수업, 혹은 개인 운동 공간을 함께 활용하고 싶다면 좋은 선택지입니다.\n\n- 여성전용 헬스장 그룹pt 요가 필라테스: 모든 강사진이 여성 트레이너로 구성되어 있으며, 1:1 PT뿐만 아니라 소규모 그룹 PT, 기구 필라테스, 개인 헬스 공간까지 다양하게 활용할 수 있습니다.\n\n- 여성전용 바디코치 PT 필라테스: 24시간 연중무휴 회원제로 운영되어 새벽이나 늦은 밤에도 눈치 보지 않고 웨이트와 기구 필라테스를 병행할 수 있습니다.\n\n- 프리미엄여성전용PT 업텐션핏: 24시간 운영되며 개인 부스 샤워실과 쾌적한 주차 시설을 갖추고 있어 자차 이동이 잦거나 프라이빗한 편의시설을 중시하는 분께 알맞습니다.\n\n- 더스토리짐: 단순 체중 감량을 넘어 웨이트 트레이닝의 원리와 깊이를 체계적으로 배워 탄탄한 몸을 만들고 싶은 분들에게 만족도가 높습니다.\n\n- 다피티 여성전용 그룹PT: 여성 전문 트레이닝 원장이 직접 지도하며, 1:1 수업이 부담스러운 입문자도 즐겁게 참여할 수 있는 그룹 트레이닝을 운영합니다.\n\n## 3. 대전·대구·광주 지역 추천\n\n- 원알엠 여성전용PT & 재활: 관절 통증이나 뻣뻣함 등 개인별 신체 특성에 맞춰 변형 동작과 재활 위주의 안전한 프로그램을 설계해 줍니다.\n\n- 여성전용 가짐피티&필라테스: 여성 강사진이 상주하며 일반 다이어트·체형 교정부터 산전·산후 전문 필라테스 및 PT까지 맞춤형으로 지도합니다.\n\n- 더살빠짐: 헬스 기구 이용과 함께 요가, 플라잉요가, 스피닝, PT 등 ",
+  "naver_aitab": "어느 지역에서 찾으시나요? 지역을 알려주시면 여성 전용으로 이용 가능한 스튜디오를 찾아볼게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "여성 전용 PT 스튜디오를 추천받으실 때, 개인의 운동 목표와 선호하는 환경에 따라 적합한 곳이 다를 수 있습니다.\n\n### 여성 전용 PT 스튜디오 추천 브랜드 및 특징\n| 브랜드명 | 주요 특징 | 위치/특징 |\n|---|---|---|\n| 바비스튜디오 | 여성 전용, 프리미엄 PT 및 1:1 필라테스, Eleiko·Rogue 장비 보유 | 강남구 청담동, 여성 전용 공간 |\n| 휘트니스피플 우먼 | 여성 전용 헬스장 및 1:1 PT, 밝고 깔끔한 분위기 | 인천 부평구, 여성 전용 시설 |\n| 인생바디PT | 100% 여성 전용 공간, 웨이트와 필라테스 결합 프로그램('필바디') | 경기도 양주시 옥정, 원장 및 매니저 직접 지도 |\n| 에스라인PT스튜디오 | 여성 전문 피티샵, 하체 및 상체 운동 코칭 제공 | 망원동, 여성 전문 피티샵 |\n\n### PT 스튜디오 선택 시 고려 사항\n*   운동 목표 설정: 다이어트, 근력 증가, 체형 교정 등 구체적인 목표를 정하는 것이 중요합니다.[10]\n*   시설 및 환경: 여성 전용 공간인지, 웨이트 및 필라테스 등 원하는 운동을 함께 할 수 있는지 확인하는 것이 좋습니다.[5] [9]\n*   트레이너 전문성: 트레이너의 경력, 전문성, 그리고 개인의 상태에 얼마나 집중해주는지를 살펴보는 것이 중요합니다.[5] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "woondoc.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "da-gym.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "daangn.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "besttimes.co.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "appiks.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "onibrain.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "woondoc.com",
+    "type": "blog",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "woondoc.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "da-gym.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "chaeumofficial.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pogrowth.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "pafgym.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

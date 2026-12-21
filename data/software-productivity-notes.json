@@ -1,0 +1,752 @@
+{
+ "key": "software-productivity-notes",
+ "name": "메모 및 노트 앱",
+ "group": "생산성 및 비즈니스",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "가장 좋은 메모 앱은?",
+ "questionSlug": "note-taking-apps-2-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "724dcc43-2858-48ad-976d-ec226f0db602",
+   "slug": "obsidian-2",
+   "name": "Obsidian",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 244.8583,
+   "mentionRate": 0.5417,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.5,
+    "claude": 0.7917,
+    "gemini": 0.7083,
+    "google_aio": 0.5,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    223.0624,
+    228.3611,
+    238.6043,
+    244.8583
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "b25d897d-876e-49a3-9d7d-8425d4c26b31",
+   "slug": "notion-2",
+   "name": "Notion",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 232.6192,
+   "mentionRate": 0.5625,
+   "byModel": {
+    "chatgpt": 0.4583,
+    "naver_briefing": 0.5,
+    "claude": 0.6667,
+    "gemini": 0.6667,
+    "google_aio": 0.6667,
+    "naver_aitab": 0.4167
+   },
+   "trend": [
+    240.301,
+    240.832,
+    226.0884,
+    232.6192
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "17aa4e92-a78c-41c8-a9cd-c70449ea2081",
+   "slug": "microsoft-onenote-2",
+   "name": "Microsoft OneNote",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 211.7143,
+   "mentionRate": 0.4792,
+   "byModel": {
+    "chatgpt": 0.4583,
+    "naver_briefing": 0.5,
+    "claude": 0.5833,
+    "gemini": 0.5,
+    "google_aio": 0.4583,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    183.3061,
+    172.818,
+    194.4459,
+    211.7143
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "43f7fa86-90c8-4523-931a-9a71a523cfc5",
+   "slug": "google-keep-2",
+   "name": "Google Keep",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 164.1,
+   "mentionRate": 0.3472,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.3333,
+    "claude": 0.5,
+    "gemini": 0.3333,
+    "google_aio": 0.375,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    167.0192,
+    165.9189,
+    165.297,
+    164.1
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "5f76ddee-70a0-485b-b2ec-419643f76dfb",
+   "slug": "apple-notes-2",
+   "name": "Apple Notes",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 152.5241,
+   "mentionRate": 0.3681,
+   "byModel": {
+    "chatgpt": 0.2917,
+    "naver_briefing": 0.3333,
+    "claude": 0.75,
+    "gemini": 0.3333,
+    "google_aio": 0.25,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    148.9437,
+    155.0241,
+    151.7245,
+    152.5241
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "4e4803a9-c31e-4930-8f63-8e64571b3391",
+   "slug": "goodnotes-2",
+   "name": "GoodNotes",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 116.6093,
+   "mentionRate": 0.2569,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.375,
+    "gemini": 0.2917,
+    "google_aio": 0.3333,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    112.7829,
+    116.0671,
+    119.9842,
+    116.6093
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+   "slug": "samsung-notes",
+   "name": "Samsung Notes",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 93.4217,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.4167,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    88.5941,
+    104.5071,
+    106.6433,
+    93.4217
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "b4489f16-26ff-4c01-98e2-0e9019b93262",
+   "slug": "microsoft-sticky-notes",
+   "name": "Microsoft Sticky Notes",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 92.6189,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.2083,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    72.3179,
+    82.4083,
+    88.1583,
+    92.6189
+   ],
+   "rankTrend": [
+    9,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+   "slug": "notion-ai-2",
+   "name": "Notion AI",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 74.2953,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    74.9796,
+    76.3703,
+    77.0948,
+    74.2953
+   ],
+   "rankTrend": [
+    8,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "31adbbe5-85f3-4ef6-af5d-43ec18cc7d07",
+   "slug": "notability-2",
+   "name": "Notability",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 64.6809,
+   "mentionRate": 0.1736,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.4167,
+    "gemini": 0.2083,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    71.895,
+    67.5737,
+    65.6388,
+    64.6809
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "898367e4-21d8-43a5-b3e3-6585e2ab51cf",
+   "slug": "이지메모",
+   "name": "이지메모",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 59.7835,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.375,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    54.8371,
+    64.9212,
+    63.8355,
+    59.7835
+   ],
+   "rankTrend": [
+    12,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "c636b83c-05d5-4689-abb1-304f136cd0cc",
+   "slug": "에버노트",
+   "name": "에버노트",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 56.9977,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.375,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    48.9479,
+    39.1978,
+    47.2064,
+    56.9977
+   ],
+   "rankTrend": [
+    13,
+    16,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+   "slug": "clovanote",
+   "name": "ClovaNote",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 52.5252,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    57.5032,
+    55.398,
+    52.2139,
+    52.5252
+   ],
+   "rankTrend": [
+    11,
+    12,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "ef45d240-acab-4b14-a11f-d0108c32140a",
+   "slug": "메모잇",
+   "name": "메모잇",
+   "rank": 14,
+   "previousRank": 16,
+   "score": 44.9489,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    37.3298,
+    36.1215,
+    41.0646,
+    44.9489
+   ],
+   "rankTrend": [
+    18,
+    18,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+   "slug": "notebooklm-2",
+   "name": "NotebookLM",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 40.9254,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    39.122,
+    47.4551,
+    45.0859,
+    40.9254
+   ],
+   "rankTrend": [
+    16,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "8f7f9dd7-2d87-45d0-809d-1fa8ed184f67",
+   "slug": "logseq-2",
+   "name": "Logseq",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 40.8008,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    35.9828,
+    35.5793,
+    42.9816,
+    40.8008
+   ],
+   "rankTrend": [
+    19,
+    19,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "4bd89b6e-100b-44b2-a269-8274f1daece1",
+   "slug": "simplenote-2",
+   "name": "Simplenote",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 39.7049,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2083,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.9713,
+    37.5273,
+    40.9043,
+    39.7049
+   ],
+   "rankTrend": [
+    20,
+    17,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "14aa6ab6-e46b-4830-9f45-49d1bf80b4a4",
+   "slug": "위메모",
+   "name": "위메모",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 37.7715,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    44.1256,
+    43.7424,
+    37.5947,
+    37.7715
+   ],
+   "rankTrend": [
+    14,
+    14,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "5ff96469-aebc-40f1-ad4f-0424cac90165",
+   "slug": "다글로",
+   "name": "다글로",
+   "rank": 19,
+   "previousRank": 24,
+   "score": 28.1076,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    17.565,
+    18.6703,
+    19.7579,
+    28.1076
+   ],
+   "rankTrend": [
+    26,
+    26,
+    24,
+    19
+   ]
+  },
+  {
+   "id": "bf99c0cf-7eb8-4d83-88f3-1bc5a34b5a8a",
+   "slug": "mem",
+   "name": "Mem",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 23.7862,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.0676,
+    41.2338,
+    34.7033,
+    23.7862
+   ],
+   "rankTrend": [
+    15,
+    15,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "정답은 없고, 용도에 따라 달라집니다. 최근(2026년) 비교 글들을 종합하면 대략 이렇게 정리됩니다.\n\n- **범용 추천 1순위: Notion.** 2026년 11월 기준으로 대부분의 사람에게 가장 좋은 메모 앱으로 꼽히며, 개인용 무료 요금제에서도 페이지와 블록을 무제한으로 쓸 수 있고 데스크톱·모바일 앱이 오프라인에서도 작동합니다. 메모, 할 일, 간단한 데이터베이스를 한곳에서 관리하고 싶을 때 적합합니다.\n- **무료로 여러 기기를 쓴다면: Microsoft OneNote.** 핵심 앱이 Windows, macOS, 웹, iOS, Android에서 무료이고 문서화된 노트 개수 제한이 없어 여러 기기를 함께 쓰는 사람에게 유리하다는 평가가 많습니다.\n- **아이폰·맥 중심이라면: Apple Notes.** 간단한 메모와 애플 기기 간 동기화에 가장 편합니다. 다만 Windows나 Android에서는 웹으로만 쓸 수 있습니다.\n- **짧은 메모와 체크리스트, 빠른 기록: Google Keep.** 간단한 메모 작성 속도가 빠르고, 공유 목록과 알림 기능을 무료로 제공합니다.\n- **로컬 저장과 연결형 메모(개인 지식 관리): Obsidian.** 기기에 저장되는 연결된 메모를 제한 없이 무료로 쓸 수 있어 개인정보 보호를 중시하는 사용자에게 좋습니다.\n- **손글씨 메모(아이패드): Goodnotes 또는 Notability.** 학생에게는 손글씨 기반 앱이 많이 쓰이며, Notability는 강의 녹음 기능이 특히 유용합니다.\n\n**정리하면:** 특별한 조건이 없다면 Notion을 먼저 써보시고, 기기가 애플 제품만이라면 Apple Notes, 여러 기기를 무료로 쓰려면 OneNote, 간단한 메모만 필요하면 Google Keep을 추천합니다. 주로 어떤 기기를 쓰시고 메모를 어떤 용도로 쓰시는지(업무, 학업, 개인 기록 등) 알려주시면 더 맞는 앱을 골라드릴게요.",
+  "gemini": "세상에 **‘모든 사람에게 완벽한 단 하나의 메모 앱’은 없습니다.** 사용자의 목적(공부, 업무, 아이디어 정리, 단순 메모 등)과 사용하는 기기(아이폰, 윈도우, 맥 등)에 따라 가장 잘 맞는 앱이 완전히 달라지기 때문입니다. \n\n현재 가장 평가가 좋고 널리 쓰이는 대표적인 메모 앱들을 목적별로 정리해 드릴 테니 본인에게 맞는 것을 골라보세요.\n\n---\n\n### 1. 체계적인 업무 및 협업: **노션 (Notion)**\n* **특징:** 단순한 메모를 넘어 데이터베이스, 일정 관리, 칸반 보드, 위키 등을 하나로 통합해 사용할 수 있습니다. 페이지 안에 또 다른 페이지를 넣는 구조라 문서를 입체적으로 관리하기 좋습니다.\n* **추천 대상:** 프로젝트 관리나 일정, 공부 자료를 데이터베이스 형태로 깔끔하게 정리하고 싶은 분, 팀 단위 협업이 필요한 분\n\n### 2. 강력한 지식 연결과 개인 아카이브: **옵시디언 (Obsidian)**\n* **특징:** 내 컴퓨터(로컬)에 마크다운 파일 형태로 메모가 저장되어 데이터 소유권이 온전히 사용자에게 있습니다. '백링크' 기능을 통해 서로 다른 메모끼리 그물망처럼 연결할 수 있고, '그래프 뷰'로 내 생각의 흐름을 시각화할 수 있습니다.\n* **추천 대상:** 나만의 '제2의 브레인(Second Brain)'을 구축하고 싶거나, 평생 소장할 연구 자료·독서 노트를 체계적으로 엮고 싶은 연구원·작가·학생\n\n### 3. 직관적인 자유 필기 및 무제한 무료: **마이크로소프트 원노트 (Microsoft OneNote)**\n* **특징:** 실제 공책을 펼쳐놓은 것처럼 페이지 어디에나 글을 쓰고 그림을 그릴 수 있습니다. 윈도우, 맥, 모바일 등 거의 모든 플랫폼을 지원하며, 무료 버전에서도 저장 공간 제약이 적은 편입니다.\n* **추천 대상:** 태블릿(아이패드/갤럭시탭)에서 손글씨와 타이핑을 섞어 자유롭게 공부 필기를 하거나, 복잡한 기능 없이 무난하고 무료인 공책 앱을 찾는 분\n\n### 4. 애플 생태계 사용자에게 최고: **애플 기본 메모 (Apple Notes)**\n* **특징:** 아이폰, 아이패드, 맥북 간의 연동 속도가 압도적으로 빠르고, 잠금 기능이나 스캔 기능 등이 매우 직관적입니다. 최근 업데이트로 수학 공식 풀이, 오디오 녹음 및 텍스트 동기화 기능까지 강력해졌습니다.\n* **추천 대상:** 애플 기기만 주로 사용하며, 빠르고 가볍게 일상 기록이나 아이디어를 남기고 싶은 분\n\n### 5. 가볍고 빠른 임시 기록: **구글 킵 (Google Keep)**\n* **특징:** 포스트잇을 붙여놓은 것처럼 직관적인 UI를 가진 메모 앱입니다. 위젯으로 꺼내두고 장보기 목록이나 간단한 할 일, 번뜩이는 아이디어를 3초 만에 적기 좋습니다.\n* **추천 대상:** 복잡한 정리 기능은 필요 없고, 스마트폰과 PC에서 빠르게 메모를 동기화해 적어두고 지우고 싶은 분\n\n### 6. 웹 자료 수집의 끝판왕: **에버노트 (Evernote)**\n* **특징:** 웹 클리퍼 기능이 매우 강력하여 인터",
+  "chatgpt": "**기기 상관없이 하나만 고르라면 OneNote**가 가장 무난해요. Windows·Mac·웹·iPhone·Android에서 쓸 수 있고, 기기 간 동기화와 검색, 손글씨 메모도 지원합니다. ([support.microsoft.com](https://support.microsoft.com/ko-kr/onenote/onenote-help-and-learning/introducing-onenote?utm_source=openai))\n\n다만 용도별로는 이렇게 고르면 더 잘 맞아요.\n\n- **갤럭시·S펜 필기:** Samsung Notes ([galaxystore.samsung.com](https://galaxystore.samsung.com/detail/com.samsung.android.app.notes?langCd=de&utm_source=openai))\n- **아이폰·맥에서 간단하게:** Apple 메모\n- **업무 문서·프로젝트·협업:** Notion — 메모를 데이터베이스·작업과 함께 정리하기 좋아요. ([notion.com](https://www.notion.com/notes?locale=en_US&utm_source=openai))\n- **오래 쌓아두는 개인 지식 노트:** Obsidian\n\n**결론:** 특별한 조건이 없다면 OneNote, 갤럭시를 쓰면 Samsung Notes부터 써보세요. 어떤 기기에서 쓰고, 주로 타이핑과 손글씨 중 무엇을 하는지 알려주시면 하나로 딱 골라드릴게요.",
+  "google_aio": "가장 범용적이고 직관적으로 쓰기 좋은 최고의 메모 앱으로는 [강조 표시 시작] Google Keep\n\n메모의 목적과 사용하는 기기에 따라 가장 잘 맞는 앱이 달라지므로, 본인의 스타일에 맞춰 선택해 보세요.\n\n## 주요 메모 앱 비교\n\n앱 이름 | 추천 대상 | 핵심 장점 | 참고할 점\n\nGoogle Keep | 빠르고 가벼운 일상 메모 | 무료, 빠른 실행 속도, 체크리스트·음성·사진 지원, 모든 OS 호환 | 긴 글 작성이나 복잡한 폴더 정리에는 부적합\n\nNotion | 체계적인 프로젝트·지식 관리 | 데이터베이스, 문서, 할 일 등 올인원 워크스페이스 제공 | 기능이 방대해 초보자가 익히는 데 시간이 걸림\n\nObsidian | 방대한 글쓰기 및 개인 지식 연결 | 마크다운 기반, 노트 간 링크 연결, 내 기기에 로컬 저장 | 기기 간 자동 동기화 기능을 쓰려면 별도 설정이나 유료 결제 필요\n\nApple 메모 | 아이폰·아이패드·맥 사용자 | 별도 설치 없는 기본 앱, 빠른 연동, 스캔 및 손글씨 지원 | 윈도우·안드로이드 환경에서는 사용이 불편함\n\n굿노트 (Goodnotes) | 태블릿 손글씨 필기 및 학습 | 자연스러운 필기감, PDF 불러오기 및 다이어리 꾸미기 최적화 | 키보드 타이핑 위주의 빠른 텍스트 메모에는 비효율적\n\n## 선택 가이드\n\n- 가벼운 메모 및 장보기 목록이 주 목적이라면. 복잡한 기능 없이 포스트잇처럼 붙이고 지우는 이 가장 편합니다.\n\n- 업무 자료, 스크랩, 일정을 한곳에 모으고 싶다면. 폴더와 태그, 데이터베이스로 자유롭게 구조를 짤 수 있는 이나 UpNote가 좋습니다.\n\n- 아이패드나 갤럭시 탭에서 펜으로 필기한다면. PDF 필기에 특화된 나, 기기를 가리지 않고 펜 필기와 타이핑을 섞어 쓰기 좋은 를 추천합니다.",
+  "naver_aitab": "**가장 좋은 메모 앱은 사용 목적에 따라 달라요.** 빠른 기록에는 구글 킵, 자료 정리에는 노션, 기본 메모에는 애플 메모나 삼성 노트를 추천합니다. [1, 2]\n\n### 용도별 추천 메모 앱과 핵심 기능\n\n#### 빠른 기록용: 구글 킵\n생각나는 내용을 **간단하게 남기는 데** 적합해요. 긴 글을 정리하기보다 짧은 아이디어나 할 일을 빠르게 적어두는 용도로 쓰기 좋습니다. [1]\n\n#### 자료 정리 및 구조화: 노션\n**표나 달력으로 독서 기록을 관리**하고 싶다면 노션이 잘 맞아요. 읽은 책과 일상 기록을 한곳에 모아두고, 필요한 항목을 기준으로 살펴보기 좋습니다. [2]\n\n#### 기본 메모 및 필기: 애플 메모와 삼성 노트\n**애플 메모**는 아이폰이나 맥에서 기본 앱으로 쓰기 편하고, **삼성 노트**는 갤럭시 기기에서 음성 메모를 텍스트로 바꾸거나 글을 요약하는 데 유용해요. [3, 2]\n\n#### 지식 연결 및 영구 보관: 옵시디언\n**독서 메모와 일기를 내 컴퓨터에 저장**하고 싶다면 옵시디언이 잘 맞아요. 메모를 일반 텍스트 파일로 보관할 수 있고, 여러 기기에서 동기화하려면 유료 옵션을 이용할 수 있습니다. [2]\n\n#### 독서 기록 및 AI 요약: 제미나이 노트북\n**읽은 책의 내용을 바탕으로 질문하고 요약**하고 싶다면 제미나이 노트북이 적합해요. PDF나 전자책, 독서 메모를 올려두면 그 자료를 바탕으로 답변하고, 핵심 내용을 음성으로 요약해 들을 수도 있습니다. [2]\n\n주로 어떤 용도로 사용하실 예정인가요? (단순 메모, 일정 관리, 아이디어 스케치) 용도에 따라 더 적합한 앱을 추천해 드릴 수 있어요.\n\n[1] [18. 무료 메모 앱 비교 사용 후기](https://slowfeed.kr/%EB%AC%B4%EB%A3%8C-%EB%A9%94%EB%AA%A8-%EC%95%B1-%EB%B9%84%EA%B5%90-%EC%82%AC%EC%9A%A9-%ED%9B%84%EA%B8%B0/)\n[2] [\"메모장 5개에 흩어진 생각과 독서 밑줄, 언제 다 정리하세요?\" 독서 기록과 일기 쓰기가 편해지는 AI 메모 앱 추천....](https://blog.naver.com/lifenote_log/224521335350)\n[3] [2027년 최고의 무료 노트 앱 11선: 무료 플랜의 한계](https://screenapp.io/ko/blog/free-note-taking-apps)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "메모 앱의 '최고'는 사용 목적과 선호하는 기능에 따라 달라지므로, 단순한 메모 기능부터 체계적인 지식 관리까지 다양한 앱들이 추천되고 있습니다.\n\n### 메모 앱 유형별 특징 비교[1] [3]\n\n| 앱 이름 | 주요 특징 | 추천 사용자 |\n|---|---|---|\n| 컬러노트 (Color Note) | 윈도우 메모장과 유사하게 기능이 단순함 | 간단한 메모를 선호하는 사용자 |\n| 노션 (Notion) | 표, 데이터베이스 등 블록 기반의 정리 공간 제공 | 가계부, 독서 기록 등 체계적 정리를 원하는 고급 사용자 |\n| 원노트 (OneNote) | 공책처럼 섹션과 페이지를 나누어 정리하며 펜 필기에 강점 | 태블릿으로 펜 필기를 자주 하는 사용자 |\n| 에버노트 (Evernote) | 웹페이지 스크랩 및 문서/사진 속 글자 검색에 강점 | 인터넷 자료를 많이 저장하고 검색하려는 사용자 |\n| 구글 킵 (Google Keep) | 포스트잇처럼 빠르고 직관적이며 체크리스트에 용이 | 간단한 할 일 목록이나 임시 메모가 필요한 사용자 |\n\n### 앱 선택 시 고려 사항\n\n*   기능의 복잡성: 기능이 많은 앱은 처음에는 어렵게 느껴질 수 있으나, 체계적인 관리가 가능합니다.[2] 반면, 단순한 앱은 빠르고 직관적입니다.[1]\n*   동기화 및 저장 방식: 여러 기기에서 사용하려면 동기화 기능이 필수적이며, 일부 앱은 서버 기반으로 작동합니다.[1] [2]\n*   사용 목적: 단순한 기록이 목적이라면 기본 메모 앱이나 컬러노트가 적합하며, 지식 연결이나 데이터베이스 구축이 목적이라면 노션이나 옵시디언이 유리합니다.[3] [8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "larksuite.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "screenapp.io",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "evernote.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "evernote.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "clickup.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "larksuite.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "screenapp.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "appexpress.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "atlasworkspace.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "larksuite.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "myflexnote.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "myflexnote.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "notelyn.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "blabby.ai",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "larksuite.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "atlasworkspace.ai",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "notion.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "support.microsoft.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 2
+   }
+  ]
+ }
+}

@@ -1,0 +1,737 @@
+{
+ "key": "products-pets-dog-food",
+ "name": "강아지 사료 및 간식",
+ "group": "반려동물 용품",
+ "root": "제품",
+ "question": "눈물 자국 덜 생기는 강아지 사료 추천해 줘",
+ "questionSlug": "pets-dog-food-best-hypoallergenic-food",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "557a9b77-2c37-4107-b490-3a1edeeed487",
+   "slug": "로얄캐닌",
+   "name": "로얄캐닌",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 169.2983,
+   "mentionRate": 0.2344,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.3438,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    150.2207,
+    156.8229,
+    163.5749,
+    169.2983
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "4fa8d48c-9877-4b44-a008-04e7faf910dd",
+   "slug": "ziwi-peak",
+   "name": "Ziwi Peak",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 70.9663,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.8371,
+    50.0229,
+    62.3656,
+    70.9663
+   ],
+   "rankTrend": [
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "57740b27-6ca6-46fa-9fc2-b3df75a53203",
+   "slug": "stella-chewy-s-2",
+   "name": "Stella & Chewy’s",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 62.3256,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.1953,
+    43.0053,
+    57.5011,
+    62.3256
+   ],
+   "rankTrend": [
+    4,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "113bd90f-9dcd-4591-9962-7ba9bbd7e561",
+   "slug": "힐스-z-d",
+   "name": "힐스 z/d",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 57.3165,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.5018,
+    42.9419,
+    50.5309,
+    57.3165
+   ],
+   "rankTrend": [
+    8,
+    6,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "379dc8fc-f97e-4b3c-a261-78005e8bd17f",
+   "slug": "힐스-hill-s",
+   "name": "힐스 (Hill's)",
+   "rank": 5,
+   "previousRank": 2,
+   "score": 55.6884,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.2188,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    70.7104,
+    72.3943,
+    77.4435,
+    55.6884
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    5
+   ]
+  },
+  {
+   "id": "ad49c78c-070d-44ee-a90b-843f5acaaf91",
+   "slug": "orijen-2",
+   "name": "Orijen",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 48.2565,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    34.8917,
+    36.8423,
+    41.8773,
+    48.2565
+   ],
+   "rankTrend": [
+    7,
+    8,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "39d32ea6-72cc-43b9-bd3e-6e848ec56da0",
+   "slug": "로얄캐닌-하이포알러제닉",
+   "name": "로얄캐닌 하이포알러제닉",
+   "rank": 7,
+   "previousRank": 5,
+   "score": 47.6595,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.6104,
+    59.0703,
+    54.3205,
+    47.6595
+   ],
+   "rankTrend": [
+    3,
+    3,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "298d5b28-a5dc-4ba9-894f-2c010e2c8d1a",
+   "slug": "hill-s-science-diet-2",
+   "name": "Hill’s Science Diet",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 41.9161,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7272,
+    31.4093,
+    37.4965,
+    41.9161
+   ],
+   "rankTrend": [
+    23,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "66341824-313d-4f0b-90cb-93af56bbc519",
+   "slug": "the-honest-kitchen-2",
+   "name": "The Honest Kitchen",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 34.2388,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.6278,
+    27.101,
+    37.6008,
+    34.2388
+   ],
+   "rankTrend": [
+    14,
+    18,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "3d2b40d2-55de-43a8-bc06-7cfd48179432",
+   "slug": "로얄캐닌-독-하이포알러제닉",
+   "name": "로얄캐닌 독 하이포알러제닉",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 32.977,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.6146,
+    32.6731,
+    32.6731,
+    32.977
+   ],
+   "rankTrend": [
+    25,
+    9,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "5ca37634-ea17-4793-9eaa-cb45ed60229b",
+   "slug": "카루",
+   "name": "카루",
+   "rank": 11,
+   "previousRank": 15,
+   "score": 31.7815,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.4254,
+    17.5393,
+    26.8937,
+    31.7815
+   ],
+   "rankTrend": [
+    33,
+    33,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "24051be5-7b60-42ca-8072-7ffa1edf4ed9",
+   "slug": "로얄캐닌-소형견-퍼피",
+   "name": "로얄캐닌 소형견 퍼피",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 31.75,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.6636,
+    31.1284,
+    32.5745,
+    31.75
+   ],
+   "rankTrend": [
+    16,
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "86188266-3e8b-46b2-9885-c8a48aa2c46d",
+   "slug": "acana-2",
+   "name": "Acana",
+   "rank": 13,
+   "previousRank": 17,
+   "score": 31.1485,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    33.8024,
+    29.2854,
+    26.4895,
+    31.1485
+   ],
+   "rankTrend": [
+    9,
+    14,
+    17,
+    13
+   ]
+  },
+  {
+   "id": "400ee25f-b2b6-43b8-b178-10286efe5d94",
+   "slug": "하림펫푸드",
+   "name": "하림펫푸드",
+   "rank": 14,
+   "previousRank": 10,
+   "score": 29.4166,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    36.3824,
+    39.2241,
+    34.9816,
+    29.4166
+   ],
+   "rankTrend": [
+    6,
+    7,
+    10,
+    14
+   ]
+  },
+  {
+   "id": "517df5f3-f3a4-4793-ad79-8dd8c21d9b6f",
+   "slug": "이즈칸-독-알러지프리",
+   "name": "이즈칸 독 알러지프리",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 27.4118,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.3438,
+    24.8723,
+    26.81,
+    27.4118
+   ],
+   "rankTrend": [
+    12,
+    20,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "0f57d826-3692-45dd-9a31-6699440261e2",
+   "slug": "purina-pro-plan-2",
+   "name": "Purina Pro Plan",
+   "rank": 16,
+   "previousRank": 13,
+   "score": 27.1346,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.9445,
+    27.6474,
+    31.7942,
+    27.1346
+   ],
+   "rankTrend": [
+    31,
+    16,
+    13,
+    16
+   ]
+  },
+  {
+   "id": "dad60c25-981f-4095-98df-1ef3d352e8a0",
+   "slug": "마이펫닥터-시그니처-티어스-컨트롤-2-0",
+   "name": "마이펫닥터 시그니처 티어스 컨트롤 2.0",
+   "rank": 17,
+   "previousRank": 14,
+   "score": 26.4779,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    30.0335,
+    31.0558,
+    31.6322,
+    26.4779
+   ],
+   "rankTrend": [
+    13,
+    12,
+    14,
+    17
+   ]
+  },
+  {
+   "id": "58862919-d91d-4b5e-b56c-92b6ca0298fa",
+   "slug": "오리젠-퍼피",
+   "name": "오리젠 퍼피",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 26.1724,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4973,
+    26.614,
+    23.8474,
+    26.1724
+   ],
+   "rankTrend": [
+    18,
+    19,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "0917ef0e-6b5b-46ea-97c2-6af4a8d08836",
+   "slug": "도그랑-전연령-클래식-건식사료",
+   "name": "도그랑 전연령 클래식 건식사료",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 22.8518,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.7979,
+    27.4851,
+    22.4853,
+    22.8518
+   ],
+   "rankTrend": [
+    10,
+    17,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "c724fc86-d67e-41fb-ba35-27f4a1a0e3b3",
+   "slug": "로얄캐닌-미니인도어-퍼피",
+   "name": "로얄캐닌 미니인도어 퍼피",
+   "rank": 20,
+   "previousRank": 24,
+   "score": 21.7872,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    17.2301,
+    22.4952,
+    21.7872,
+    21.7872
+   ],
+   "rankTrend": [
+    35,
+    24,
+    24,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "눈물 자국 사료는 효과가 확실하게 입증되지 않았다는 점을 먼저 알아두셔야 합니다. 자국의 주된 원인은 눈물 속 포르피린 성분이 털 위에서 산화되는 것이고, 눈물 자국은 음식 때문에 생기는 경우가 드물다는 설명이 있습니다. 한 수의학 검토에서도 곡물이 든 사료와 눈물 자국을 잇는 근거는 찾지 못했습니다. 그래서 그레인프리 사료가 눈물 자국 치료제라고 보기는 어렵습니다.\n\n**사료를 고를 때 참고할 점**\n\n- **식이 알레르기가 의심될 때만 사료 교체를 고려하세요.** 눈물과 함께 가려움, 발 핥기, 설사 등이 있다면 알레르기 가능성이 있습니다. 이때는 수의사에게 제한식(엘리미네이션 식이) 시험을 문의하는 것이 좋습니다.\n- **단일 단백질 또는 가수분해 사료를 우선 보세요.** 여러 단백질이 섞이면 원인을 찾기 어렵고, 연어나 오리처럼 평소 자주 먹지 않은 단백질이 상대적으로 부담이 적다는 설명이 많습니다.\n- **오메가-3 함량을 확인하세요.** 염증 조절에 도움이 될 수 있다는 설명이 있지만, 눈물 자국에 대한 직접적 효과는 수의사와 상담하라는 권고가 함께 나옵니다.\n- **눈 관리도 병행하세요.** 시츄처럼 안구가 돌출된 품종은 사료 교체 효과가 제한적이라는 설명이 있습니다. 눈가 털 관리와 정기 안과 검진이 먼저입니다.\n\n**국내에서 자주 거론되는 제품 (광고성 후기가 많아 참고용으로만 보세요)**\n\n- **오가닉스토리 하이포알러제닉 가수분해 사료**: 가수분해 단백질 제품으로, 알레르기 관련 눈물 증상이 있는 경우에 많이 언급됩니다. 다만 \"급여 4~6주 차부터 붉은기 감소\" 같은 후기 데이터는 출처가 명확하지 않습니다.\n- **페츠베리머치 눈물사료(오리, 연어)**: 오리와 연어 원료의 눈물·알레르기 케어 사료로 소개됩니다. 쿠팡 파트너스 추천 상품으로 표시된 점도 감안하세요.\n- **루카 스킨 앤 알러지 가수분해 연어 사료**: 피부와 알레르기 케어용 가수분해 연어 사료로 소개됩니다.\n- **더마독, 바이탈코어/페노비스**: 수의사 설계, 장 건강, 프로바이오틱스 등을 내세우지만, 과학적 근거는 제조사 주장 수준입니다.\n\n**해외 제품 참고 (미국 기준 정보)**\n\n- **Forza10 Tear Stain Plus**: 앤초비를 주원료로 한 그레인프리 제품으로, 사용자 후기 위주로 소개되어 있습니다.\n- **Nature's Protection 소형견 화이트 피시/연어 제품**: 흰 털이나 밝은 털 강아지용 제품으로 여러 리뷰 사이트에서 추천되지만, 자국 개선 효과는 검증되지 않았습니다.\n\n**추천 순서**\n\n1. 먼저 수의사에게 눈물 원인(눈물길 막힘, 안구 자극, 품종 특성 등)을 확인하세요.\n2. 알레르기 증상이 있다면 가수분해 또는 단일 단백질(연어·오리) 사료로 2~3주 이상 바꿔 보세요. 사료를 바꿀 때는 기존 사료와 섞어서 천천히 전환하는 것이 좋습니다.\n3. 효과가 없으면 사료에만 의존하지 말고 눈가 관리와 안과 진료를 병행하세요.\n\n원하시면 강아지 품종, 나이, 현재 먹는 사료와 증상을 알려주세요. 그 정보에 ",
+  "gemini": "강아지의 눈물자국은 단순한 털 착색 문제가 아니라, **식이 알레르기나 눈물샘의 과민 반응** 때문에 발생하는 경우가 많습니다. 따라서 눈물 자국을 줄이려면 알레르기 유발 가능성을 낮춘 사료를 선택하는 것이 핵심입니다.\n\n시중에서 눈물 개선 및 저알러지 사료로 자주 추천되고 평이 좋은 대표적인 사료 라인업들을 정리해 드립니다.\n\n---\n\n### 1. 눈물 및 알레르기 케어 특화 사료\n* **엔젤텐포 (LID 스팀 수제사료)**\n  * 알레르기를 최소화하는 LID(단일 단백질) 레시피와 스팀 조리 방식을 사용하여, 민감한 반려견들의 눈물 및 피부 개선 후기가 많은 제품입니다.\n* **하림펫푸드 밥이보약 '반짝이는 눈'**\n  * 눈 건강과 눈물 개선에 초점을 맞춰 설계된 기능성 사료로, 기호성이 무난하고 대중적으로 많이 찾는 제품입니다.\n* **마이펫닥터 시그니처 유기농 (눈물개선) / 본아페티 기능성 사료**\n  * 유기농 원료를 기반으로 눈물과 피부 트러블을 함께 관리할 수 있도록 나온 기능성 라인으로 꾸준한 인기를 끌고 있습니다.\n* **네이처스보호 '화이트도그' (센시티브 케어)**\n  * 특히 말티즈, 푸들, 비숑 등 하얀 털을 가진 소형견들의 눈물·침 자국(착색) 방지용 사료로 유명합니다. 눈물 성분의 변성을 막아주는 레시피로 입소문이 나 있습니다.\n\n---\n\n### 2. 사료를 고를 때 꼭 확인해야 할 기준 (체크포인트)\n\n유명한 눈물 사료를 먹이더라도 우리 강아지에게 안 맞으면 소용이 없기 때문에, 성분표를 보실 때 아래 요소를 확인하시는 것이 좋습니다.\n\n1. **가수분해 단백질 (Hydrolyzed Protein)**\n   * 단백질 입자를 아주 잘게 쪼개어 면역 시스템이 알레르기 항원으로 인식하지 못하게 만든 사료입니다. 알레르기로 인한 눈물 폭발에 효과적입니다.\n2. **LID 사료 (Limited Ingredient Diet)**\n   * 알레르기를 유발할 수 있는 원료의 가짓수를 최소화한 사료입니다. 단일 육류(예: 연어, 오리 등)만 사용한 사료가 원인 파악에 좋습니다.\n3. **그레인 프리 / 글루텐 프리 (Grain-Free)**\n   * 옥수수, 밀, 쌀 등 곡물류(특히 글루텐)에 알레르기가 있는 강아지라면 곡물이 배제된 사료를 선택했을 때 눈물이 획기적으로 줄어드는 경우도 많습니다.\n4. **인공 첨가물 및 부산물 배제**\n   * 인공 색소, 향미제, 방부제가 들어간 사료는 눈물 분비를 자극할 수 있으므로 피하는 것이 좋습니다.\n\n---\n\n### 💡 급여 시 주의사항 및 팁\n* **단백질원 바꾸기 (배제 식단):** 만약 기존에 닭고기 베이스 사료를 먹이고 눈물이 심해졌다면, **연어, 오리, 양고기, 곤충** 등 다른 단백질원으로 된 사료로 바꿔보세요. 닭고기 알레르기를 가진 강아지가 매우 많습니다.\n* **적응 기간 가지기:** 사료를 바꿀 때는 기존 사료와 새 사료를 7일~10일에 걸쳐 서서히 섞어  비율을 늘려가야 설사나 구토를 예방할 수 있습니다.\n* **간식 제한:** 사료를 알레르기용으로 ",
+  "chatgpt": "눈물자국만 보고 “눈물 사료”를 고르기보다는, **원인에 따라 사료를 고르는 게 좋아요.** 음식 알레르기가 눈물자국의 주된 원인은 아니고, 눈꺼풀·속눈썹 자극이나 눈물길 문제 때문에 생기기도 합니다. ([hillspet.co.kr](https://www.hillspet.co.kr/content/cp-sites-aem/hills/hills-pet/ko_kr/home/dog-care/healthcare/dog-tear-stains-causes-care.html?utm_source=openai))\n\n- **눈물자국만 있고 다른 증상은 없다면:** 눈물자국 개선을 내세운 사료로 바꾸기보다, 강아지의 **나이·체중·건강 상태에 맞는 완전균형 사료**를 유지하는 편을 권해요.\n- **눈가 가려움, 피부 발진, 귀 염증, 설사도 함께 있다면:** 수의사와 상담해 알레르기 여부를 확인하고, 필요하면 **가수분해 단백질 처방식**을 식이시험용으로 고려하세요. 한국 공식 제품으로는 **힐스 프리스크립션 다이어트 z/d**와 **로얄캐닌 하이포알러제닉** 등이 있어요. 처방식은 임의로 오래 먹이기보다 수의사와 상의해 선택해야 합니다. ([hillspet.co.kr](https://www.hillspet.co.kr/dog-food/prescription-diet-zd-small-bites-food-sensitivities-dry?utm_source=openai))\n\n알레르기 식이시험은 보통 정해진 사료만 먹여야 해서, 간식이나 다른 음식이 섞이면 결과를 판단하기 어려워요. 눈물자국만으로 바로 사료를 바꾸는 건 추천하지 않아요. ([hospital.cvm.ncsu.edu](https://hospital.cvm.ncsu.edu/services/small-animals/nutrition/food-allergies-and-your-pet/?utm_source=openai))\n\n**한쪽 눈만 갑자기 심하게 흐르거나, 충혈·눈 찡그림·냄새가 있으면 사료보다 먼저 동물병원에서 눈을 확인해 주세요.** ([hillspet.co.kr](https://www.hillspet.co.kr/dog-care/healthcare/dog-tear-stains-causes-care?utm_source=openai))\n\n강아지 **나이·견종·현재 사료**, 그리고 가려움이나 귀 염증이 있는지 알려주시면 더 알맞게 좁혀드릴게요.",
+  "google_aio": "강아지 눈물 자국 관리는 [강조 표시 시작] 식이 알레르기 유발 성분을 줄인 단일 단백질(연어·흰살생선 등) 또는 그레인프리 사료 [강조 표시 끝] 를 선택하는 것이 핵심입니다. 눈물 자국 완화에 도움을 주는 대표적인 사료 3가지를 추천해 드립니다.\n\n## 눈물 자국 관리 추천 사료\n\n- 피쉬포독 연어 토이 브리드 900g: 육류와 곡물을 배제하고 오메가-3가 풍부한 단일 연어 단백질만 사용해 알레르기 반응과 눈물 자국 완화에 도움을 줍니다.\n\n- 피쉬포독 연어 어덜트 900g: 소형견용 토이 브리드보다 알갱이가 조금 더 큰 성견용 제품으로, 저알러지 생선 기반 레시피를 찾는 경우에 적합합니다.\n\n- 나우 그레인프리 스몰브리드 어덜트 2.7kg: 곡물과 육류 부산물, 인공 보존료를 넣지 않은 클린 포뮬러로 소화 부담이 적고 소형견이 먹기 좋은 작은 알갱이로 되어 있습니다.\n\n## 사료 선택 및 급여 시 참고사항\n\n- 식이 알레르기 확인 . 눈물 자국의 주원인인 눈물 속 포르피린 배출을 줄이려면 닭고기, 소고기, 곡물 등 기존에 먹던 알레르기 유발 가능 원료를 피해야 합니다.\n\n- 간식 제한. 사료를 바꾸더라도 육포나 껌 등 다양한 단백질이 섞인 간식을 함께 주면 효과가 떨어지므로 최소 6주간은 해당 사료만 단독 급여하며 경과를 지켜보는 것이 좋습니다 .\n\n- 병원 진료 권장. 사료 교체 후에도 눈물량이 줄지 않거나 눈곱·충혈이 동반된다면 비루관 막힘이나 속눈썹 찔림 등 안과 질환일 수 있으므로 수의사 진료를 받아보시기 바랍니다.\n\n아이에게 더 딱 맞는 사료를 찾아드릴 수 있도록 아래 정보를 알려주시겠어요?\n\n- 견종과 나이 (퍼피, 어덜트, 시니어)\n\n- 기존에 먹던 사료 및 주단백질원 (닭, 오리, 연어 등)\n\n- 알레르기 이력이나 소화기·피부 고민 여부",
+  "naver_aitab": "눈물 자국 관리를 위해 **마이펫닥터 시그니처 2.0**, **오베르 센시티브 플러스**, **본아페티 플러스**를 살펴볼 만해요. 세 제품 모두 눈 건강과 저알레르기 기능을 내세우지만, 사료만으로 눈물 자국이 줄어든다고 단정하기는 어려워요. [1, 2, 3]\n\n### 눈물 자국 완화에 도움이 되는 사료 추천\n\n#### 마이펫닥터 시그니처 2.0 티어스 컨트롤\n- [[2+1] 마이펫닥터 시그니처 2.0 티어스 컨트롤 강아지 사료 눈+눈물, 1kg](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10479195276&tr=aitab)\n\n오리와 연어를 주원료로 하며, **가수분해 단백질**을 사용한 건식 사료입니다. 눈 건강과 소화 개선을 내세우지만, 눈물 자국이 줄어든다는 임상 결과는 확인되지 않아요. [4]\n\n#### 오베르 센시티브 플러스\n- [오베르 센시티브 플러스 눈물 관절 피부 장 건강 강아지사료](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11994424155&tr=aitab)\n\n칠면조를 주원료로 하며, **8mm 미만의 작은 알갱이**가 특징이에요. 글루텐 프리 제품으로, 작은 알갱이를 선호하는 강아지에게 살펴볼 만합니다. [2]\n\n#### 본아페티 플러스 프리미엄 기능성 수제사료\n- [본아페티 플러스 프리미엄 기능성 수제사료](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6985631819&tr=aitab)\n\n연어를 주원료로 하며, **부드러운 건식 사료**입니다. 가수분해 단백질과 글루텐 프리 표기가 있어, 딱딱한 사료를 잘 씹지 않는 강아지에게 고려할 만해요. [3]\n\n#### 뉴프로세스 눈물 피부 알러지 가수분해 사료\n- [뉴프로세스 눈물 피부 알러지 가수분해 전연령 건식 강아지 사료](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=310830395&tr=aitab)\n\n고구마와 연어를 주원료로 하며, **6kg 대용량**입니다. 눈 건강과 피부·털 관리를 내세우지만, 눈물 자국 개선 효과가 확인된 제품은 아니에요. [5]\n\n#### 몬트 인섹트 곤충 사료\n- [몬트 인섹트 강아지 곤충 사료 눈물 자국 알러지 가수분해 전연령1.2kg](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5896510223&tr=aitab)\n\n곤충을 주원료로 하며, **가수분해 단백질과 글루텐 프리** 표기가 있어요. 기존 사료의 주원료에 반응이 의심된다면, 곤충을 단백질원으로 고려할 때 살펴볼 만합니다. [6]\n\n#### 원스 소프트 알러지 사료\n- [원스 강아지 사료 소프트 알러지 애견 가수분해 눈물 관절 피부](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5469897055&tr=ai",
+  "naver_briefing": "강아지 눈물 자국 완화에 도움을 줄 수 있는 사료로는 가수분해 단백질이나 단일 단백질을 사용한 알레르기 케어 사료, 그리고 눈 건강에 도움을 주는 영양소가 포함된 기능성 사료 등이 추천됩니다.\n\n### 눈물 자국 개선에 도움을 주는 사료의 특징\n*   가수분해 단백질이나 단일 단백질을 사용한 사료는 식이 알레르기로 인한 눈물량 감소에 도움을 줄 수 있습니다.[1] [7]\n*   눈 건강을 위해 루테인, 오메가3, 베타카로틴 등의 영양소가 포함된 사료가 눈물 자국 관리에 도움을 줄 수 있습니다.[3] [7]\n*   일부 사료는 곤충 단백질을 사용하여 육류 알레르기가 있는 강아지에게 적합하며, 눈물 감소에 효과를 보았다는 후기가 있습니다.[8]\n*   사료를 바꿀 때는 한 번에 한 가지씩 천천히 바꾸고, 눈 주변 위생 관리와 병원 진료를 병행하는 것이 중요합니다.[3] [6]\n\n### 추천 사료 및 고려 사항\n*   이즈칸 독 하이포알러제닉 솔루션과 같은 가수분해 사료는 알레르기 케어에 도움을 주며 기호성이 좋다는 후기가 있습니다.[1]\n*   닥터독 유기농 연어 사료와 같은 제품은 연어의 오메가 지방산 덕분에 눈물 자국 감소 및 피부 알레르기 반응 감소에 도움을 주었다는 경험담이 있습니다.[4]\n*   마이펫닥터 티어스 컨트롤 2.0과 같은 사료는 가수분해 연어 단백질과 눈 건강 원료를 포함하며 기호성이 좋다는 평가가 있습니다.[7] [10]\n*   눈물 자국은 사료 외에도 환경, 눈물관 구조, 결막염 등 다양한 원인이 복합적으로 작용할 수 있으므로, 증상이 심하면 수의사의 진료를 먼저 받는 것이 중요합니다.[2] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "hillspet.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 5
+   },
+   {
+    "domain": "doggrade.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "fitpetmall.com",
+    "type": "commerce",
+    "count": 6
+   },
+   {
+    "domain": "evinutri.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "noahpet.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "hillspet.co.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "royalcanin.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "wsava.org",
+    "type": "official",
+    "count": 3
+   }
+  ]
+ }
+}

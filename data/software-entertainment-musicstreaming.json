@@ -1,0 +1,752 @@
+{
+ "key": "software-entertainment-musicstreaming",
+ "name": "음악 스트리밍 앱",
+ "group": "엔터테인먼트 및 미디어 앱",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "무료로 음악 들을 수 있는 앱 뭐가 있어?",
+ "questionSlug": "entertainment-musicstreaming-best-general-3",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
+   "slug": "youtube-music-2",
+   "name": "YouTube Music",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 382.1666,
+   "mentionRate": 0.8542,
+   "byModel": {
+    "chatgpt": 0.7083,
+    "naver_briefing": 0.9583,
+    "claude": 1,
+    "gemini": 0.8333,
+    "google_aio": 0.9167,
+    "naver_aitab": 0.7083
+   },
+   "trend": [
+    359.8211,
+    365.0913,
+    375.0824,
+    382.1666
+   ],
+   "rankTrend": [
+    1,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
+   "slug": "spotify-2",
+   "name": "Spotify",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 363.8602,
+   "mentionRate": 0.7847,
+   "byModel": {
+    "chatgpt": 0.6667,
+    "naver_briefing": 0.9167,
+    "claude": 0.8333,
+    "gemini": 0.7083,
+    "google_aio": 0.8333,
+    "naver_aitab": 0.75
+   },
+   "trend": [
+    352.6612,
+    365.9117,
+    360.0005,
+    363.8602
+   ],
+   "rankTrend": [
+    2,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "bc91afb6-1d5f-4bbb-b1d6-2e3391d8ce8f",
+   "slug": "melon",
+   "name": "Melon",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 319.9113,
+   "mentionRate": 0.6944,
+   "byModel": {
+    "chatgpt": 0.5417,
+    "naver_briefing": 0.8333,
+    "claude": 0.7083,
+    "gemini": 0.75,
+    "google_aio": 0.6667,
+    "naver_aitab": 0.6667
+   },
+   "trend": [
+    297.8945,
+    314.4915,
+    306.3951,
+    319.9113
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "7d175677-76e6-4a08-87cf-0a12aac9ecfe",
+   "slug": "애플뮤직",
+   "name": "애플뮤직",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 245.9815,
+   "mentionRate": 0.5556,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.6667,
+    "claude": 0.5833,
+    "gemini": 0.7083,
+    "google_aio": 0.625,
+    "naver_aitab": 0.4167
+   },
+   "trend": [
+    275.9026,
+    266.8906,
+    254.2262,
+    245.9815
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "fd47bf91-02e7-400f-a6bc-c3c496a93910",
+   "slug": "지니뮤직",
+   "name": "지니뮤직",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 133.7189,
+   "mentionRate": 0.3542,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.4167,
+    "claude": 0.7917,
+    "gemini": 0.4583,
+    "google_aio": 0.3333,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    107.6178,
+    113.9313,
+    125.6016,
+    133.7189
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "fc4515d4-aa0c-42ec-8491-c79bdebac7ad",
+   "slug": "flo",
+   "name": "FLO",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 107.1478,
+   "mentionRate": 0.3125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.6667,
+    "gemini": 0.2917,
+    "google_aio": 0.5417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    87.7804,
+    97.8386,
+    102.8958,
+    107.1478
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "3351c980-9033-4a04-9c7b-b7406d9e0069",
+   "slug": "tidal-2",
+   "name": "Tidal",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 83.3555,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.4167,
+    "gemini": 0.2083,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    93.9391,
+    87.7839,
+    88.3799,
+    83.3555
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "556196b5-de73-41b8-a414-41ee19def686",
+   "slug": "spotify-free-2",
+   "name": "Spotify Free",
+   "rank": 8,
+   "previousRank": 12,
+   "score": 70.4925,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    48.8123,
+    54.9196,
+    54.168,
+    70.4925
+   ],
+   "rankTrend": [
+    10,
+    9,
+    12,
+    8
+   ]
+  },
+  {
+   "id": "e72034c3-644a-41d7-8e3d-d035b058ff91",
+   "slug": "벅스",
+   "name": "벅스",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 58.0473,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0.3333,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    71.9347,
+    62.6443,
+    58.8117,
+    58.0473
+   ],
+   "rankTrend": [
+    8,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "7b26b2be-ea8c-409f-93e5-a4ada6caad6d",
+   "slug": "사운드클라우드",
+   "name": "사운드클라우드",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 57.7964,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.25,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    48.8025,
+    40.3022,
+    54.4125,
+    57.7964
+   ],
+   "rankTrend": [
+    11,
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "bf50c634-6046-4b22-815d-4e0adbe3ff65",
+   "slug": "유튜브-프리미엄",
+   "name": "유튜브 프리미엄",
+   "rank": 11,
+   "previousRank": 8,
+   "score": 55.9128,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.2917,
+    "google_aio": 0.2083,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.6734,
+    49.2247,
+    61.6187,
+    55.9128
+   ],
+   "rankTrend": [
+    9,
+    10,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "88382f1b-ac9b-44f3-b135-dc5cf48d17c2",
+   "slug": "qobuz-2",
+   "name": "Qobuz",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 49.4652,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.3333,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    46.8091,
+    48.4733,
+    54.9495,
+    49.4652
+   ],
+   "rankTrend": [
+    12,
+    11,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "dc9675fa-a0e9-4a92-9076-40e44a1d895e",
+   "slug": "네이버-바이브",
+   "name": "네이버 바이브",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 44.9437,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    39.6121,
+    42.1484,
+    41.1047,
+    44.9437
+   ],
+   "rankTrend": [
+    13,
+    12,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "74c54ea7-c8d3-4ecc-8f00-ff23a9ece7b4",
+   "slug": "audiomack-2",
+   "name": "Audiomack",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 31.3026,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    20.5343,
+    23.8961,
+    23.5158,
+    31.3026
+   ],
+   "rankTrend": [
+    16,
+    15,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "fb2425bc-477b-4258-9fb9-5b07e9d6ca5d",
+   "slug": "deezer-music-streaming-service",
+   "name": "Deezer",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 23.3249,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3038,
+    17.2687,
+    17.91,
+    23.3249
+   ],
+   "rankTrend": [
+    18,
+    17,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "c57efb29-f4a8-4f2a-9ebe-a6eaa75fa579",
+   "slug": "amazon-music-unlimited-2",
+   "name": "Amazon Music Unlimited",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 16.9008,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1948,
+    17.239,
+    17.0699,
+    16.9008
+   ],
+   "rankTrend": [
+    19,
+    18,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "5ae296bd-1904-4701-a10f-b37db00b55f3",
+   "slug": "네이버-플러스",
+   "name": "네이버 플러스",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 16.0928,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    16.5937,
+    16.7174,
+    17.9057,
+    16.0928
+   ],
+   "rankTrend": [
+    17,
+    19,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "5a59fa38-091a-4d8f-b75d-5885d8cda9c0",
+   "slug": "kt",
+   "name": "KT",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 13.6013,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5008,
+    14.3516,
+    12.2498,
+    13.6013
+   ],
+   "rankTrend": [
+    20,
+    20,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "cff7db33-fa9c-4eb5-a6e6-d42998dc2ebb",
+   "slug": "lg-u",
+   "name": "LG유플러스",
+   "rank": 19,
+   "previousRank": 21,
+   "score": 13.2002,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1259,
+    13.938,
+    11.8912,
+    13.2002
+   ],
+   "rankTrend": [
+    21,
+    21,
+    21,
+    19
+   ]
+  },
+  {
+   "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+   "slug": "youtube-2",
+   "name": "YouTube",
+   "rank": 20,
+   "previousRank": 15,
+   "score": 11.7774,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4333,
+    19.0831,
+    18.1185,
+    11.7774
+   ],
+   "rankTrend": [
+    14,
+    16,
+    15,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "무료로 들을 수 있는 대표적인 앱은 다음과 같아요.\n\n- **Spotify Free**: 2026년 기준으로 여러 비교 글이 대부분의 사용자에게 가장 무난한 무료 앱으로 꼽습니다. 방대한 대중음악 카탈로그, 플레이리스트, 개인화된 추천, 팟캐스트와 여러 기기 지원을 갖췄어요. 다만 무료 버전은 광고가 자주 나오고, 오프라인 저장은 안 됩니다.\n- **YouTube Music (무료 버전)**: 뮤직비디오, 라이브 공연, 리믹스, 커버곡을 찾을 때 좋습니다. 정확한 곡 재생과 무제한 건너뛰기가 강점이에요. 광고가 많은 편이라는 평가가 있습니다.\n- **SoundCloud**: 인디 아티스트나 언더그라운드 음악을 찾을 때 적합하다는 평가가 많습니다. 광고는 비교적 적은 편이에요.\n- **Deezer (무료)**: 새로운 음악을 발견하는 기능(Flow)이 강점입니다. 무료 등급으로도 약 9천만 곡에 접근할 수 있다고 소개됩니다.\n- **Audiomack**: 힙합과 아프로비츠 장르에 강하고, 무료로 이용할 수 있습니다.\n- **iHeartRadio / Pandora**: 곡을 골라 듣기보다 라디오처럼 틀어놓고 듣고 싶을 때 맞습니다. iHeartRadio는 지역 라디오 방송과 스포츠·토크 콘텐츠도 제공합니다.\n\n**참고 사항**\n- 여기서 소개한 비교 자료는 주로 미국 기준이라 한국에서 기능이나 무료 혜택이 다를 수 있어요. 설치 전에 앱스토어에서 최신 정보를 확인하는 것이 좋습니다.\n- 국내 음원 서비스(멜론, 지니, 플로, 바이브 등)는 제가 찾은 자료에서 확인되지 않아서, 무료 이용 범위는 직접 확인해 보시길 권합니다.\n- 무료 앱은 대체로 광고가 나오고 오프라인 재생이 안 되는 경우가 많아요. 광고 없이 오프라인으로 듣고 싶다면 유료 구독을 고려해야 합니다.\n\n**어떤 걸 고르면 좋을까요?**\n- 두루두루 편하게 쓰고 싶다면 **Spotify**\n- 뮤직비디오나 라이브 영상까지 보고 싶다면 **YouTube Music**\n- 새 음악을 발견하고 싶다면 **Deezer**나 **SoundCloud**\n- 그냥 틀어놓고 싶다면 **iHeartRadio**나 **Pandora**\n\n원하시는 장르나 사용 목적(출퇴근용, 공부용, 새로운 곡 찾기 등)을 알려주시면 더 맞는 앱을 골라드릴게요.",
+  "gemini": "무료로 음악을 들을 수 있는 앱은 이용 목적(대중적인 가요/팝송, 인디 음악, 오프라인 재생 등)에 따라 여러 가지 선택지가 있습니다. 대표적으로 많이 쓰이는 앱들을 소개해 드릴게요.\n\n---\n\n### 1. 글로벌 대형 스트리밍 앱 (무료 버전)\n* **스포티파이 (Spotify)**\n  * **특징:** 세계 최대 음원 플랫폼으로, 무료 요금제(Spotify Free)를 이용하면 광고가 나오는 대신 방대한 양의 음원과 플레이리스트를 무료로 즐길 수 있습니다.\n  * **주의점:** 모바일 환경에서는 곡을 원하는 대로 1곡씩 골라 듣는 것에 일부 제한(셔플 재생 위주 등)이 있을 수 있습니다.\n* **유튜브 뮤직 (YouTube Music)**\n  * **특징:** 유튜브에 있는 모든 음원과 영상 소스를 활용할 수 있어 곡 데이터가 가장 많습니다. \n  * **주의점:** 무료로 이용할 때는 중간에 광고가 나오고, 화면을 끄거나 다른 앱을 사용할 때 백그라운드 재생이 안 되는 등의 제약이 있습니다. (백그라운드 재생을 원하면 프리미엄 구독 필요)\n\n### 2. 인디 및 언더그라운드 특화 앱\n* **사운드클라우드 (SoundCloud)**\n  * **특징:** 전 세계의 무명 아티스트, DJ, 인디 뮤지션들이 직접 자신의 음악과 믹스셋, 리믹스 곡을 올리는 플랫폼입니다. \n  * **장점:** 정식 발매되지 않은 독특한 음악, 커버 곡, Lofi 힙합, EDM 믹스 등이 많아 무료로 새로운 음악을 발굴하는 재미가 큽니다.\n* **오디오맥 (Audiomack)**\n  * **특징:** 힙합, R&B, 인디 음악 중심의 무료 스트리밍 앱입니다.\n  * **장점:** 무료 앱임에도 일부 곡의 오프라인 다운로드나 재생을 지원하여 데이터 부담을 줄일 수 있는 장점이 있습니다.\n\n### 3. 유튜브 기반 보조 플레이어 앱\n* **믹서박스 (MixerBox) / 뮤직온 (MusicOn) 등**\n  * **특징:** 유튜브 API를 활용하여 로그인 없이 최신 인기 차트나 노래를 무료로 연속 재생할 수 있게 해주는 앱들입니다.\n  * **주의점:** 앱스토어/플레이스토어에서 종종 이름이 바뀌거나 내려갔다 다시 올라오는 경우가 많으며, 간혹 광고가 포함되어 있습니다.\n\n---\n\n💡 **참고사항:** \n국내 음원 사이트(멜론, 지니, 플로 등)는 대개 1분 미리듣기만 무료이고 전곡을 들으려면 유료 이용권을 구매해야 합니다. 따라서 **비용을 전혀 쓰지 않고 음악을 듣고 싶다면 '스포티파이 무료 버전', '사운드클라우드', 혹은 광고를 감수하고 '유튜브 뮤직'을 사용하는 것**이 가장 일반적인 방법입니다.",
+  "chatgpt": "한국에서 **무료로 음악 스트리밍**하려면 이런 앱이 있어요.\n\n- **Spotify Free** — 광고를 듣는 조건으로 무료 감상 가능해요. 플레이리스트와 음악 추천도 이용할 수 있어요. ([spotify.com](https://www.spotify.com/kr-en/free/?utm_source=openai))\n- **YouTube Music** — 무료로 들을 수 있지만, **백그라운드 재생·오프라인 저장** 같은 기능은 Premium이 필요해요. ([support.google.com](https://support.google.com/youtubemusic/answer/6312991?hl=ko&utm_source=openai))\n- **SoundCloud** — 무료로 들을 수 있고, 인디 음악이나 리믹스·신인 아티스트 음악을 찾기 좋아요. 광고가 나올 수 있어요. ([play.google.com](https://play.google.com/store/apps/details?gl=us&hl=en&id=com.soundcloud.android&utm_source=openai))\n\n**대중가요를 편하게 듣고 싶으면 Spotify Free**, 유튜브에 올라온 라이브·커버까지 찾고 싶으면 **YouTube Music**부터 써보세요. 앱 설치는 무료지만, 광고 없이 듣거나 화면을 꺼둔 채 재생하는 기능은 유료일 수 있어요.",
+  "google_aio": "한국에서 무료로 음악을 들을 수 있는 대표적인 앱으로는 [강조 표시 시작] 스포티파이\n\n- (Spotify Free). 오디오 광고를 듣는 조건으로 K-POP부터 해외 팝까지 방대한 음원을 무료로 감상할 수 있습니다. 화면을 끄거나 다른 앱을 쓰는 백그라운드 재생을 지원하지만, 모바일에서는 셔플(무작위 재생) 위주로 작동합니다.\n\n- (YouTube Music). 별도 결제 없이 계정만 있으면 공식 음원부터 라이브 영상, 커버곡, 리믹스까지 폭넓게 들을 수 있습니다. 단, 중간에 광고가 나오며 무료 버전에서는 화면을 끄면 재생이 멈춥니다.\n\n- (SoundCloud). 전 세계 인디 뮤지션의 곡, 리믹스, 커버곡을 무료로 무제한 스트리밍할 수 있습니다. 백그라운드 재생이 가능하지만, 국내 상업 대중가요 음원은 적은 편입니다.\n\n- / EBS 반디 / . 최신 차트 곡 대신 라디오 선곡이나 클래식, 팝송 위주로 틀어놓고 싶을 때 광고 부담 없이 무료로 쓰기 좋습니다.\n\n## 주요 무료 음악 앱 비교\n\n앱 이름 | 백그라운드 재생 | 주요 장점 | 단점 및 제한\n\n스포티파이 | 가능 | 뛰어난 알고리즘 추천, 방대한 음원 | 중간 광고, 모바일 셔플 재생 제한\n\n유튜브 뮤직 | 불가 | 커버·라이브 영상 등 압도적 콘텐츠 | 화면 끄면 정지, 동영상·음성 광고\n\n사운드클라우드 | 가능 | 인디·힙합·리믹스 음원 풍부 | 국내 최신 가요 음원 부족\n\n원하시는 감상 방식에 맞춰 더 정확한 앱을 골라드릴 수 있습니다:\n\n- 사용 중인 기기(아이폰/안드로이드)\n\n- 화면 끄고 듣기(백그라운드 재생) 필요 여부\n\n- 주로 듣는 장르(K-POP, 팝송, 인디 등)",
+  "naver_aitab": "무료로 음악을 들을 수 있는 앱으로는 **유튜브뮤직, 스포티파이, 사운드클라우드**가 있어요. 유튜브뮤직은 화면을 켜둔 채 광고와 함께 들을 수 있고, 스포티파이는 광고가 나오지만 재생목록을 만들 수 있어요. 사운드클라우드는 인디 음악과 리믹스를 찾기 좋지만 광고가 나옵니다. [1, 2]\n\n### 주요 무료 음악 앱별 이용 방식과 제한 사항\n\n| 앱 | 무료 이용 방식 | 주요 제한 |\n|---|---|---|\n| 유튜브뮤직 | 광고 시청 후 정식 음원·라이브·커버곡 재생 | 화면을 끄거나 다른 앱을 켠 상태에서 재생 불가, 오프라인 저장 불가 |\n| 스포티파이 | 광고 포함 스트리밍, 재생목록 제작 | 모바일에서 무작위 재생 위주, 곡 건너뛰기 횟수 제한 |\n| 사운드클라우드 | 광고와 함께 인디곡·미발매곡·리믹스 재생 | 정식 음원 목록이 상대적으로 적음 |\n\n [1, 2, 3]\n\n### 상황별 추천 무료 음악 앱\n\n#### 최신 가요와 라이브 영상 감상\n**유튜브뮤직**은 최신 가요뿐 아니라 라이브 영상과 커버곡도 찾아 들을 수 있어요. 다만 화면을 끄고 음악만 듣는 건 무료 버전에서 제한됩니다. [1, 2]\n\n#### 개인 취향 플레이리스트와 스트리밍\n**스포티파이**는 좋아하는 곡을 모아 재생목록을 만들고, 취향에 맞는 곡을 추천받을 수 있어요. 모바일에서는 원하는 곡을 바로 틀기보다 무작위 재생이 중심이라는 점을 고려해 보세요. [2, 3]\n\n#### 인디곡과 리믹스 탐색\n**사운드클라우드**는 인디 아티스트의 자작곡이나 아직 정식으로 발매되지 않은 곡을 찾는 데 잘 맞아요. 기존 곡을 새롭게 편곡한 리믹스도 찾아볼 수 있습니다. [4, 3]\n\n#### 광고 없는 배경음과 라디오 청취\n**루미뮤직**은 광고와 구독료 없이 음악을 들을 수 있는 앱으로 소개되며, 노래방 기능과 팟캐스트도 지원해요. **튠인 라디오**는 특정 곡을 검색하기보다 전 세계 라디오 방송을 틀어놓고 듣는 방식에 가깝습니다. [1, 2, 4]\n\n### 무료 음악 앱 이용 시 주의할 점\n\n**화면을 끄고 듣는 게 중요하다면** 무료 버전의 백그라운드 재생 여부를 먼저 확인해 보세요. 유튜브뮤직은 무료 버전에서 화면을 끄면 재생이 멈춥니다. **데이터 없이 듣고 싶다면** 오디오맥은 일부 곡을 기기에 저장할 수 있지만, 유튜브뮤직과 스포티파이의 오프라인 저장은 유료 기능이에요. [1, 2]\n\n음악 앱을 선택할 때는 실제 사용자들이 말하는 광고의 빈도나 음질에 대한 후기를 참고하는 것이 좋아요.\n추천해 드린 음악 앱들의 실제 사용자 이용 후기를 찾아드릴까요?\n\n[1] [무료음악듣기 앱, 다 똑같이 공짜인 줄 알았다면 오해 — 무료 음악 듣기 앱 추천 비교](https://blog.naver.com/aju1071/224517823445)\n[2] [무료음악듣기 앱 뭐가 진짜 공짜일까, 무료 음악 듣기 앱 추천 비교](https://blog.naver.com/2jun507/224519560354)\n[3] [무료음악듣기 앱 뭐가 진짜 공짜일까, 무료 음악 듣기 앱 추천",
+  "naver_briefing": "무료로 음악을 들을 수 있는 앱은 공식 스트리밍 서비스의 무료 플랜을 이용하거나, 저작권이 확보된 음원을 제공하는 플랫폼을 활용하는 방법이 있습니다.\n\n### 주요 무료 음악 감상 앱 비교[1] [2]\n\n| 앱 종류 | 무료 이용 시 주요 특징 | 제한 사항 |\n|---|---|---|\n| 유튜브뮤직 | 정식 음원, 라이브, 커버곡 무료 감상 가능 | 백그라운드 재생 불가, 광고 삽입 |\n| 스포티파이 | 광고 포함 스트리밍 및 플레이리스트 제작 가능 | 셔플 위주 재생, 곡 건너뛰기 제한 |\n| 사운드클라우드 | 인디, 미발매곡, 리믹스 무료 감상 가능 | 국내 인기곡 부족, 광고 포함 |\n| 오디오맥 | 해외 음악 감상에 유리하며 일부 곡 기기 저장 가능 | 국내 음원 부족, 전체 곡 저장 제한적 |\n\n### 합법적인 무료 음악 감상 방법\n\n*   공식 앱의 광고 기반 무료 플랜을 활용하는 것이 저작권 문제없이 가장 안전한 방법입니다.[1]\n*   유튜브 일반 앱에서 뮤직비디오나 오디오 영상을 시청하는 것도 화면을 켜둔 채로 무료 감상이 가능합니다.[1]\n*   저작권 걱정 없는 배경음악(BGM)이 필요하다면 공유마당이나 유튜브 오디오 보관함 같은 공공저작물 사이트를 이용할 수 있습니다.[4]\n\n### 앱 선택 시 고려 사항\n\n*   음악을 자주 듣는다면 광고를 감수하고 무료 플랜을 사용하거나, 필요한 기능(백그라운드 재생, 오프라인 저장 등)을 확인하는 것이 중요합니다.[1] [5]\n*   국내 최신곡 위주라면 멜론이나 지니뮤직의 무료 범위를 확인해 볼 수 있으나, 이들 서비스는 완전 무료보다는 스트리밍 이용권 중심입니다.[1] [2]\n*   일부 전용 트로트 앱은 가입 없이 바로 이용 가능하며, 화면을 꺼도 연속 재생이 되는 기능이 있을 수 있습니다.[3] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "laparmang.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "hellotaco.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "b2b.soundcat.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "biz.chosun.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "hellotaco.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "laparmang.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "chaenggim.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "geekanswers.blog",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "hellotaco.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "getfree.app",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "gogumafarm.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "b2b.soundcat.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "getfree.app",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "biz.chosun.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "spotify.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 2
+   }
+  ]
+ }
+}

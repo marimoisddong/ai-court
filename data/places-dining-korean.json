@@ -1,0 +1,679 @@
+{
+ "key": "places-dining-korean",
+ "name": "한식당",
+ "group": "식당",
+ "root": "서비스",
+ "question": "국밥 맛집 추천해 줘",
+ "questionSlug": "korean-dining-gukbap",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "8b131d61-fa1b-4319-b053-42b0c4adfae4",
+   "slug": "한솥도시락",
+   "name": "한솥도시락",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 51.7152,
+   "mentionRate": 0.2222,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.3333,
+    "claude": 0.3333,
+    "gemini": 0.1111,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.4043,
+    52.1279,
+    51.7152
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "289a3729-13ce-409e-99f8-ca918634c035",
+   "slug": "본죽-비빔밥",
+   "name": "본죽&비빔밥",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 48.3811,
+   "mentionRate": 0.2037,
+   "byModel": {
+    "chatgpt": 0.2222,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0.3333,
+    "google_aio": 0.3333,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.5494,
+    43.206,
+    48.3811
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "a385c672-605a-4ce2-87f1-b105b877252d",
+   "slug": "두찜",
+   "name": "두찜",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 41.0896,
+   "mentionRate": 0.1852,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.3333,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.4025,
+    42.819,
+    41.0896
+   ],
+   "rankTrend": [
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "7dc14004-c51a-4430-a97a-4b21ad2de8cb",
+   "slug": "명륜진사갈비",
+   "name": "명륜진사갈비",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 31.5013,
+   "mentionRate": 0.1481,
+   "byModel": {
+    "chatgpt": 0.1111,
+    "naver_briefing": 0.3333,
+    "claude": 0,
+    "gemini": 0.3333,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9551,
+    33.1149,
+    31.5013
+   ],
+   "rankTrend": [
+    10,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "02d856d6-fc1d-4d58-8e36-109262e0c9da",
+   "slug": "농민백암순대-본점",
+   "name": "농민백암순대 본점",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 21.8683,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.3333,
+    "google_aio": 0.3333,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6178,
+    23.3089,
+    21.8683
+   ],
+   "rankTrend": [
+    11,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "48747d73-3f21-447e-b576-25b9f5a69a6a",
+   "slug": "옥동식",
+   "name": "옥동식",
+   "rank": 6,
+   "previousRank": 9,
+   "score": 21.8483,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1111,
+    "claude": 0.2222,
+    "gemini": 0.2222,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    20.2033,
+    21.8483
+   ],
+   "rankTrend": [
+    null,
+    9,
+    6
+   ]
+  },
+  {
+   "id": "dd5400a3-eccd-4814-976c-f9f3f17b0195",
+   "slug": "현대옥",
+   "name": "현대옥",
+   "rank": 7,
+   "previousRank": 5,
+   "score": 15.7096,
+   "mentionRate": 0.0741,
+   "byModel": {
+    "chatgpt": 0.1111,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0.1111,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5821,
+    23.5644,
+    15.7096
+   ],
+   "rankTrend": [
+    12,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "09574bf5-75fd-4838-b971-b2b8ca4fbc95",
+   "slug": "하남돼지집",
+   "name": "하남돼지집",
+   "rank": 8,
+   "previousRank": 32,
+   "score": 15.048,
+   "mentionRate": 0.0926,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0.1111,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2973,
+    10.771,
+    15.048
+   ],
+   "rankTrend": [
+    84,
+    32,
+    8
+   ]
+  },
+  {
+   "id": "f2124657-a5ac-4301-99ab-e49daf5e8b7d",
+   "slug": "동원집",
+   "name": "동원집",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 14.9107,
+   "mentionRate": 0.0926,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0.2222,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8319,
+    17.8721,
+    14.9107
+   ],
+   "rankTrend": [
+    37,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "0e8b0b9c-2de1-4b93-9eb9-484157934d1f",
+   "slug": "본도시락",
+   "name": "본도시락",
+   "rank": 10,
+   "previousRank": 44,
+   "score": 14.531,
+   "mentionRate": 0.0741,
+   "byModel": {
+    "chatgpt": 0.1111,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5,
+    9.244,
+    14.531
+   ],
+   "rankTrend": [
+    50,
+    44,
+    10
+   ]
+  },
+  {
+   "id": "2121b4f6-b44a-4e37-8a86-cf9256be49a0",
+   "slug": "금돼지식당",
+   "name": "금돼지식당",
+   "rank": 11,
+   "previousRank": 24,
+   "score": 14.2398,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8597,
+    11.8597,
+    14.2398
+   ],
+   "rankTrend": [
+    32,
+    24,
+    11
+   ]
+  },
+  {
+   "id": "b89b739e-f1b1-4368-91a6-7a3a58f1b33a",
+   "slug": "70년전통할매국밥",
+   "name": "70년전통할매국밥",
+   "rank": 12,
+   "previousRank": 18,
+   "score": 13.6891,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6038,
+    14.6038,
+    13.6891
+   ],
+   "rankTrend": [
+    21,
+    18,
+    12
+   ]
+  },
+  {
+   "id": "89a882a4-07d9-417b-bb2b-7f450ddd9e0d",
+   "slug": "북창동순두부",
+   "name": "북창동순두부",
+   "rank": 13,
+   "previousRank": 15,
+   "score": 13.6392,
+   "mentionRate": 0.0741,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1111,
+    "google_aio": 0.3333,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25,
+    17,
+    13.6392
+   ],
+   "rankTrend": [
+    5,
+    15,
+    13
+   ]
+  },
+  {
+   "id": "ac746a74-44c4-4731-a57e-54295a77ada9",
+   "slug": "백채",
+   "name": "백채",
+   "rank": 14,
+   "previousRank": 19,
+   "score": 13.6169,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9879,
+    13.994,
+    13.6169
+   ],
+   "rankTrend": [
+    65,
+    19,
+    14
+   ]
+  },
+  {
+   "id": "0a320900-ecc7-4831-a8d2-eb215018ace9",
+   "slug": "조선돼지국밥",
+   "name": "조선돼지국밥",
+   "rank": 15,
+   "previousRank": 7,
+   "score": 13.5594,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.6783,
+    20.3392,
+    13.5594
+   ],
+   "rankTrend": [
+    16,
+    7,
+    15
+   ]
+  },
+  {
+   "id": "c7f0dfa2-19f3-44f8-bd38-9620cf5373d9",
+   "slug": "합천돼지국밥",
+   "name": "합천돼지국밥",
+   "rank": 16,
+   "previousRank": 8,
+   "score": 13.5594,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23,
+    20.3392,
+    13.5594
+   ],
+   "rankTrend": [
+    8,
+    8,
+    16
+   ]
+  },
+  {
+   "id": "2351a4f1-84bb-41e5-b803-2cc6474ece9c",
+   "slug": "열정국밥",
+   "name": "열정국밥",
+   "rank": 17,
+   "previousRank": 33,
+   "score": 13.4936,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2976,
+    10.7404,
+    13.4936
+   ],
+   "rankTrend": [
+    43,
+    33,
+    17
+   ]
+  },
+  {
+   "id": "00700cce-873a-4986-b8dd-388c71cc97be",
+   "slug": "국일따로국밥",
+   "name": "국일따로국밥",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 13.436,
+   "mentionRate": 0.0926,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0.2222,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9981,
+    15.7274,
+    13.436
+   ],
+   "rankTrend": [
+    62,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "928b26a7-a071-4803-8605-f5a5e6e16756",
+   "slug": "광화문국밥",
+   "name": "광화문국밥",
+   "rank": 19,
+   "previousRank": 55,
+   "score": 13.3832,
+   "mentionRate": 0.0926,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0.1111,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2973,
+    7.6405,
+    13.3832
+   ],
+   "rankTrend": [
+    85,
+    55,
+    19
+   ]
+  },
+  {
+   "id": "9d1c26ff-2ea2-48d5-bb62-1ffaf57e01e7",
+   "slug": "백채김치찌개",
+   "name": "백채김치찌개",
+   "rank": 20,
+   "previousRank": 10,
+   "score": 13.0198,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0.2222,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25,
+    19.5298,
+    13.0198
+   ],
+   "rankTrend": [
+    6,
+    10,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "지역을 정해 주시면 더 좁혀서 추천해 드릴게요. 지금 찾은 자료 기준으로는 이렇습니다.\n\n**부산 (돼지국밥)**\n부산시와 부산관광공사가 시민 추천으로 고른 돼지국밥집 20곳을 발표했습니다. 1만800여 명이 참여했고, 그중 1953형제돼지국밥 본점(남구), 70년전통할매국밥(동구), 서진섭돼지국밥(중구), 수영돼지국밥(수영구), 해운대 할매집(해운대구) 등이 이름을 올렸습니다. 이 가운데 같은 자료에 실린 서진섭돼지국밥은 중구 광복로에 있다고 소개되어 있습니다.\n\n**서울**\n- **진심설렁탕**: 24시간 이상 푹 고아낸 사골 육수가 특징이고, 가격은 15,000원 내외입니다.\n- **마포해장국**: 신선한 선지와 푸짐한 내장이 들어가며, 얼큰함을 조절할 수 있습니다. 숙취 해소용으로 좋습니다.\n- **행복식당**: 부산식 돼지국밥을 서울에서 맛볼 수 있는 곳으로 소개되어 있고, 새우젓과 다대기로 취향껏 간을 맞춰 먹는 방식입니다.\n- 이 밖에 광화문국밥, 옥동식 등도 서울 국밥 맛집 목록에 자주 오릅니다.\n\n**전국 (메티즌 추천)**\n- **동원집 (서울 중구)**: 감자국이 메인이고, 국물은 칼칼하면서도 질감 자체는 부드럽다고 합니다.\n- **국일따로국밥 (대구 중구)**\n- **황서옥 (대전 유성구)**: 경동시장 단골 백반집으로 알려져 있습니다.\n- **범일분식 (제주 서귀포)**: 1995년부터 30년째 운영하고 있는 노포 순댓국집이며, 들깨를 넣은 걸쭉한 국물이 특징입니다.\n\n참고로 이 정보들은 블로그나 언론 기사에서 모은 것이라 영업 상황이 바뀌었을 수 있습니다. 방문 전에 지도 앱에서 영업시간과 휴무일을 확인해 보시는 걸 권합니다.\n\n어느 지역에 계시거나 가실 예정인지, 그리고 돼지국밥·순대국·설렁탕 중 어떤 스타일을 원하시는지 알려주시면 더 맞춰 추천해 드릴게요.",
+  "gemini": "한국인의 소울푸드인 뜨끈하고 든든한 **국밥 맛집**들을 종류별/지역별로 추려서 추천해 드립니다. 입맛에 끌리는 스타일을 골라보세요!\n\n---\n\n### 1. 맑고 깔끔한 국물파 (돼지곰탕·소고기곰탕)\n\n*   **합정 ‘옥동식’**\n    *   **특징:** 미쉐린 가이드에 꾸준히 이름을 올리는 곳. 지리산 버크셔K 흑돼지 앞다리 살만 고아 내어, 평양냉면처럼 맑고 깊은 국물이 일품입니다. \n    *   **추천 이유:** 흔히 생각하는 뽀얗고 진득한 돼지국밥의 선입견을 깨주는 세련되고 담백한 맛입니다.\n*   **명동 ‘하동관’**\n    *   **특징:** 오랜 전통을 자랑하는 서울 최고의 한우곰탕 명가. \n    *   **추천 이유:** 토렴해 나온 밥과 야들야들한 양지·수육, 그리고 국물에 깍두기 국물을 살짝 부어 먹는 전통 방식을 즐기기 좋습니다.\n*   **광화문 ‘광화문국밥’**\n    *   **특징:** 돼지 살코기로만 맑게 우려내어 잡내 없이 깔끔한 국밥. \n    *   **추천 이유:** 묵직하지 않고 개운하게 떨어지는 맛이라 남녀노소 호불호 없이 즐기기 좋습니다.\n\n---\n\n### 2. 진하고 얼큰한 국물파 (순대국·내장탕)\n\n*   **선릉 ‘농민백암순대 본점’**\n    *   **특징:** 강남 직장인들의 해장 성지이자 언제나 긴 웨이팅을 자랑하는 순댓국 끝판왕.\n    *   **추천 이유:** 진하고 묵직한 육수와 푸짐한 건더기, 그리고 매콤한 다대기가 기본으로 어우러져 감칠맛이 폭발합니다. 들깨가루를 듬뿍 넣어 먹으면 더욱 맛있습니다.\n*   **여의도/종로 ‘화목순대국’**\n    *   **특징:** 국밥 안에 순대뿐만 아니라 부드러운 내장이 가득 들어가는 것이 특징.\n    *   **추천 이유:** 뚝배기에 토렴되어 나오는 밥과 짭조름하면서도 진한 국물이 술을 부르는 맛입니다. (내장탕이나 순대탕을 따로 주문할 수도 있습니다.)\n\n---\n\n### 3. 깔끔한 아침 해장파 (북엇국·콩나물국밥 등)\n\n*   **무교동 ‘무교동 북어국집’**\n    *   **특징:** 오랜 세월 동안 속 시원한 해장을 책임져 온 북엇국 전문점.\n    *   **추천 이유:** 뽀얗고 진하게 우러난 북어 국물이 속을 부드럽게 감싸줍니다. 회전율이 빨라 바쁜 아침에 든든하게 한 끼 먹기 좋습니다.\n\n---\n\n*혹시 특정 지역(예: 부산 돼지국밥, 대구 소고기국밥 등)이나 선호하는 종류(순댓국, 해장국, 설렁탕 등)를 알려주시면 더 맞춤형으로 골라드릴게요!*",
+  "chatgpt": "어느 지역에서 찾으세요? **동네나 역 이름** 알려주시면 근처 국밥 맛집을 추천해 드릴게요. 돼지국밥·순대국·콩나물국밥처럼 좋아하는 종류가 있으면 함께 말씀해 주세요!",
+  "google_aio": "취향과 지역에 따라 서울 대표 순대·돼지국밥집인 [강조 표시 시작] 농민백암순대 본점\n\n## 서울 순대·돼지국밥\n\n- 농민백암순대 본점: 진한 육수에 잡내를 줄인 백암식 순대국밥으로 유명하며, 보통 11,000원·특 13,000원대(평점 4.5). 피크 시간대 웨이팅이 잦습니다.\n\n- 맑고 깔끔한 돼지국밥 스타일을 찾는 분들에게 잘 맞으며, 영업시간은 월~금 11:00~21:30, 토 12:00~20:30입니다. (공휴일 휴무 확인 필요)\n\n- 함경도찹쌀순대: 24시간 운영해 시간 제약이 적고 순댓국 11,000원대부터 즐길 수 있습니다.\n\n- 미례국밥 강남삼성타운직영점: 깔끔한 매장 관리와 내장·순대·섞어국밥(11,000~12,000원대) 구성이 장점입니다.\n\n## 서울 해장·소국밥 및 별미\n\n- 어머니 대성집 (동대문구 왕산로11길 4): 우거지와 선지가 어우러진 전통 해장국 스타일로, 시그니처 해장국 약 14,000원대입니다.\n\n- 월강부산돼지국밥 (마포구 동교로 241-1): 연남동에서 부산식 돼지국밥과 수육을 곁들이기 좋습니다.\n\n## 지역 대표 국밥\n\n- 수변최고돼지국밥 본점: 24시간 운영하며 모듬·고기·순대국밥 11,000원대, 항정국밥 13,000원대입니다. 수변최고돼지국밥 공식 홈페이지 _dKsma8mmLs2GptQP9vOIyAk_32 에서 메뉴와 안내를 확인할 수 있습니다.\n\n- 원조태평소국밥 본관: 무와 소고기로 끓인 소국밥(9,800원대)과 육사시미 조합이 대표적이며 24시간 운영합니다.\n\n- 얼큰한 대구식 따로국밥(11,000원대)을 24시간 선보입니다.\n\n## 한눈에 비교\n\n매장명 | 지역 | 대표 메뉴·가격대 | 운영 특징\n\n농민백암순대 본점 | 서울 강남 | 순대국밥 11,000원~ | 긴 웨이팅, 점심·저녁 집중\n\n광화문국밥 | 서울 중구 | 돼지국밥(1~2만원대) | 깔끔한 국물, 토요일 단축 운영\n\n함경도찹쌀순대 | 서울 송파 | 순댓국 11,000원 | 24시간 운영, 주차 지원\n\n수변최고돼지국밥 본점 | 부산 수영 | 국밥 11,000원~ | 24시간 운영, 항정국밥 인기\n\n원조태평소국밥 본관 | 대전 유성 | 소국밥 9,800원 | 24시간 운영, 육사시미 병행\n\n원하시는 조건을 알려주시면 동선에 맞는 곳으로 더 좁혀 드릴게요:\n\n- 방문 지역 또는 지하철역\n\n- 선호하는 국밥 종류 (돼지, 순대, 소고기, 내장, 콩나물)\n\n- 방문 시간대 (아침 해장, 점심, 심야)",
+  "naver_aitab": "어느 지역에서 찾으시나요? 지역을 알려주시면 그 근처의 국밥 맛집으로 좁혀 볼게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "국밥 맛집 추천은 지역과 선호하는 국물 맛(맑은/진한)에 따라 다양한 곳이 있으며, 각 식당마다 특징이 뚜렷합니다.\n\n### 지역별 국밥 맛집 특징 비교[1] [2]\n\n| 지역 | 식당명 | 국물 특징 | 주요 특징 |\n|---|---|---|---|\n| 마포/연남동 | 옥동식 본점 | 맑은 돼지곰탕 | 맑은 육수에 얇게 썬 돼지고기 제공 |\n| 마포/연남동 | 월강부산돼지국밥 | - | 돼지국밥, 내장국밥, 수육백반 선택 가능 |\n| 밀양 | 밀성돼지국밥 | 맑고 깔끔함 | 부산식에 가까우며, 겉절이 김치가 맛있음 |\n| 부산 강서구 | 감나무집 가마솥돼지국밥 | 담백하고 구수함 | 순대가 찐하다는 평이 있으며, 기본 반찬이 정갈함 |\n| 순천 | 제일식당 | 맑고 얼큰함 | 돼지머리국밥 주문 시 수육 제공, 셀프바 이용 가능 |\n| 가산디지털단지 | 동동국밥 | 우동면 포함 | 우동사리 추가 가능하며, 셀프바에 요구르트가 있음 |\n| 부산역 | 안목 | 담백하고 진함 | 섞어국밥에 고기 추가를 추천하며, 국물 맛이 담백함 |\n| 강릉 초당동 | 초당해장국 | 담백하고 깔끔함 | 뼈해장국과 돼지국밥이 주력이며, 깍두기가 맛있음 |\n\n### 국밥 선택 시 고려 사항\n\n*   국물 선호도에 따라 맑고 담백한 스타일(예: 옥동식 본점, 밀성돼지국밥)과 뽀얗고 구수한 스타일(예: 거대돼지국밥)을 선택할 수 있습니다.[2] [5]\n*   일부 식당은 고기 추가나 특정 메뉴(예: 수육백반, 고기 추가)를 통해 더욱 푸짐하게 즐길 수 있습니다.[2] [9]\n*   식당 방문 시에는 영업시간과 브레이크타임을 미리 확인하는 것이 좋습니다.[3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "ddak.disco.re",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "franchise-ranking.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "jumpo.shop",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "90daykorean.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "fchamall.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "hi-franchise.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "smarttoday.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "fchamall.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "harpersbazaar.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "smarttoday.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "choum.me",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "chuksannews.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "jumpo.shop",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "bonif.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "chaeumhanjeongsik.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

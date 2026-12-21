@@ -1,0 +1,737 @@
+{
+ "key": "products-baby-strollers",
+ "name": "유모차 및 카시트",
+ "group": "베이비 및 키즈",
+ "root": "제품",
+ "question": "절충형 유모차 인기 있는 브랜드 추천해 줘",
+ "questionSlug": "baby-strollers-best-strollers",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "3fbe1f0e-6b4f-442a-9206-7561e2c8c400",
+   "slug": "조이-아이스핀-360",
+   "name": "조이 아이스핀 360",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 85.0369,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    92.6901,
+    83.7139,
+    81.4534,
+    85.0369
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "15407aba-3e1d-4f1b-a623-b28b66c0e558",
+   "slug": "bugaboo",
+   "name": "부가부",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 71.7753,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    64.7372,
+    70.4046,
+    72.852,
+    71.7753
+   ],
+   "rankTrend": [
+    4,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "44769886-81f8-4288-b3c2-2d1f9c4dee90",
+   "slug": "부가부-폭스5-리뉴",
+   "name": "부가부 폭스5 리뉴",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 71.1396,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    61.2974,
+    73.2656,
+    67.6196,
+    71.1396
+   ],
+   "rankTrend": [
+    7,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "b868b245-cb53-44f0-a86e-2a02fc9a7232",
+   "slug": "리안",
+   "name": "리안",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 68.289,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    65.8758,
+    60.2182,
+    63.7379,
+    68.289
+   ],
+   "rankTrend": [
+    3,
+    7,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "ee2bc5a6-d5c9-4a70-81eb-cef4ac70e4a1",
+   "slug": "잉글레시나-트윈-스케치",
+   "name": "잉글레시나 트윈 스케치",
+   "rank": 5,
+   "previousRank": 9,
+   "score": 61.7626,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    38.6978,
+    46.4802,
+    53.114,
+    61.7626
+   ],
+   "rankTrend": [
+    12,
+    9,
+    9,
+    5
+   ]
+  },
+  {
+   "id": "c4d64024-b359-49c0-a508-ad11e8040b87",
+   "slug": "싸이벡스-유아용품-브랜드",
+   "name": "싸이벡스 (유아용품 브랜드)",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 60.0543,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    42.8949,
+    64.5558,
+    67.4489,
+    60.0543
+   ],
+   "rankTrend": [
+    10,
+    5,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "b64d2a3b-0063-415c-b8ef-2d7435f3c173",
+   "slug": "리안-솔로",
+   "name": "리안 솔로",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 58.5825,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    63.4073,
+    64.8467,
+    61.8933,
+    58.5825
+   ],
+   "rankTrend": [
+    5,
+    4,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "48d2fc96-78b0-4edc-abbc-a15ec2431275",
+   "slug": "부가부-동키-6-트윈",
+   "name": "부가부 동키 6 트윈",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 54.3296,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    62.7396,
+    58.8127,
+    59.7323,
+    54.3296
+   ],
+   "rankTrend": [
+    6,
+    8,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "15833819-8554-4f64-ae22-ad746e7d9ff0",
+   "slug": "joolz-aer-2",
+   "name": "Joolz Aer 2",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 46.792,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    71.6691,
+    63.4258,
+    56.3783,
+    46.792
+   ],
+   "rankTrend": [
+    2,
+    6,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "ba1e0aca-bee4-4be1-ae0c-863ae7472a6c",
+   "slug": "조이로-jr2",
+   "name": "조이로 JR2",
+   "rank": 10,
+   "previousRank": 12,
+   "score": 43.0622,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.2188,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    43.3284,
+    39.7678,
+    39.463,
+    43.0622
+   ],
+   "rankTrend": [
+    9,
+    12,
+    12,
+    10
+   ]
+  },
+  {
+   "id": "d7733e8c-6fb9-4ba3-87db-10fe121ddbaa",
+   "slug": "inglesina-잉글레시나",
+   "name": "Inglesina (잉글레시나)",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 42.9014,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    44.8052,
+    45.1429,
+    43.3084,
+    42.9014
+   ],
+   "rankTrend": [
+    8,
+    10,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "44922642-de9b-47f9-8e1b-a4e61ee4e8a9",
+   "slug": "누비-트래블러m",
+   "name": "누비 트래블러M",
+   "rank": 12,
+   "previousRank": 19,
+   "score": 39.1814,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    20.8037,
+    23.803,
+    32.326,
+    39.1814
+   ],
+   "rankTrend": [
+    38,
+    28,
+    19,
+    12
+   ]
+  },
+  {
+   "id": "8d9bc6a8-8538-43c2-b0de-60f81cf71210",
+   "slug": "리안-그램플러스",
+   "name": "리안 그램플러스",
+   "rank": 13,
+   "previousRank": 24,
+   "score": 36.6888,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    36.2979,
+    32.2651,
+    27.3545,
+    36.6888
+   ],
+   "rankTrend": [
+    15,
+    19,
+    24,
+    13
+   ]
+  },
+  {
+   "id": "26dbb4f4-d265-4711-9efb-30b1a0e19d52",
+   "slug": "bugaboo-fox-5",
+   "name": "Bugaboo Fox 5",
+   "rank": 14,
+   "previousRank": 22,
+   "score": 34.6696,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.5765,
+    24,
+    30.6696,
+    34.6696
+   ],
+   "rankTrend": [
+    16,
+    27,
+    22,
+    14
+   ]
+  },
+  {
+   "id": "65e7481f-9b63-4111-abd6-2ac756b19fe5",
+   "slug": "inglesina-quid³",
+   "name": "Inglesina Quid³",
+   "rank": 15,
+   "previousRank": 11,
+   "score": 34.0205,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    36.4269,
+    41.2479,
+    41.897,
+    34.0205
+   ],
+   "rankTrend": [
+    14,
+    11,
+    11,
+    15
+   ]
+  },
+  {
+   "id": "7b0136d8-2980-47f8-84ba-e4d3daa38a7f",
+   "slug": "실버크로스",
+   "name": "실버크로스",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 32.7141,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.0952,
+    31.2264,
+    38.0828,
+    32.7141
+   ],
+   "rankTrend": [
+    25,
+    21,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "8b3dfe3e-0545-4efe-b0c4-ee31dea89625",
+   "slug": "daiichi",
+   "name": "Daiichi",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 32.2587,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.6696,
+    34.677,
+    36.7382,
+    32.2587
+   ],
+   "rankTrend": [
+    26,
+    16,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "63219696-52d8-47ca-a6ae-1595e3cdfe1a",
+   "slug": "브라이텍스",
+   "name": "브라이텍스",
+   "rank": 18,
+   "previousRank": 21,
+   "score": 29.6323,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7506,
+    31.6168,
+    31.0714,
+    29.6323
+   ],
+   "rankTrend": [
+    39,
+    20,
+    21,
+    18
+   ]
+  },
+  {
+   "id": "6394faea-547c-442c-9b5e-9af5d341a663",
+   "slug": "와이업-지니트윈-3",
+   "name": "와이업 지니트윈 3",
+   "rank": 19,
+   "previousRank": 13,
+   "score": 29.4542,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    32.779,
+    38.5021,
+    39.1178,
+    29.4542
+   ],
+   "rankTrend": [
+    19,
+    15,
+    13,
+    19
+   ]
+  },
+  {
+   "id": "38b764a0-e8a9-411c-98b3-d75dd4150b41",
+   "slug": "다이치-이노픽스-프라임-주니어",
+   "name": "다이치 이노픽스 프라임 주니어",
+   "rank": 20,
+   "previousRank": 30,
+   "score": 28.9418,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4094,
+    25.8324,
+    22.8674,
+    28.9418
+   ],
+   "rankTrend": [
+    35,
+    25,
+    30,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "한국 시장에서 자주 언급되는 절충형 유모차 브랜드와 모델은 아래와 같습니다. 다만 출처가 쇼핑몰 랭킹과 블로그 순위라서 판매량 공식 통계는 아닙니다.\n\n**1. 가성비·국산 브랜드: 리안**\n- 리안 솔로는 국산 브랜드라 A/S 걱정도 없고, 성능 대비 가격이 정말 착함이라는 평가가 많습니다. 신생아부터 사용할 수 있는 솔로, 회전형 스핀이 인기입니다.\n- 리안 네스트 컴팩트는 신생아부터 세 돌까지 7.5kg 올인원 절충형으로 소개되며, 한 블로그에서는 차에 자주 싣는 집이라면 처음부터 가벼운 양대면 절충형으로 시작하는 쪽을 권하면서 이 모델을 무난한 선택으로 꼽았습니다.\n\n**2. 프리미엄: 싸이벡스, 잉글레시나, 스토케**\n- 싸이벡스 미오스는 독일 프리미엄 브랜드의 대표 모델로, 폴딩이 쉬우면서도 고급스럽고 튼튼한 제품이라는 평가가 있습니다.\n- 잉글레시나 일렉타는 등받이 각도 조절이 4단계, 및 서스펜션이 있어 안정적인 주행이 가능하고 22kg 아이의 몸무게까지 커버하는 점이 장점으로 언급됩니다. 무게는 8.7kg 수준입니다(유모차 무게 : 8.7kg).\n- 스토케 요요3는 상위권 인기 모델로 자주 꼽힙니다(3위 : 스토케 – 요요3).\n\n**3. 경량·양대면 선택지: 에어보스, 다이치, 부가부, 뉴나**\n- 에어보스 하이퍼는 가성비 양대면 175도 풀플랫 신생아~22kg 모기장 컵홀더 기본 구성으로 소개됩니다.\n- 다이치 앨리는 0~15kg, 안정적인 주행이 특징으로 언급됩니다.\n- 부가부 비6은 사용가능 중량 : ~22kg, 무게 9.4kg입니다.\n- 뉴나 트리브는 등받이 각도 조절 : 175도, 무게 8.8kg이며, 뉴나는 미국에서는 인기가 많은 브랜드로 소개됩니다.\n\n**4. 예산 기준 참고**\n- 30만 원 이하라면 맘푸쉬 위즈가 30만 원 이하에서 양대면과 신생아 모드를 동시에 제공하는 몇 안 되는 모델이라는 평가가 있습니다.\n- 주행감을 중시하면 실버크로스 듄2가 언급되며, 이 모델은 저중심 구조로 안정감 있어서 주행감이 좋고 가격은 140만 원대입니다.\n\n**고르실 때 확인할 점**\n- 차량 이동이 잦은지, 혼자 접고 펴는 일이 많은지에 따라 무게와 폴딩 방식이 중요합니다.\n- 사용 기간은 나이보다 허용 중량(예: 15kg, 22kg)을 기준으로 보는 편이 낫다는 설명도 있습니다.\n- 아이 개월 수, 주로 걷는 환경(방지턱, 보도블록 등), 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "디럭스의 안정감과 휴대용의 간편함을 두루 갖춘 **‘절충형 유모차’**는 현재 육아 가정에서 가장 선호도 높은 체급입니다. \n\n현재 육아 커뮤니티와 오프라인 매장(베이비하우스 등)에서 가장 인기 있고 후기가 좋은 **대표 브랜드 및 모델**들을 성향별로 정리해 드립니다.\n\n---\n\n### 1. 프리미엄 & 압도적 핸들링 (하이엔드 라인)\n\n*   **부가부 (Bugaboo) — 드래곤플라이**\n    *   **특징:** 명실상부 국내 절충형 시장 선호도 최상위 브랜드입니다. 절충형임에도 부가부 특유의 부드러운 핸들링과 한 손으로 가능한 원터치 폴딩이 강력한 무기입니다. \n    *   **추천 성향:** 예산에 여유가 있고, 핸들링과 편의성, 브랜드 가치를 최우선으로 생각하는 분.\n*   **줄즈 (Joolz) — 허브 2 (Hub 2)**\n    *   **특징:** 휴대성과 안정감의 밸런스가 매우 뛰어난 모델입니다. 해목형 시트 구조와 탄탄한 서스펜션으로 아이가 느끼는 승차감이 좋고, 컴팩트하게 접히며 숄더 스트랩이 있어 이동이 편리합니다.\n    *   **추천 성향:** 디럭스급 안정감을 원하면서도 비교적 컴팩트한 폴딩과 이동 편의성을 챙기고 싶은 분.\n\n### 2. 디럭스급 묵직함 & 안정감 특화 라인\n\n*   **실버크로스 (Silver Cross) — 듄 2 (듄2)**\n    *   **특징:** 영국의 전통 있는 프리미엄 브랜드로, 절충형 중에서도 매우 우아하고 고급스러운 디자인을 자랑합니다. 프레임이 튼튼하고 바닥 밀착력이 좋아 핸들링이 매우 부드럽고 안정적입니다.\n    *   **추천 성향:** 흔들림 없는 묵직한 안정감과 클래식하고 우아한 디자인을 선호하는 분.\n*   **오이스터 (Oyster) — 오이스터 4**\n    *   **특징:** 시트 높낮이를 조절할 수 있는 어댑터 기능이 있어 아이와 교감하기 좋습니다. 탄탄한 주행감과 실속 있는 구성으로 인기가 높습니다.\n\n### 3. 가성비 & 실속형 국산·수입 라인\n\n*   **리안 (Ryan) — 솔로 (Solo)**\n    *   **특징:** 국내 대표 국민 유모차 브랜드로, 탄탄한 기본기와 합리적인 가격대가 가장 큰 장점입니다. 전국적으로 AS를 받기 편하고 매장 접근성이 좋습니다.\n    *   **추천 성향:** 50만 원대 전후의 합리적인 예산으로 국내 실정에 맞는 튼튼한 절충형을 찾는 분.\n*   **싸이벡스 (Cybex) — 멜리오 (Melio 카본)**\n    *   **특징:** 카본 소재를 사용하여 절충형임에도 매우 가벼운 무게를 자랑합니다. 가벼우면서도 세련된 디자인을 놓치고 싶지 않은 도심 거주 유튜버/맘들에게 인기가 많습니다.\n    *   **추천 성향:** 무게가 가벼운 절충형을 선호하는 분.\n\n---\n\n### 💡 절충형 유모차 고를 때 꿀팁\n1. **무게와 폴딩 확인:** 절충형은 보통 7kg~11kg 대로 나뉩니다. 엄마 혼자 아이를 안고 차에 싣거나 계단을 올라야 한다면 **실제 무게와 폴딩 방식**을 꼭 매장에서 직접 ",
+  "chatgpt": "절충형은 **디럭스의 안정감과 휴대형의 편의성 사이**를 찾는 분들이 많이 비교하는 유형이에요. 국내에서 자주 비교되는 브랜드와 대표 모델을 용도별로 추리면 다음과 같습니다. 다만 ‘인기 순위’는 판매처와 시기에 따라 달라질 수 있어요. ([emart.ssg.com](https://emart.ssg.com/search.ssg?query=%EC%A0%88%EC%B6%A9%ED%98%95%EC%9C%A0%EB%AA%A8%EC%B0%A8&utm_source=openai))\n\n- **리안 솔로** — 가격과 기능을 함께 따져보는 분께 추천. 국내 브랜드라 구매·AS 접근성을 중요하게 보는 경우 후보에 넣기 좋아요. ([ryanbaby.co.kr](https://www.ryanbaby.co.kr/product/%EB%A6%AC%EC%95%88-%EC%86%94%EB%A1%9C-2025-%EC%A0%88%EC%B6%A9%ED%98%95-%EC%9C%A0%EB%AA%A8%EC%B0%A8-%EC%82%AC%EC%9D%80%ED%92%88-%EB%AA%A8%EA%B8%B0%EC%9E%A5%EC%BB%B5%ED%99%80%EB%8D%94/3173/category/436/display/1/?page_4=16&utm_source=openai))\n- **부가부 드래곤플라이 플러스** — 도심 주행과 폴딩 편의성을 중시하는 분께 추천. 시트나 배시넷을 분리하지 않고 접을 수 있고, 양대면 시트와 셀프 스탠딩 폴딩을 지원해요. ([bugaboo.com](https://www.bugaboo.com/kr-ko/%EB%B6%80%EA%B0%80%EB%B6%80-%EB%93%9C%EB%9E%98%EA%B3%A4%ED%94%8C%EB%9D%BC%EC%9D%B4-%EC%BB%B4%ED%8C%A9%ED%8A%B8%ED%95%9C-%EB%8F%84%EC%8B%9C%ED%98%95-%EC%8A%A4%ED%8A%B8%EB%A1%A4%EB%9F%AC/?utm_source=openai))\n- **잉글레시나 뉴일렉타** — 신생아부터 오래 쓸 제품을 찾고, 프리미엄 디자인도 중요하게 보는 분께 추천. 공식 판매처 안내 기준 신생아부터 22kg까지 사용할 수 있어요. ([m.crederemall.co.kr](https://m.crederemall.co.kr/goods/goods_view.php?goodsNo=3240&utm_source=openai))\n- **뉴나 익싸 넥스트** — 유모차 무게를 특히 중요하게 보는 분께 눈여겨볼 만해요. 6kg대 경량 모델로 소개되고 있으며, 신생아부터 22kg까지 사용 가능하다고 안내돼요. ([edaily.co.kr](https://www.edaily.co.kr/News/Read?newsId=03548966645512880&utm_source=openai))\n- **줄즈 허브2** — 도심에서 다루기 좋은 컴팩트한 제품을 찾는 분께 추천. 약 9kg이고, 양대면 전환과 셀프 스탠딩 폴딩을 지원해요. ([joolz.co.kr](https://www.jo",
+  "google_aio": "현재 국내에서 가장 인기가 높고 검증된 절충형 유모차 브랜드는 부가부\n\n## 주행감과 폴딩 편의성 최우선\n\n- :\n\n  - 핵심 강점: 시트 분리 없이 한 손으로 접어 세울 수 있는 스탠딩 폴딩 시스템 _w68ma8fMOvGrur8Poq2vgQs_36 과 10kg 대용량 장바구니 탑재.\n\n  - 추천 대상: 예산에 여유가 있고(150만 원대 이상), 디럭스급 부드러운 핸들링과 폴딩 편의성을 모두 원하는 가정.\n\n  - 아쉬운 점: 절충형 중 가격대가 가장 높고, 컵홀더 등 주요 액세서리를 별도로 구매해야 하는 비용 부담.\n\n## 무게와 주행감의 균형 (밸런스형)\n\n- :\n\n  - 핵심 강점: 8.7kg의 준수한 무게와 양대면 상태 모두 원액션 폴딩 및 셀프 스탠딩 _w68ma8fMOvGrur8Poq2vgQs_38 지원.\n\n  - 추천 대상: 100만 원 초반대 예산으로 혼자서도 차 트렁크에 싣고 내리기 편한 탄탄한 기본기의 유모차를 찾는 경우.\n\n  - 아쉬운 점: 최대 허용 체중이 15kg으로 제한되어 있어 체격이 큰 아이는 사용 기간이 다소 짧을 수 있음.\n\n## 초경량 무게와 도심형 디자인\n\n- :\n\n  - 핵심 강점: 카본 프레임 적용으로 약 5.9kg의 절충형 최경량 무게 _w68ma8fMOvGrur8Poq2vgQs_40 구현, 원터치 자석 버클 및 통풍 시트.\n\n  - 추천 대상: 계단 이동이 잦거나 대중교통, 차량 적재를 자주 병행하여 가벼운 무게가 가장 중요한 도심 생활자.\n\n  - 아쉬운 점: 무게가 가벼운 만큼 울퉁불퉁한 보도블록에서의 충격 흡수력은 묵직한 모델 대비 다소 약한 편.\n\n## 압도적 가성비와 편리한 국내 A/S\n\n- :\n\n  - 핵심 강점: 50만 원대의 합리적인 가격에 오토폴딩, 신생아 수평 시트, 빠른 국내 브랜드 A/S _w68ma8fMOvGrur8Poq2vgQs_42 지원.\n\n  - 추천 대상: 60만 원 이하의 예산으로 신생아부터 쓸 수 있는 실속 있는 국민 유모차를 찾는 가정.\n\n  - 아쉬운 점: 프리미엄 수입 브랜드 대비 프레임 마감이나 거친 노면 주행감에서 다소 차이가 느껴짐.\n\n## 한눈에 보는 주요 모델 비교\n\n브랜드 / 모델 | 무게 | 핵심 강점 | 주요 고려사항\n\n부가부 드래곤플라이 | 약 7.9~9.9kg | 최상급 핸들링, 시트 일체형 원핸드 폴딩 | 150만 원대 이상의 높은 가격대\n\n잉글레시나 일렉타 | 약 8.7kg | 양방향 원액션 폴딩, 안정적인 밸런스 | 허용 체중 15kg 제한\n\n싸이벡스 멜리오 카본 | 약 5.9kg | 절충형 중 가장 가벼운 초경량, 통풍 시트 | 가벼운 무게로 인한 노면 진동\n\n리안 솔로 | 약 8.5kg | 50만 원대 뛰어난 가성비, 편리한 A/S | 프리미엄 라인 대비 주행감 차이\n\n더 딱 맞는 모델을 좁혀드릴 수 있도록 아래 정보를 알려주세요:\n\n- 아기의 현재 개월 수 (신생아부터 사용 여부)\n\n- 주요 이동 수단 (자차 트렁크 적재, 도보 산책, 대중교통 등)\n\n- 예산 범위",
+  "naver_aitab": "절충형 유모차로는 **리안, 미마, 잉글레시나**를 추천해요. 리안 솔로는 64만 8천 원으로 비교적 저렴하고, 미마 크레오는 109만 원에 카시트 호환을 지원하며, 잉글레시나 뉴일렉타는 95만 2천 원에 가볍고 접기 쉬운 편입니다. [1, 2, 3]\n\n### 리안 솔로 절충형 유모차\n- [리안 솔로 절충형 유모차](https://shopping.naver.com/outlink/itemdetail/8045823800)\n\n신생아부터 사용할 수 있고, **시트 방향을 바꿀 수 있어** 아이와 마주 보거나 아이 쪽을 바라보게 할 수 있어요. 접은 뒤 스스로 세울 수 있고, 손잡이 높이도 조절할 수 있습니다. [1]\n\n### 미마 크레오 프리미엄 절충형 유모차\n- [[2026년형] 미마 크레오 프리미엄 절충형 유모차](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11437855381&tr=aitab)\n\n**카시트 호환**을 고려한다면 미마 크레오가 후보예요. 시트 방향 전환과 손잡이 높이 조절을 지원하며, 접은 뒤 스스로 세울 수 있습니다. [2]\n\n### 잉글레시나 뉴일렉타 프리미엄 절충형 유모차\n- [[연말결산 SALE] 잉글레시나 뉴일렉타 프리미엄 절충형 유모차](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6069705982&tr=aitab)\n\n**한 번에 접는 방식**을 선호한다면 뉴일렉타가 잘 맞아요. 신생아부터 사용할 수 있고, 시트 방향 전환과 손잡이 높이 조절도 지원합니다. [3]\n\n### 부가부 드래곤플라이 플러스 절충형 유모차\n- [부가부 드래곤플라이 플러스 절충형 유모차 블랙 섀시](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13531852863&tr=aitab)\n\n**한 번에 접는 방식**을 지원하며, 신생아부터 사용할 수 있어요. 시트 방향을 바꿀 수 있고, 접은 뒤 스스로 세울 수 있습니다. [4]\n\n### 하우스오브몽키 어반라이더 절충형 유모차\n- [하우스오브몽키 어반라이더 절충형 유모차 신생아 양대면 아기 프리미엄 유아](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10958365160&tr=aitab)\n\n**요람 모드**가 필요하다면 어반라이더가 후보예요. 신생아부터 사용할 수 있고, 시트 방향 전환과 카시트 호환을 지원합니다. [5]\n\n### 브랜드별 가격과 주요 기능 비교\n\n| 브랜드·모델 | 검색 표시가 | 무게 | 주요 기능 |\n|---|---:|---:|---|\n| 리안 솔로 | 648,000원 | 9.8kg | 시트 전환, 손잡이 높이 조절 |\n| 미마 크레오 | 1,090,000원 | 12.8kg | 카시트 호환, 시트 전환 |\n| 잉글레시나 뉴일렉타 | 952,000원 | 8.7kg | 한 번에 접기, 시트 전환 |\n| 부가부 드래곤플라이 플러스 | 1,56",
+  "naver_briefing": "절충형 유모차는 디럭스의 안정감과 휴대용의 편리함을 적절히 결합하여 신생아부터 장기간 사용하기에 적합한 유형입니다.[6] [10]\n\n### 절충형 유모차 인기 브랜드 및 특징 비교[1] [6]\n\n| 브랜드 | 평균 가격대 | 주요 특징 |\n|---|---|---|\n| RYAN (리안) | 약 55 \\~ 65만원 | 신생아 사용 가능, 양대면 지원, 가벼운 무게 |\n| Inglesina (잉글레시나) | 약 105 \\~ 108만원 | 원터치 폴딩, 프리미엄 소재, 스테디셀러 |\n| Bugaboo (부가부) | 약 238만원 | 한 손 폴딩, 높은 시트, 콤팩트 폴딩 |\n| MIMA (미마) | 약 142 \\~ 147만원 | 고급 가죽 디테일, 넓은 시트, 감성 디자인 |\n| iBelieve (아이빌리브) | 약 55만원 | 양대면 지원, 대형 바퀴, 합리적 가격 |\n\n### 유모차 선택 시 고려 사항\n*   주행 안정성과 휴대성의 균형을 맞추고 싶을 때 절충형이 적합하며, 사용 환경(산책로, 트렁크 크기 등)을 고려하여 선택하는 것이 중요합니다.[6] [10]\n*   구매 전에는 반드시 매장을 방문하여 직접 시승하고 한 손 핸들링 및 폴딩 용이성을 테스트해보는 것이 좋습니다.[2] [6]\n*   신생아 사용 가능 여부, 접었을 때의 크기와 무게, 바퀴 서스펜션 성능 등을 꼼꼼히 확인해야 합니다.[7] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "bugaboo.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cheoeumyuga.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 8
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "babylist.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "cheoeumyuga.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 3
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 6
+   },
+   {
+    "domain": "babylist.kr",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "mom-mom.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "bugaboo.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "adac.de",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "joiebaby.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "cybex-online.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

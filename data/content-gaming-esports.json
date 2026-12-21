@@ -1,0 +1,762 @@
+{
+ "key": "content-gaming-esports",
+ "name": "e스포츠",
+ "group": "게임",
+ "root": "콘텐츠 및 미디어",
+ "question": "팬이 가장 많은 국내 e스포츠 팀은 어디야?",
+ "questionSlug": "gaming-esports-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "23065b45-d47c-4813-8270-ac704ca371f8",
+   "slug": "t1-2",
+   "name": "T1",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 290.7192,
+   "mentionRate": 0.8333,
+   "byModel": {
+    "chatgpt": 0.6875,
+    "naver_briefing": 0.875,
+    "claude": 0.8125,
+    "gemini": 1,
+    "google_aio": 0.6875,
+    "naver_aitab": 0.9375
+   },
+   "trend": [
+    290.9961,
+    280.0087,
+    279.4167,
+    290.7192
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "3bdd5185-ec17-4020-9c06-975970882d16",
+   "slug": "팀-리퀴드",
+   "name": "팀 리퀴드",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 197.2809,
+   "mentionRate": 0.5729,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.4375,
+    "claude": 0.6875,
+    "gemini": 0.6875,
+    "google_aio": 0.75,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    170.5664,
+    184.4247,
+    190.5182,
+    197.2809
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "e38640ec-4c4f-4143-82b5-d82188e958e0",
+   "slug": "gen-g",
+   "name": "Gen.G",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 143.2008,
+   "mentionRate": 0.5313,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.6875,
+    "claude": 0.375,
+    "gemini": 0.625,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.625
+   },
+   "trend": [
+    142.5207,
+    148.8068,
+    149.7189,
+    143.2008
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "784f4050-a3d5-46e4-93f6-3decdaaefef1",
+   "slug": "g2-esports",
+   "name": "G2 Esports",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 78.1404,
+   "mentionRate": 0.2708,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.3125,
+    "claude": 0.3125,
+    "gemini": 0.375,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    72.5538,
+    72.7245,
+    78.1165,
+    78.1404
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "01e9fb93-d768-4c2e-a4cb-83c72536f646",
+   "slug": "team-falcons-2",
+   "name": "Team Falcons",
+   "rank": 5,
+   "previousRank": 7,
+   "score": 60.1009,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.375,
+    "gemini": 0.125,
+    "google_aio": 0.5,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    68.8995,
+    72.4285,
+    56.5826,
+    60.1009
+   ],
+   "rankTrend": [
+    5,
+    5,
+    7,
+    5
+   ]
+  },
+  {
+   "id": "fb64167f-d902-471b-b0ea-015d132ff9ee",
+   "slug": "natus-vincere-2",
+   "name": "Natus Vincere",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 58.7176,
+   "mentionRate": 0.2604,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.25,
+    "google_aio": 0.5,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    64.1599,
+    62.6408,
+    61.7653,
+    58.7176
+   ],
+   "rankTrend": [
+    7,
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "7c8035d2-a90f-49d3-9914-93a8a5a6415b",
+   "slug": "fnatic-2",
+   "name": "Fnatic",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 57.6366,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0625,
+    "claude": 0.3125,
+    "gemini": 0.3125,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    64.7012,
+    67.4433,
+    60.6084,
+    57.6366
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "4b898b6f-f8b3-4b0f-82e6-30958d61ed5d",
+   "slug": "team-vitality-2",
+   "name": "Team Vitality",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 53.6243,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.25,
+    "google_aio": 0.375,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    57.5086,
+    54.6753,
+    54.4951,
+    53.6243
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "a1312b44-61b4-416a-9346-d64e81dcccbc",
+   "slug": "team-spirit-2",
+   "name": "Team Spirit",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 47.2178,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.0625,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    49.5641,
+    52.6178,
+    52.3098,
+    47.2178
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "9435e904-6c76-4bba-acaa-0cf982f4d1a2",
+   "slug": "bilibili-gaming",
+   "name": "Bilibili Gaming",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 44.1514,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    27.6102,
+    33.8251,
+    41.5998,
+    44.1514
+   ],
+   "rankTrend": [
+    14,
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "9861f973-ab61-4374-a806-40fe2f0a411c",
+   "slug": "faze-clan-2",
+   "name": "FaZe Clan",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 38.8444,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.3125,
+    "gemini": 0.375,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    36.927,
+    39.76,
+    40.1615,
+    38.8444
+   ],
+   "rankTrend": [
+    11,
+    10,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "fba753e0-ffd9-4085-90fb-360e2b265a22",
+   "slug": "ag-al-2",
+   "name": "AG.AL",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 32.4751,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.5084,
+    35.447,
+    35.2709,
+    32.4751
+   ],
+   "rankTrend": [
+    12,
+    11,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "8dfebfad-bedf-4aad-bee0-43e6e0ff2c4e",
+   "slug": "cloud9-esports-organization",
+   "name": "Cloud9",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 31.4673,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.4375,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.0323,
+    24.2674,
+    28.0051,
+    31.4673
+   ],
+   "rankTrend": [
+    16,
+    14,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "a057087c-51dd-4e11-824d-f9d7af21888e",
+   "slug": "og-2",
+   "name": "OG",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 28.172,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.1926,
+    23.0782,
+    26.5995,
+    28.172
+   ],
+   "rankTrend": [
+    13,
+    15,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "e33b432c-d21e-4d0a-baa3-0b2eeb6eb8d9",
+   "slug": "hanwha-life-esports",
+   "name": "Hanwha Life Esports",
+   "rank": 15,
+   "previousRank": 13,
+   "score": 18.6919,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    39.6823,
+    28.0251,
+    28.7257,
+    18.6919
+   ],
+   "rankTrend": [
+    10,
+    13,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "14081943-0056-4939-a7e4-0202f7858b90",
+   "slug": "astralis",
+   "name": "Astralis",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 16.8538,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.3647,
+    20.4807,
+    19.2082,
+    16.8538
+   ],
+   "rankTrend": [
+    18,
+    17,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "bfa7e0b3-50ad-4089-941e-6b922d1b12be",
+   "slug": "evil-geniuses-2",
+   "name": "Evil Geniuses",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 15.0491,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5446,
+    21.2092,
+    20.7991,
+    15.0491
+   ],
+   "rankTrend": [
+    17,
+    16,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "8565e3a2-98dd-41ee-aa45-846938338f25",
+   "slug": "loud",
+   "name": "LOUD",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 13.9856,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6229,
+    15.478,
+    14.9403,
+    13.9856
+   ],
+   "rankTrend": [
+    22,
+    18,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "136b3b85-94f0-4340-8bdf-b3208123bb92",
+   "slug": "kt-rolster",
+   "name": "KT Rolster",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 11.5391,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    23.4963,
+    15.1282,
+    17.625,
+    11.5391
+   ],
+   "rankTrend": [
+    15,
+    19,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "14a33993-8e87-4d1f-8419-61a38fad370d",
+   "slug": "dplus-kia",
+   "name": "Dplus KIA",
+   "rank": 20,
+   "previousRank": 28,
+   "score": 11.1161,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    4.943,
+    5.8563,
+    4.4649,
+    11.1161
+   ],
+   "rankTrend": [
+    32,
+    28,
+    28,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "공식적으로 '팬 수'를 집계한 국내 e스포츠 팀 순위는 찾지 못했습니다. 대신 시청 지표로 보면 **T1**이 가장 인기 있는 팀이라고 볼 수 있습니다.\n\n- **시청자 수:** 2025년 1분기 LCK 경기에서 T1 LOL 팀은 경기당 평균 약 79만 명의 동시 시청자를 기록했고, T1이 출전한 경기들이 톱5를 모두 차지했다고 보도됐습니다.\n- **총 시청 시간:** Esports Charts 집계에 따르면 2025년 연속 4년째 T1이 전체 1위를 차지했고, 2위 팀보다 약 65% 많은 시청 시간을 기록했습니다.\n- **배경:** T1의 인기는 LOL 전체를 상징하는 '페이커' 이상혁 선수가 소속된 팀이라는 점과 성적이 함께 작용한 결과로 분석됩니다.\n\n참고로 이 자료들은 '팬 수'가 아니라 시청 기록을 기준으로 한 것이라, 실제 팬 규모와는 차이가 있을 수 있습니다. 또한 T1은 국내 팀 중 LOL 외 종목에서도 활동하지만, 인기의 대부분은 리그 오브 레전드에서 나온다는 분석도 있습니다. 필요하면 특정 종목(예: 발로란트, 스타크래프트)별 순위도 찾아볼 수 있습니다.",
+  "gemini": "국내뿐만 아니라 전 세계에서 팬이 가장 많은 e스포츠 팀은 단연 **T1(티원)**입니다. \n\nT1이 압도적인 팬덤을 보유하고 있는 주요 이유는 다음과 같습니다.\n\n1. **'페이커(Faker)' 이상혁의 존재:** e스포츠 역사상 최고의 선수로 평가받는 페이커가 데뷔 초부터 지금까지 한 팀에서만 활동하며 팀의 상징적인 존재로 자리 잡고 있습니다.\n2. **독보적인 역사와 우승 기록:** 리그 오브 레전드(LoL) 롤드컵(월드 챔피언십) 다회 우승 등 LCK를 넘어 글로벌 무대에서 가장 화려한 커리어를 쌓아온 팀입니다.\n3. **글로벌 인지도:** 국내 팬덤뿐만 아니라 중국, 북미, 유럽 등 전 세계에 강력한 코어 팬층을 거느리고 있으며, 글로벌 e스포츠 팀 중 시청자 수나 굿즈 판매량 등 각종 인기 지표에서 항상 1위를 기록하고 있습니다.\n\nT1 외에도 국내 리그(LCK)에서는 젠지(Gen.G), 한화생명에스포츠(HLE) 등 강력한 팬덤을 가진 명문 팀들이 활약하고 있습니다.",
+  "chatgpt": "**T1**이야. 다만 팀별 실제 팬 수를 집계한 공식 통계는 없고, 한국콘텐츠진흥원의 2024 이스포츠 실태조사에서는 **응원하는 팀이 있다고 답한 사람 중 78.2%가 T1**을 꼽았어. 다음은 Gen.G(5.4%)였고. ([welcon.kocca.kr](https://welcon.kocca.kr/cmm/fms/crawling/2024%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC_%EB%AF%B8%EB%A6%AC%EB%B3%B4%EA%B8%B0?atchFileId=FILE_83ef4768-efb5-410b-a5bb-f96f73db7d2f&fileSn=1&utm_source=openai#page=285))\n\n그러니까 정확히 말하면, **조사에서 확인되는 국내 최다 팬덤 팀은 T1**이라고 보면 돼.",
+  "google_aio": "팬이 가장 많은 국내 e스포츠 팀은\n\n## 왜 T1이 1위일까?\n\n- 압도적인 시청 지표: e스포츠 차트(Esports Charts) 집계 기준 2024년 가장 많이 시청된 e스포츠 팀 1위를 기록했고, 누적 시청 시간의 대부분이 리그 오브 레전드(LoL) 부문에서 나왔어요.\n\n- 채널·팬덤 규모: LCK 구단 유튜브 구독자 비교에서도 다른 팀들과 격차가 큰 편이고, 페이커(이상혁)를 중심으로 한 글로벌 팬층이 두텁습니다.\n\n- 역사와 스펙트럼: 스타크래프트 시절부터 이어진 올드팬과 LoL 왕조·국제대회 성과를 거치며 유입된 팬들이 함께 있어 연령·지역 스펙트럼이 넓어요.\n\n## 함께 거론되는 주요 구단\n\n- 젠지 e스포츠: LoL을 비롯한 주요 종목에서 경쟁력을 유지하며 국내외 시청·화제성 상위권에 자주 이름을 올리는 대표 구단이에요.\n\n- 디플러스 기아·한화생명e스포츠: LCK 내 고정 팬층과 콘텐츠 반응을 꾸준히 확보한 팀들이에요.\n\n다만 '팬 수'는 공식 통합 집계 지표가 따로 있는 게 아니라 유튜브 구독자, 경기 시청 시간, 굿즈·멤버십 반응, 커뮤니티 화제성 등 기준에 따라 체감 차이가 날 수 있어요.\n\n어떤 기준으로 보고 싶은지에 따라 조금 더 좁혀드릴 수 있어요:\n\n- 종목 기준 (LoL 외에 발로란트, 배틀그라운드 등 멀티게임단 기준)\n\n- 지표 기준 (유튜브·SNS 구독자, 시청 시간, 현장·굿즈 화제성)\n\n- 기간 기준 (최근 시즌 흐름 위주인지, 역대 누적 기준인지)",
+  "naver_aitab": "**T1**이 국내 e스포츠 팀 중 팬이 가장 많은 팀으로 꼽혀요. 다만 팬 수를 직접 집계한 순위는 아니며, T1은 2021년 국내 트위터에서 가장 많이 언급된 팀으로도 선정됐습니다. [1, 2]\n\n### 국내 e스포츠 팀 팬 수 및 인지도 순위\n\n팬 수와 인지도는 다른 기준이에요. **팬 수**는 유료 회원 수나 응원 커뮤니티 규모처럼 팬덤의 크기를 보여주는 지표이고, **인지도**는 사람들이 팀 이름을 얼마나 알고 언급하는지를 보여줘요. T1은 두 기준에서 모두 상위권이지만, 제공된 자료에는 팬 수를 직접 비교한 순위가 없어 다른 팀보다 팬이 몇 명 더 많은지는 확인하기 어렵습니다. [1, 2]\n\n### T1의 주요 성과와 수상 내역\n\nT1은 **2026년 올해의 e스포츠 팀상**을 받았습니다. 이 상은 국내외 주요 대회 성적을 바탕으로 선정위원회와 투표인단의 평가를 각각 절반씩 반영해 결정됐어요. T1은 리그 오브 레전드 월드 챔피언십 4강에 올랐고, FC 온라인에서는 FC 프로 챔피언스컵과 FC 프로 마스터스, 국내 팀 배틀 서머에서 우승했습니다. [3]\n\ne스포츠 팀의 팬덤 규모 외에도 팀의 성적이나 소속 선수들에 대해 궁금해하실 수 있어요.\nT1 소속 선수들의 최근 경기 성적이나 프로필 정보를 찾아드릴까요?\n\n[1] [e스포츠 AI 가시성 랭킹](https://www.genrank.com/ko-kr/c/content-gaming-esports)\n[2] [T1, 지난해 국내 트위터 통해 가장 많이 언급된 팀 1위](https://www.dailyesports.com/view.php?ud=202201111436486565b91e133c1f_27)\n[3] [T1, 4년 연속 올해의 e스포츠 팀상…스타즈에는 '페이커' 이상혁 등 6명 선정](https://m.news.nate.com/view/20261215n32232)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "팬이 가장 많은 국내 e스포츠 팀에 대한 직접적인 정보는 검색 결과에서 명확하게 확인되지 않았으나, T1 팀은 국내 e스포츠 팀 중 팬덤 규모와 관련하여 높은 언급량을 보이고 있습니다.[2]\n\n### 국내 e스포츠 팀 팬덤 관련 정보\n* T1 팀은 국내 e스포츠 팀으로, 팬이 가장 많은 국내 e스포츠 팀에 대한 질문에서 높은 언급량을 기록했습니다.[2]\n* T1은 리그 오브 레전드 등에서 세계 챔피언을 차지했으며, 팬이 가장 많은 국내 e스포츠 팀이라는 질문에서 22개 답변 중 1개에서 언급되었습니다.[2]\n* T1은 2026년 12월 6일 기준 최고 카테고리 순위 1위 e스포츠 순위를 기록하고 있습니다.[2]\n* 국내 e스포츠 팬덤은 팀보다는 선수의 개인 브랜드 중심으로 형성되는 경향이 있으며, 팬들은 선수의 플레이나 이야기에 깊은 애정을 보입니다.[4]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "gemini": [
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "escharts.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "esportsinsider.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "thegamingdiary.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "theguru.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "esportsearnings.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "escharts.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "esportsinsider.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "esportsworldcup.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "sheepesports.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sportsseoul.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "sports.naver.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "sheepesports.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sportsseoul.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 3
+   },
+   {
+    "domain": "escharts.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "esportsinsider.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "sheepesports.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "esportsearnings.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "thegameawards.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

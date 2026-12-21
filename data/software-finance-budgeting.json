@@ -1,0 +1,752 @@
+{
+ "key": "software-finance-budgeting",
+ "name": "가계부 및 개인 재무 앱",
+ "group": "재무 및 회계 소프트웨어",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "무료로 쓰기 좋은 가계부 앱은?",
+ "questionSlug": "free-low-cost-budgeting-apps-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d5c4ab0d-abcc-4511-b0c4-2d3e9be950d4",
+   "slug": "뱅크샐러드",
+   "name": "뱅크샐러드",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 371.3052,
+   "mentionRate": 0.7083,
+   "byModel": {
+    "chatgpt": 0.6667,
+    "naver_briefing": 0.7917,
+    "claude": 0.75,
+    "gemini": 0.8333,
+    "google_aio": 0.625,
+    "naver_aitab": 0.5833
+   },
+   "trend": [
+    353.0565,
+    365.6387,
+    370.758,
+    371.3052
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "bb5226f7-c7c3-4f1c-b8cb-2e844f69d171",
+   "slug": "편한가계부",
+   "name": "편한가계부",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 259.8203,
+   "mentionRate": 0.5903,
+   "byModel": {
+    "chatgpt": 0.625,
+    "naver_briefing": 0.5833,
+    "claude": 0.6667,
+    "gemini": 0.6667,
+    "google_aio": 0.625,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    270.933,
+    269.6176,
+    269.6676,
+    259.8203
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "62e00628-9161-4799-8e8f-e80dee2d37f7",
+   "slug": "토스",
+   "name": "토스",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 256.855,
+   "mentionRate": 0.5278,
+   "byModel": {
+    "chatgpt": 0.4583,
+    "naver_briefing": 0.375,
+    "claude": 0.5833,
+    "gemini": 0.7917,
+    "google_aio": 0.625,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    250.2547,
+    241.7569,
+    238.6693,
+    256.855
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "3456e153-2c2a-46d8-9ca6-809e5c7302e0",
+   "slug": "위플-가계부",
+   "name": "위플 가계부",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 95.9682,
+   "mentionRate": 0.2639,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2917,
+    "claude": 0.1667,
+    "gemini": 0.375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    74.6281,
+    86.8008,
+    100.7656,
+    95.9682
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "33899bf8-f72c-4a75-b77c-893ca7dd604f",
+   "slug": "아이부자-하나은행-용돈-관리-앱",
+   "name": "아이부자 (하나은행 용돈 관리 앱)",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 82.7931,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    77.9869,
+    81.7206,
+    84.2663,
+    82.7931
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "50b182cd-4bdb-4b0b-9c9c-61656973e031",
+   "slug": "퍼핀",
+   "name": "퍼핀",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 67.259,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    68.8203,
+    72.7104,
+    67.997,
+    67.259
+   ],
+   "rankTrend": [
+    6,
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "2ed3230d-5e3e-43cb-bdd9-d7ec037394fc",
+   "slug": "어카운트인포",
+   "name": "어카운트인포",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 54.3725,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    56.322,
+    55.605,
+    56.5997,
+    54.3725
+   ],
+   "rankTrend": [
+    8,
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "0b7d3e6b-df90-4e68-877a-9f028c1d18b0",
+   "slug": "유플래너",
+   "name": "유플래너",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 53.6101,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.4583,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.5748,
+    50.814,
+    56.0375,
+    53.6101
+   ],
+   "rankTrend": [
+    9,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "af6c6798-f0ea-45f7-8e99-932644dedb62",
+   "slug": "buboo",
+   "name": "BUBOO",
+   "rank": 9,
+   "previousRank": 6,
+   "score": 52.3531,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    38.6372,
+    53.8648,
+    68.2324,
+    52.3531
+   ],
+   "rankTrend": [
+    11,
+    9,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "ce9374c9-febf-4b7d-b293-8fa4fbb41a50",
+   "slug": "토스-유스카드",
+   "name": "토스 유스카드",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 45.8703,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.3669,
+    35.5201,
+    46.1445,
+    45.8703
+   ],
+   "rankTrend": [
+    16,
+    12,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "ca1ace9f-8071-46ae-9714-8fee83cac20f",
+   "slug": "가계부부",
+   "name": "가계부부",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 45.3951,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    61.4102,
+    54.631,
+    49.4556,
+    45.3951
+   ],
+   "rankTrend": [
+    7,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "1da6e279-bb02-45df-93c4-fa2f9d593980",
+   "slug": "토스-가계부",
+   "name": "토스 가계부",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 40.2724,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2083,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    31.7755,
+    34.7754,
+    37.7341,
+    40.2724
+   ],
+   "rankTrend": [
+    14,
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "e67f65e5-1c54-4390-925d-eafec646de83",
+   "slug": "똑똑가계부",
+   "name": "똑똑가계부",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 27.1435,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    26.421,
+    23.9782,
+    22.5738,
+    27.1435
+   ],
+   "rankTrend": [
+    15,
+    15,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "a49055f8-dfb0-416f-957a-6f2eb7d31138",
+   "slug": "naver-pay",
+   "name": "Naver Pay",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 23.5335,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5873,
+    16.7455,
+    20.6382,
+    23.5335
+   ],
+   "rankTrend": [
+    18,
+    19,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "714a4f98-3c1b-42b5-aaee-c80d7cdad6f8",
+   "slug": "아이쿠카",
+   "name": "아이쿠카",
+   "rank": 15,
+   "previousRank": 13,
+   "score": 22.8083,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    41.2216,
+    41.0777,
+    30.1702,
+    22.8083
+   ],
+   "rankTrend": [
+    10,
+    11,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "8c658493-e093-4733-b812-564c4cb2b718",
+   "slug": "카카오뱅크-mini",
+   "name": "카카오뱅크 mini",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 21.3282,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5955,
+    10.578,
+    16.803,
+    21.3282
+   ],
+   "rankTrend": [
+    31,
+    28,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "45188355-a246-43c3-a2b2-2d5633ac43c6",
+   "slug": "buboo-부부",
+   "name": "BuBoo 부부",
+   "rank": 17,
+   "previousRank": 42,
+   "score": 20.5387,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    31.7819,
+    18.9203,
+    5.9298,
+    20.5387
+   ],
+   "rankTrend": [
+    13,
+    17,
+    42,
+    17
+   ]
+  },
+  {
+   "id": "59bd7ea2-104d-4070-8c94-a454f6634487",
+   "slug": "공유가계부-shareroo",
+   "name": "공유가계부 Shareroo",
+   "rank": 18,
+   "previousRank": 21,
+   "score": 18.4615,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2279,
+    11.1852,
+    15.7902,
+    18.4615
+   ],
+   "rankTrend": [
+    22,
+    25,
+    21,
+    18
+   ]
+  },
+  {
+   "id": "baa93b5c-36e0-43ed-afe2-3e269f520b3f",
+   "slug": "토스뱅크-아이통장",
+   "name": "토스뱅크 아이통장",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 17.7402,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7452,
+    8.1324,
+    12.9363,
+    17.7402
+   ],
+   "rankTrend": [
+    60,
+    35,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "a77dc554-e08a-4b6d-ace3-2cfb85db23fe",
+   "slug": "부지런",
+   "name": "부지런",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 16.2793,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2355,
+    16.2793,
+    16.2793,
+    16.2793
+   ],
+   "rankTrend": [
+    26,
+    20,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "무료로 쓸 수 있는 가계부 앱은 입력 방식에 따라 골라 쓰는 게 좋아요. 다만 무료 정책은 바뀔 수 있으니 설치 전에 앱스토어에서 한 번 더 확인하세요.\n\n**1. 자동으로 기록하고 싶다면**\n- **뱅크샐러드**: 은행 계좌, 카드, 대출, 증권 계좌를 마이데이터로 연결하는 방식이에요. 기본 기능은 무료지만 일부 심화 기능은 유료입니다.\n- **토스**: 이미 쓰고 있다면 새로 설치할 필요가 없어요. 연결된 카드와 계좌의 지출이 소비 탭에서 자동으로 정리됩니다. 다만 전용 가계부 앱보다 기능은 제한적이에요.\n- **똑똑가계부(안드로이드)**: 은행·카드 문자를 분석해 수입·지출을 자동 기록하는 방식이에요. 계좌 연동이 부담스럽다면 괜찮은 대안입니다.\n\n**2. 직접 입력하며 절약하고 싶다면**\n- **편한가계부**: 2026년 현재도 완전 무료를 유지하고 있다고 소개되어 있어요. 직관적인 UI와 빠른 입력 속도가 장점이에요.\n- **초록가계부**: 무료(광고 없음 표기)이고, 엑셀·CSV 내보내기를 지원해요.\n- **네이버 가계부**: 네이버 계정으로 쓸 수 있고, 커스텀 카테고리를 만들 수 있고 PC에서도 볼 수 있어서 세밀하게 관리하고 싶은 분에게 맞아요. 다만 수동 입력 위주라 자동 연동은 약해요.\n\n**3. 함께 쓰고 싶다면**\n- **위플 가계부**: 수기 입력, 커플 공동 가계부 기능이 있고, Pro 구독 옵션도 있어요.\n- **유플래너**: 부부 공동 관리용으로 소개되는 앱이에요(출처 blog 기준).\n\n**4. 아이폰 사용자라면**\n- **위플가계부**: 블로그에서는 iOS 1위, 깔끔한 UI, 완전 무료로 소개하고 있어요.\n- **가계부 착착**: 불필요한 연동 없이 간단하게 쓰는 가계부를 내세우고, 월간 & 연간 리포트를 제공해요.\n\n**고르는 기준**\n- 카드 내역을 자동으로 받고 싶다면 뱅크샐러드나 토스가 맞고, 자동 연동이 불편하면 편한가계부나 초록가계부가 맞아요.\n- 자동 연동은 계좌 정보를 맡기는 것이므로, 앱의 보안 정책과 개인정보 처리 방식을 확인하고 쓰는 게 좋아요.\n- 검색된 자료는 대부분 블로그 글이라 무료 여부나 기능이 최신과 다를 수 있어요. 특히 뱅크샐러드의 유료 범위는 앱에서 직접 확인하세요.\n\n원하시는 방식(자동 연동, 직접 입력, 부부 공유 등)을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "가계부 앱은 본인의 소비 패턴(자동 연동 선호 vs 직접 입력 선호 등)에 따라 잘 맞는 제품이 다릅니다. 현재 무료로 사용하기 좋고 많은 사람들이 추천하는 대표적인 가계부 앱들을 목적별로 정리해 드립니다.\n\n---\n\n### 1. 자동 연동 및 자산 관리형 (귀차니스트 추천)\n문자나 금융 마이데이터를 연동해 자동으로 지출을 기록하고 싶을 때 좋습니다.\n\n*   **토스 (Toss)**\n    *   **특징:** 별도의 가계부 앱을 깔 필요 없이, 이미 쓰고 있는 토스 앱 내에서 모든 은행 계좌, 카드, 현금 지출 내역을 실시간으로 자동 연동해 줍니다.\n    *   **장점:** 광고가 거의 없고 UI가 직관적이며, 소비 분석 리포트를 무료로 깔끔하게 제공합니다. 자산 전체를 한눈에 파악하기에 가장 편리합니다.\n*   **뱅크샐러드 (BankSalad)**\n    *   **특징:** 공인인증서나 금융 계정을 연동해 카드값, 계좌 잔액, 투자 내역 등을 한곳에 모아주는 자산 관리 특화 앱입니다.\n    *   **장점:** 지출 내역이 자동으로 카테고리화되며, 예산 대비 남은 금액을 보기 쉽게 시각화해 줍니다.\n\n### 2. 수동 입력 및 전통적 가계부형 (꼼꼼한 지출 관리 추천)\n직접 입력하면서 돈 쓰는 체감을 익히고, 불필요한 지출을 줄이고 싶을 때 적합합니다.\n\n*   **편한가계부**\n    *   **특징:** 국내에서 가장 유명한 국민 가계부 앱 중 하나입니다. 수동 입력뿐만 아니라, 카드/은행에서 오는 **SMS 문자나 알림을 자동으로 인식**해 입력해 주는 기능도 지원합니다.\n    *   **장점:** 무료 버전에서도 기본적인 가계부 기능(예산 설정, 통계 등)을 탄탄하게 쓸 수 있으며, 복식부기(자산 이동 관리)를 지원해 자산 관리가 체계적입니다.\n*   **위플 가계부 (Weeple)**\n    *   **특징:** 깔끔하고 군더더기 없는 디자인을 자랑하는 수동 입력 중심의 가계부입니다.\n    *   **장점:** 직관적인 달력 형태로 하루 지출과 수입을 볼 수 있어 가계부 초보자도 쉽게 적응할 수 있습니다.\n\n### 3. 커플 / 부부 공유형\n두 사람이 함께 생활비나 데이트 통장 등을 공유해서 관리해야 할 때 유용합니다.\n\n*   **좋은가계부 또는 위플 계열의 공유 기능**\n    *   부부나 커플이 실시간으로 같은 가계부 화면을 보며 지출 내역을 입력하고 공유할 수 있어, 생활비 정산이나 공동 예산 관리에 편리합니다.\n\n---\n\n**💡 요약 및 추천 가이드**\n*   \"앱 켜서 카드 내역이 알아서 정리되었으면 좋겠다\" ➡️ **토스** 혹은 **뱅크샐러드**\n*   \"문자 자동 연동도 되면서 내가 직접 꼼꼼히 카테고리를 나누고 예산을 짜고 싶다\" ➡️ **편한가계부**\n*   \"디자인이 예쁘고 심플하게 달력으로 관리하고 싶다\" ➡️ **위플 가계부**",
+  "chatgpt": "한국 기준으로는 **뱅크샐러드**를 먼저 추천해요. 계좌·카드를 연결하면 수입과 지출이 자동으로 기록돼서, 꾸준히 입력하기 어려운 분에게 편합니다. 기본 가계부 기능은 무료예요. ([apps.apple.com](https://apps.apple.com/kr/app/%EB%B1%85%ED%81%AC%EC%83%90%EB%9F%AC%EB%93%9C/id1195804784?utm_source=openai))\n\n- **뱅크샐러드** — 자동으로 모아 보는 가계부가 필요할 때  \n- **토스** — 이미 토스를 쓰고 있고, 소비 캘린더·고정지출을 간편히 확인하고 싶을 때 ([toss.family](https://www.toss.family/service/asset-management?utm_source=openai))\n- **편한가계부** — 직접 입력하며 예산·통계를 꼼꼼히 관리하고 싶을 때. 무료로 시작할 수 있지만 광고가 있고, 일부 기능은 유료예요. ([ko.realbyteapps.com](https://ko.realbyteapps.com/?utm_source=openai))\n\n**한 줄 추천:** 자동 기록은 뱅크샐러드, 간편한 확인은 토스, 수기 관리와 세부 기능은 편한가계부. 금융 계정 연동이 부담스럽다면 편한가계부처럼 직접 기록하는 앱을 고르면 돼요.",
+  "google_aio": "사용 스타일에 따라 가장 추천할 만한 무료 가계부 앱은 [강조 표시 시작] 뱅크샐러드\n\n일일이 입력하는 번거로움을 줄이고 싶다면 뱅크샐러드를, 지출 내역을 직접 꼼꼼하게 통제하고 싶다면 편한가계부를 선택하는 것이 좋습니다.\n\n## 주요 무료 가계부 앱 비교\n\n앱 이름 | 기록 방식 | 핵심 장점 | 추천 대상\n\n뱅크샐러드 | 자동 연동 (마이데이터) | 은행·카드·보험·투자 자산을 한 번에 불러와 소비 카테고리를 자동으로 분류 | 결제 내역이 많고, 따로 입력할 시간이 없는 직장인\n\n편한가계부 | 수동 입력 (문자 자동인식 지원) | 직관적인 달력 화면, 카테고리 자유 설정, PC 가계부 연동, 복식부기 지원 | 직접 적으면서 소비 습관을 고치고 싶은 입문자\n\n토스 | 자동 연동 | 별도 앱 설치 없이 기존 토스 앱 내 '소비' 탭에서 즉시 지출 분석 및 예산 관리 가능 | 이미 토스를 주거래로 쓰고 있어 가볍게 시작하고 싶은 분\n\n위플 가계부 | 수동 입력 | 깔끔한 디자인과 직관적인 예산 설정 기능 제공 (아이폰 사용자에게 인기가 높음) | 복잡한 기능 없이 심플한 지출 기입장을 원하는 분\n\n## 선택을 위한 팁\n\n- 자동 연동이 편하지만 100% 정확하지는 않습니다. 카드 결제 취소나 계좌 이체 등이 지출로 중복 집계될 수 있어 뱅크샐러드 _T6Ima7b4KuOJptQP_pWjwAQ_37 나 토스 _T6Ima7b4KuOJptQP_pWjwAQ_38 를 쓸 때도 가끔 내역을 정리해 주어야 합니다.\n\n- 초보자라면 수기 입력을 먼저 권합니다. 지출 직후 금액을 직접 적어보는 과정 자체가 충동구매를 막아주는 효과가 크기 때문입니다.",
+  "naver_aitab": "무료 가계부 앱은 **뱅크샐러드, 편한가계부, 똑똑가계부**를 살펴볼 만해요. 뱅크샐러드는 자산 관리에, 편한가계부와 똑똑가계부는 수입·지출 기록에 초점을 맞춰 비교해 보세요. 다만 확인된 자료가 없어 각 앱의 무료 기능 범위는 공식 앱 스토어에서 확인하는 편이 좋아요.\n\n### 무료 가계부 앱 정보 안내\n\n**뱅크샐러드**는 은행 계좌와 카드 내역을 연결해 자산 흐름을 한눈에 보고 싶을 때 살펴볼 만해요. **편한가계부**는 지출을 직접 입력하고 분류하는 방식이 잘 맞는지, **똑똑가계부**는 원하는 항목을 기록하고 관리하기 편한지 비교해 보세요. 두 앱 모두 무료로 쓸 수 있는 기능과 유료 기능의 경계는 앱 스토어의 설명과 설치 후 메뉴를 확인하는 편이 좋아요.\n\n주로 어떤 분이 사용하실 예정인가요? (20대, 30대, 직장인 등) 연령대나 소비 성향에 따라 더 편리하게 쓸 수 있는 앱을 추천해 드릴게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "무료로 사용하기 좋은 가계부 앱은 사용자의 소비 습관과 필요 기능에 따라 적합한 앱이 다르므로, 자동 연동형과 수동 입력형 중에서 자신에게 맞는 방식을 선택하는 것이 중요합니다.\n\n### 가계부 앱 유형 비교[3] [5]\n\n| 앱 종류 | 주요 특징 | 추천 사용자 |\n|---|---|---|\n| 자동 연동형 (뱅크샐러드, 토스 등) | 카드 및 계좌 내역 자동 수집 및 분류 | 여러 금융기관의 자산 흐름을 한눈에 파악하고 싶은 분 |\n| 수동 입력형 (편한가계부, 위플 가계부 등) | 직접 기록하며 소비를 인지하고 관리하는 방식 | 소비 습관을 되돌아보며 절약에 집중하고 싶은 분 |\n| 공유형 앱 (가계부부 등) | 커플이나 부부가 실시간으로 지출을 함께 확인 | 공동 생활비를 투명하게 관리하고 싶은 부부나 커플 |\n\n### 앱 선택 시 고려 사항\n\n*   입력 방식: 카드 사용이 많다면 자동 연동이 편리하지만, 현금이나 충동구매 관리가 중요하다면 직접 입력하는 것이 도움이 될 수 있습니다.[1] [5]\n*   기능과 지속성: 기능이 가장 많은 앱보다는, 사용자가 꾸준히 켜고 사용할 수 있는 앱을 선택하는 것이 중요합니다.[1] [7]\n*   무료 기능 확인: 대부분의 앱이 기본 무료 기능을 제공하지만, 광고 제거, 데이터 내보내기, 특정 기능 사용 시 유료 전환 지점이 있으므로 사전에 확인해야 합니다.[3] [7]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "dataeconomy.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "insight24.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "jeonju.go.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "ko.realbyteapps.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "toss.family",
+    "type": "official",
+    "count": 3
+   }
+  ],
+  "claude": [
+   {
+    "domain": "dnublog.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gongysd.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "insight24.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "appbiabi.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "gongysd.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "jeonju.go.kr",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

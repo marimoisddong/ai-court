@@ -1,0 +1,757 @@
+{
+ "key": "products-home-furniture",
+ "name": "가구",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "가성비 좋은 가구 브랜드는?",
+ "questionSlug": "furniture-brands-offer-value-money-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d9b77ad5-5a7c-442c-92a0-d1c12b6eab95",
+   "slug": "한샘",
+   "name": "한샘",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 245.8777,
+   "mentionRate": 0.4167,
+   "byModel": {
+    "chatgpt": 0.5938,
+    "naver_briefing": 0.2813,
+    "claude": 0.4375,
+    "gemini": 0.4688,
+    "google_aio": 0.4375,
+    "naver_aitab": 0.2813
+   },
+   "trend": [
+    227.1837,
+    242.1251,
+    238.5409,
+    245.8777
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "19183c7d-6ad6-4429-8d5f-ffd227b496bb",
+   "slug": "이케아",
+   "name": "이케아",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 243.2034,
+   "mentionRate": 0.3698,
+   "byModel": {
+    "chatgpt": 0.4688,
+    "naver_briefing": 0.25,
+    "claude": 0.4688,
+    "gemini": 0.375,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    249.2395,
+    253.6278,
+    252.6529,
+    243.2034
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b91d8f53-4cdd-430f-8727-311d032c1a78",
+   "slug": "리바트",
+   "name": "리바트",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 148.1255,
+   "mentionRate": 0.276,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.25,
+    "claude": 0.2813,
+    "gemini": 0.1875,
+    "google_aio": 0.375,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    152.5389,
+    152.4996,
+    144.4424,
+    148.1255
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "660ef683-25f3-496d-97d2-69edddb6b851",
+   "slug": "일룸",
+   "name": "일룸",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 133.1208,
+   "mentionRate": 0.2344,
+   "byModel": {
+    "chatgpt": 0.4063,
+    "naver_briefing": 0.125,
+    "claude": 0.2188,
+    "gemini": 0.3438,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    144.8551,
+    140.2463,
+    133.6075,
+    133.1208
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "1b59deff-0f0b-4efb-b689-61bb023f5ee2",
+   "slug": "마켓비",
+   "name": "마켓비",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 97.7119,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2188,
+    "claude": 0.1563,
+    "gemini": 0.25,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    91.5867,
+    102.7292,
+    105.5265,
+    97.7119
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "9b02b756-14c2-4744-8426-e66ba94b896c",
+   "slug": "두닷",
+   "name": "두닷",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 73.7963,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    76.737,
+    83.8335,
+    88.9886,
+    73.7963
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "f7023118-8849-4b76-877a-f7c0565e2d1d",
+   "slug": "까사미아",
+   "name": "까사미아",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 68.0672,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    74.2515,
+    72.5488,
+    66.5923,
+    68.0672
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "0456c6e8-7b1f-461a-942e-9a6ad2890930",
+   "slug": "에싸-essa",
+   "name": "에싸 (ESSA)",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 57.3383,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    58.7066,
+    49.8916,
+    52.5194,
+    57.3383
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "152c6793-d331-4a4e-84a3-ef354c8e1773",
+   "slug": "소프시스",
+   "name": "소프시스",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 56.1967,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0938,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    46.6644,
+    49.6845,
+    58.1613,
+    56.1967
+   ],
+   "rankTrend": [
+    10,
+    10,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "a44072ef-9a6d-443f-ba56-ac77ef1182df",
+   "slug": "허먼밀러-에어론",
+   "name": "허먼밀러 에어론",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 43.9769,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.7182,
+    42.0924,
+    46.057,
+    43.9769
+   ],
+   "rankTrend": [
+    12,
+    13,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "bb04fd92-14e0-42a9-8f53-326fd4e98066",
+   "slug": "먼데이하우스",
+   "name": "먼데이하우스",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 43.869,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.9542,
+    49.2587,
+    49.3307,
+    43.869
+   ],
+   "rankTrend": [
+    11,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "ccdd6856-1694-4229-aaad-0bf115c84b36",
+   "slug": "자코모",
+   "name": "자코모",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 42.2887,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.8402,
+    43.5064,
+    44.1607,
+    42.2887
+   ],
+   "rankTrend": [
+    14,
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "800a26d1-8960-4122-87d3-71194f4f195f",
+   "slug": "보니애가구",
+   "name": "보니애가구",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 39.5164,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    25.3125,
+    26.0181,
+    35.3854,
+    39.5164
+   ],
+   "rankTrend": [
+    18,
+    19,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "7f1f2ecd-9ffe-4ec6-9a1a-423d7b8c9711",
+   "slug": "삼익가구",
+   "name": "삼익가구",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 37.9384,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    66.3841,
+    56.408,
+    43.5414,
+    37.9384
+   ],
+   "rankTrend": [
+    8,
+    8,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "3e12f074-39f3-4470-9bb5-1c5358a4e5ab",
+   "slug": "오늘의집",
+   "name": "오늘의집",
+   "rank": 15,
+   "previousRank": 21,
+   "score": 26.9594,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5028,
+    15.7552,
+    22.7369,
+    26.9594
+   ],
+   "rankTrend": [
+    28,
+    31,
+    21,
+    15
+   ]
+  },
+  {
+   "id": "cbbe3135-1a1e-4888-be9d-62173ad7a8de",
+   "slug": "시디즈-t50-2세대",
+   "name": "시디즈 T50 2세대",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 26.3243,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3243,
+    26.3243,
+    26.3243,
+    26.3243
+   ],
+   "rankTrend": [
+    24,
+    18,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "12a52b81-2a22-4210-9e8d-e0762384ea53",
+   "slug": "에이스침대",
+   "name": "에이스침대",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 24.108,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.2382,
+    29.3203,
+    28.8167,
+    24.108
+   ],
+   "rankTrend": [
+    15,
+    16,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "8b1b8d00-c86f-4aef-8eca-1057735d1bcc",
+   "slug": "잭슨카멜레온",
+   "name": "잭슨카멜레온",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 21.9713,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7222,
+    19.8704,
+    26.5377,
+    21.9713
+   ],
+   "rankTrend": [
+    20,
+    24,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "0badb1b2-51fc-461e-b6a8-00f00d51fe9d",
+   "slug": "웰퍼니쳐-가구-브랜드",
+   "name": "웰퍼니쳐 (가구 브랜드)",
+   "rank": 19,
+   "previousRank": 24,
+   "score": 21.1679,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3746,
+    23.4179,
+    21.1679,
+    21.1679
+   ],
+   "rankTrend": [
+    23,
+    20,
+    24,
+    19
+   ]
+  },
+  {
+   "id": "037e029e-4a4b-4162-a5ef-3ff4245bdf42",
+   "slug": "시몬스",
+   "name": "시몬스",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 20.9299,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9135,
+    16.0444,
+    23.1276,
+    20.9299
+   ],
+   "rankTrend": [
+    42,
+    30,
+    20,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가성비 가구는 예산과 용도에 따라 고르는 브랜드가 달라집니다. 검색된 자료는 주로 블로그와 커뮤니티 후기라 가격과 품질은 구매 전에 직접 확인하는 것이 좋습니다.\n\n**1. 저예산·대량 구매: 이케아**\n신혼집 가구를 다룬 한 가이드는 이케아 기본 라인으로 필수 가구를 500만 원 안팎에 맞출 수 있다고 소개합니다. 이케아는 저~중가 가격대이며 가성비가 가장 좋고, 직접 조립하고 모듈형으로 확장하기 쉬운 점이 특징으로 정리되어 있습니다. 직접 조립을 감수할 수 있다면 가장 무난한 선택입니다.\n\n**2. 중간 가격대 + 품질·AS 중시: 한샘, 일룸, 에이스침대 등 국내 브랜드**\n같은 가이드는 침대는 에이스침대·시몬스 같은 국내 매트리스 브랜드로 품질을 높이고, 거실·식탁 가구는 일룸·퍼시스홈 같은 중가 브랜드로 맞추는 방식이 인기라고 설명합니다. 한샘은 패키지 일괄 시공과 체계적인 AS이 강점으로 소개됩니다. 다만 고급 라인으로 갈수록 가격이 급격히 상승한다는 점은 감안해야 합니다. 한 커뮤니티 글에서도 한샘이나 리바트는 가구 조립과 배송이 무료라는 점이 언급됩니다.\n\n**3. 온라인 중저가 브랜드: 마켓비, 209애비뉴, 아이엔지홈 등**\n- **마켓비**: 합리적인 가격에 깔끔한 디자인으로 알려져 있고, 다만 브랜드 인지도는 상대적으로 낮고 고급 가구 대비 내구성은 떨어진다는 평가가 있습니다.\n- **209애비뉴**: 서재나 아이방용 책상에 강점이 있다는 평가입니다.\n- **아이엔지홈**: 합리적인 가격과 모던한 디자인으로 소개됩니다.\n- **웰퍼니처, 브리엔츠**: 소파 브랜드로 합리적인 가격대에 퀄리티가 안정적이라는 평이 많습니다.\n\n**4. 원목·감성 가구를 원한다면**\n- **벤트리(BENTREE)**: 원목 가구로 알려져 있고, 흠집 상품은 반값에 살 수 있다는 후기가 있습니다.\n- **리케(LYKKE)**: 미니멀하고 모던한 디자인으로, 유행을 타지 않는 제품이 많다고 소개됩니다.\n- **로맨틱카바레**: 디자이너 원목 가구 브랜드로 클래식하거나 빈티지한 분위기를 원할 때 맞습니다.\n\n**고르는 팁**\n- 가격만 보면 저렴한 온라인 브랜드가 좋아 보이지만, 매트리스나 소파처럼 오래 쓰는 제품은 내구성과 AS를 함께 보는 편이 낫습니다.\n- 한샘 등은 행사 기간에 패키지 할인을 받을 수 있으니 시기를 맞추면 유리합니다.\n- 좁은 공간이라면 책상, 수납장 같은 소형 가구부터 저렴한 브랜드로 시작해 보는 것도 방법입니다.\n\n원하시는 가구 종류(침대, 소파, 책상 등)와 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "가성비 좋은 가구 브랜드는 예산, 가구의 용도(1인 가구, 신혼부부, 가족 등), 그리고 선호하는 디자인 스타일에 따라 선택하는 것이 좋습니다. 가격대별, 용도별로 가장 평이 좋은 대표적인 가성비 가구 브랜드들을 정리해 드립니다.\n\n---\n\n### 1. 글로벌 및 대형 조립식 가구 (극강의 가성비 & 모던 스타일)\n* **이케아 (IKEA)**\n  * **특징:** 전 세계적으로 가장 유명한 북유럽풍 가구 브랜드로, 가격대가 매우 합리적이며 디자인이 트렌디합니다. \n  * **장단점:** 쇼룸을 보고 직접 고르기 좋고 제품군이 다양하지만, 직접 조립(DIY)해야 하는 번거로움이 있습니다.\n  * **추천 제품:** 책장(BILLY), 침대 프레임(MALM), 수납장 등.\n\n### 2. 국내 온라인 가구 브랜드 (1인 가구·자취생·원룸 추천)\n* **마켓비 (MarketB)**\n  * **특징:** 이케아의 국내 대항마격인 브랜드로, 철제 가구 및 심플한 모던 디자인의 가구를 저렴하게 판매합니다.\n  * **추천 제품:** 철제 서랍장, 트롤리, 수납선반 등 인테리어 소품 겸용 가구.\n* **소프시스 (SOFSYS)**\n  * **특징:** 가성비 자취 가구의 대표 주자로, 가격이 매우 저렴하면서도 실용적인 구조를 자랑합니다.\n  * **추천 제품:** 책상, 멀티 선반, 폴딩 체어 등 기본에 충실한 가구.\n* **스피드랙 (SPEEDRACK)**\n  * **특징:** 볼트 없이 조립하는 철제 앵글/선반 브랜드로, 튼튼하고 공간 활용도가 극도로 높아 드레스룸이나 창고, 방 정리용으로 독보적인 가성비를 자랑합니다.\n\n### 3. 국내 종합 가구 브랜드 (신혼부부 및 입주 가구 추천 - AS 및 실용성 중시)\n* **한샘 (Hanssem)**\n  * **특징:** 국내 1위 브랜드인 만큼 가격대가 조금 있는 라인도 있지만, 온라인 전용 상품이나 보급형 라인은 대기업의 탄탄한 A/S와 품질 대비 훌륭한 가성비를 보여줍니다.\n  * **추천 제품:** 시스템 수납장, 드레스룸 가구, 매트리스 및 침대 프레임.\n* **일룸 (ILLOM) / 데스커 (DESKER)**\n  * **특징:** 일룸은 완성도 높은 디자인과 친환경 E0 등급 자재 사용으로 유명하며, 데스커는 서재·오피스 가구 특화 브랜드로 튼튼한 내구성과 깔끔한 디자인이 장점입니다. 가격대가 아주 저렴하진 않지만 '오래 쓰는 가성비'로 만족도가 높습니다.\n\n### 4. 종합 쇼핑 플랫폼 추천\n* **오늘의집 (통합 플랫폼)**\n  * 특정 브랜드라기보다는 국내외 수많은 가구 브랜드가 입점해 있는 플랫폼입니다. \n  * 실사용자들의 리뷰와 사진을 보며 가격 비교를 하기가 가장 좋고, 자체 특가나 쿠폰 행사를 자주 하므로 발품을 팔면 가장 만족스러운 가성비 제품을 건질 수 있습니다.\n\n---\n\n💡 **가성비 가구를 고를 때 팁:**\n* 조립에 자신이 없다면 이케아나 마켓비 같은 순수 DIY 브랜드보다는 **소프시스 중에서도 완제품 형태이거나, 국내 온라인 브랜드(한샘몰 등)의 설치 기사 방",
+  "chatgpt": "한국에서 **가성비만 보면 이케아**, 배송·설치와 사후관리까지 생각하면 **한샘·현대리바트**를 먼저 비교해보세요.\n\n- **이케아**: 책상·선반·수납장처럼 단품을 저렴하게 맞추기 좋고 선택지도 넓어요. 예를 들어 공식몰의 기본형 책상은 4만 9,900원부터 보입니다. 다만 조립과 배송비까지 포함해 비교하세요. ([ikea.com](https://www.ikea.com/kr/ko/cat/desks-computer-desks-20649/?utm_source=openai))\n- **한샘**: 침대·옷장처럼 설치가 중요하거나 여러 가구를 한 번에 살 때 비교할 만해요. 2025년 가정용가구 소비자만족도 조사에서 한샘이 조사 대상 브랜드 중 가장 높은 점수를 받았습니다. ([kcsi.kmac.co.kr](https://kcsi.kmac.co.kr/upload/kcsi/library/2025/a7e227d5-cc90-4b3a-8467-28460141aaa5.pdf?utm_source=openai#page=35))\n- **현대리바트**: 한샘과 함께 국내 브랜드 견적을 비교하기 좋아요. 행사·구성에 따라 가격 차이가 있으니 배송·설치비까지 확인하세요.\n- **오늘의집 입점 브랜드·온라인 가구**: 예산을 가장 낮추고 싶을 때 후보가 많지만, 제품마다 품질 차이가 커요. 소재, 후기 사진, 반품·설치 조건을 꼼꼼히 확인하는 게 좋습니다.\n\n**한 줄 추천:** 자취방 기본 가구는 이케아, 큰 가구는 한샘·리바트 견적 비교, 최저가를 원하면 온라인 브랜드까지 함께 보세요. 찾는 가구가 **침대·소파·책상·옷장 중 무엇인지** 알려주시면 그 품목 기준으로 더 좁혀드릴게요.",
+  "google_aio": "한국 기준 가성비 가구로는 [강조 표시 시작] 이케아 _YKIma9XOL4C4w8cPiLmHyAE_23 , 두닷 _YKIma9XOL4C4w8cPiLmHyAE_24 , 소프시스, 마켓비, 한샘·현대리바트(온라인/아울렛 라인) [강조 표시 끝] 가 주로 꼽힙니다. 어디에 두느냐에 따라 만족도가 크게 갈리므로 예산과 사용 목적에 맞춰 고르는 게 좋습니다.\n\n## 상황별 대표 브랜드\n\n- 예산 최우선·자취/원룸용: 이케아, 소프시스 , 마켓비, 룸앤홈 — 선반, 테이블, 행거, 트롤리 같은 소형·실용 가구 접근성이 좋습니다. 다만 이케아 패브릭·소파류는 호불호가 갈릴 수 있습니다.\n\n- 데스크·작업 공간 중심: 두닷 — 책상·테이블 라인이 자주 언급되며, 마감이나 구조 안정감을 좋게 보는 후기와 내구성에 아쉬움을 표하는 후기가 함께 있습니다.\n\n- 장기 사용·AS·수납 구성 중시: 한샘, 현대리바트, 에몬스 — 국내 주거 환경에 맞춘 수납·붙박이·신혼 라인을 갖추고 있고, 아울렛이나 온라인 라인을 활용하면 부담을 낮출 수 있습니다.\n\n## 고를 때 체크할 점\n\n- 실물 확인: 소파·매트리스·원목 식탁은 사진과 착석감·마감 차이가 크므로 쇼룸이나 아울렛을 거치는 편이 안전합니다.\n\n- 소재별 편차: 원목은 갈라짐이나 관리 이슈가 있을 수 있고, 저가 판재·철제 가구는 이사 횟수가 늘수록 유격이 생길 수 있습니다.\n\n- 세컨드 옵션: 새 제품 대신 아울렛이나 검증된 위탁·중고 플랫폼을 섞으면 같은 예산에서 등급을 올릴 수 있습니다.\n\n원하는 조건을 알려주시면 후보를 더 좁혀드릴게요:\n\n- 구매하려는 품목 (책상, 소파, 침대, 수납장 등)\n\n- 대략적인 예산대\n\n- 거주 형태 및 사용 기간 (자취·단기 vs 신혼·장기)",
+  "naver_aitab": "가성비 좋은 가구 브랜드로는 **이케아**를 추천해요. 수납장이나 책상처럼 실용적인 제품을 고를 때는 가격뿐 아니라 **설치 공간과 조립 난이도**도 함께 살펴보는 편이 좋아요. [1, 2]\n\n### 대표 제품 및 가격대\n\n#### 주방 및 수납 용품\n- [이케아 트롤리 주방 카트 대형 로스코그 화이트 35X45X77 cm](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4591015842&tr=aitab)\n- [이케아 BAGGEBO 바게보 낮은 도어 수납장 화이트 704.838.82 낮은책장 선반](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5701523108&tr=aitab)\n- [이케아 트롤리 수납함 니사포르스 카트 이동식 3단 웨건 트레이 주방카트 철제선반](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5596643961&tr=aitab)\n- [이케아 RASKOG 대형 35x45x77cm 기저귀 수납 정리 로스코그 트롤리 3단 카트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2436742134&tr=aitab)\n\n주방에서 자주 쓰는 물건을 정리하려면 **이동식 카트**가 편해요. 바게보 낮은 수납장은 문이 달린 조립형이라, 자주 꺼내는 물건은 카트에 두고 가끔 쓰는 물건은 수납장에 넣어두기 좋아요. [3, 1, 4, 5]\n\n#### 서재 및 사무용 가구\n- [이케아 BOLLSIDAN 볼시단 노트북스탠드 68x36cm](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11436937395&tr=aitab)\n- [컴퓨터책상 2인용 1인용 이케아 게이밍 책상 조립식 노트북 ADILS 100x60](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10599290898&tr=aitab)\n\n**볼시단**은 수동으로 높이를 조절할 수 있어 앉아서 일하다가 서서 일하고 싶을 때 활용하기 좋아요. **아딜스**는 조립형 책상으로, 노트북을 올려둘 공간이 필요할 때 살펴볼 만합니다. [6, 2]\n\n#### 의자 및 행거\n- [이케아 마리우스 스툴 철제 의자 보조 미니 카페 사무실 화이트 301.840.50 MARIUS](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2002889611&tr=aitab)\n- [이케아 선반 4단 레르베리 철제 사다리 진열대 와이드 화분장 선반장 LERBERG](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2635254084&tr=aitab)\n- [이케아 MULIG 물리그 국민 이동식 스탠드 옷걸이 행거 다용도](https://product.sho",
+  "naver_briefing": "가성비 좋은 가구는 단순히 저렴한 제품보다는 지불한 금액 대비 만족도가 높은 제품을 의미하며, 구매 시 사용 기간, 소재, 공간 활용도 등을 종합적으로 고려하는 것이 중요합니다.[1] [10]\n\n### 가성비 가구 선택 시 고려 사항\n*   사용 기간을 기준으로 가격을 나누어 생각하는 것이 핵심이며, 5년 이상 사용할 제품은 내구성을 우선 고려해야 합니다.[1]\n*   소재 선택 시 MDF는 가성비가 좋으나 습기에 약하고, 원목은 내구성이 좋으나 가격이 높으며, 합판은 중간 수준입니다.[1]\n*   가구 구매 전에는 실측 사이즈, 후기 사진, 그리고 엘리베이터 및 출입구 사이즈 등 설치 관련 사항을 반드시 확인해야 합니다.[1]\n*   가격적인 측면에서는 일반 매장 외에도 가구 할인매장이나 리퍼브 전문점을 방문하여 가격 경쟁력을 비교해 볼 수 있습니다.[3] [10]\n\n### 추천 브랜드 및 구매처 유형\n*   조립형 가구 중심 브랜드는 가격이 저렴하고 디자인 선택 폭이 넓으나 내구성은 제품별 차이가 있습니다.[1]\n*   국내 중저가 브랜드는 기본적인 품질 안정성과 가격 대비 우수한 내구성을 제공하여 장기 사용에 적합합니다.[1]\n*   플랫폼 기반 가구(입점형)는 다양한 셀러 제품을 비교하고 리뷰를 기반으로 구매할 수 있으며 트렌디한 디자인이 많습니다.[1]\n*   일부 추천 브랜드로는 이케아, 한샘, 리바트, 지누스 등이 언급되며, 침구류는 이마트 노브랜드나 코스트코 자체 브랜드를 고려해 볼 수 있습니다.[4] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "daily.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "ohou.se",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "theyoungnews.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "ikea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "store.hanssem.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "daily.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "daily.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "theyoungnews.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "iloom.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "ikea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "store.hanssem.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

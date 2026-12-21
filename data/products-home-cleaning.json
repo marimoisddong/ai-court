@@ -1,0 +1,737 @@
+{
+ "key": "products-home-cleaning",
+ "name": "세제 및 청소용품",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "캡슐 세탁세제 좋은 거 추천해 줘",
+ "questionSlug": "home-cleaning-best-laundry-detergent",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "5dcd962c-3c11-47d3-9531-6299d104e232",
+   "slug": "자연퐁-스팀워시",
+   "name": "자연퐁 스팀워시",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 59.4848,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.8366,
+    59.339,
+    56.8455,
+    59.4848
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "f39f4b72-301a-434c-8d65-91ff8531bee7",
+   "slug": "커클랜드-울트라-클린",
+   "name": "커클랜드 울트라 클린",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 55.5389,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    48.0116,
+    48.5091,
+    57.1256,
+    55.5389
+   ],
+   "rankTrend": [
+    6,
+    6,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "88fd8725-831f-4b53-9393-e4c94661f4c9",
+   "slug": "액츠-퍼펙트-실내건조",
+   "name": "액츠 퍼펙트 실내건조",
+   "rank": 3,
+   "previousRank": 5,
+   "score": 48.4957,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.6704,
+    36.8322,
+    47.5702,
+    48.4957
+   ],
+   "rankTrend": [
+    8,
+    8,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "1e6c021b-0904-4515-b98f-13fb581dd3d9",
+   "slug": "유한락스-곰팡이제거제",
+   "name": "유한락스 곰팡이제거제",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 46.9749,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    51.2259,
+    49.7553,
+    49.7042,
+    46.9749
+   ],
+   "rankTrend": [
+    3,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "48d7d4d7-b9f7-4961-8833-de903b0e819c",
+   "slug": "다우니-향수컬렉션-미스티크",
+   "name": "다우니 향수컬렉션 미스티크",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 44.4637,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.0704,
+    53.1726,
+    47.4226,
+    44.4637
+   ],
+   "rankTrend": [
+    4,
+    3,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "a4037dc8-164b-4a5f-b5f6-59a9d6cdca54",
+   "slug": "홈스타-뿌리는-곰팡이-싹",
+   "name": "홈스타 뿌리는 곰팡이 싹",
+   "rank": 6,
+   "previousRank": 3,
+   "score": 41.6138,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    49.3214,
+    51.7291,
+    49.7695,
+    41.6138
+   ],
+   "rankTrend": [
+    5,
+    4,
+    3,
+    6
+   ]
+  },
+  {
+   "id": "482b4141-201f-4304-850e-e4f6bdf3ae72",
+   "slug": "다이소",
+   "name": "다이소",
+   "rank": 7,
+   "previousRank": 9,
+   "score": 40.9919,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.0581,
+    30.3172,
+    39.2157,
+    40.9919
+   ],
+   "rankTrend": [
+    10,
+    10,
+    9,
+    7
+   ]
+  },
+  {
+   "id": "b51c4d4d-e182-4047-b5af-8e845b8650eb",
+   "slug": "비트-라벤더-클린-캡슐세제",
+   "name": "비트 라벤더 클린 캡슐세제",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 40.9727,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0041,
+    39.0321,
+    45.7195,
+    40.9727
+   ],
+   "rankTrend": [
+    7,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "ddf23ec2-e38c-49c4-83ac-27ae9feb22ae",
+   "slug": "frosch-green-lemon-mini-dishwasher-tablets",
+   "name": "Frosch Green Lemon Mini Dishwasher Tablets",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 36.3411,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    63.2707,
+    60.3616,
+    46.1078,
+    36.3411
+   ],
+   "rankTrend": [
+    1,
+    1,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "0b37649e-dbdd-4c46-86fc-e6071bf57e11",
+   "slug": "홈스타-곰팡이-싹",
+   "name": "홈스타 곰팡이 싹",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 35.2622,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    29.1334,
+    28.3789,
+    37.2022,
+    35.2622
+   ],
+   "rankTrend": [
+    11,
+    13,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "1e059a47-2452-4cb3-a8ca-9d10dbc44bc6",
+   "slug": "홈스타-욕실용-세정제",
+   "name": "홈스타 욕실용 세정제",
+   "rank": 11,
+   "previousRank": 14,
+   "score": 31.9688,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0781,
+    22.9345,
+    29.1845,
+    31.9688
+   ],
+   "rankTrend": [
+    30,
+    20,
+    14,
+    11
+   ]
+  },
+  {
+   "id": "728d36db-2f9e-4935-a63a-f8fff88b22c4",
+   "slug": "뷰카-퍼펙트-딥클린-3l-2개",
+   "name": "뷰카 퍼펙트 딥클린 3L 2개",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 30.6681,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.9588,
+    34.2676,
+    33.1686,
+    30.6681
+   ],
+   "rankTrend": [
+    15,
+    9,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "50ee8126-c3ca-42f9-90e6-efb741e78bfe",
+   "slug": "프로쉬",
+   "name": "프로쉬",
+   "rank": 13,
+   "previousRank": 23,
+   "score": 30.1759,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.0922,
+    21.3629,
+    20.0089,
+    30.1759
+   ],
+   "rankTrend": [
+    28,
+    22,
+    23,
+    13
+   ]
+  },
+  {
+   "id": "1e220016-5b09-4e2c-8a8b-83d11ddb2db0",
+   "slug": "사소시각-디어핸즈",
+   "name": "사소시각 디어핸즈",
+   "rank": 14,
+   "previousRank": 16,
+   "score": 29.75,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1788,
+    29.253,
+    27.5,
+    29.75
+   ],
+   "rankTrend": [
+    18,
+    11,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "7b05c4a8-eae8-4a04-8fc6-e239b9c1cca4",
+   "slug": "스너글-허거블코튼",
+   "name": "스너글 허거블코튼",
+   "rank": 15,
+   "previousRank": 11,
+   "score": 26.895,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    26.5802,
+    26.5653,
+    35.4008,
+    26.895
+   ],
+   "rankTrend": [
+    14,
+    14,
+    11,
+    15
+   ]
+  },
+  {
+   "id": "3779cba5-5d18-4860-a99a-37120d92a295",
+   "slug": "퍼실-디스크-프로",
+   "name": "퍼실 디스크 프로",
+   "rank": 16,
+   "previousRank": 13,
+   "score": 26.4426,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.9227,
+    25.0589,
+    30.1126,
+    26.4426
+   ],
+   "rankTrend": [
+    13,
+    17,
+    13,
+    16
+   ]
+  },
+  {
+   "id": "10479d2d-bce5-48fb-89b6-37f90415d6bc",
+   "slug": "탐사-올인원-식기세척기-세제-타블렛",
+   "name": "탐사 (올인원 식기세척기 세제 타블렛)",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 25.0215,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.5068,
+    29.2449,
+    27.8173,
+    25.0215
+   ],
+   "rankTrend": [
+    9,
+    12,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "49406376-72aa-4810-a69b-561f153a4b84",
+   "slug": "리큐-진한겔-하이브리드-실내건조",
+   "name": "리큐 진한겔 하이브리드 실내건조",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 23.7585,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1881,
+    17.3605,
+    26.0656,
+    23.7585
+   ],
+   "rankTrend": [
+    38,
+    32,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "c83a86dd-bf92-4bf4-a378-86f37b009d3b",
+   "slug": "costco-2",
+   "name": "Costco",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 23.3921,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7958,
+    25.3379,
+    27.1866,
+    23.3921
+   ],
+   "rankTrend": [
+    17,
+    16,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "b778426c-ba9a-480f-bb0f-9e5ef6969f7e",
+   "slug": "아우라-스모키머스크-자스민",
+   "name": "아우라 스모키머스크 자스민",
+   "rank": 20,
+   "previousRank": 22,
+   "score": 23.2419,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    20.3849,
+    20.5247,
+    20.5463,
+    23.2419
+   ],
+   "rankTrend": [
+    22,
+    25,
+    22,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "캡슐 세제는 **허글리 8IN1**이 가장 자주 추천되고, 해외 제품으로는 **퍼실**과 **커클랜드**가 많이 언급됩니다. 다만 아래 정보는 대부분 가격 비교 블로그나 쇼핑 추천 글에서 나온 것이라 참고용으로 보세요.\n\n**1. 허글리 8IN1 딥 클린 캡슐 (코튼캔디 / 파우더브리즈 향)**\n- 계량 없이 한 알씩 쓰는 100개입 단품부터 200개입 묶음까지 구성이 다양합니다. 8IN1 초고농축 캡슐 타입으로 코튼캔디 향을 제공하며 16,300원에 로켓배송으로 빠르게 받아볼 수 있습니다.\n- 1인 가구는 단품, 빨래가 잦은 다인 가구는 묶음이 맞습니다. 200회 세탁 분량을 경제적인 가격대에 해결해 줍니다.\n\n**2. 퍼실 딥클린 (해외 브랜드)**\n- 유럽 브랜드인 퍼실은 검증된 세탁력으로 신뢰가 높다는 평가가 많습니다. 세척력을 중시하면 고려할 만합니다.\n\n**3. 커클랜드 울트라 클린 캡슐 (코스트코)**\n- 대용량이라 개당 단가가 낮은 편입니다. 커클랜드 울트라 클린 캡슐세제 140개입은 한다나와·에누리 캡슐 1위권으로 소개되었습니다. 다만 캡슐당 단가와 향 선택은 액체보다 좁다는 단점이 있다고 합니다.\n\n**4. 살림백서, 카포드**\n- 국내에서 재구매율이 높은 살림백서와 카포드도 꾸준히 사랑받는 제품들이에요.\n\n**고르는 팁**\n- 편의성을 원하면 캡슐, 세탁량이나 오염도에 따라 양을 조절하고 싶으면 액체가 낫습니다. 정량 사용으로 낭비가 적고, 계량 없이 바로 세탁할 수 있습니다.\n- 캡슐은 세탁기 종류에 따라 넣는 위치가 다를 수 있으니 사용 설명서를 확인하세요.\n- 가격은 자주 바뀌고, 위 목록 중 일부는 쿠팡 파트너스 추천 상품이라 광고가 섞여 있습니다. 구매 전 실제 가격과 리뷰를 직접 확인하는 것이 좋습니다.\n\n원하시면 세탁 횟수나 가구 인원, 선호하는 향을 알려주세요. 그에 맞춰 골라 드릴게요.",
+  "gemini": "캡슐 세탁세제는 무겁게 계량할 필요 없이 빨래와 함께 톡 던져 넣기만 하면 되어 매우 편리하죠. 시중에서 세척력, 향, 가성비 등으로 평이 좋은 인기 캡슐 세제들을 몇 가지 기준으로 추천해 드립니다.\n\n---\n\n### 1. 강력한 세척력과 전통의 강자 (프리미엄 라인)\n*   **퍼실 (Persil) 뉴 디스크 파워 플러스 / 딥클린**\n    *   **특징:** 여러 소비자 테스트와 리뷰 등에서 **최상위권의 강력한 세척력**을 인정받은 대표적인 브랜드입니다. 얼룩 제거 능력이 뛰어나고 찌든 때나 꿉꿉한 냄새 잡기에 탁월합니다.\n    *   **추천 대상:** 빨래에 얼룩이 많거나 확실한 세척력을 우선으로 생각하시는 분.\n\n### 2. 압도적인 가성비와 대용량 (인기 급상승 제품)\n*   **허글리 (Hugly) 8in1 딥 클린 초고농축 캡슐세제 (코튼캔디/파우더브리즈 향 등)**\n    *   **특징:** 최근 오픈마켓과 커뮤니티에서 가장 후기가 많고 인기 있는 제품 중 하나입니다. 100개입 이상의 대용량 구성이 잘 되어 있으면서도 가격이 합리적이고, 향이 오래 지속되는 편입니다.\n*   **맘스럽 / 빌리스 홈 등 국산 초고농축 캡슐 세제**\n    *   **특징:** 4챔버 또는 멀티 기능(세제+유연제+얼룩제거 등)을 탑재하고도 개당 가격이 100원대 이하인 경우가 많아 **가성비 끝판왕**으로 꼽힙니다. \n\n### 3. 향기와 실내 건조에 특화된 제품\n*   **액츠 (Ase's) 실내건조 캡슐세제**\n    *   **특징:** LG생활건강의 대표 브랜드 제품으로, 꿉꿉한 냄새 원인균을 케어해 주어 **자취방이나 베란다 등 실내에서 빨래를 자주 말리는 분들**에게 적합합니다.\n*   **바이에트 페블 / 한수위 허그코튼 등 퍼퓸 캡슐세제**\n    *   **특징:** 세탁 후 섬유유연제를 따로 쓰지 않아도 고급스러운 잔향이 오랫동안 옷에 남아있어, 향기 좋은 빨래를 선호하는 분들에게 평이 좋습니다.\n\n---\n\n💡 **캡슐 세제 구매 & 사용 팁:**\n1.  **세탁기 맨 아래에 먼저 넣기:** 캡슐 세제는 물에 녹는 수용성 필름으로 되어 있습니다. 빨래를 먼저 넣고 위에 얹으면 간혹 캡슐이 옷 사이에 끼어 잘 안 녹을 수 있으니, **빈 세탁조 바닥에 캡슐을 가장 먼저 던져 넣고** 그 위에 빨래를 넣어야 합니다.\n2.  **빨래 양 조절:** 일반적인 캡슐 1개당 보통 3~7kg 표준 빨래 양에 적합합니다. 빨래가 너무 많을 때는 2개를 넣어야 세척력이 유지됩니다.",
+  "chatgpt": "하나만 고르라면 **비트 라벤더 클린 캡슐세제**를 먼저 추천해요. 한국소비자원 비교시험에서 기름·단백질 같은 **일상 오염 세척력이 상대적으로 우수**했어요. ([m.korea.kr](https://m.korea.kr/briefing/policyBriefingView.do?newsId=156774819&pWise=mSub&pWiseSub=C3))\n\n취향이나 빨래 종류에 따라 고르면:\n\n- **가성비 우선:** 커클랜드 시그니춰 울트라 클린 팩세제 — 시험에서 여러 오염 항목이 ‘양호’였고, 4kg 세탁 기준 1회 비용이 최저인 157원으로 조사됐어요. ([edaily.co.kr](https://www.edaily.co.kr/News/Read?newsId=03440726645548960&utm_source=openai))\n- **혈액·잉크 얼룩이 신경 쓰임:** **퍼실 디스크 프로** 또는 **리큐 미니파워캡슐 프레시코튼** — 해당 오염 시험에서 상대적으로 우수했어요. ([m.korea.kr](https://m.korea.kr/briefing/policyBriefingView.do?newsId=156774819&pWise=mSub&pWiseSub=C3))\n- **실내건조 냄새가 고민:** 퍼실 디스크 실내건조 — 제조사 안내상 캡슐 1개는 빨래 7kg까지예요. ([persil.co.kr](https://www.persil.co.kr/products/predosed/discs-indoordry.html))\n\n캡슐은 **세제 투입구가 아니라 세탁조 바닥에 먼저 넣고**, 제품에 적힌 권장 세탁량을 확인하세요. 향에 민감하거나 아기 옷을 주로 빨면 향료·알레르기 유발 가능 성분 표시도 살펴보는 게 좋아요. 참고로 소비자원 시험에서는 피지나 고추 색소에 특별히 우수한 제품은 없었어요. ([m.korea.kr](https://m.korea.kr/briefing/policyBriefingView.do?newsId=156774819&pWise=mSub&pWiseSub=C3))",
+  "google_aio": "한국 기준으로는 [강조 표시 시작] 세척력·용해력 균형이 좋은 퍼실 디스크 캡슐세제\n\n## 목적별 추천 캡슐 세탁세제\n\n- 퍼실 디스크 파워 세탁세제: 얼룩 제거와 상온·냉수 용해 속도, 잔향 만족도가 높은 편이라 세제 계량 없이 한 번에 끝내고 싶을 때 잘 맞습니다. 실사용 후기에서는 향이 오래가고 찌꺼기가 덜 남는다는 평가가 많지만, 정가 기준 단가가 높고 드럼세탁기 문 쪽에 끼는 경우가 있다는 지적도 있습니다.\n\n- 커클랜드 시그니춰 울트라 클린 팩세제: 한국소비자원 비교 기준 1회 세탁 비용이 4kg 157원·7kg 314원으로 가장 저렴한 가성비 축에 들고, 오염 항목 전반에서 무난한 평가를 받았습니다. 코스트코 중심 유통이라 소량 구매나 향 선택지는 제한적일 수 있습니다.\n\n- : 일상 속 기름·단백질 계열 오염 대응과 용해 속도 면에서 상위권으로 꼽히며, 마트·온라인에서 접근성이 좋습니다.\n\n- : 혈액·잉크 같은 특정 오염 항목에서 강점을 보인 제품군으로, 1~2인 가구 소량 세탁 루틴에 비교 대상로 자주 거론됩니다.\n\n## 고를 때 체크할 포인트\n\n- 물 온도·헹굼: 찬물(약 8℃)에서는 캡슐이 녹는 속도가 느려질 수 있으므로 세탁조 안쪽(빨래 아래쪽)에 넣고, 표준 사용량을 지켜 자르거나 짜지 않는 편이 안전합니다.\n\n- 가구 규모·소량 빨래: 빨래를 자주 조금씩 돌리거나 아기 옷 위주라면 캡슐 개수를 조절하기 어렵기 때문에 액체세제와 병행하는 쪽이 나을 수 있습니다.\n\n- 성분·표시 확인: 소비자원 시험 기준 안전성·환경성 적합 여부와 별도로 알레르기 유발 물질 표시 등 상세 항목은 소비자24 비교공감 제2026-13호 _ma4ma8CwKYWnqtsPnL-86AM_36 원문에서 확인하는 것이 정확합니다.\n\n원하시는 조건을 알려주시면 후보를 더 좁혀드릴게요:\n\n- 가구 규모 및 주당 세탁 횟수 (비용 효율 계산용)\n\n- 세탁기 종류 (드럼·통돌이) 및 주로 쓰는 물 온도\n\n- 선호 기준 (실내건조·탈취, 잔향 강도, 민감성 피부 고려 여부)",
+  "naver_aitab": "실내건조용으로는 **카포드 듀얼코어**, **비트 울트라콤팩트**, **퍼실 마이크로 효소 디스크**를 추천해요. 세 제품 모두 일반·드럼 세탁기 겸용이며, 카포드는 항균 효과를 내세우고 퍼실은 라벤더 향이 특징입니다. [1, 2, 3]\n\n### 카포드 듀얼코어 캡슐세제\n- [카포드 듀얼코어 실내건조 캡슐세제 35개입+35개입](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10272644632&tr=aitab)\n\n실내건조용으로 나온 **고농축 리필형**이에요. 무형광증백제와 무파라벤 제품을 찾는다면 고려할 만합니다. [1]\n\n#### 카포드 듀얼코어 브라이트닝/파워플러스 세트\n- [카포드 듀얼코어 캡슐세제 브라이트닝 35개입+파워플러스 35개입,부스터10gx2 증정](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5107921535&tr=aitab)\n\n브라이트닝과 파워플러스 **두 종류를 함께 써보고 싶을 때** 고르기 좋아요. 두 제품 모두 고농축 리필형입니다. [4]\n\n### 비트 캡슐세제\n\n#### 비트 캡슐세제 세트\n- [비트 캡슐세제 울트라콤팩트 실내건조 40입 2개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10324998699&tr=aitab)\n\n**40개입 2개 구성**으로, 한 번에 넉넉히 쟁여두고 싶을 때 살펴볼 만해요. 무형광증백제 제품으로 안내돼 있습니다. [2]\n\n### 피지 모락셀라 빨래쉰내 냄새제거 캡슐 부스터\n- [[증정추가]피지 모락셀라 빨래쉰내 냄새제거 캡슐 부스터 실내건조](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12628405435&tr=aitab)\n\n**세탁 후에도 쉰내가 남는다면** 세제 대신 이 부스터를 고려해 보세요. 일반·드럼 세탁기 겸용이며, 중성세제로 안내돼 있습니다. [5]\n\n### 퍼실 캡슐세제 마이크로 효소 디스크\n- [NEW 퍼실 캡슐세제 마이크로 효소 디스크 26개입 2개 라벤더](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6794730889&tr=aitab)\n\n**라벤더 향**을 선호한다면 퍼실이 잘 맞아요. 26개입 2개 구성으로, 실내건조용으로 안내돼 있습니다. [3]\n\n### 아이러브베베 딥큐 3in1 고농축 캡슐세제\n- [아이러브베베 딥큐 3in1 고농축 캡슐세제 100개 오션브리즈 세탁세제 실내건조 드럼 일반 겸용](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10592315965&tr=aitab)\n\n**100개입 대용량**을 찾는다면 아이러브베베가 잘 맞아요. 오션브리즈 향의 중성세제로, 무형광증백제와 무미세플라스틱 제품으로 안내돼 있습니다. [6]\n\n### CLA 클라 5in1 퍼퓸 캡슐 세탁세제\n-",
+  "naver_briefing": "캡슐 세제는 계량의 번거로움을 줄이고 세정력과 향기를 한 번에 해결할 수 있어 많은 분들이 선호하고 있습니다.\n\n### 캡슐 세제 추천 제품 비교[1] [2]\n\n| 제품명 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 블루워시 | 알러젠 프리 향료 사용, 8배 고농축 올인원, 촉감 유지에 좋음 | 아이 옷 세제, 촉감 유지가 중요한 옷감 사용자 |\n| 잘풀리는집 | 100% 국내 생산, 강력한 세척력 및 99% 탈취력, 화이트 플로럴 향 | 용해력과 세척력, 국내 생산 제품 선호자 |\n| 푸러블 | 7종 효소 함유, 강력한 세정 효과, 은은한 플라워향 | 간편한 사용법을 선호하는 자취생이나 신혼부부 |\n| 워시테라피 | 향과 세탁력 모두 만족, 잔향이 오래감, 4 in 1 | 향이 과하지 않고 오래가는 잔향을 선호하는 분 |\n| 커클랜드 시그니춰 | 가성비 우수, 은은한 FRESH SCENT 향, 6kg 이하 1알 사용 | 세제 값을 줄이고 싶고 은은한 향을 선호하는 분 |\n| 라브아 | 클리닝 부스터 함유, 최대 30일 지속되는 향, 대용량 | 세척력과 오래 지속되는 향을 동시에 원하는 분 |\n\n### 캡슐 세제 선택 시 고려 사항\n\n*   세척력과 향기 중 어떤 것을 더 중요하게 생각하는지에 따라 제품을 선택할 수 있습니다.[4] [7]\n*   대부분의 캡슐 세제는 계량 없이 세탁조 바닥에 먼저 넣고 세탁물을 넣는 방식으로 사용합니다.[3] [5]\n*   제품에 따라 알러젠 프리 향료 사용 여부, 국내 생산 여부, 그리고 세탁 후 잔향 지속력 등이 특징으로 언급됩니다.[1] [2]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "consumer.go.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 8
+   },
+   {
+    "domain": "alivingtime.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "heycomeon.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "gsshop.com",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "isafe.go.kr",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "emart.ssg.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "072sales.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "heycomeon.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

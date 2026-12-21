@@ -1,0 +1,727 @@
+{
+ "key": "products-electronics-wearables",
+ "name": "웨어러블 및 스마트워치",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "스마트워치 추천해 줘",
+ "questionSlug": "electronics-wearables-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "14f2a121-afcf-4016-a7a5-bbead536db8e",
+   "slug": "samsung-galaxy-ring-2",
+   "name": "Samsung Galaxy Ring",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 80.4637,
+   "mentionRate": 0.1833,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    80.2149,
+    79.1372,
+    78.7573,
+    80.4637
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "a7c1931f-cbf4-4211-a661-c37916738866",
+   "slug": "삼성-갤럭시핏-3-galaxy-fit-3",
+   "name": "삼성 갤럭시핏 3 (Galaxy Fit 3)",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 74.7082,
+   "mentionRate": 0.225,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.1,
+    "gemini": 0.3,
+    "google_aio": 0.25,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    71.4254,
+    74.1579,
+    76.0286,
+    74.7082
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "2ed115bf-1bc0-4726-8367-6cc4d9a9eed0",
+   "slug": "가민-포러너-garmin-forerunner-165",
+   "name": "가민 포러너 (Garmin Forerunner 165)",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 65.9922,
+   "mentionRate": 0.2,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.35,
+    "google_aio": 0.2,
+    "naver_aitab": 0.35
+   },
+   "trend": [
+    60.0682,
+    57.1782,
+    62.9069,
+    65.9922
+   ],
+   "rankTrend": [
+    4,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "35f184a4-4e0f-4b1e-90b3-8fc4529ad2d4",
+   "slug": "가민-어프로치-s50",
+   "name": "가민 어프로치 S50",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 60.8854,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    59.1336,
+    65.4421,
+    67.9805,
+    60.8854
+   ],
+   "rankTrend": [
+    5,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "75b45f3c-11f9-42a8-b35c-ea08a6159069",
+   "slug": "garmin-forerunner-265-2",
+   "name": "Garmin Forerunner 265",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 59.9485,
+   "mentionRate": 0.1833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0.35
+   },
+   "trend": [
+    65.8332,
+    60.2799,
+    59.0321,
+    59.9485
+   ],
+   "rankTrend": [
+    3,
+    4,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "1ec5ab9e-f552-413d-9a3d-843edafc9a37",
+   "slug": "xiaomi-smart-band-11-regular-model",
+   "name": "Xiaomi Smart Band 11",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 53.5084,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    46.4118,
+    52.9875,
+    57.9652,
+    53.5084
+   ],
+   "rankTrend": [
+    12,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "b52883be-af1e-4117-aa7d-f265a6b0c326",
+   "slug": "오우라링",
+   "name": "오우라링",
+   "rank": 7,
+   "previousRank": 12,
+   "score": 52.3153,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.9641,
+    34.7851,
+    43.6096,
+    52.3153
+   ],
+   "rankTrend": [
+    22,
+    16,
+    12,
+    7
+   ]
+  },
+  {
+   "id": "97ba94e5-e8b2-4980-9bb2-ce76267116c4",
+   "slug": "garmin-approach-s72",
+   "name": "Garmin Approach S72",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 49.5966,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.25,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    49.675,
+    50.6756,
+    51.7986,
+    49.5966
+   ],
+   "rankTrend": [
+    9,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "df3570a8-2466-4021-afe7-aa3d855cb56c",
+   "slug": "samsung-galaxy-watch9",
+   "name": "Samsung Galaxy Watch9",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 49.2851,
+   "mentionRate": 0.15,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0.2,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    55.9811,
+    52.7825,
+    56.1219,
+    49.2851
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "46c5da56-a166-454f-b929-6065549ed3c3",
+   "slug": "apple-watch-se-3",
+   "name": "Apple Watch SE 3",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 48.751,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.3,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.7237,
+    44.6373,
+    49.9621,
+    48.751
+   ],
+   "rankTrend": [
+    7,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "e449405f-e29e-4908-9515-d9c86950af7a",
+   "slug": "애플-워치",
+   "name": "애플 워치",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 41.694,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.3,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.0649,
+    37.8976,
+    43.8435,
+    41.694
+   ],
+   "rankTrend": [
+    8,
+    14,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "f99985c7-44eb-4232-afad-e3cc1eb268e9",
+   "slug": "xiaomi-smart-band-11-active",
+   "name": "Xiaomi Smart Band 11 Active",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 40.7355,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    44.3492,
+    42.3455,
+    41.0337,
+    40.7355
+   ],
+   "rankTrend": [
+    14,
+    12,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "f69974e7-5c38-4068-a56a-6e9cea9842ba",
+   "slug": "oura-ring-5-2",
+   "name": "Oura Ring 5",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 40.0479,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    47.5551,
+    42.1522,
+    38.8322,
+    40.0479
+   ],
+   "rankTrend": [
+    11,
+    13,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "85e5dc35-72a0-45f2-92a9-f0f9c647ba90",
+   "slug": "가민-어프로치-s70",
+   "name": "가민 어프로치 S70",
+   "rank": 14,
+   "previousRank": 10,
+   "score": 38.4631,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.4386,
+    44.1747,
+    44.1747,
+    38.4631
+   ],
+   "rankTrend": [
+    13,
+    11,
+    10,
+    14
+   ]
+  },
+  {
+   "id": "05695644-7c39-45e1-8b91-2a169850e3f9",
+   "slug": "샤오미-미밴드-시리즈",
+   "name": "샤오미 미밴드 시리즈",
+   "rank": 15,
+   "previousRank": 18,
+   "score": 33.0576,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.1,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.2407,
+    33.0576,
+    29.9832,
+    33.0576
+   ],
+   "rankTrend": [
+    18,
+    17,
+    18,
+    15
+   ]
+  },
+  {
+   "id": "49d28127-caa8-427f-8b0e-760092a644ca",
+   "slug": "가민-approach-시리즈",
+   "name": "가민 Approach 시리즈",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 30.9196,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.15,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.968,
+    14.5,
+    32.25,
+    30.9196
+   ],
+   "rankTrend": [
+    37,
+    42,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "5900e3fa-8c2a-4b0f-a97a-9eb2bbe5b556",
+   "slug": "garmin-2",
+   "name": "Garmin",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 30.4169,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8,
+    29.8228,
+    31.8426,
+    30.4169
+   ],
+   "rankTrend": [
+    69,
+    19,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "f846d691-93cf-4949-b785-9a1449a8c92b",
+   "slug": "garmin-forerunner-570-2",
+   "name": "Garmin Forerunner 570",
+   "rank": 18,
+   "previousRank": 25,
+   "score": 29.3254,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.15,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    25.6897,
+    23.404,
+    25.4959,
+    29.3254
+   ],
+   "rankTrend": [
+    23,
+    26,
+    25,
+    18
+   ]
+  },
+  {
+   "id": "02c1ff77-ad0c-4183-af0b-cb430c5f6ea2",
+   "slug": "samsung-galaxy-watch-series",
+   "name": "Samsung Galaxy Watch series",
+   "rank": 19,
+   "previousRank": 29,
+   "score": 28.9099,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.05,
+    "gemini": 0.3,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.121,
+    4.9936,
+    21.2408,
+    28.9099
+   ],
+   "rankTrend": [
+    126,
+    88,
+    29,
+    19
+   ]
+  },
+  {
+   "id": "d5f6018a-a70f-4895-87c6-423116f0da39",
+   "slug": "coros-pace-3",
+   "name": "Coros PACE 3",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 28.6582,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.3971,
+    24.7141,
+    27.3089,
+    28.6582
+   ],
+   "rankTrend": [
+    26,
+    22,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "아이폰인지 안드로이드인지, 예산이 어느 정도인지, 주로 어떤 용도로 쓸지에 따라 고르는 게 가장 정확합니다. 2026년 기준으로 상황별 추천을 정리하면 다음과 같습니다.\n\n**1. 아이폰 사용자**\n- 기본: 애플워치 시리즈 11. 예산을 아끼면 SE 3, 아웃도어 활동이 많으면 울트라 3를 고려할 수 있습니다.\n\n**2. 갤럭시(안드로이드) 사용자**\n- 기본: 갤럭시워치8 또는 8 클래식. 체성분 측정, 수면 코칭 등 건강 기능이 풀세트로 들어 있습니다.\n- 입문용: 갤럭시워치 FE. Wear OS, 삼성헬스, ECG, 삼성페이 등이 들어 있어 가성비가 좋다는 평가입니다.\n\n**3. 운동·러닝·등산 중심**\n- 가민 계열이 가장 많이 추천됩니다. 아마추어 마라토너들 사이에서 가장 많이 언급되는 시계가 가민이라는 평가가 있습니다.\n- 가민 비보액티브 시리즈는 전문적인 트레이닝 부하 분석과 다양한 스포츠 앱을 원할 때 강점이 있습니다.\n- 배터리를 오래 써야 하면 1~2주씩 가는 배터리를 가진 운동 특화형도 선택지입니다.\n\n**4. 저렴하게 시작하고 싶을 때 (10만 원 이하)**\n- 샤오미 미밴드·레드미 워치 계열 등 스마트밴드류가 있습니다. 최소 비용으로 맛보기 좋은 제품군으로 분류됩니다.\n- 다만 이 가격대 제품은 통화나 결제 기능이 제한적인 경우가 많으니 구매 전에 확인하세요.\n\n**5. 부모님 건강 관리용**\n- 혈당이나 통화 기능을 원하면 시니어용 제품을 따로 보는 게 좋습니다. 한 가이드는 부모님 건강 관리(혈당/통화)를 위한 시니어 전용 워치를 별도로 분류하고 있습니다.\n\n**참고 사항**\n- 출처마다 제품 라인업과 가격이 조금씩 다르고, 일부 글은 이전 세대 모델을 기준으로 하고 있습니다. 구매 직전에는 공식 쇼핑몰에서 최신 모델과 가격을 한 번 더 확인하시는 것이 좋습니다.\n- 갤럭시 신제품 출시 시기는 기사마다 예상이 다르므로, 신제품을 기다릴지 지금 살지는 출시 일정을 확인한 뒤 결정하세요.\n\n원하시는 기기(아이폰/갤럭시)와 예산, 주된 용도(운동, 건강 관리, 일상 알림 등)를 알려주시면 기종을 더 좁혀 드릴게요.",
+  "gemini": "스마트워치는 **‘어떤 스마트폰(아이폰 vs 갤럭시)을 쓰는지’**와 **‘어떤 목적으로 주로 쓰는지(가성비·운동·일상연동)’**에 따라 선택해야 실패 확률이 없습니다. \n\n현재 가장 인기 있고 추천할 만한 제품들을 용도별로 정리해 드릴게요.\n\n---\n\n### 1. 아이폰 사용자 (Apple Ecosystem)\n* **입문 및 가성비 픽: 애플워치 SE (SE 3 등 최신 시리즈)**\n  * **특징:** 애플워치의 핵심 기능(알림, 피트니스, 통화 등)을 알차게 담은 가성비 모델입니다. \n  * **추천 대상:** 아이폰을 쓰는데 비싼 고가형 모델까지는 필요 없고, 정석적인 애플워치 경험을 하고 싶은 분\n* **정석 및 건강관리 픽: 애플워치 시리즈 (최신 시리즈 11 또는 12)**\n  * **특징:** 베젤이 얇고 화면이 시원하며, 다양한 고급 건강 측정 기능과 AOD(올웨이즈 온 디스플레이)를 완벽하게 지원합니다.\n  * **추천 대상:** 화면 밝기나 디자인, 최첨단 건강 센서 등 완성도 높은 스마트워치를 원하시는 분\n\n### 2. 갤럭시 및 안드로이드 사용자 (Android Ecosystem)\n* **만능형 메인 픽: 갤럭시워치 시리즈 (갤럭시워치 8 또는 갤럭시워치 9)**\n  * **특징:** 안드로이드 스마트폰과 최고의 연동성을 보여줍니다. 카카오톡 답장, 전화 통화, 정교한 수면 및 체성분/건강 측정 기능이 강점입니다.\n  * **추천 대상:** 갤럭시 스마트폰을 사용하며, 알림 확인뿐만 아니라 워치에서 직접 답장을 보내거나 적극적으로 건강 관리를 하고 싶으신 분\n\n### 3. 매일 충전하기 귀찮고 가성비를 챙기고 싶을 때 (실속형)\n* **입문·운동 트래커 픽: 샤오미 스마트 밴드 (최신 미밴드 시리즈) 또는 갤럭시 핏 3**\n  * **특징:** 가격이 5~7만 원대로 매우 저렴하며, 한 번 충전하면 **배터리가 1~2주 이상** 갑니다. 가벼워서 차고 자도 수면 측정할 때 이질감이 없습니다.\n  * **추천 대상:** 알림, 걸음 수, 수면 측정 등 꼭 필요한 기능만 있으면 되고, 매일 충전하는 번거로움을 싫어하시는 분\n* **대화면 가성비 픽: 어메이즈핏 빕 시리즈 또는 레드미 워치 시리즈**\n  * **특징:** 10만 원대 전후의 가격이면서도 화면이 크고 깔끔하며, 통화 기능과 긴 배터리 타임을 동시에 챙긴 가성비 워치입니다.\n\n### 4. 전문적인 운동·러닝 마니아\n* **러닝/아웃도어 픽: 가민 (Garmin) 포러너 시리즈 (예: 포러너 165 또는 상위 기종)**\n  * **특징:** 스마트워치 기능보다는 **운동(특히 러닝, 마라톤, 자전거) 기록과 GPS 정확도, 압도적인 배터리(최소 수일~수주)**에 올인한 전문 스포츠 워치입니다.\n  * **추천 대상:** 본격적으로 조깅, 마라톤, 등산 등을 즐기며 체계적인 기록을 남기고 싶은 분\n\n---\n\n💡 **요약 가이드**\n* **아이폰 유저**라면 ➡️ **애플워치 SE** 또는 **시리즈**\n* **갤럭시 유저**라면 ➡️ **갤럭시워치**\n* *",
+  "chatgpt": "스마트워치는 **휴대폰 기종부터** 보는 게 좋아요.\n\n- **아이폰 사용**: **Apple Watch SE 3** — 입문·일상용으로 무난하고, 애플 공식가는 **36만 9천 원부터**예요. 건강·디스플레이 기능을 더 원하면 **Series 12(59만 9천 원부터)**를 보세요. ([apple.com](https://www.apple.com/kr/shop/buy-watch))\n- **안드로이드 사용**: **Galaxy Watch9** — 갤럭시와 함께 쓰기 편한 선택지예요. 삼성 공식몰 기준 **44mm 블루투스 모델은 53만 9천 원**으로 안내돼 있어요. ([samsung.com](https://www.samsung.com/sec/watches/all-watches//?utm_source=openai))\n- **야외활동·험한 환경 위주**: **Galaxy Watch Ultra2**도 후보예요. 다만 일상용으로는 가격과 크기가 부담스러울 수 있어요. ([samsung.com](https://www.samsung.com/sec/watches/))\n\n**하나만 고르라면:** 아이폰은 SE 3, 갤럭시는 Watch9부터 추천해요. 쓰는 휴대폰이 아이폰인지 갤럭시인지, 예산이 얼마인지 알려주시면 크기까지 좁혀드릴게요.",
+  "google_aio": "스마트워치는 [강조 표시 시작] 쓰고 있는 스마트폰(아이폰·갤럭시) [강조 표시 끝] , 충전 주기, 폰 없이 운동하는지에 따라 만족도가 크게 갈립니다\n\n## 폰 연동·생활 편의 중심\n\n- : 아이폰 사용자라면 알림, 결제, 앱 연동이 가장 매끄러운 입문형 선택지로 꼽힙니다.\n\n- : 갤럭시 스마트폰과 함께 쓸 때 생태계 연동과 일상 기능이 무난하게 맞물리는 모델로 추천됩니다.\n\n## 가성비·배터리 중심\n\n- : 잦은 충전 스트레스를 줄이고 싶은 사람에게 거론되는 가성비 워치입니다.\n\n- : 스마트폰 기종을 자주 바꾸거나 부담 없는 가격대로 기본기를 챙기려는 경우에 후보로 오릅니다.\n\n- : 워치보다 가볍게 차고 자거나 부담 없이 트래킹하려는 쪽에 맞습니다.\n\n## 러닝·운동 기록 중심\n\n- : 운동 데이터와 GPS 기록을 중심으로 보는 사용자에게 자주 추천되는 모델입니다. (여성용 라인업이나 다른 스포츠 모델은 Garmin 한국 여성용 스마트워치 페이지 _KbEma9uTDebs5NoPxKaYiA4_37 에서도 비교할 수 있습니다.)\n\n## 고르기 전 체크포인트\n\n- 아이폰 vs 안드로이드: 워치 OS 기반 모델은 폰 호환성 제약이 크므로 먼저 맞추는 편이 안전합니다.\n\n- 충전 빈도: 매일~이틀 간격 충전을 감수할지, 일주일 이상 가는 배터리를 우선할지 정하세요.\n\n- 구매 가이드 비교: 모델별 세부 스펙이나 최신 라인업 정리는 노써치 스마트워치 가이드 _KbEma9uTDebs5NoPxKaYiA4_38 나 브런치 가성비 스마트워치 추천 글 _KbEma9uTDebs5NoPxKaYiA4_39 을 함께 참고해 보세요.\n\n용도별 선택 기준과 추천 모델을 영상으로 한눈에 비교하고 싶다면 아래 가이드를 확인해 보세요:\n\n더 딱 맞는 1~2개 모델로 좁히려면 아래를 알려주세요.\n\n- 사용 중인 스마트폰 (아이폰·갤럭시 등)\n\n- 예산대와 선호 디자인 (둥근 시계형·사각형·밴드형)\n\n- 핵심 용도 (알림/결제, 수면·건강, 러닝/등산, 긴 배터리)",
+  "naver_aitab": "10만 ~ 40만 원대에서는 **갤럭시 워치8**, **갤럭시 워치 FE**, **레드미 워치 6 액티브**를 추천해요. 갤럭시 워치8은 건강관리 기능이 다양하고, 워치 FE는 운동 기록에 초점을 두기 좋으며, 레드미 워치 6 액티브는 큰 화면과 가벼운 무게가 특징입니다. [1, 2, 3]\n\n### 삼성 갤럭시 워치8\n- [삼성전자 갤럭시 워치8 40mm LTE 스마트워치](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12684708112&tr=aitab)\n\n심박수와 혈압, 혈중 산소포화도, 심전도, 체온을 측정할 수 있어요. **안드로이드 11 이상**과 호환되며, 상품명에는 LTE로 표시돼 있지만 상세 사양에는 블루투스로 기재돼 있어 구매 전 통신 방식과 호환 기종을 확인하는 편이 좋아요. [1]\n\n### 삼성 갤럭시 워치 FE\n- [[국내정품] (새상품, 리퍼X) 삼성 갤럭시 워치 FE 40mm 블루 피트니스 런닝 스마트워치](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12930896790&tr=aitab)\n\n**보행 수 측정과 심전도**를 지원해 운동 기록을 남기려는 분에게 잘 맞아요. 안드로이드 11 이상과 호환되며, 사파이어 전면 유리를 사용합니다. [2]\n\n### 샤오미 레드미 워치 6 액티브\n- [샤오미 레드미 워치 6 액티브 만보기 러닝 런닝 운동 스포츠 시계](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12286683490&tr=aitab)\n\n**1.85인치 화면에 26g**으로, 큰 화면을 선호하면서 가벼운 시계를 찾는 분에게 잘 맞아요. 구매 후기에서는 화면이 크고 내장 기능도 쓸 만하다는 평가가 있습니다. [3, 4]\n\n### 그 외 추천 스마트워치\n- [어메이즈핏 빕6 스마트워치](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11762949125&tr=aitab)\n- [[가민] 포러너 165 뮤직 GPS 스마트워치 43mm (블랙/슬레이트)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13821300288&tr=aitab)\n- [샤오미 레드미 스마트워치 6 정발 한국판](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13640246489&tr=aitab)\n\n**어메이즈핏 빕6**는 안드로이드와 아이폰 모두에 호환되고, 수영과 스키 등 다양한 운동을 지원해요. **가민 포러너 165 뮤직**은 음악 스트리밍과 긴급 구조 요청을 지원합니다. **레드미 스마트워치 6**는 안드로이드와 아이폰에 호환되며, 상품 사양에 최대 사용 시간이 168시간으로 표시돼 있어요. [5, 6, 7]\n\n주로 어떤 용도(운동, 건강 관리, 알림 확인)로 사용하실 예정인가요? 사",
+  "naver_briefing": "스마트워치 추천은 사용 목적(러닝, 가성비, 아웃도어 등)에 따라 적합한 모델이 다르므로, 필요하신 용도를 고려하여 선택하시는 것이 좋습니다.\n\n### 러닝 및 아웃도어 활동용 스마트워치 추천[1] [4]\n러닝이나 아웃도어 활동에 중점을 둔다면, GPS 기능이 탑재되어 있고 배터리 성능이 좋은 모델들이 추천됩니다.\n\n*   Garmin Forerunner 265는 GenRank.com 순위에서 높은 점수를 받았으며 러닝용으로 추천됩니다.[1]\n*   갤럭시 워치 울트라2는 최대 5,000니트의 밝기를 지원하여 야외 시인성이 뛰어나며, 10.7mm의 슬림한 두께가 장점입니다.[4]\n*   샤오미 레드미 워치 6 라이트는 내장 GNSS를 활용하여 스마트폰 없이도 이동 경로를 기록할 수 있으며, 최대 18일까지 사용 가능한 배터리 수명을 가집니다.[6]\n\n### 가성비 및 일상 사용용 스마트워치 추천[2] [3]\n예산이 제한적이거나 일상적인 알림 확인 및 운동 기록이 주 목적이라면 가성비 모델을 고려해볼 수 있습니다.\n\n*   샤오미 스마트밴드 9나 어메이즈핏 Bip 5 등은 3만 원에서 13만 원대 가격대로 수면 측정, 심박수 체크 등 필수 기능을 제공합니다.[2]\n*   블라우풍트 스마트워치는 79,900원대의 가격으로 블루투스 통화 기능과 가벼운 무게가 장점이며, 운동 입문자나 선물용으로 적합합니다.[3]\n*   샤오미 레드미 워치 6 라이트는 49.7mm AMOLED 디스플레이를 갖추고 있으며, 퀵 릴리즈 방식으로 스트랩 교체가 용이합니다.[6]\n\n### 주요 스마트워치 비교[4] [9]\n프리미엄급 모델을 비교할 때는 사용자의 스마트폰 기종과 선호하는 기능이 중요합니다.\n\n| 구분 | 갤럭시 워치 울트라2 | 애플워치 울트라4 |\n| :--- | :--- | :--- |\n| 국내 출고가 | 969,100원 | 1,249,000원\\~ |\n| 주요 장점 | 최대 5,000니트 밝기, 슬림한 두께 | 넓은 정보량 표시, 긴 GPS 추적 시간 |\n| 추천 대상 | 갤럭시폰 사용자, 야외 활동 선호자 | 아이폰 사용자, 장거리 러닝 선호자 |\n\n*   갤럭시 워치 울트라2는 갤럭시 스마트폰 사용자에게 적합하며, 10.7mm의 두께로 일상 착용감이 좋습니다.[4]\n*   애플워치 울트라4는 아이폰 사용자에게 적합하며, 넓은 화면으로 다양한 운동 데이터를 한눈에 볼 수 있습니다.[4]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "medicaldaily.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "garmin.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "it-picks-kr.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "runneron.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 5
+   },
+   {
+    "domain": "11st.co.kr",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "apple.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "garmin.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "beboivn.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "medicaldaily.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "runneron.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

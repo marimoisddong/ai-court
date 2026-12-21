@@ -1,0 +1,710 @@
+{
+ "key": "products-electronics-gaming",
+ "name": "게이밍 하드웨어",
+ "group": "전자기기 및 가젯",
+ "root": "제품",
+ "question": "게이밍 모니터 추천해 줘",
+ "questionSlug": "electronics-gaming-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "54d8baf8-8e4b-4038-a91a-97c414760f69",
+   "slug": "amd-ryzen-7-9800x3d-2",
+   "name": "AMD Ryzen 7 9800X3D",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 86.3674,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    83.1682,
+    87.5916,
+    89.2129,
+    86.3674
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "fa3942b9-8c0a-4f5c-b772-af45fc0e1d37",
+   "slug": "switch-2",
+   "name": "Switch 2",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 65.7088,
+   "mentionRate": 0.1333,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    55.6065,
+    60.75,
+    60.2294,
+    65.7088
+   ],
+   "rankTrend": [
+    4,
+    2,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "81298fbc-f6d4-4a65-bb7c-c5817be76588",
+   "slug": "steam-deck-oled",
+   "name": "Steam Deck OLED",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 63.4155,
+   "mentionRate": 0.15,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.25,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    58.0194,
+    56.2944,
+    60.8688,
+    63.4155
+   ],
+   "rankTrend": [
+    2,
+    5,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "99f41ecc-5b8e-4033-97ab-62e7193a2188",
+   "slug": "rtx-5060",
+   "name": "RTX 5060",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 59.9763,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    54.0149,
+    60.447,
+    59.0859,
+    59.9763
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "a6dc8c9c-d6c8-4d18-9991-56b99b1b6a58",
+   "slug": "amd-radeon-rx-9060-xt-16gb-2",
+   "name": "AMD Radeon RX 9060 XT 16GB",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 57.3124,
+   "mentionRate": 0.1333,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.1,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    57.4498,
+    60.6118,
+    54.4899,
+    57.3124
+   ],
+   "rankTrend": [
+    3,
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "cfaa8673-bc15-4bac-8285-a7625c913231",
+   "slug": "asus-rog-xbox-ally-x",
+   "name": "ASUS ROG Xbox Ally X",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 56.899,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.2,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.4735,
+    45.7088,
+    50.649,
+    56.899
+   ],
+   "rankTrend": [
+    8,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "054c4dbb-ec51-4dde-81b4-af82a46186ad",
+   "slug": "rx-9070",
+   "name": "RX 9070",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 42.7403,
+   "mentionRate": 0.1083,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.15,
+    "claude": 0.15,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.3844,
+    43.3473,
+    42.7403,
+    42.7403
+   ],
+   "rankTrend": [
+    12,
+    8,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "b78aa416-7b6c-4e0e-8020-14f049f48ccf",
+   "slug": "플레이스테이션-5",
+   "name": "플레이스테이션 5",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 41.1365,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    34.0224,
+    33.3749,
+    41.174,
+    41.1365
+   ],
+   "rankTrend": [
+    14,
+    13,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "0aac233e-1ad7-4e75-b7b3-5bceef764cd1",
+   "slug": "amd-ryzen-7-9850x3d",
+   "name": "AMD Ryzen 7 9850X3D",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 37.0155,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    37.5404,
+    37.8903,
+    37.0155,
+    37.0155
+   ],
+   "rankTrend": [
+    11,
+    10,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "3b03f34a-5742-4581-9375-24535f5cb102",
+   "slug": "rx-9060-xt-8gb",
+   "name": "RX 9060 XT 8GB",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 36.0893,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.15,
+    "gemini": 0.1,
+    "google_aio": 0.15,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    39.5719,
+    42.1372,
+    39.8101,
+    36.0893
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "3f21a95e-e39e-4867-8a21-07792a8aef0e",
+   "slug": "라이젠5-9600x",
+   "name": "라이젠5 9600X",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 33.7644,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    44.5686,
+    34.7671,
+    39.097,
+    33.7644
+   ],
+   "rankTrend": [
+    7,
+    11,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "318e2251-078a-4ccf-83e4-4ecb75b14fc6",
+   "slug": "amd-라이젠-7-7800x3d",
+   "name": "AMD 라이젠 7 7800X3D",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 32.9482,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    49.7484,
+    45.9242,
+    34.7782,
+    32.9482
+   ],
+   "rankTrend": [
+    6,
+    6,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "7ded42b5-6bab-454e-aed8-f5f8d4f721df",
+   "slug": "rog-xbox-ally",
+   "name": "ROG Xbox Ally",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 29.5397,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.5996,
+    33.709,
+    34.6367,
+    29.5397
+   ],
+   "rankTrend": [
+    13,
+    12,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "e1684e78-3f0c-443c-bcca-f0c5fa6340d0",
+   "slug": "amd-radeon-rx-9070-xt-2",
+   "name": "AMD Radeon RX 9070 XT",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 28.4984,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.1565,
+    27.382,
+    31.6411,
+    28.4984
+   ],
+   "rankTrend": [
+    15,
+    15,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "30c5fad0-47cb-4c90-a686-283029079498",
+   "slug": "rtx-5050",
+   "name": "RTX 5050",
+   "rank": 15,
+   "previousRank": 19,
+   "score": 25.1019,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0779,
+    16.6202,
+    19.5852,
+    25.1019
+   ],
+   "rankTrend": [
+    25,
+    20,
+    19,
+    15
+   ]
+  },
+  {
+   "id": "677d3c56-f3ed-4bcf-a9a9-84f2b11d721a",
+   "slug": "lg-g6-27g610a",
+   "name": "LG G6 27G610A",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 24.9529,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.61,
+    15.8578,
+    27.8578,
+    24.9529
+   ],
+   "rankTrend": [
+    23,
+    22,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "99de66f7-ab91-4c01-92a4-cc434ef46c6a",
+   "slug": "lenovo-legion-go-s",
+   "name": "Lenovo Legion Go S",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 24.4078,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6279,
+    20.8187,
+    24.4078,
+    24.4078
+   ],
+   "rankTrend": [
+    24,
+    16,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "8d334e48-5d48-4f69-840a-9e7683666033",
+   "slug": "nintendo-switch-2",
+   "name": "Nintendo Switch",
+   "rank": 18,
+   "previousRank": 15,
+   "score": 23.0745,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.2172,
+    31.1327,
+    27.899,
+    23.0745
+   ],
+   "rankTrend": [
+    10,
+    14,
+    15,
+    18
+   ]
+  },
+  {
+   "id": "1e46a6db-04af-455b-b07d-60534ef87247",
+   "slug": "코어-ultra-7-270k-plus",
+   "name": "코어 Ultra 7 270K Plus",
+   "rank": 19,
+   "previousRank": 20,
+   "score": 22.7444,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.15,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    20.6435,
+    14.9327,
+    19.371,
+    22.7444
+   ],
+   "rankTrend": [
+    18,
+    23,
+    20,
+    19
+   ]
+  },
+  {
+   "id": "b9636699-1f86-4ca4-9672-6c8b4c93309b",
+   "slug": "ryzen-9-9950x3d-2",
+   "name": "Ryzen 9 9950X3D",
+   "rank": 20,
+   "previousRank": 25,
+   "score": 19.3282,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.1726,
+    14.0396,
+    16.62,
+    19.3282
+   ],
+   "rankTrend": [
+    21,
+    26,
+    25,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "2026년 기준 추천을 예산과 용도별로 정리했습니다. 가격은 시기에 따라 자주 바뀌니 구매 전에 확인하세요.\n\n**1. 입문·가성비 (10만 원대 이하)**\n- **디엑스 FHD 180Hz (DX24F165):** 9만 원대 로켓배송 180Hz 초고속 패널로, 가성비 서브 모니터나 FPS 입문용으로 많이 언급됩니다.\n- **한성컴퓨터 24인치 144Hz IPS (TFG24F14P2):** 화사한 화이트 컬러와 베젤리스 외관을 갖춘 11만 원대 실속형 모니터입니다.\n\n**2. FPS·경쟁형 게임 중심 (15만~20만 원대)**\n- **한성컴퓨터 Fast IPS 240Hz:** 한 리뷰는 15만 원 안쪽 FPS용이라면 한성컴퓨터 FHD Fast IPS 240Hz(144,000원)를 꼽았습니다.\n- **인터픽셀 FHD 300Hz FAST VA (IP2580):** 20만 원대 가격으로 300Hz 초고주사율과 무결점 보증을 동시에 챙긴 62cm FAST VA 모니터입니다.\n- **KTC 25M1 (400Hz, 해외 기준):** PC Gamer는 400 Hz 주사율과 합리적인 가격 덕분에 최고의 경쟁형 게이밍 모니터로 평가했습니다.\n\n**3. 27인치 QHD 균형형 (1440p)**\n- **삼성 오디세이 G5:** 위 리뷰에서 QHD 화질이 우선이라면 고를 만한 모델로 언급됩니다.\n- **ASUS ROG Strix XG27ACS (해외 기준):** 1440p 180Hz 패널로, Best value 1440p로 꼽혔습니다. 미국 기준 $229입니다.\n\n**4. 프리미엄·OLED (고급 사양)**\n- **ASUS ROG Swift OLED PG32UCDM Gen3 (해외 기준):** RTINGS는 가장 좋은 게이밍 모니터로 평가했습니다. 다만 콘솔 호환성이 제한적이라는 단점이 있습니다.\n- **MSI MPG 322UR X24 QD-OLED (해외 기준):** PC Gamer는 최고의 게이밍 모니터로 골랐습니다.\n\n**5. 울트라와이드 (몰입형)**\n- **Alienware AW3425DWM (해외 기준):** 34인치 3440×1440 곡면 모델로, 미국 Dell 기준 $349.99입니다.\n\n**선택 팁**\n- 해외 리뷰의 상당수는 미국 시장 가격과 재고 기준이라 국내 구매 시 가격과 재고가 다를 수 있습니다.\n- 국내 추천 글 중 일부는 쿠팡 파트너스 링크가 포함되어 있어 참고 시 감안하세요.\n- 일반적으로 IPS는 가성비와 색감의 균형이 좋고, OLED는 화질이 뛰어나지만 가격이 높고 번인 관리가 필요합니다.\n\n예산, 주로 하는 게임 장르(FPS, 롤, RPG 등), 원하는 해상도(FHD/QHD/4K)와 PS5 연결 여부를 알려주시면 하나로 좁혀서 추천해 드릴게요.",
+  "gemini": "게이밍 모니터는 **주사율(Hz), 해상도, 패널 종류, 그리고 본인의 그래픽카드 사양**에 맞춰 선택하는 것이 가장 중요합니다. 예산과 용도별로 가장 평이 좋고 인기 있는 제품들을 정리해 드립니다.\n\n---\n\n### 1. 가성비 & 입문용 (FHD / 24~27인치)\n*주로 롤(LoL), 오버워치, 발로란트 같은 가벼운 게임 위주로 즐기거나 예산을 아끼고 싶을 때 추천합니다.*\n\n* **LG전자 울트라기어 24GS60F**\n  * **핵심 스펙:** 24인치 / FHD / IPS 패널 / 180Hz / 응답속도 1ms(GTG)\n  * **특징:** FPS/AOS 게임용으로 가장 선호되는 24인치 크기입니다. IPS 패널이면서도 TN 패널급의 빠른 응답 속도를 보여주어 잔상 없이 부드러운 화면을 제공합니다. 대기업 A/S까지 챙긴 베스트셀러 모델입니다.\n* **에이서 니트로 KG240Y M5** (또는 동급 중소기업 180Hz 모델)\n  * **핵심 스펙:** 24인치 / FHD / IPS / 180Hz / 1ms\n  * **특징:** 10만 원대 초반의 압도적인 가성비를 자랑합니다. 오직 사양과 가격 경쟁력에 집중하여 서브 모니터나 예산이 빠듯한 학생 게이머에게 최고의 선택입니다.\n\n---\n\n### 2. 표준 및 밸런스형 (QHD / 27인치) — **★가장 추천**\n*현재 게이밍 모니터 시장의 대세 표준입니다. 배틀그라운드, 스팀 패키지 게임 등을 선명한 화질로 즐기고 싶고, RTX 4060 / 4070(또는 신형 라인업) 이상의 그래픽카드를 쓰신다면 QHD가 진리입니다.*\n\n* **알파스캔 AOC Q27G40E (또는 Q27G40HE)**\n  * **핵심 스펙:** 27인치 / QHD / Fast IPS / 180Hz~200Hz / 1ms\n  * **특징:** 20만 원대 중반 가격에 QHD 해상도와 고주사율을 모두 잡은 대표 가성비 제품입니다. 화질과 주사율 밸런스가 매우 뛰어납니다.\n* **MSI MAG 275QF E20** (또는 크로스오버 27QAW995)\n  * **핵심 스펙:** 27인치 / QHD / Rapid IPS / 200Hz\n  * **특징:** 부담 없는 20만 원대 초중반 가격에 200Hz 고주사율을 지원하여 가성비 QHD 입문용으로 평이 매우 좋습니다.\n* **LG전자 울트라기어 27G610A**\n  * **핵심 스펙:** 27인치 / QHD / IPS / 200Hz\n  * **특징:** 중소기업 제품의 뽑기운이나 A/S가 걱정되는 분들께 안성맞춤인 LG 대기업 제품입니다. 완성도 높은 마감과 편리한 스탠드 조절 기능을 제공합니다.\n\n---\n\n### 3. 끝판왕 하이엔드 (OLED / 고주사율)\n*예산에 구애받지 않고 최고의 몰입감, 압도적인 응답 속도(0.03ms), 완벽한 블랙 색상을 원하시는 분들을 위한 최상급 모델입니다.*\n\n* **LG전자 울트라기어 OLED 27GX704A (또는 MSI MAG 272QP QD-OLED 계열)**\n  * **핵심 스펙:** 27인치 / QHD / OLED / 240",
+  "chatgpt": "예산과 PC 사양을 모르는 상태라면 **27인치 QHD·IPS·180Hz**를 기본으로 추천해요. 게임도 부드럽고, OLED보다 가격 부담이 적어 두루 쓰기 좋습니다.\n\n- **대부분에게 추천 — 삼성 오디세이 G5 LS27FG500EKXKR**  \n  QHD·Fast IPS·180Hz라 게임과 일상용으로 무난한 선택이에요. 모델명 끝에 **S가 붙은 OLED 버전**과 헷갈리지 않도록 확인하세요. ([ssg.com](https://www.ssg.com/item/itemView.ssg?itemId=1000739543184&salestrNo=6005&siteNo=6004&utm_source=openai))\n- **화질을 더 중시 — 삼성 오디세이 OLED G5 LS27FG502SKXKR**  \n  QHD QD-OLED·180Hz·0.03ms 제품이에요. 화면의 검은색과 색감을 중시할 때 고려해볼 만합니다. OLED 특성상 문서·작업 화면을 오래 띄우는 용도가 많다면 IPS가 더 무난할 수 있어요. ([samsung.com](https://www.samsung.com/sec/monitors/gaming-ls27fg502skxkr-d2c/LS27FG502SKXKR/?utm_source=openai))\n- **빠른 FPS용 고급형 — 삼성 오디세이 OLED G6 G60SF**  \n  QHD OLED·500Hz 제품으로, 고주사율을 실제로 활용할 수 있는 경쟁 게임용 PC에 잘 맞아요. 삼성닷컴에는 최대혜택가 **101만 9천 원**으로 표시되지만, 카드·쿠폰 조건에 따라 달라질 수 있습니다. ([samsung.com](https://www.samsung.com/sec/monitors/odyssey-gaming-monitor/?utm_source=openai))\n- **고주사율 OLED 끝판급 — LG 울트라기어 27GX790B**  \n  QHD OLED에서 최대 540Hz, 듀얼 모드로 HD 720Hz를 지원해요. 공식몰 표시 가격은 할인 적용 기준 **139만 원**, 혜택가는 조건에 따라 달라집니다. ([lge.co.kr](https://www.lge.co.kr/product/monitors/27gx790b?sKwd=%EC%9A%B8%ED%8A%B8%EB%9D%BC%EA%B8%B0%EC%96%B4+32&sRank=2&sTab=unit_product_list&utm_source=openai))\n\n**간단히 고르면:** 특별히 FPS 초고주사율이나 OLED 화질을 원하지 않는 한, 첫 번째 **QHD 180Hz IPS**부터 보세요. 주로 하는 게임, 예산, PC 그래픽카드(또는 PS5 사용 여부)를 알려주시면 그 조건에 맞춰 모델을 더 좁혀드릴게요.",
+  "google_aio": "게이밍 모니터는 주로 하는 게임 장르(FPS vs RPG·싱글)와 책상 거리에 따라 기준이 크게 달라져요. [강조 표시 시작] 한국 시장 기준으로 무난하게 많이 찾는 모델들을 용도별로 정리해 드릴게요 [강조 표시 끝]\n\n## FPS·경쟁 게임 위주 (빠른 반응·고주사율)\n\n- 삼성 오디세이 G4 S27BG400: FHD 240Hz IPS 조합으로 잔상 관리와 무난한 색감을 함께 노릴 때 많이 거론되는 모델이에요.\n\n- 벤큐 XL2546X+ : e스포츠·FPS 쪽에서 선호도가 높은 TN 계열 라인업으로, 초고주사율과 화면 선명도를 최우선으로 둘 때 검토해 볼 만해요.\n\n- 델 에일리언웨어 AW2525HM: 24~25인치대 고주사율 Fast IPS를 찾는다면 후보군에 들어가는 모델이에요.\n\n## 밸런스·스토리 게임 겸용 (해상도·색감·A/S)\n\n- LG 울트라기어 QHD 라인업: QHD 해상도와 색 표현력, 국내 A/S 접근성까지 균형을 맞추고 싶을 때 가장 무난한 선택지로 꼽혀요.\n\n- 삼성전자 오디세이 G5 C27G54T: 1000R 곡률과 QHD 144Hz 스펙으로 몰입감 있는 커브드 환경을 원할 때 비교해 볼 수 있어요.\n\n## 고르기 전 체크포인트\n\n- 해상도·인치: 24~25인치는 FHD 고주사율, 27인치는 QHD가 체감 밸런스가 좋은 편이에요.\n\n- 패널: 색감·시야각·작업 겸용은 IPS, 극한의 응답속도·FPS 특화는 TN 계열이 유리해요.\n\n- 그래픽카드 프레임: 내 PC나 콘솔이 실제로 뽑아내는 프레임에 맞춰 주사율을 고르는 게 돈 아끼는 길이에요.\n\nQHD 게이밍 모니터 고를 때 비교 포인트가 궁금하다면 아래 영상을 참고해 보세요:",
+  "naver_aitab": "가성비를 중시한다면 **이노스 27QLS120M**은 27인치 QHD에 144Hz를 지원해 17만 9천 원입니다. 빠른 화면 전환이 중요한 게임에는 **LG G4 27G440A**가 27인치 FHD에 240Hz를 지원해 33만 8,900원이에요. 넓은 화면을 원한다면 **LG 34G600A**가 34인치 WQHD에 160Hz를 지원해 53만 9천 원입니다. [1, 2, 3]\n\n### 고성능 4K 및 240Hz 이상 초고주사율 모델\n\n#### LG G8 울트라기어 27G810A\n- [LG G8 울트라기어 27G810A 68.4cm(27인치) 4K UHD IPS 360Hz 듀얼모드 게이밍 모니터](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12232378640&tr=aitab)\n\n**4K 해상도와 360Hz 주사율**을 모두 갖춘 평면 IPS 모델입니다. HDMI 2.1 단자가 두 개 있어 고해상도와 고주사율을 함께 쓰려는 경우에 잘 맞아요. [4]\n\n#### LG G6 울트라기어 27G610A\n- [LG G6 울트라기어 27G610A 68.4cm(27인치) QHD IPS 200Hz 1ms 게이밍 모니터](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13159449809&tr=aitab)\n\n**QHD 해상도와 200Hz 주사율**을 갖춘 평면 IPS 모델입니다. 화면을 세로로 돌릴 수 있는 피벗 기능이 있어, 게임뿐 아니라 세로로 보는 작업에도 활용하기 좋아요. [5]\n\n#### LG G6 울트라기어 32G620B\n- [결제가37만 LG G6 32G620B 80cm(32인치) IPS QHD 200Hz 1ms 게이밍모니터](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13562648725&tr=aitab)\n\n27G610A와 같은 **QHD 200Hz IPS** 사양이지만 화면이 32인치로 더 큽니다. 같은 주사율을 유지하면서 더 큰 화면을 원할 때 비교해 볼 만해요. [5, 6]\n\n### QHD 180Hz ~ 200Hz 밸런스형 모델\n\n#### 삼성 오디세이 G5 G50F\n- [삼성 오디세이 G5 G50F 80cm(32인치) 콘솔 플스 게이밍 모니터 QHD 180Hz](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10240103953&tr=aitab)\n\n**32인치 QHD 평면 IPS** 모델로, 상품명에는 180Hz가 표시돼 있지만 상세 사양에는 144Hz로 적혀 있어요. 구매 전 원하는 주사율이 지원되는지 판매처에 확인하는 편이 좋습니다. [7]\n\n#### 삼성 오디세이 G5 LS32FG500\n- [삼성 오디세이 G5 LS32FG500 80.1cm(32인치) 게이밍 모니터 IPS QHD 180Hz 고해상도 콘솔 PC 컴퓨터모니터](https://product.shopping.naver.com/inf",
+  "naver_briefing": "게이밍 모니터는 사용 목적과 선호하는 사양에 따라 다양한 제품이 있으며, 27인치 크기에서 144Hz 이상의 고주사율과 IPS 패널을 갖춘 모델들이 추천되고 있습니다.\n\n### 게이밍 모니터 추천 사양 비교[1] [2]\n\n| 모델/특징 | 화면 크기 | 주사율 | 응답속도 | 주요 특징 |\n|---|---|---|---|---|\n| 하이퍼엑스 오멘 27e | 27인치 | 144Hz | 1ms (MPRT) | IPS 패널, sRGB 99%, 다양한 연결 포트 |\n| ASUS VG27AQ5F | 27인치 | 220Hz | 0.3ms | QHD 해상도, AI Visual 등 부가 기능 |\n| 크로스오버 27LGQ188MC | 27인치 | 144Hz | - | QHD 해상도, C타입 및 15W PD 충전 지원 |\n| MSI MAG 272F800 X24 | 27인치 | 240Hz | - | IPS 패널, FHD 해상도, 빠른 화면 갱신 |\n\n### 모니터 선택 시 고려 사항\n\n*   주사율과 응답속도는 화면의 부드러움과 잔상 감소에 직접적인 영향을 미치므로, FPS 게임 등 빠른 반응이 필요한 장르라면 높은 수치를 고려하는 것이 좋습니다.[1] [2]\n*   IPS 패널은 넓은 시야각과 풍부한 색상 표현을 제공하여 게임뿐만 아니라 영상 감상이나 문서 작업 시에도 유리합니다.[1] [2]\n*   해상도는 FHD, QHD 등 다양하며, FHD는 그래픽카드 부담이 적어 높은 프레임을 추구할 때 적합하고, QHD는 원거리 디테일 표현에 강점이 있습니다.[3] [4]\n*   일부 모델은 C타입 연결이나 높낮이 조절 스탠드 등 사용 편의성을 높이는 부가 기능을 제공합니다.[2] [5]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "8dora.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "quasarzone.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "the-maze.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "pcgamer.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 5
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "clip.dor.gg",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "pcgamer.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "asumetech.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "asus.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "botleneckcalculator.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

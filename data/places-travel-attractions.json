@@ -1,0 +1,747 @@
+{
+ "key": "places-travel-attractions",
+ "name": "관광 명소",
+ "group": "여행지 및 관광",
+ "root": "장소 및 위치",
+ "question": "국내 관광 명소 추천해 줘",
+ "questionSlug": "travel-attractions-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "aba69857-9d44-4e00-bfaf-ca7798e63a50",
+   "slug": "n서울타워",
+   "name": "N서울타워",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 122.0321,
+   "mentionRate": 0.3056,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.4167,
+    "gemini": 0.3333,
+    "google_aio": 0.5,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    115.422,
+    111.8457,
+    121.3659,
+    122.0321
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "eeed9687-8dec-4691-80a3-43decf81d1bc",
+   "slug": "국립중앙박물관",
+   "name": "국립중앙박물관",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 90.8336,
+   "mentionRate": 0.1806,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    77.3447,
+    92.481,
+    94.2768,
+    90.8336
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "a5e414a0-816d-4e39-b451-09bb9d773aca",
+   "slug": "서울숲",
+   "name": "서울숲",
+   "rank": 3,
+   "previousRank": 5,
+   "score": 80.696,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.2917,
+    "claude": 0.2917,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    55.6375,
+    64.0986,
+    67.1795,
+    80.696
+   ],
+   "rankTrend": [
+    7,
+    4,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "3257cef7-f0f6-4822-ae03-37c3318ad9b7",
+   "slug": "서울식물원",
+   "name": "서울식물원",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 72.0068,
+   "mentionRate": 0.1736,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2917,
+    "claude": 0.2083,
+    "gemini": 0.125,
+    "google_aio": 0.375,
+    "naver_aitab": 0
+   },
+   "trend": [
+    46.6507,
+    52.7921,
+    67.2907,
+    72.0068
+   ],
+   "rankTrend": [
+    12,
+    9,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "0c666fbf-7513-459f-9c8e-e3af68121eb8",
+   "slug": "에펠탑",
+   "name": "에펠탑",
+   "rank": 5,
+   "previousRank": 3,
+   "score": 71.0689,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    67.764,
+    68.1171,
+    70.1958,
+    71.0689
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "2229939b-08aa-4e48-992e-ae7831694857",
+   "slug": "별마당-도서관-starfield-library",
+   "name": "별마당 도서관 (Starfield Library)",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 66.3758,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.2083,
+    "claude": 0.125,
+    "gemini": 0.3333,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.7878,
+    60.4844,
+    57.6371,
+    66.3758
+   ],
+   "rankTrend": [
+    9,
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "d66ad6b6-6d41-439a-b7b1-51f777ca824f",
+   "slug": "경복궁",
+   "name": "경복궁",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 55.47,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.375,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    55.2803,
+    61.1705,
+    65.6831,
+    55.47
+   ],
+   "rankTrend": [
+    8,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "eff253fb-28cd-4c22-8bb1-2162b92d28ae",
+   "slug": "낙산공원",
+   "name": "낙산공원",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 54.3151,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.2917,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    59.4387,
+    57.1401,
+    53.7453,
+    54.3151
+   ],
+   "rankTrend": [
+    5,
+    7,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "e24861cf-f499-4a58-8447-f9c241af2e64",
+   "slug": "로마-콜로세움",
+   "name": "로마 콜로세움",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 50.4909,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    55.7188,
+    55.0627,
+    52.5514,
+    50.4909
+   ],
+   "rankTrend": [
+    6,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "8e113331-8bff-4e83-b35e-59637d4f4e91",
+   "slug": "타지마할",
+   "name": "타지마할",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 50.336,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    43.6592,
+    43.0113,
+    48.0553,
+    50.336
+   ],
+   "rankTrend": [
+    15,
+    17,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+   "slug": "제주",
+   "name": "제주",
+   "rank": 11,
+   "previousRank": 15,
+   "score": 49.5247,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.2083,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.3119,
+    44.7296,
+    46.2113,
+    49.5247
+   ],
+   "rankTrend": [
+    14,
+    16,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "d5a52f7e-3aa8-4116-90c5-426683068297",
+   "slug": "만리장성",
+   "name": "만리장성",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 48.0643,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.1086,
+    48.9687,
+    51.3135,
+    48.0643
+   ],
+   "rankTrend": [
+    11,
+    12,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "6b24e944-ffbc-4b05-906d-be536a14bf26",
+   "slug": "전주-한옥마을",
+   "name": "전주 한옥마을",
+   "rank": 13,
+   "previousRank": 20,
+   "score": 47.6979,
+   "mentionRate": 0.1528,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.375,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.8964,
+    32.2502,
+    40.0859,
+    47.6979
+   ],
+   "rankTrend": [
+    26,
+    25,
+    20,
+    13
+   ]
+  },
+  {
+   "id": "87e1558f-192b-459b-bce9-d8d45dd73de4",
+   "slug": "코엑스-아쿠아리움",
+   "name": "코엑스 아쿠아리움",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 47.6299,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    52.4917,
+    46.95,
+    46.9121,
+    47.6299
+   ],
+   "rankTrend": [
+    10,
+    13,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "42a7911c-6bd8-40d6-bd24-ddb5b7e2b81d",
+   "slug": "경주",
+   "name": "경주",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 45.805,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.619,
+    44.7819,
+    41.5857,
+    45.805
+   ],
+   "rankTrend": [
+    18,
+    15,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "bdbd5833-09c8-486d-94d5-c20a6133b151",
+   "slug": "동궁과-월지",
+   "name": "동궁과 월지",
+   "rank": 16,
+   "previousRank": 13,
+   "score": 43.0928,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.3333,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.8401,
+    49.0044,
+    46.6155,
+    43.0928
+   ],
+   "rankTrend": [
+    4,
+    11,
+    13,
+    16
+   ]
+  },
+  {
+   "id": "39a9f475-fcce-4df9-a523-b28c4f2d5304",
+   "slug": "자유의-여신상",
+   "name": "자유의 여신상",
+   "rank": 17,
+   "previousRank": 18,
+   "score": 41.8126,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    32.9139,
+    37.7261,
+    41.3954,
+    41.8126
+   ],
+   "rankTrend": [
+    23,
+    19,
+    18,
+    17
+   ]
+  },
+  {
+   "id": "a286d3b1-6462-4e1b-bc50-c878b3a99508",
+   "slug": "ddp",
+   "name": "DDP",
+   "rank": 18,
+   "previousRank": 14,
+   "score": 41.7917,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.9558,
+    50.1812,
+    46.5783,
+    41.7917
+   ],
+   "rankTrend": [
+    16,
+    10,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "e1bc2ce2-b4a4-4b6d-ae4e-28647c06b063",
+   "slug": "대릉원",
+   "name": "대릉원",
+   "rank": 19,
+   "previousRank": 16,
+   "score": 41.6901,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    46.5502,
+    45.5843,
+    43.5519,
+    41.6901
+   ],
+   "rankTrend": [
+    13,
+    14,
+    16,
+    19
+   ]
+  },
+  {
+   "id": "73cac8f4-dabe-43fe-b3d0-1667a26eb41b",
+   "slug": "부산",
+   "name": "부산",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 41.6772,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.4725,
+    39.6095,
+    40.8838,
+    41.6772
+   ],
+   "rankTrend": [
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "여름, 가을, 겨울 등 계절과 여행 스타일에 따라 추천이 달라집니다. 최근 여행 정보들을 바탕으로 유형별로 정리해 드릴게요.\n\n**바다와 해안 여행**\n- **강릉·속초**: 바다, 카페, 시장, 맛집이 한데 모여 있어서 처음 떠나는 여행이나 가족 여행에 무난한 선택입니다. 강릉과 속초는 여름 국내여행의 가장 안전한 선택지에 가깝습니다. 바다, 카페, 시장, 숙소, 맛집이 한 축으로 연결됩니다.\n- **통영·거제**: 케이블카를 타고 남해 풍경을 내려다볼 수 있습니다. 미륵산 케이블카에서 내려다보는 한려수도 풍경은 한국에서 손꼽히는 절경입니다.\n- **여수**: 국내 최초의 해상케이블카로 케이블카를 타고 바다 위를 오가며 여수의 아름다운 바닷가 풍경을 감상할 수 있어요. 밤바다 야경도 유명합니다.\n- **사천**: 사천 바다케이블카는 국내 최초로 바다와 섬, 산을 연결하는 총길이 2.43km의 관광 케이블카예요.\n- **부산 해운대·광안리**: 해운대 해수욕장에서는 다양한 해양 스포츠를 즐길 수 있으며, 광안리에서는 야경이 아름답습니다.\n\n**산과 계곡, 시원한 여름 피서지**\n- **인제 내린천**: 국내 최고 수준의 래프팅 코스로 알려져 있어 액티비티를 즐기기 좋습니다.\n- **무주 덕유산**: 곤돌라로 고원에 오르면 한여름에도 서늘한 기후를 느낄 수 있습니다. 해발 1,614m 향적봉은 한여름에도 20°C 안팎의 시원한 고원 기후를 자랑합니다.\n- **가평·포천 계곡**: 서울에서 가깝고 아이와 가기 좋습니다. 포천 백운계곡, 가평 명지계곡, 가평 용추계곡이 대표적이며, 얕은 구간이 있어 아이들이 안전하게 물놀이할 수 있고 서울에서 1시간 30분 이내로 당일치기가 가능합니다.\n- **담양 죽녹원**: 오전 일찍 방문하면 사람도 적고 서늘한 바람이 불어 산책하기 좋습니다.\n\n**가을 단풍과 전통 명소**\n- **영주 부석사**: 무량수전으로 알려진 부석사가 있으며, 단풍 길을 따라 오르면 가을 풍경이 펼쳐집니다.\n- **내장산·북한산**: 가을철 단풍을 즐기기에 적합한 장소입니다.\n- **춘천 남이섬**: 황금빛 단풍 숲과 푸른 호수로 둘러싸인 경관을 자랑합니다.\n\n**문화 유적과 도심 산책**\n- **경주**: 고대 유적을 둘러보는 역사 여행지로 적합합니다.\n- **전주 한옥마을**: 한국의 전통적인 아름다움과 풍류를 만끽할 수 있는 대표적인 곳입니다.\n- **북촌 한옥마을(서울)**: 실제 주민들이 거주하는 생활 공간인 동시에 방문객들에게 한국의 전통미를 선사합니다. 입장료 없이 둘러볼 수 있습니다.\n\n**벚꽃과 봄 명소**\n- **여의도 한강공원, 진해**: 벚꽃 명소로 꼽히며, 진해는 벚꽃의 성지로 알려져 있습니다.\n\n**단단한 힐링을 원한다면**\n- **단양·제천**: 청풍호, 도담삼봉, 만천하스카이워크, 패러글라이딩처럼 풍경과 액티비티를 함께 즐길 수 있습니다.\n- **제주**: 성산, 우도, 표선, 김녕처럼 바다와 오름을 함께 즐기기 좋습니다.\n\n여행 기간, 이동 수단, 동행인(가족, 연인, 혼자 등)을 알려주시면 일정을",
+  "gemini": "국내 여행을 계획 중이시라면 취향에 따라 선택할 수 있도록 매력적인 대표 관광 명소들을 지역별로 정리해 드립니다.\n\n---\n\n### 1. 자연과 힐링을 찾는다면 — **제주도 & 강원도**\n*   **제주도 (힐링 코스):** \n    *   **추천 이유:** 에메랄드빛 바다와 오름, 시원한 숲길까지 사계절 언제나 사랑받는 국내 최고의 힐링 여행지입니다.\n    *   **핵심 포인트:** 서쪽 한림읍의 투명한 바다와 비양도 산책, 성산일출봉, 제주 곳곳의 아름다운 올레길.\n*   **강릉·속초 (동해안 감성 여행):**\n    *   **추천 이유:** 탁 트인 동해 바다와 맛있는 먹거리, 분위기 있는 카페가 가득해 연인이나 친구와 떠나기 좋습니다.\n    *   **핵심 포인트:** 안목해변 커피거리, 푸른 바다를 달리는 해변열차, 설악산의 절경.\n\n### 2. 역사와 문화가 공존하는 곳 — **경주 & 부여**\n*   **경주 (역사·뉴트로 투어):**\n    *   **추천 이유:** 도시 전체가 박물관이라 불릴 만큼 유적지가 많으며, 최근에는 예쁜 황리단길 등 트렌디한 감성이 더해져 세대를 불문하고 인기입니다.\n    *   **핵심 포인트:** 불국사, 야경이 아름다운 동궁과 월지(안압지), 황리단길 맛집 탐방.\n*   **부여 (고즈넉한 백제 문화 여행):**\n    *   **추천 이유:** 복잡한 도심을 벗어나 여유롭게 백제의 역사와 고즈넉한 풍경을 즐길 수 있는 숨은 명소입니다.\n    *   **핵심 포인트:** 궁남지, 부소산성 숲길, 낙화암에서 바라보는 금강 풍경.\n\n### 3. 활기찬 바다와 미식의 도시 — **부산 & 여수**\n*   **부산 (바다 & 도시 야경):**\n    *   **추천 이유:** 산과 바다, 화려한 도시가 어우러져 다양한 즐거움을 느낄 수 있는 대표 관광 도시입니다.\n    *   **핵심 포인트:** 해운대 블루라인파크(스카이캡슐·해변열차), 알록달록한 감천문화마을, 자갈치시장.\n*   **여수 (낭만 밤바다):**\n    *   **추천 이유:** 남해의 아름다운 다도해 풍경과 로맨틱한 야경, 훌륭한 해산물 미식을 즐길 수 있습니다.\n    *   **핵심 포인트:** 여수 밤바다 야경 산책, 향일암, 해상 케이블카, 요트 투어.\n\n### 4. 이색적인 액티비티·자연 명소 — **단양 & 포천**\n*   **단양 (스릴과 절경):**\n    *   **추천 이유:** 남한강을 따라 펼쳐지는 짜릿한 스릴과 자연의 아름다움을 동시에 느낄 수 있습니다.\n    *   **핵심 포인트:** 강 위를 걷는 듯한 '단양강 잔도', 만천하스카이워크, 구경시장.\n*   **포천 (지질 생태 여행):**\n    *   **추천 이유:** 수도권에서 가깝고 웅장한 자연 지형을 감상할 수 있어 당일치기나 1박 2일 코스로 좋습니다.\n    *   **핵심 포인트:** 한탄강 Y자 출렁다리, 비둘기낭 폭포, 산정호수.\n\n---\n\n**여행 스타일 팁:**\n*   휴식과 휴양이 목적이라면 👉 **제주도 ",
+  "chatgpt": "요즘 **12월 여행**이라면, 취향별로 이렇게 추천해요.\n\n- **역사와 야경 — 경주**: 대릉원·첨성대·황리단길을 둘러보고, 저녁에는 동궁과 월지까지 이어서 가기 좋아요. ([access.visitkorea.or.kr](https://access.visitkorea.or.kr/cos/detail.do?cotId=f9dcf037-2795-4305-8b0e-6eb0e6c8fefe&utm_source=openai))\n- **설경과 산책 — 평창·무주**: 대관령 목장이나 덕유산에서 겨울 풍경을 즐겨보세요. 눈·기상 상황에 따라 탐방로와 곤돌라 운영이 달라질 수 있으니 방문 전에 확인하는 게 좋아요. ([korean.visitkorea.or.kr](https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=89e2d605-5fe6-4842-a061-81b52d4b3446&utm_source=openai))\n- **바다와 도시 구경 — 강릉**: 바다를 보고 카페와 시내 명소를 함께 둘러보는 코스로 추천해요.\n- **빛나는 야간 명소 — 통영**: 남망산 숲길을 미디어아트로 꾸민 디피랑에서 겨울밤 산책을 즐겨보세요. ([korean.visitkorea.or.kr](https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=b7c636a8-8935-47c1-b23d-716cc01a0f9c&utm_source=openai))\n- **겨울 제주 — 한라산 1100고지**: 눈꽃 풍경을 볼 수 있는 곳이에요. 다만 눈이 오면 도로 통제나 결빙이 있을 수 있어 교통 상황을 꼭 확인하세요. ([korean.visitkorea.or.kr](https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=89e2d605-5fe6-4842-a061-81b52d4b3446&utm_source=openai))\n\n**하나만 고른다면** 역사·먹거리까지 두루 즐기기엔 경주, 눈 구경이 목적이라면 평창이나 무주를 추천해요. 출발 지역과 당일치기/1박 2일 여부를 알려주시면 동선까지 짜드릴게요.",
+  "google_aio": "국내 여행은 [강조 표시 시작] 제주도, 부산, 서울, 경주, 강원권(강릉·원주) [강조 표시 끝] 처럼 테마와 이동 동선이 뚜렷한 곳부터 고르는 게 가장 편해요\n\n## 테마별 추천 명소\n\n- 자연·휴양: 제주도 — 한라산 국립공원 , 성산일출봉 , 우도 와 올레길까지 2~4일 일정으로 알차게 묶기 좋아요.\n\n- 바다·야경: 부산 — 해운대 블루라인파크 해변열차, 광안리 야경, 송도해상케이블카를 중심으로 동선이 깔끔해요.\n\n- 전통·도심 산책: 서울 — 경복궁 ·창덕궁 같은 고궁과 익선동·성수동, N서울타워 야경까지 하루~이틀 코스로 좋아요.\n\n- 역사·감성 골목: 경주 — 불국사·석굴암 유적과 황리단길 카페·맛집 투어를 함께 즐기기 좋아요.\n\n- 당일·근교 드라이브: 원주·강릉 — 서울에서 접근성이 좋은 뮤지엄 산이나 동해안 바다·커피거리 코스로 부담이 적어요.\n\n## 고를 때 팁\n\n- 짧은 일정(당일~1박): 서울·원주·강릉·경주처럼 KTX나 자차 이동이 쉬운 곳이 유리해요.\n\n- 겨울철 동선: 야외 트레킹 위주라면 방한·기상 변수를 고려해 실내 미술관·시장·야경 전망대를 섞어 잡는 편이 만족도가 높습니다.\n\n트렌디한 골목과 해안 열차, 전망 명소의 분위기를 미리 볼 수 있는 짧은 영상 모음이에요:\n\n원하는 여행 기간(당일·1박 2일·2박 이상), 출발지/이동 수단(자차·대중교통), 동행 구성 (혼자·커플·가족)을 알려주시면 딱 맞는 일정과 세부 코스를 짜드릴게요.",
+  "naver_aitab": "국내 관광 명소로 서울의 **북촌 한옥마을**, 제주의 수목원 **카멜리아힐**, 부산의 테마파크 **롯데월드 어드벤처 부산**을 추천해요. 한옥마을 산책, 식물원 관람, 놀이공원 체험 중 취향에 맞춰 골라보세요. [1, 2, 3]\n\n### 북촌 한옥마을\n- [북촌 한옥마을](https://map.naver.com/p/entry/place/13034552?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n서울 종로구에서 **한옥 풍경을 보며 산책**하고 싶을 때 잘 맞아요. [1]\n\n### 카멜리아힐\n- [카멜리아힐](https://map.naver.com/p/entry/place/11846866?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n제주 서귀포시 안덕면에서 **식물과 나무를 보며 여유롭게 걷고 싶을 때** 들르기 좋아요. 반려동물 동반도 가능합니다. [2]\n\n### 롯데월드 어드벤처 부산\n- [롯데월드 어드벤처 부산](https://map.naver.com/p/entry/place/1984256106?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n부산 기장군에서 **놀이기구를 타며 하루를 즐기고 싶을 때** 잘 맞아요. 네이버 예약으로 이용할 수 있습니다. [3]\n\n\n\n누구와 함께 가시나요? (가족, 친구, 연인) 동행에 맞춰 즐기기 좋은 명소와 코스를 더 알맞게 추천해 드릴 수 있어요.\n\n[1] [북촌 한옥마을](https://m.place.naver.com/place/13034552/home?entry=pai)\n[2] [카멜리아힐](https://m.place.naver.com/place/11846866/home?entry=pai)\n[3] [롯데월드 어드벤처 부산](https://m.place.naver.com/place/1984256106/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "국내 관광 명소는 여행의 목적과 선호하는 계절에 따라 다양한 매력을 가진 곳들이 있습니다.\n\n### 여행 테마별 추천 국내 명소[3] [4]\n\n| 테마 | 추천 지역/명소 | 주요 특징 |\n|---|---|---|\n| 겨울 설경/휴식 | 평창, 제천, 속초 | 눈꽃 명소, 목장 풍경, 스파 등 겨울철 자연 경관 감상에 적합합니다. |\n| 역사/문화 | 경주, 전주 | 불국사, 대릉원 등 역사 유적지 탐방이나 한옥마을 방문이 가능합니다. |\n| 바다/도시 | 부산, 여수 | 해운대, 광안리 등 도시의 매력과 바다 풍경을 함께 즐길 수 있습니다. |\n| 자연/힐링 | 제주, 강릉 | 제주 1100고지나 강릉 안반데기 등에서 독특한 자연 경관을 경험할 수 있습니다. |\n\n### 계절별 추천 여행지 정보\n\n*   겨울철(12월\\~1월)에는 강릉의 겨울바다, 평창의 설경, 경주의 한옥 야경 등이 추천됩니다.[3]\n*   봄부터 가을까지는 제주(성산일출봉, 협재해수욕장), 부산(해운대, 광안리), 경주(불국사, 대릉원) 등이 인기 있는 여행지로 언급됩니다.[4]\n*   숨은 명소를 찾는다면 전남 담양의 관방제림이나 경북 영양군의 밤하늘보호공원 등을 고려해 볼 수 있습니다.[6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "kr.hotels.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "tourtoctoc.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "map.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "place.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "ippeundesign.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kkday.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "tourtoctoc.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "kr.hotels.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "mediahub.seoul.go.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "skyscanner.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "access.visitkorea.or.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "korean.visitseoul.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "korean.visitkorea.or.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

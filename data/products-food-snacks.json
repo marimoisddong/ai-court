@@ -1,0 +1,737 @@
+{
+ "key": "products-food-snacks",
+ "name": "스낵 및 과자",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "요즘 인기 많은 신상 과자 추천해 줘",
+ "questionSlug": "food-snacks-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "2ac37776-be31-4919-aa2d-7e3e24fc78b2",
+   "slug": "빈츠",
+   "name": "빈츠",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 73.9358,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    69.5093,
+    71.0819,
+    76.4409,
+    73.9358
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "b2544c49-4515-498d-b358-749a41aed5ff",
+   "slug": "새우깡",
+   "name": "새우깡",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 69.9291,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.0313,
+    "claude": 0.2188,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    76.2737,
+    76.327,
+    72.0298,
+    69.9291
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "108f28ed-859f-49e7-a5e8-83dc79cb96db",
+   "slug": "포카칩",
+   "name": "포카칩",
+   "rank": 3,
+   "previousRank": 7,
+   "score": 55.1292,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    48.0061,
+    44.3311,
+    41.1926,
+    55.1292
+   ],
+   "rankTrend": [
+    4,
+    6,
+    7,
+    3
+   ]
+  },
+  {
+   "id": "809b9346-7116-4258-b057-bf80665b2897",
+   "slug": "orion-pocachip-original",
+   "name": "Orion Pocachip Original",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 52.5814,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    43.0706,
+    51.5628,
+    46.8392,
+    52.5814
+   ],
+   "rankTrend": [
+    6,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "86766e20-f3f1-4e4c-be2b-0671dd9c8030",
+   "slug": "프롬잇-프로틴칩",
+   "name": "프롬잇 프로틴칩",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 52.1879,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    46.2001,
+    49.183,
+    52.667,
+    52.1879
+   ],
+   "rankTrend": [
+    5,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "8ce10468-1c9b-45f4-9b33-5307f26c48cc",
+   "slug": "초코하임",
+   "name": "초코하임",
+   "rank": 6,
+   "previousRank": 3,
+   "score": 49.6365,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    57.772,
+    59.7934,
+    56.8573,
+    49.6365
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    6
+   ]
+  },
+  {
+   "id": "2ebfa288-ea06-4640-95c1-22bd0b4cb837",
+   "slug": "허니버터칩",
+   "name": "허니버터칩",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 43.2484,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    39.4206,
+    41.4569,
+    45.1122,
+    43.2484
+   ],
+   "rankTrend": [
+    10,
+    8,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "292c932d-4f4f-48c0-838d-9e0e58bb37f5",
+   "slug": "쿠크다스",
+   "name": "쿠크다스",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 41.1659,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.14,
+    32.1668,
+    40.0153,
+    41.1659
+   ],
+   "rankTrend": [
+    17,
+    14,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "780c83cd-7caa-405d-9014-ea6b3dc8313a",
+   "slug": "포테이토-크리스프",
+   "name": "포테이토 크리스프",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 37.5662,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    40.8059,
+    39.0583,
+    36.096,
+    37.5662
+   ],
+   "rankTrend": [
+    7,
+    10,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "21d62bc7-85f8-4f28-a685-a35fdbbc23be",
+   "slug": "오징어땅콩",
+   "name": "오징어땅콩",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 37.2641,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    40.6114,
+    43.965,
+    38.7167,
+    37.2641
+   ],
+   "rankTrend": [
+    8,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "90aa9a1a-cead-4afa-a976-8d54ed2297ff",
+   "slug": "해태-허니버터칩-청양트러플",
+   "name": "해태 허니버터칩 청양트러플",
+   "rank": 11,
+   "previousRank": 16,
+   "score": 37.249,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.2094,
+    19.7661,
+    31.6077,
+    37.249
+   ],
+   "rankTrend": [
+    102,
+    32,
+    16,
+    11
+   ]
+  },
+  {
+   "id": "229d9149-2144-49af-a9cc-8edf9dd9f75e",
+   "slug": "닥터유-단백질칩",
+   "name": "닥터유 단백질칩",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 36.3162,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    25.3853,
+    28.1373,
+    35.5217,
+    36.3162
+   ],
+   "rankTrend": [
+    23,
+    19,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "cc37d31b-551e-4249-b5e9-bacf813d02cb",
+   "slug": "오리온-비쵸비-딸기맛",
+   "name": "오리온 비쵸비 딸기맛",
+   "rank": 13,
+   "previousRank": 11,
+   "score": 35.0209,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.008,
+    29.902,
+    37.828,
+    35.0209
+   ],
+   "rankTrend": [
+    18,
+    15,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "bed83052-7790-4d74-85b4-05aa42dede6f",
+   "slug": "마가렛트",
+   "name": "마가렛트",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 33.2969,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    32.4876,
+    32.597,
+    32.1107,
+    33.2969
+   ],
+   "rankTrend": [
+    15,
+    12,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "1555e424-fc7e-4004-8c7c-e0d3993501a9",
+   "slug": "오예스",
+   "name": "오예스",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 33.2049,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.8134,
+    40.0803,
+    37.1288,
+    33.2049
+   ],
+   "rankTrend": [
+    9,
+    9,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "f92b16ad-e300-4ca7-9a10-7edaa62871bf",
+   "slug": "먹태깡",
+   "name": "먹태깡",
+   "rank": 16,
+   "previousRank": 23,
+   "score": 33.0117,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.069,
+    28.1059,
+    23.0845,
+    33.0117
+   ],
+   "rankTrend": [
+    41,
+    20,
+    23,
+    16
+   ]
+  },
+  {
+   "id": "28dd18fd-22c0-4a64-bddd-410e6b77b110",
+   "slug": "닥터유-doctor-you-브랜드",
+   "name": "닥터유 (Doctor You) 브랜드",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 32.6538,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3352,
+    20.2732,
+    29.391,
+    32.6538
+   ],
+   "rankTrend": [
+    36,
+    30,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "5ba43093-803b-47bc-b94f-43216113c84f",
+   "slug": "꼬깔콘",
+   "name": "꼬깔콘",
+   "rank": 18,
+   "previousRank": 10,
+   "score": 31.3819,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.0286,
+    36.5588,
+    37.9897,
+    31.3819
+   ],
+   "rankTrend": [
+    11,
+    11,
+    10,
+    18
+   ]
+  },
+  {
+   "id": "db9db8eb-f566-4ec7-ae85-c60ae2e722a7",
+   "slug": "농심-육포깡",
+   "name": "농심 육포깡",
+   "rank": 19,
+   "previousRank": 20,
+   "score": 28.3793,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.0971,
+    28.2443,
+    27.062,
+    28.3793
+   ],
+   "rankTrend": [
+    19,
+    18,
+    20,
+    19
+   ]
+  },
+  {
+   "id": "2212aff0-fa13-4ede-aadd-15c7b1c41787",
+   "slug": "오리온-무뚝뚝감자칩",
+   "name": "오리온 무뚝뚝감자칩",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 27.189,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    25.6425,
+    26.2087,
+    25.8228,
+    27.189
+   ],
+   "rankTrend": [
+    22,
+    22,
+    21,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "최근 검색에서 확인된 신상 과자와 간식을 정리했어요. 다만 출처가 대부분 개인 블로그나 정보 사이트라서, 구매 전에 제품 가격과 출시 여부는 한 번 더 확인하시는 게 좋아요.\n\n**1. 칸쵸호빵 (롯데웰푸드)**\n가장 화제가 되는 제품이에요. 겨울철 국민 간식인 호빵과 스테디셀러 과자 '칸쵸'를 결합한 콜라보레이션 신제품이고, 기존 칸쵸의 초코 맛을 따뜻한 호빵 형태로 옮겼어요. 최근 검색 순위에서도 상위권에 올라 있었습니다. 겨울 시즌 한정 성격이 강해서 지금 드셔보시기 좋아요.\n\n**2. 블랑제리뵈르 / 버터커피뵈르**\n빵집 분위기를 살린 버터 과자예요. 버터 풍미가 진하게 느껴져서 갓 구운 빵을 먹는 듯한 만족감을 준다고 해요. 커피를 좋아하신다면 커피향과 버터의 고소함이 어우러진 버터커피뵈르도 괜찮은 선택이에요.\n\n**3. 트러플 버터감자칩**\n개성 있는 맛을 원하시면 추천해요. 다만 향이 꽤 강해서 호불호가 갈릴 수 있으니 트러플 향을 좋아하는 분께 맞아요.\n\n**4. 피너칩쿠키**\n견과류 간식을 좋아하신다면 피넛버터의 달달하고 구수한 맛이 특징이에요.\n\n**5. 잔망루피 치즈뿌린스낵**\n선물용이나 가볍게 나눠 먹기 좋아요. 인기 캐릭터와 콜라보레이션한 패키지에 치즈 맛이라 폭넓은 연령층이 즐기기 좋습니다.\n\n고르실 때는 달달한 디저트형(칸쵸호빵, 피너칩쿠키)과 짭짤한 간식형(트러플 감자칩, 치즈 스낵) 중 어떤 쪽을 원하시는지 알려주시면 더 맞춰서 추천해 드릴게요.",
+  "gemini": "최근 SNS와 편의점, 마트 등에서 입소문을 타며 좋은 반응을 얻고 있는 인기 신상 과자들을 몇 가지 카테고리별로 추천해 드립니다!\n\n---\n\n### 1. 트렌디한 '황치즈·단짠' 맛 계열\n* **미쯔 황치즈**\n  * 출시 이후 큰 사랑을 받아온 미쯔가 오랜 기간 사랑받은 오리지널을 넘어 선보인 새로운 맛입니다. 특유의 바삭한 식감에 진하고 달콤 짭짤한 황치즈 풍미가 더해져 디저트 덕후들 사이에서 평이 아주 좋습니다. 특히 **우유에 말아 먹으면** 맛있다는 후기가 많습니다.\n* **오리온 포카칩 치즈맛 (더블 치즈 코팅)**\n  * 감자칩 스테디셀러인 포카칩에 진한 치즈를 더한 제품으로, 짭조름하면서도 깊은 치즈의 풍미를 느낄 수 있어 맥주 안주나 짭짤한 스낵을 선호하는 분들에게 인기입니다.\n\n### 2. 색다른 조합의 이색·컬래버 과자\n* **비비고 단짠단짠 김나초**\n  * '비비고' 브랜드에서 나온 이색 나초 스낵입니다. 김자반처럼 고소하면서도 짜지 않고 바삭해 계속 손이 가는 중독성이 있습니다. 가볍게 즐기는 맥주 안주로 특히 평이 좋습니다.\n* **오리온 비쵸비 딸기맛**\n  * 통째로 들어간 판 초콜릿 비스킷으로 유명한 '비쵸비'의 딸기 버전입니다. 상큼 달콤한 딸기 초콜릿과 바삭한 비스킷의 조화가 좋아 가벼운 선물용이나 티타임 간식으로 인기가 높습니다.\n\n### 3. 맛과 영양을 모두 잡은 스낵 (건강 간식 트렌드)\n* **닥터유 단백질칩 (칠리살사맛 / 버터구이오징어맛)**\n  * 식단 관리나 다이어트 중에도 부담 없이 즐길 수 있는 스낵입니다. 바삭한 식감은 살리면서 단백질을 챙길 수 있고, 특히 '칠리살사맛'은 매콤바삭해 자극적인 맛을 포기 못 하는 다이어터들에게 대세 간식으로 꼽힙니다.\n* **99칼로리칩 오리지널**\n  * 한 봉지를 다 먹어도 99칼로리라 칼로리 부담이 적고, 통밀과 통귀로 만들어져 고소하면서도 은은한 양파 감칠맛이 돌아 늦은 밤 야식용으로 인기가 많습니다.\n\n---\n\n취향에 따라 달콤 짭짤한 디저트류가 당긴다면 **미쯔 황치즈**나 **비쵸비 딸기맛**을, 가벼운 맥주 안주나 식단 관리용 스낵을 찾으신다면 **비비고 김나초**나 **닥터유 단백질칩**을 시도해 보시는 것을 추천해 드립니다!",
+  "chatgpt": "한국 편의점 기준으로 **요즘 반응 좋고, 맛도 궁금한 신상 과자**를 골라봤어요.\n\n1. **CU 트러플 하몽 스낵** — 제일 먼저 추천!  \n   트러플 향과 짭짤한 하몽 풍미가 포인트예요. 스틱·칩·깡 3종이 있고, **CU의 10월 스낵 매출 1·4·10위**를 차지한 인기 제품이에요. ([origin.bgf.co.kr](https://origin.bgf.co.kr/bgflive/view/?categoryId=1&id=2113))\n\n2. **꼬깔콘 야장 시리즈** — 맥주 안주로 먹기 좋은 쪽  \n   쌈장삼겹살맛, 마성옥수수맛, 워킹타코맛, 버터구이오징어맛으로 나왔어요. 출시 보름 만에 80만 봉 이상 팔렸다고 해요. 맛별 판매처가 달랐으니 매장에서 확인해 보세요. ([ajunews.com](https://www.ajunews.com/view/20260825150650153))\n\n3. **춘식이 꼬북칩 고구마탕후루맛** — 달달하고 바삭한 맛  \n   꼬북칩의 바삭한 식감에 고구마의 단맛을 더한 제품이에요. **GS25 단독**으로 소개됐어요. ([newsis.com](https://www.newsis.com/view/NISX20260811_0003744955))\n\n4. **편의점별 한정 포테토칩** — 맛 비교하는 재미  \n   CU 솔티버터, GS25 매콤까르보, 세븐일레븐 버터갈릭새우, 이마트24 크림치즈소시지맛이 있어요. ([newsis.com](https://www.newsis.com/view/NISX20260811_0003744955))\n\n**딱 하나만 고른다면:** 짭짤한 과자는 **트러플 하몽 스틱**, 달달한 과자는 **고구마탕후루 꼬북칩** 추천! 한정·편의점 전용 제품은 매장마다 재고가 다를 수 있어요.",
+  "google_aio": "요즘 편의점과 마트에서 입소문을 타고 있는 2026년 연말(11~12월) 인기 신상 과자를 맛과 취향별로 추천해 드립니다. (더 많은 라인업은 11월 신상 총정리 – 퍅미\n\n## 달콤하고 진한 디저트 계열\n\n- 빈츠 프리미어 황치즈: 바삭한 비스킷에 고소하고 진한 황치즈 초콜릿을 더해 단짠 매력을 극대화한 제품입니다.\n\n- 누네띠네 티라미수 초코 : 결이 살아있는 바삭한 파이 위에 커피와 초콜릿 풍미를 입혀 카페 디저트처럼 즐기기 좋습니다.\n\n- 명가 찰떡파이 우베크림치즈맛: 쫀득한 찰떡 속에 달콤한 보랏빛 우베(자색고구마)와 크림치즈 필링이 어우러진 시즌 인기 간식입니다.\n\n- 프리미엄 몽쉘 리치 치즈&카라멜: 부드러운 케이크 시트에 진한 치즈와 달콤한 카라멜 크림을 채워 커피나 우유와 잘 어울립니다.\n\n- 죠리퐁 흑당밀크 : 기존 죠리퐁에 흑당의 진한 단맛과 부드러운 밀크 풍미를 입혀 그냥 먹거나 우유에 말아 먹기 좋습니다.\n\n## 짭짤하고 이색적인 스낵·안주 계열\n\n- C콘칲 김장김치맛 : 고소한 옥수수 스낵에 매콤새콤한 김장김치 시즈닝을 더한 겨울 한정판으로 이색적인 맥주 안주로 인기가 높습니다.\n\n- 오리지널 삼겹살칩: 노릇하게 구운 삼겹살의 짭짤한 고기 풍미를 바삭한 칩으로 구현해 짭조름한 간식을 찾을 때 제격입니다.\n\n- 누룽지팝 미니 (달콤한맛·매콤한맛): 한입에 쏙 들어가는 미니 사이즈로 바삭한 식감을 살렸으며, 취향에 따라 달콤하거나 매콤한 맛을 고를 수 있습니다.\n\n선호하시는 취향을 알려주시면 더 딱 맞는 과자를 골라드릴 수 있어요.\n\n- 맛 취향 (초코·디저트류, 짭짤한 감자·옥수수 스낵, 매콤한 맛 등)\n\n- 구매처 (가까운 편의점, 대형마트, 온라인 대용량 구매)\n\n- 먹는 상황 (커피와 곁들일 간식, 가벼운 맥주 안주 등)",
+  "naver_aitab": "요즘 과자로 **디제이앤에이 표고버섯과자 머쉬룸**, **오리온 오징어땅콩 미니**, **나폴리맛피아 블랙트러플 하몽칩**을 추천해요. 세 제품 모두 검색 결과에서 높은 평점을 받은 과자입니다. [1, 2, 3]\n\n### 디제이앤에이 표고버섯과자 머쉬룸\n- [디제이앤에이 표고버섯과자 머쉬룸](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9775982614&tr=aitab)\n\n표고버섯을 과자로 즐기고 싶을 때 고르기 좋아요. 한 봉지에 **65g**, 143kcal입니다. [1]\n\n### 오리온 오징어땅콩 미니\n- [[오리온] 오징어땅콩 미니 30g 22개](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13269089567&tr=aitab)\n\n한 봉지에 **30g**이라 조금씩 나눠 먹기 좋아요. 검색 결과에는 22개 묶음으로 표시돼 있어요. [2]\n\n### 나폴리맛피아 블랙트러플 하몽칩\n- [[나폴리맛피아 과자] 블랙트러플 하몽칩/깡/포테이토스틱 10개입 택1](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13688033923&tr=aitab)\n\n**블랙트러플 하몽칩**을 고를 수 있는 10개입 상품이에요. 한 봉지에 50g, 270kcal입니다. [3]\n\n### 마이노멀 제로칩 솔티\n- [마이노멀 밀가루 없이 현미로 만든 제로칩 솔티 외 1종 저당 건강한 과자 간식 글루텐프리 저칼로리](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=12707461761&tr=aitab)\n\n**밀가루 없이 현미로 만든** 저당 과자예요. 한 봉지에 55g, 285kcal입니다. [4]\n\n### 농심 누룽지팝\n- [농심 누룽지팝](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11668514679&tr=aitab)\n\n누룽지 맛을 과자로 즐기고 싶을 때 고르기 좋아요. 한 봉지에 **142g**, 745.5kcal입니다. [5]\n\n### 오뚜기 뿌셔뿌셔\n- [[슈퍼적립] 오뚜기 뿌셔뿌셔 12개 2가지 맛 선택, 총 24개 (제주마농버터맛 바베큐맛 양념치킨맛 불고기맛 콘크림스프팝콘 나쵸 크리스피롤 외)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11668648365&tr=aitab)\n\n**제주마농버터맛과 바비큐맛**을 골라 담을 수 있는 12개 묶음이에요. 총 24개 구성으로 표시돼 있습니다. [6]\n\n### 제주 성이시돌 목장 우유스틱\n- [제주 성이시돌 목장 우유스틱](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13468048322&tr=aitab)\n\n우유스틱을 찾는다면 이 제품이 잘 맞아요. 한 봉지에 **85g**, 406kcal입",
+  "naver_briefing": "요즘 인기 있는 신상 과자로는 오리온 비쵸비 딸기맛, 나폴리 맛피아 블랙트러플 하몽 포테이토스틱, 그리고 그레이스 애플피넛버터 등이 언급되고 있습니다.\n\n### 인기 신상 과자 추천 목록[1] [2]\n\n| 과자 종류 | 주요 특징 | 관련 정보 |\n|---|---|---|\n| 오리온 비쵸비 딸기맛 | 4개 에디션 연속 종합 점수 1위 | 종합 점수 37.8점 기록 |\n| 나폴리 맛피아 블랙트러플 하몽 포테이토스틱 | 트러플 향과 하몽의 짭짤한 감칠맛이 특징 | CU 편의점에서 판매되며, 고급스러운 패키지가 특징입니다 |\n| 그레이스 애플피넛버터 | 사과와 땅콩버터의 조합이 특징인 비스킷 | 이마트 등 대형마트와 온라인몰에서 판매되며, 1봉지당 107kcal입니다 |\n| 롯데 찰떡파이 솔티드카라멜 | 쫀득한 찰떡에 바삭한 쿠키 크런치가 더해진 단짠 조합 | GS25 편의점에서 구매 가능하며, 단맛이 강한 편입니다 |\n\n### 기타 주목할 만한 신상 과자\n\n*   꼬북칩 초코츄러스맛, 마라뿌린 치킨팝, 트러플 버터감자칩 등이 언급되었습니다.[1]\n*   편의점에서는 헬로키티와 콜라보한 비초비와 촉촉한 초코칩 신상도 찾아볼 수 있습니다.[4]\n*   다이어트 간식으로는 라라스윗 저당 카라멜 팝콘이나 닥터유(Doctor You) 브랜드 제품이 언급되었습니다.[2] [9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "hanpoom.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "picjjang.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "litje.xyz",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "dinnerqueen.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "insight.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "hanpoom.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

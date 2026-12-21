@@ -1,0 +1,762 @@
+{
+ "key": "content-youtube",
+ "name": "유튜브 채널",
+ "group": "콘텐츠 및 미디어",
+ "root": "콘텐츠 및 미디어",
+ "question": "요즘 뜨는 유튜브 채널 뭐 있어?",
+ "questionSlug": "youtube-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "4dd3544c-ae87-4cde-9a19-828124cdbd98",
+   "slug": "숏박스",
+   "name": "숏박스",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 69.4232,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.2143,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    60.262,
+    66.6056,
+    68.8104,
+    69.4232
+   ],
+   "rankTrend": [
+    4,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "3577e265-373b-40d0-a639-63cc2ead35d4",
+   "slug": "쯔양-youtube-channel",
+   "name": "쯔양 (유튜브 채널)",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 62.4954,
+   "mentionRate": 0.1369,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.25,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    73.3117,
+    69.1838,
+    63.8939,
+    62.4954
+   ],
+   "rankTrend": [
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "231bc3ac-65ae-443d-b491-d279bcbae07c",
+   "slug": "dona-도나",
+   "name": "DONA 도나",
+   "rank": 3,
+   "previousRank": 6,
+   "score": 62.3904,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.3085,
+    47.1404,
+    53.6404,
+    62.3904
+   ],
+   "rankTrend": [
+    19,
+    16,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "42c93d77-7af4-45a9-8b5c-6e58bea85ffe",
+   "slug": "피식대학",
+   "name": "피식대학",
+   "rank": 4,
+   "previousRank": 2,
+   "score": 60.5702,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.2143,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    58.8649,
+    63.5469,
+    67.8152,
+    60.5702
+   ],
+   "rankTrend": [
+    5,
+    3,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "bfc1f108-409f-4c0a-8b26-4648f7dc546f",
+   "slug": "테크몽",
+   "name": "테크몽",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 59.9433,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    49.0153,
+    52.9701,
+    54.4609,
+    59.9433
+   ],
+   "rankTrend": [
+    10,
+    9,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "42359c7c-b386-4edb-9c6c-44d426a947bf",
+   "slug": "핑크퐁",
+   "name": "핑크퐁",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 57.7605,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    60.4794,
+    61.3435,
+    59.4339,
+    57.7605
+   ],
+   "rankTrend": [
+    3,
+    4,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "0df777db-9c7f-40b5-b760-1165838f6b73",
+   "slug": "지무비",
+   "name": "지무비",
+   "rank": 7,
+   "previousRank": 16,
+   "score": 54.5689,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    46.0121,
+    47.0268,
+    42.4906,
+    54.5689
+   ],
+   "rankTrend": [
+    13,
+    17,
+    16,
+    7
+   ]
+  },
+  {
+   "id": "4980e5ee-0ff0-484d-913e-e573228254af",
+   "slug": "ebs-kids-youtube-channel",
+   "name": "EBS Kids",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 53.4121,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.1585,
+    48.7904,
+    51.6964,
+    53.4121
+   ],
+   "rankTrend": [
+    12,
+    13,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "b1eb6247-e6c5-4b07-a9f7-5d268414d2fc",
+   "slug": "침착맨",
+   "name": "침착맨",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 52.6558,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0.1786,
+    "gemini": 0.1786,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.5399,
+    51.5133,
+    46.7458,
+    52.6558
+   ],
+   "rankTrend": [
+    15,
+    10,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "aa9d597d-e7c6-4ca1-a963-18770311500b",
+   "slug": "고몽",
+   "name": "고몽",
+   "rank": 10,
+   "previousRank": 7,
+   "score": 52.3844,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.6945,
+    56.0402,
+    53.2427,
+    52.3844
+   ],
+   "rankTrend": [
+    7,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "95ce3912-4fb5-4115-bdc7-6ac37d3ab765",
+   "slug": "hahaha",
+   "name": "hahaha",
+   "rank": 11,
+   "previousRank": 14,
+   "score": 51.7699,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.9685,
+    53.4956,
+    44.3988,
+    51.7699
+   ],
+   "rankTrend": [
+    14,
+    8,
+    14,
+    11
+   ]
+  },
+  {
+   "id": "9791f69f-3516-4eaa-843f-2106e6419d2d",
+   "slug": "huba-youtube-channel",
+   "name": "HUBA",
+   "rank": 12,
+   "previousRank": 17,
+   "score": 50.6689,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.9595,
+    36.6974,
+    41.6935,
+    50.6689
+   ],
+   "rankTrend": [
+    27,
+    24,
+    17,
+    12
+   ]
+  },
+  {
+   "id": "72e408ca-481e-4fa9-bc03-76f828a2d3da",
+   "slug": "뜬뜬",
+   "name": "뜬뜬",
+   "rank": 13,
+   "previousRank": 9,
+   "score": 50.014,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.592,
+    49.3301,
+    52.7824,
+    50.014
+   ],
+   "rankTrend": [
+    8,
+    12,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "b1352fad-4dcc-49ec-af6b-9981effb1d23",
+   "slug": "hamzy-youtube-channel",
+   "name": "Hamzy (유튜브 채널)",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 46.6659,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    44.2433,
+    47.6969,
+    47.1692,
+    46.6659
+   ],
+   "rankTrend": [
+    16,
+    15,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "4c9dcd2d-ddb1-4b22-ad4a-7d76ad3d3dd5",
+   "slug": "김시선",
+   "name": "김시선",
+   "rank": 15,
+   "previousRank": 11,
+   "score": 45.6738,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.8823,
+    48.6777,
+    47.9471,
+    45.6738
+   ],
+   "rankTrend": [
+    17,
+    14,
+    11,
+    15
+   ]
+  },
+  {
+   "id": "4f949c00-62f7-4b64-9b91-0aa9a03e2fec",
+   "slug": "itsub잇섭-유튜브-채널",
+   "name": "ITSub잇섭 (유튜브 채널)",
+   "rank": 16,
+   "previousRank": 24,
+   "score": 44.8292,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    74.0341,
+    54.9337,
+    35.2744,
+    44.8292
+   ],
+   "rankTrend": [
+    1,
+    7,
+    24,
+    16
+   ]
+  },
+  {
+   "id": "171e6ae0-12f6-4ca5-97c7-3d82ad67f628",
+   "slug": "jane-asmr-youtube-channel",
+   "name": "Jane ASMR",
+   "rank": 17,
+   "previousRank": 20,
+   "score": 43.5616,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0546,
+    42.7944,
+    40.1037,
+    43.5616
+   ],
+   "rankTrend": [
+    20,
+    19,
+    20,
+    17
+   ]
+  },
+  {
+   "id": "ca44df14-f6f0-4bdc-ae84-813c31db741d",
+   "slug": "underkg",
+   "name": "UNDERkg",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 41.2976,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    42.2163,
+    42.6533,
+    41.5038,
+    41.2976
+   ],
+   "rankTrend": [
+    18,
+    20,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "adedc2a3-2543-483c-9c94-d6c9a6a0164e",
+   "slug": "gongsam-table-youtube-channel",
+   "name": "GONGSAM TABLE",
+   "rank": 19,
+   "previousRank": 15,
+   "score": 39.2243,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.9387,
+    46.8252,
+    43.6808,
+    39.2243
+   ],
+   "rankTrend": [
+    11,
+    18,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "ce315837-1d5e-464f-85db-50a63c61a782",
+   "slug": "쏘영",
+   "name": "쏘영",
+   "rank": 20,
+   "previousRank": 23,
+   "score": 39.1509,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    34.0233,
+    37.121,
+    35.9144,
+    39.1509
+   ],
+   "rankTrend": [
+    23,
+    22,
+    23,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "2026년 연말 기준으로 국내에서 많이 뜬 채널은 아래와 같습니다. 다만 유튜브 공식 결산은 연간 기준이라, 지금 막 뜨는 채널과는 조금 다를 수 있습니다.\n\n**2026년 국내 인기 크리에이터 (유튜브 연말 결산)**\n- **1위: 리센느 원이의 개인 채널 '안녕하세요원이입니다잘부탁드립니다'**: 올해 국내 유튜브에서 신규 구독자가 가장 많이 늘어난 채널은 걸그룹 리센느 멤버 원이의 개인 채널인 것으로 나타났다고 합니다. 이 채널 덕분에 같은 그룹의 다른 멤버들도 주목받았습니다.\n- **2위: 김선태(충주맨)**: '충주맨'으로 명성을 얻은 김선태 씨가 2위에 올랐습니다.\n- **3위: 서인영의 '개과천선 서인영'**: 그룹 주얼리 출신 가수 서인영은 오랜 공백을 깨고 과거 논란을 정면으로 다룬 채널 '개과천선 서인영'으로 3위를 차지했다.\n- 그 뒤로 '신비한 건축사전', '지식인사이드', '보겸s' 등이 뒤를 이었고 '효연의 레벨업'은 10위에 이름을 올렸다.\n\n**지금 주간으로 구독자가 빠르게 늘고 있는 채널**\n- 한 외부 순위 사이트에서는 2026년 12월 기준 인범티비 INBUMTV이 주간 구독자 증가율 1위입니다. 다만 이 사이트의 증가율 수치는 기준 구독자가 워낙 적었던 탓에 비정상적으로 높게 나와 있어서, 실제 화제성과는 차이가 있을 수 있습니다.\n\n**참고**\n- 연말 결산의 '최고 인기 크리에이터'는 신규 구독자 증가량 기준입니다. 음악 부문에서는 리센느의 'LOVE ATTACK'이 3위에 올랐고 아일릿의 'It's Me', 키키의 '404 (New Era)' 등이 상위권에 들었습니다.\n\n원하시는 분야(예: 먹방, 게임, 재테크, 교육, 음악 등)를 알려주시면 그쪽에서 뜨고 있는 채널을 더 좁혀서 찾아드릴게요.",
+  "gemini": "요즘 유튜브 트렌드는 **‘사람 냄새나는 진정성 있는 콘텐츠’**와 **‘지식·정보를 직관적으로 풀어주는 채널’**들이 크게 주목받고 있습니다. 최근 구독자가 급상승하며 화제가 되고 있는 대표적인 채널들을 분야별로 소개해 드릴게요.\n\n---\n\n### 1. 예능·리얼리티 및 핫한 개인 채널\n* **안녕하세요원이입니다잘부탁드립니다 (리센느 원이):** 걸그룹 리센느 멤버 원이의 개인 채널로, 개설 직후부터 엄청난 구독자를 모으며 대세로 떠올랐습니다. 멤버들과 함께한 일상 속 유쾌한 케미와 소탈한 모습들로 큰 사랑을 받고 있어요.\n* **김선태:** '충주맨'으로 유명한 김선태 주무관이 개설한 개인 채널입니다. 채널 오픈 직후 초고속으로 밀리언 뷰와 백만 구독자를 달성하며 공무원 유튜버를 넘어 독보적인 예능캐로 주목받고 있습니다.\n* **유병재 [뉘쇼]:** 유병재가 안대를 쓰고 게스트가 누군지 모른 채 진행하는 블라인드 토크쇼 형식의 채널입니다. 예측 불가능한 상황과 티키타카에서 오는 날것의 웃음 덕분에 인기가 높습니다.\n\n### 2. 지식·정보 및 교양 (알쓸신잡형)\n* **신비한 건축사전:** 건축과 과학의 원리를 AI 시뮬레이션 등의 시각 자료를 통해 명쾌하고 흥미롭게 풀어주는 채널입니다. 복잡한 도시 계획이나 건축 상식을 쉽고 재밌게 볼 수 있어 인기가 많습니다.\n* **지식인사이드:** 각 분야의 전문가들을 초청해 경제, 트렌드, 사회 이슈 등 깊이 있는 인사이트를 전달하는 대형 지식 채널로 꾸준히 사랑받고 있습니다.\n\n### 3. 일상·요리 및 숏폼 트렌드\n* **추추의 한끼식사 / 제로비:** 대중에게 익숙한 한식 메뉴를 짧고 직관적인 조리법으로 보여주거나(추추), 시중의 핫한 음식 직접 만들어 보며 재료비를 낱낱이 따져보는(제로비) 등 숏폼과 롱폼 모두에서 반응이 뜨거운 실속형 푸드 채널들입니다.\n\n---\n\n평소에 어떤 장르(코미디, 지식, 먹방, 브이로그 등)를 즐겨 보시는지 알려주시면 더 취향에 맞는 채널을 추천해 드릴게요!",
+  "chatgpt": "한국 유튜브 기준으로, **올해 구독자가 많이 늘었거나 최근 영상이 잘 뜨는 채널** 몇 개 꼽으면:\n\n- **안녕하세요원이입니다잘부탁드립니다** — 리센느 원이와 멤버들의 케미·예능. 올해 국내 구독자 증가 1위예요.\n- **김선태** — ‘충주맨’ 김선태의 개인 채널. 광고도 예능처럼 푸는 스타일로 인기예요.\n- **개과천선 서인영** — 서인영이 자기 이야기를 솔직하게 풀어내는 채널.\n- **신비한 건축사전** — 건축·과학 원리를 AI 시뮬레이션으로 보여줘요.\n- **뜬뜬** — 토크 예능 좋아하면 추천. ‘핑계고’ 시상식 선공개 영상이 오늘 인기 영상 차트에 올라 있어요.\n- **ITSub잇섭** — 신제품·IT 소식 궁금할 때 보기 좋아요. 최근 AI 관련 영상이 인기 차트에 들었고요. ([blog.youtube](https://blog.youtube/intl/ko-kr/culture-and-trends/year-on-youtube-2026-korea/))\n\n**가볍게 웃고 싶으면** 김선태·뜬뜬, **아이돌 콘텐츠면** 원이 채널, **정보성은** 신비한 건축사전이나 잇섭부터 찍먹해봐요. 올해 인기 크리에이터 순위는 국내 구독자 증가량 기준이에요. ([yna.co.kr](https://www.yna.co.kr/amp/view/AKR20261202054500017))\n\n취향이 **예능 / 먹방 / 게임 / 지식 / 브이로그** 중 어디 쪽이야? 그쪽으로 더 골라줄게.",
+  "google_aio": "2026년 유튜브 코리아 연말 결산에서 가장 주목받은 급상승 채널은 안녕하세요원이입니다잘부탁드립니다\n\n최근 국내 구독자 증가량과 화제성을 기준으로 꼽힌 대표 인기 채널들을 분야별로 정리했습니다.\n\n## 화제의 인물 & 예능형 채널\n\n- . 걸그룹 리센느 멤버 원이의 개인 채널로 출발해 수많은 유행어와 밈을 만들어내며 올해 최고 인기 크리에이터 1위를 차지했습니다.\n\n- 김선태. '충주맨'에서 독립해 채널을 개설하자마자 며칠 만에 구독자 100만 명을 돌파하며 특유의 B급 감성과 기획력으로 큰 인기를 얻고 있습니다.\n\n- . 오랜 공백기를 깨고 복귀해 솔직하고 거침없는 입담을 보여주며 구독자 급상승 순위 최상위권에 올랐습니다.\n\n- . 페이크 다큐 세계관에서 탄생한 유닛 '효리수'가 실제 음원 흥행까지 이어지며 예능형 채널의 새 흐름을 이끌었습니다.\n\n## 지식 & 정보·AI 콘텐츠\n\n- . AI 시뮬레이션을 활용해 건축과 과학의 원리를 알기 쉽게 풀어내며 올해 AI 기반 정보 채널의 대표 주자로 자리 잡았습니다.\n\n- . 다양한 분야 전문가들의 깊이 있는 강연과 인터뷰를 담아내며 꾸준히 높은 조회수와 구독자 증가세를 기록하고 있습니다.\n\n## 라이프스타일 & 리뷰\n\n- . 시중 제품의 실제 원가와 가성비를 낱낱이 검증하는 콘텐츠로 소비자들의 큰 공감을 얻고 있습니다.\n\n- . 짧고 간결하게 따라 할 수 있는 한식 레시피 쇼츠로 요리 분야의 강자로 떠올랐습니다.\n\n평소 즐겨 보시는 관심 분야(예능, 지식·경제, 먹방·요리, IT 리뷰 등)나 선호하는 영상 길이(쇼츠 vs 긴 영상)를 알려주시면 취향에 딱 맞는 채널을 더 추천해 드릴게요.",
+  "naver_aitab": "최근 주목받은 채널로는 **멋쟁이트마토**, **노마드크리스TV**, **온선**을 추천해요. 멋쟁이트마토는 김선태의 복귀 영상으로 주목받았고, 노마드크리스TV는 인공지능 콘텐츠 트렌드를, 온선은 인공지능으로 여행 쇼츠를 만드는 방법을 다룹니다. [1, 2, 3]\n\n### 멋쟁이트마토\n\n김선태가 퇴사 후 복귀하는 짧은 영상으로, **채널 개설 3일 만에 구독자 100만 명을 돌파**했다는 소식을 전해요. [1]\n\n### 노마드크리스TV\n\n**인공지능으로 만든 유튜브 콘텐츠의 수익 정지 사태**를 다루고, 현재 콘텐츠를 만드는 방식과 촬영 장비·편집 프로그램을 소개합니다. [2]\n\n### 온선 [온라인 선생님]\n- [요즘 뜨는 AI 여행 쇼츠, 만드는 법 그냥 다 알려드릴게요｜사진 한 장으로 끝내는 부업, 과정 전부 공개](https://www.youtube.com/watch?v=DIe-AYHi4hA)\n\n**숙소 사진 한 장으로 여행 쇼츠를 만드는 과정**을 보여줘요. 사진을 고르고, 인공지능으로 대본과 영상을 만든 뒤, 한국어 나레이션을 입히는 순서까지 따라갈 수 있습니다. [3]\n\n### 문화체육관광부\n- [아는 사람들만 안다?! 요즘 뜨는 국내여행지는?](https://www.youtube.com/watch?v=RiFTVT4U2b4)\n\n배우 정준호가 **거창의 숨은 여행지**를 소개하는 짧은 영상이에요. 영상에서 소개한 여행지는 문화체육관광부의 **‘숨핫’ 채널**에서 더 볼 수 있습니다. [4]\n\n유튜브 채널의 성격이 다양하므로 관심 있는 분야를 먼저 확인하면 더 유용한 채널을 찾을 수 있어요.\n추천해 드린 채널들의 최근 영상 목록이나 구체적인 콘텐츠 내용을 찾아드릴까요?\n\n[1] [3일만에 구독자 100만명 #충주맨 #김선태 #유튜브 #퇴사 #shorts](https://www.youtube.com/watch?v=LlqfP61z7yU)\n[2] [AI 유튜브 자동화의 종말, 딸깍은 끝났습니다 (40만 유튜버의 고백)](https://www.youtube.com/watch?v=timJdEe6Zzo)\n[3] [요즘 뜨는 AI 여행 쇼츠, 만드는 법 그냥 다 알려드릴게요｜사진 한 장으로 끝내는 부업, 과정 전부 공개](https://www.youtube.com/watch?v=DIe-AYHi4hA)\n[4] [아는 사람들만 안다?! 요즘 뜨는 국내여행지는?](https://www.youtube.com/watch?v=RiFTVT4U2b4)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "요즘 뜨는 유튜브 채널은 숏폼, 요리, 일상 브이로그 채널이나 트렌디한 예능 포맷의 콘텐츠, 그리고 특정 분야에서 빠르게 성장하는 채널들이 주목받고 있습니다.[1]\n\n### 인기 콘텐츠 및 채널 유형[1] [5]\n*   요즘 젊은 세대들이 많이 보는 콘텐츠로는 숏폼이나 요리, 일상 브이로그 채널이 인기가 많습니다.[1]\n*   게임 분야에서는 발로란트 유튜버나 게임 리뷰 채널 등이 꾸준히 시청되고 있습니다.[1] [7]\n*   요리 채널의 경우, '골고루 bearwife'처럼 남편 아침밥 등을 1분 내외의 쇼츠로 올리며 빠르게 성장하는 사례가 있습니다.[5]\n*   경제나 재테크 분야에서는 '슈카월드'와 같은 채널이 언급되며, 다양한 주제의 전문 채널들이 주목받고 있습니다.[9]\n\n### 채널 성장 및 트렌드 특징\n*   일부 채널은 구독자 수보다는 최근 영상의 조회수나 업로드 빈도(예: 매일 라이브 다시보기, 같은 형식의 쇼츠 연재)를 통해 인기를 얻고 있습니다.[3]\n*   성장 채널을 추적하는 서비스들은 조회수와 구독자 증가, 예상 수익 등을 기준으로 채널을 분석하고 있습니다.[8]\n*   콘텐츠의 완성도와 진심이 담긴 개인의 기록을 보여주는 채널들도 잠재적인 인기를 얻을 수 있습니다.[4]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "chatgpt": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "tubemon.io",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "blog.youtube",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "cbmpress.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "tubeboard.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "channel-hunt.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "kurve.gg",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "tubeboard.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "vling.net",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "storyofseoul.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "vling.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "onejoojoo.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "vling.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ajmarketing.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "vling.net",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "cbmpress.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

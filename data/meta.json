@@ -1,0 +1,110 @@
+{
+ "sample": false,
+ "source": "GenRank.com",
+ "sourceUrl": "https://www.genrank.com",
+ "weekStart": "2026-12-20",
+ "weekEnd": "2026-12-26",
+ "weekLabel": "2026-12-20 주차 · 최근 4주(2026-11-29 ~ 2026-12-20) 집계",
+ "editionWeek": "2026-12-20",
+ "windowFrom": "2026-11-29",
+ "windowTo": "2026-12-20",
+ "methodologyVersion": "7.2",
+ "generatedAt": "2026-12-21T04:47:57.066Z",
+ "totalCategories": 622,
+ "categoryCount": 125,
+ "plannedCount": 125,
+ "models": [
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "color": "#10a37f",
+   "apiModelId": "openai/gpt-6-luna",
+   "apiName": "GPT-6 Luna",
+   "apiWeight": 0.25
+  },
+  {
+   "id": "claude",
+   "name": "Claude",
+   "color": "#d97757",
+   "apiModelId": "anthropic/claude-haiku-5.5",
+   "apiName": "Claude Haiku 5.5",
+   "apiWeight": 0.19
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "color": "#4f7cff",
+   "apiModelId": "google/gemini-3.5-flash-lite",
+   "apiName": "Gemini 3.5 Flash-Lite",
+   "apiWeight": 0.16
+  },
+  {
+   "id": "naver_briefing",
+   "name": "네이버 AI 브리핑",
+   "color": "#03c75a",
+   "apiModelId": "serpapi/naver-ai-overview",
+   "apiName": "Naver AI Briefing",
+   "apiWeight": 0.23
+  },
+  {
+   "id": "naver_aitab",
+   "name": "네이버 AI탭",
+   "color": "#00a39a",
+   "apiModelId": "serpapi/naver-ai-mode",
+   "apiName": "Naver AI Tab",
+   "apiWeight": 0.08
+  },
+  {
+   "id": "google_aio",
+   "name": "구글 AI 개요",
+   "color": "#f5a623",
+   "apiModelId": "serpapi/google-ai-overview",
+   "apiName": "Google AI Overviews",
+   "apiWeight": 0.09
+  }
+ ],
+ "panel": [
+  {
+   "id": "chatgpt",
+   "modelId": "openai/gpt-6-luna",
+   "name": "GPT-6 Luna",
+   "provider": "OpenAI",
+   "weight": 0.25
+  },
+  {
+   "id": "naver_briefing",
+   "modelId": "serpapi/naver-ai-overview",
+   "name": "Naver AI Briefing",
+   "provider": "Naver",
+   "weight": 0.23
+  },
+  {
+   "id": "claude",
+   "modelId": "anthropic/claude-haiku-5.5",
+   "name": "Claude Haiku 5.5",
+   "provider": "Anthropic",
+   "weight": 0.19
+  },
+  {
+   "id": "gemini",
+   "modelId": "google/gemini-3.5-flash-lite",
+   "name": "Gemini 3.5 Flash-Lite",
+   "provider": "Google",
+   "weight": 0.16
+  },
+  {
+   "id": "google_aio",
+   "modelId": "serpapi/google-ai-overview",
+   "name": "Google AI Overviews",
+   "provider": "Google",
+   "weight": 0.09
+  },
+  {
+   "id": "naver_aitab",
+   "modelId": "serpapi/naver-ai-mode",
+   "name": "Naver AI Tab",
+   "provider": "Naver",
+   "weight": 0.08
+  }
+ ]
+}

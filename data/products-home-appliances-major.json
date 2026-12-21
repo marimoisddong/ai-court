@@ -1,0 +1,736 @@
+{
+ "key": "products-home-appliances-major",
+ "name": "대형 가전",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "가장 믿을 만한 가전 브랜드는?",
+ "questionSlug": "home-appliance-brands-reliable-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+   "slug": "lg전자",
+   "name": "LG전자",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 112.6174,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.2188,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    140.3405,
+    126.8337,
+    112.8959,
+    112.6174
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "07d69794-47dd-4336-8449-f8b881c2ed47",
+   "slug": "lg-스타일러",
+   "name": "LG 스타일러",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 74.2289,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    56.3207,
+    55.9735,
+    75.899,
+    74.2289
+   ],
+   "rankTrend": [
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "c3e7a21a-e944-438b-acd0-09ec23793a60",
+   "slug": "samsung-electronics-2",
+   "name": "Samsung Electronics",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 61.8972,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    77.2726,
+    64.284,
+    62.0847,
+    61.8972
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "591a0a82-a753-4382-a1db-cdbcff56f480",
+   "slug": "삼성-비스포크-dw80f71y1uew",
+   "name": "삼성 비스포크 DW80F71Y1UEW",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 53.2087,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    34.1881,
+    52.2949,
+    51.8212,
+    53.2087
+   ],
+   "rankTrend": [
+    7,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "21df1b2f-5e77-4f9f-b960-f436cad7b5cf",
+   "slug": "삼성-에어드레서",
+   "name": "삼성 에어드레서",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 47.4416,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.4499,
+    48.2348,
+    45.5446,
+    47.4416
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "1dee3b02-f006-4302-a9d4-24400a5c3fec",
+   "slug": "speed-queen-2",
+   "name": "Speed Queen",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 45.6755,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    41.6608,
+    41.3975,
+    39.5504,
+    45.6755
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "64a22f34-5b03-453b-9ec5-43cec40e7d23",
+   "slug": "삼성-ai-세탁기-건조기-세트-bespoke-ai-콤보",
+   "name": "삼성 AI 세탁기 + 건조기 세트 (Bespoke AI 콤보)",
+   "rank": 7,
+   "previousRank": 13,
+   "score": 32.8589,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2853,
+    13.401,
+    26.6089,
+    32.8589
+   ],
+   "rankTrend": [
+    35,
+    29,
+    13,
+    7
+   ]
+  },
+  {
+   "id": "0f0a1068-78fa-40cd-97dd-a39370e6446c",
+   "slug": "삼성-nz63dg403cfk",
+   "name": "삼성 NZ63DG403CFK",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 32.2551,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.0492,
+    25.8395,
+    36.3462,
+    32.2551
+   ],
+   "rankTrend": [
+    15,
+    10,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "2563e332-55bf-433d-a7a1-12f8da3fe877",
+   "slug": "miele-2",
+   "name": "Miele",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 31.6182,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.6013,
+    25.7448,
+    29.2261,
+    31.6182
+   ],
+   "rankTrend": [
+    12,
+    11,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "be93f93a-cb5b-4579-87ae-303196d172f5",
+   "slug": "삼성-rt20farl3s9",
+   "name": "삼성 RT20FARL3S9",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 31.1173,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.1522,
+    30.2319,
+    31.9016,
+    31.1173
+   ],
+   "rankTrend": [
+    10,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "4ede51be-cac0-46ce-9767-3997c7afb2b9",
+   "slug": "lg-트롬-오브제컬렉션-워시콤보",
+   "name": "LG 트롬 오브제컬렉션 워시콤보",
+   "rank": 11,
+   "previousRank": 8,
+   "score": 30.0037,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.4926,
+    32.6623,
+    32.9897,
+    30.0037
+   ],
+   "rankTrend": [
+    6,
+    8,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "3ded5b23-aa3a-48f6-82a8-d4df6d95fcb8",
+   "slug": "삼성-인버터-6평형-ar06d1150hz",
+   "name": "삼성 인버터 6평형 (AR06D1150HZ)",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 29.9499,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    26.7892,
+    33.039,
+    30.8657,
+    29.9499
+   ],
+   "rankTrend": [
+    13,
+    7,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "74ca28f1-549e-4423-8788-bcb627318f44",
+   "slug": "lg-b182w13",
+   "name": "LG B182W13",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 28.5114,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    13.2211,
+    21.5479,
+    28.045,
+    28.5114
+   ],
+   "rankTrend": [
+    32,
+    16,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "a63ece17-7cff-469b-8afb-2a00470e5d53",
+   "slug": "lg-디오스-오브제컬렉션-1등급-스팀-due4bgl1e",
+   "name": "LG 디오스 오브제컬렉션 1등급 스팀 (DUE4BGL1E)",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 27.0232,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5,
+    18.75,
+    23.25,
+    27.0232
+   ],
+   "rankTrend": [
+    27,
+    19,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "5814ec50-b7d7-4197-8bff-acb6fd5ce017",
+   "slug": "캐리어-인버터-벽걸이",
+   "name": "캐리어 인버터 벽걸이",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 26.25,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.2506,
+    14.1659,
+    20.208,
+    26.25
+   ],
+   "rankTrend": [
+    18,
+    26,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "1c33a24b-60b5-4496-ab95-c486c32e9f01",
+   "slug": "lg-디오스-오브제-컬렉션",
+   "name": "LG 디오스 오브제 컬렉션",
+   "rank": 16,
+   "previousRank": 168,
+   "score": 26.1696,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4,
+    4,
+    26.1696
+   ],
+   "rankTrend": [
+    null,
+    162,
+    168,
+    16
+   ]
+  },
+  {
+   "id": "1a3e0ac2-2507-4779-a4f4-d272e6622e12",
+   "slug": "lg전자-휘센-인버터-벽걸이-에어컨-sq06ez1wbs",
+   "name": "LG전자 휘센 인버터 벽걸이 에어컨 (SQ06EZ1WBS)",
+   "rank": 17,
+   "previousRank": 20,
+   "score": 23.0192,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    16.1136,
+    19.4028,
+    19.2972,
+    23.0192
+   ],
+   "rankTrend": [
+    21,
+    18,
+    20,
+    17
+   ]
+  },
+  {
+   "id": "f364f7b7-d33b-49b5-9a97-0f5c1de8576b",
+   "slug": "lg-디오스-ai-오브제컬렉션-김치톡톡-491l-z490mpsf11",
+   "name": "LG 디오스 AI 오브제컬렉션 김치톡톡 491L, Z490MPSF11",
+   "rank": 18,
+   "previousRank": 28,
+   "score": 22.75,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    5.75,
+    14.25,
+    22.75
+   ],
+   "rankTrend": [
+    106,
+    116,
+    28,
+    18
+   ]
+  },
+  {
+   "id": "fc0ee1bf-1540-4f98-ad2a-7bd2e8cef8da",
+   "slug": "코웨이",
+   "name": "코웨이",
+   "rank": 19,
+   "previousRank": 15,
+   "score": 22.138,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8687,
+    15.4309,
+    21.8081,
+    22.138
+   ],
+   "rankTrend": [
+    22,
+    23,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "d5b7c274-d6e0-45d3-a34c-a0680d27c929",
+   "slug": "bosch-2",
+   "name": "Bosch",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 21.2494,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.0688,
+    22.0538,
+    19.8641,
+    21.2494
+   ],
+   "rankTrend": [
+    14,
+    15,
+    18,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론부터 말하면, 조사 기관과 기준에 따라 답이 달라지지만 LG전자가 여러 신뢰도 조사에서 상위에 꾸준히 올라 있습니다.** 프리미엄 제품까지 보면 독일 브랜드도 강세입니다.\n\n**1. 컨슈머 리포트(미국 소비자단체, 2026년 주방가전)**\n- 미국에서 판매되는 24개 주방가전 브랜드를 대상으로 약 25만 개 제품의 설문 데이터를 분석했는데, 독일 가전업체 가겐나우(Gaggenau)가 처음으로 1위에 올랐고 LG전자는 근소한 차이로 2위였습니다.\n- LG는 6개 제품 카테고리 모두 평균 점수가 반영되어 평가받았다는 점에서 종합 경쟁력이 높다는 해석도 있습니다.\n- 3월 발표 이후 같은 매체가 발표한 냉장고, 쿡탑, 오븐 평가에서는 LG전자가 상냉동 냉장고, 인덕션 쿡탑, 월 오븐 등 3개 부문에서 각각 최고 자리에 올랐다고 보도되었습니다. 다만 이 역시 국내 기사에서 전한 내용이므로 원문 확인을 권합니다.\n\n**2. Yale Appliance 서비스 콜 데이터(미국, 2026년)**\n- 실제 가정에서 첫 해에 수리 서비스가 필요했던 비율을 기준으로 한 자료입니다. Speed Queen, LG, Miele가 가장 신뢰도 높은 브랜드 3곳으로 꼽혔습니다.\n- 다만 이 데이터는 각 브랜드 수리 건 중 해당 부품이 고장난 비율에 가깝고, 브랜드의 전체 고장 빈도를 직접 뜻하지는 않는다는 점을 감안해야 합니다.\n\n**3. 참고할 점**\n- 한 수리업체 블로그는 삼성 냉장고에 대해 수리 전문가들이 부정적으로 평가한다고 전했지만, 표본과 출처의 신뢰성이 높지 않아 참고용으로만 보는 것이 좋습니다.\n- 조사 대부분이 미국 시장 기준이라 국내 A/S 네트워크, 부품 공급, 국내 모델 사양은 별도로 확인해야 합니다.\n\n**정리하면**\n- 종합 신뢰도: LG전자가 여러 조사에서 일관되게 상위권입니다.\n- 프리미엄 주방가전: 가겐나우, 밀레(Miele) 등 독일 브랜드가 강세입니다.\n- 세탁기: 미국 데이터에서는 Speed Queen이 높은 평가를 받았습니다. 국내에서 구하기는 어렵습니다.\n- 국내 구매라면 LG, 삼성 중 원하는 제품군의 실제 고장 신고 데이터나 국내 소비자 평가(예: 소비자원 자료)를 함께 확인하는 것을 추천합니다.",
+  "gemini": "가장 믿을 만한 가전 브랜드를 꼽을 때는 국내외 소비자들의 실제 사용 후기, 객관적인 소비자 매체(컨슈머리포트 등)의 신뢰도 평가, 그리고 품목별 전문성을 함께 살펴보는 것이 좋습니다. \n\n글로벌 시장과 국내에서 공신력 있는 **‘믿을 만한 대표 가전 브랜드’**는 다음과 같이 정리할 수 있습니다.\n\n---\n\n### 1. 종합 가전의 투톱: LG전자 & 삼성전자\n국내뿐만 아니라 북미, 유럽 등 글로벌 시장에서도 가장 신뢰받는 투톱 브랜드입니다.\n\n* **LG전자 (\"백색가전은 LG\")**\n  * **특징:** 세탁기, 냉장고, 식기세척기, 스타일러 등 집안의 핵심 대형/생활가전 분야에서 독보적인 신뢰를 얻고 있습니다. \n  * **객관적 평가:** 미국의 대표적 소비자 매체인 *컨슈머리포트*나 리뷰 전문 매체 *리뷰드닷컴* 등의 신뢰도 조사에서 **주요 대형 가전을 모두 아우르는 종합 가전 브랜드 중 수년 연속 최상위권(1위 또는 상위 그룹)**을 유지하고 있습니다. DD모터(세탁기)나 인버터 컴프레서(냉장고) 등 기본 하드웨어의 내구성 측면에서 소비자 만족도가 매우 높습니다.\n* **삼성전자 (\"TV 및 스마트 가전 강자\")**\n  * **특징:** TV, 스마트폰, 그리고 AI 기능이 연동되는 스마트 홈(SmartThings) 생태계에서 압도적인 우위를 차지하고 있습니다. \n  * **객관적 평가:** 글로벌 시장조사(유고브 등)나 선호도 조사에서 브랜드 가치와 구매 고려도 부문 최정상을 지키고 있습니다. 특히 **TV 부문**에서는 글로벌 시장 점유율과 소비자 만족도 모두 수십 년간 독보적인 1위를 유지하고 있으며, 비스포크(BESPOKE) 라인처럼 디자인과 인테리어성을 결합한 가전 분야에서 큰 신뢰를 얻고 있습니다.\n\n---\n\n### 2. 특정 품목별 전문 신뢰 브랜드\n모든 가전을 다 사기보다 특정 제품군에서 탁월한 성능과 내구성을 인정받는 브랜드들입니다.\n\n* **필립스 (Philips):** 소형 가전, 면도기, 주방 소형 가전(에어프라이어 등) 분야에서 오랜 기간 전 세계적으로 높은 신뢰와 판매량을 기록하고 있습니다.\n* **다이슨 (Dyson):** 무선 청소기와 헤어케어(에어랩 등) 기기 분야에서 고가이지만 강력한 흡입력과 혁신적인 기술력으로 두터운 마니아층과 신뢰를 확보하고 있습니다.\n* **위니아 / 보쉬(Bosch) 등:** 김치냉장고나 식기세척기, 유럽형 빌트인 가전 영역에서 각 지역별/품목별로 강력한 대체 불가의 신뢰도를 가집니다.\n\n---\n\n### 💡 요약 및 추천 기준\n* **세탁기, 냉장고, 식기세척기, 건조기 등 집안의 뼈대가 되는 대형 가전:** 고장률이 적고 내구성이 검증된 **LG전자**에 대한 소비자 신뢰도가 매우 높습니다.\n* **TV, 인테리어 맞춤형 디자인 가전, IoT(스마트홈) 연동 가전:** 화질 기술이 뛰어나고 디자인 선택지가 넓은 **삼성전자**가 만족도가 높습니다.\n\n구매하시려는 **‘특정 가전제품 품목(예: TV, 냉장고, 청소기 등)’**에 따라 강점을 가진 브랜드가 다를 수 있",
+  "chatgpt": "**한 브랜드만 고르긴 어렵지만, 한국에서 가전 전반을 무난하게 고른다면 삼성전자와 LG전자가 가장 안전한 선택지**예요. 전국적인 서비스망과 부품·수리 접근성이 강점입니다. 다만 **브랜드 만족도 순위가 곧 고장률 순위는 아니고**, 제품 종류와 모델에 따라 달라요.\n\n2026년 KCSI 고객만족도 조사에서는 에어컨은 삼성전자, 올인원 세탁건조기는 LG전자, 건조기는 삼성전자가 1위였습니다. 이 조사는 만족도 평가이지, 장기 고장률을 직접 비교한 결과는 아닙니다. ([kcsi.kmac.co.kr](https://kcsi.kmac.co.kr/upload/kcsi/library/2026/e8459dcc-c387-42ec-9e78-2014ae565003.pdf?utm_source=openai#page=24))\n\n그래서 간단히 말하면 **A/S까지 고려한 종합 선택은 삼성·LG 중에서**, 실제 구매는 **냉장고·세탁기·에어컨 등 제품군과 개별 모델의 후기·보증 조건을 비교해** 결정하는 걸 권해요. 어떤 가전을 사려는지 알려주시면 그 품목 기준으로 좁혀드릴게요.",
+  "naver_aitab": "**LG전자**를 가장 믿을 만한 가전 브랜드 중 하나로 꼽을 수 있어요. 미국 컨슈머리포트의 2024 ~ 2025년 평가에서 종합가전 업체 중 2위를 기록했고, GenRank의 2026년 12월 대형 가전 평가에서도 1위를 차지했습니다. 다만 평가 기준과 대상이 달라 **품목별 신뢰도**를 함께 살펴보는 편이 좋아요. [1, 2]\n\n### 주요 조사 기관별 가전 브랜드 신뢰도 순위\n\n| 조사 기관·시기 | 1위 | 2위 | 3위 |\n|---|---|---|---|\n| 미국 컨슈머리포트 2024 ~ 2025년 | 스피드퀸 | LG전자 | 월풀 |\n| GenRank 2026년 12월 대형 가전 | LG전자 | 삼성전자 | 스피드퀸 |\n| GenRank 2026년 11월 일상 전자제품 | LG전자 | 삼성전자 | 애플 |\n\n [1, 2, 3]\n\n컨슈머리포트는 **구매 후 5년간의 고장률**을 바탕으로 제품 신뢰성을 평가했고, GenRank는 여러 인공지능 서비스의 답변을 모아 브랜드별 점수를 산출했어요. 두 평가의 순위가 다른 건 조사 방식이 다르기 때문입니다. [1, 2, 3]\n\n### 품목별 신뢰도 차이와 종합가전 평가\n\n컨슈머리포트의 2024 ~ 2025년 평가에서 LG전자는 **전기·가스레인지, 쿡톱, 세탁기, 건조기**에서 최고점을 받았습니다. 반면 스피드퀸은 세탁기와 건조기 등 두 가지 제품만 생산해 전체 순위 1위였어요. 따라서 세탁기나 건조기만 고른다면 스피드퀸도 비교할 만하지만, 여러 가전을 한 브랜드에서 맞추고 싶다면 LG전자가 더 적합한 후보입니다. [1, 4]\n\n어떤 가전제품을 찾으시나요? (냉장고, 세탁기, 에어컨 등) 용도와 생각하시는 예산 범위를 알려주시면 더 적합한 브랜드로 좁혀 드릴게요.\n\n[1] [삼성 가전 믿고 쓸 수 있나요?”… 美 소비자 신뢰도 평가 ‘최하위권’ 굴욕 - 새로운 소식](https://damoang.net/new/39738)\n[2] [가장 믿을 만한 가전 브랜드는? | GenRank.com](https://www.genrank.com/ko-kr/q/home-appliance-brands-reliable-ko)\n[3] [일상에서 가장 믿을 만한 전자제품 브랜드는? | GenRank.com](https://www.genrank.com/ko-kr/q/electronics-brands-everyday-life)\n[4] [LG전자, 美컨슈머리포트 선정 '가장 믿을만한 종합가전 브랜드'](https://www.yna.co.kr/view/AKR20230515014100003)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가장 믿을 만한 가전 브랜드는 평가 기준과 조사 시점에 따라 다르게 언급되고 있으나, 미국 컨슈머리포트 조사에서는 LG전자가 종합가전 업체 중 높은 신뢰도를 보였습니다.[5] [10]\n\n### 주요 가전 브랜드 신뢰도 평가 결과[5] [10]\n| 브랜드 | 평가 내용 | 주요 순위/점수 |\n|---|---|---|\n| 스피드퀸 | 미국 컨슈머리포트 최고점 획득 | 84점 (세탁기, 건조기 2종 대상) |\n| LG전자 | 종합가전 업체 중 최고점 획득 | 76점 (8개 제품군 모두 생산) |\n| 삼성전자 | 종합 순위 기록 | 20위 (컨슈머리포트 기준) |\n| 밀레, 보쉬 | 컨슈머리포트 순위권 기록 | 밀레 6위, 보쉬 공동 7위 |\n\nLG전자는 미국 컨슈머리포트 조사에서 8개 제품군 모두 생산하는 종합가전 업체 중 가장 높은 76점을 받으며 선두를 차지했으며, 특히 전기·가스레인지, 쿡톱, 세탁기, 건조기 등 4종에서 최고 점수를 획득했습니다.[8] [10]\n\n또한, 다른 조사에서는 LG전자가 6년 연속으로 '가장 신뢰할 수 있는 가전제품 브랜드'로 인정받았으며, 독일의 슈티프퉁 바렌테스트(StiWa) 냉장고 성능 평가에서도 1위를 석권한 사례가 있습니다.[9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "choicemon.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "gola4u.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "ganow.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 7
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "lge.co.kr",
+    "type": "official",
+    "count": 6
+   },
+   {
+    "domain": "samsung.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "ajd.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "prod.danawa.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ]
+ }
+}

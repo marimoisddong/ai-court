@@ -1,0 +1,747 @@
+{
+ "key": "products-food-frozen",
+ "name": "아이스크림 및 빙과",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "가성비 좋은 아이스크림은?",
+ "questionSlug": "ice-creams-offer-value-money-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "db33eee3-b43e-4ae1-917d-bd5891e079d8",
+   "slug": "häagen-dazs",
+   "name": "Häagen-Dazs",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 142.112,
+   "mentionRate": 0.2135,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.2813,
+    "claude": 0.2188,
+    "gemini": 0.3438,
+    "google_aio": 0.3125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    116.9277,
+    126.3191,
+    135.421,
+    142.112
+   ],
+   "rankTrend": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "b3037f99-a497-44c5-8889-ed30afb25789",
+   "slug": "라라스윗",
+   "name": "라라스윗",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 113.4273,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2813,
+    "claude": 0.1563,
+    "gemini": 0.5313,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    130.0309,
+    120.9493,
+    117.0921,
+    113.4273
+   ],
+   "rankTrend": [
+    1,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "b36c9bda-53d8-474e-8e24-cf2f15450fca",
+   "slug": "벤앤제리스",
+   "name": "벤앤제리스",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 62.9545,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.1563,
+    "claude": 0.0625,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.0354,
+    58.2914,
+    65.5713,
+    62.9545
+   ],
+   "rankTrend": [
+    4,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "c5346b10-d595-4f60-b39c-f7a0151577b3",
+   "slug": "메로나",
+   "name": "메로나",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 45.2818,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    46.4999,
+    57.1534,
+    50.7279,
+    45.2818
+   ],
+   "rankTrend": [
+    6,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "18fae6d6-a201-4ce1-8b8d-3148cd82a2b4",
+   "slug": "나뚜루",
+   "name": "나뚜루",
+   "rank": 5,
+   "previousRank": 7,
+   "score": 41.7513,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.4621,
+    38.038,
+    37.4338,
+    41.7513
+   ],
+   "rankTrend": [
+    12,
+    8,
+    7,
+    5
+   ]
+  },
+  {
+   "id": "de7df578-3fcd-44e9-bd28-3c60979ac08a",
+   "slug": "돼지바-저당",
+   "name": "돼지바 저당",
+   "rank": 6,
+   "previousRank": 11,
+   "score": 39.2899,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4576,
+    31.1592,
+    32.6762,
+    39.2899
+   ],
+   "rankTrend": [
+    19,
+    13,
+    11,
+    6
+   ]
+  },
+  {
+   "id": "f516daa3-d0b5-4bca-ac9e-24cd2414f8de",
+   "slug": "빙그레-투게더",
+   "name": "빙그레 투게더",
+   "rank": 7,
+   "previousRank": 5,
+   "score": 36.012,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.7589,
+    50.0907,
+    39.5192,
+    36.012
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "c4cd7bcc-98e9-48d9-aa38-ca6594491e34",
+   "slug": "스키니피그",
+   "name": "스키니피그",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 34.4946,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.949,
+    37.426,
+    33.0722,
+    34.4946
+   ],
+   "rankTrend": [
+    9,
+    10,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "72d61d0f-6d8d-4afd-87cd-34f52bdf0b3a",
+   "slug": "노브랜드-복순도가-쌀젤라또",
+   "name": "노브랜드 × 복순도가 쌀젤라또",
+   "rank": 9,
+   "previousRank": 15,
+   "score": 31.5497,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    20.0239,
+    29.1489,
+    31.5497
+   ],
+   "rankTrend": [
+    58,
+    28,
+    15,
+    9
+   ]
+  },
+  {
+   "id": "662dae26-4d58-45f6-9322-22cf6356c9e7",
+   "slug": "빙그레-딥앤로우",
+   "name": "빙그레 딥앤로우",
+   "rank": 10,
+   "previousRank": 14,
+   "score": 31.4538,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    20.2369,
+    25.7743,
+    31.04,
+    31.4538
+   ],
+   "rankTrend": [
+    29,
+    20,
+    14,
+    10
+   ]
+  },
+  {
+   "id": "4ff4b846-df18-4a8c-b06b-b39516b32a75",
+   "slug": "빙그레",
+   "name": "빙그레",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 30.2634,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    20.3977,
+    30.0207,
+    35.0134,
+    30.2634
+   ],
+   "rankTrend": [
+    28,
+    15,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "15a63f95-6c8a-41dd-b53e-f4f6089e60a0",
+   "slug": "월드콘",
+   "name": "월드콘",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 29.5235,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.0546,
+    31.9592,
+    31.8869,
+    29.5235
+   ],
+   "rankTrend": [
+    11,
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "d1057b7b-51e4-4705-aaa0-0653f5bd8260",
+   "slug": "단백질과자점-프로틴-아이스-그릭요거트",
+   "name": "단백질과자점 프로틴 아이스 그릭요거트",
+   "rank": 13,
+   "previousRank": 6,
+   "score": 28.3047,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.5836,
+    38.6499,
+    37.9468,
+    28.3047
+   ],
+   "rankTrend": [
+    8,
+    7,
+    6,
+    13
+   ]
+  },
+  {
+   "id": "7c38e57c-e652-4f38-8182-de29021aeeda",
+   "slug": "구구바",
+   "name": "구구바",
+   "rank": 14,
+   "previousRank": 23,
+   "score": 27.8327,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.9289,
+    25.568,
+    23.652,
+    27.8327
+   ],
+   "rankTrend": [
+    15,
+    21,
+    23,
+    14
+   ]
+  },
+  {
+   "id": "3f09680d-5260-43a6-ab4c-2c98725b0880",
+   "slug": "라라스윗-초코바",
+   "name": "라라스윗 초코바",
+   "rank": 15,
+   "previousRank": 19,
+   "score": 26.5158,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    23.5274,
+    22.2048,
+    27.0293,
+    26.5158
+   ],
+   "rankTrend": [
+    22,
+    25,
+    19,
+    15
+   ]
+  },
+  {
+   "id": "0282fde2-f70e-46f4-8f1d-20e7bcfe9dc9",
+   "slug": "누가바",
+   "name": "누가바",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 26.4814,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    28.0578,
+    26.4529,
+    28.0209,
+    26.4814
+   ],
+   "rankTrend": [
+    14,
+    18,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "867c6b40-099b-458c-bdeb-d78463dab5d6",
+   "slug": "비비빅",
+   "name": "비비빅",
+   "rank": 17,
+   "previousRank": 20,
+   "score": 25.8426,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    20.1348,
+    29.8116,
+    26.4373,
+    25.8426
+   ],
+   "rankTrend": [
+    30,
+    16,
+    20,
+    17
+   ]
+  },
+  {
+   "id": "80247192-3df7-459e-89ac-35e0e10b7d33",
+   "slug": "라라스윗-저당-생우유-모나카",
+   "name": "라라스윗 저당 생우유 모나카",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 25.0721,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.8957,
+    24.7531,
+    28.1106,
+    25.0721
+   ],
+   "rankTrend": [
+    16,
+    23,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+   "slug": "gs25",
+   "name": "GS25",
+   "rank": 19,
+   "previousRank": 21,
+   "score": 24.5066,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.9132,
+    33.512,
+    25.3013,
+    24.5066
+   ],
+   "rankTrend": [
+    10,
+    11,
+    21,
+    19
+   ]
+  },
+  {
+   "id": "a854659c-f3b7-4484-ba0f-03ec60165afe",
+   "slug": "엄마는-외계인",
+   "name": "엄마는 외계인",
+   "rank": 20,
+   "previousRank": 13,
+   "score": 24.4121,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    40.8851,
+    37.5886,
+    31.1049,
+    24.4121
+   ],
+   "rankTrend": [
+    7,
+    9,
+    13,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가성비 기준으로는 **대용량 제품**이나 **저가 바 아이스크림**이 가장 유리하고, 국내 파인트 제품 중에서는 나뚜루가 무난합니다. 아래 가격은 블로그와 커뮤니티 글에서 가져온 것이라 지금 매장 가격과 다를 수 있습니다.\n\n**1. 파인트(컵) 제품 중 가성비: 나뚜루 녹차**\n하겐다즈보다 맛이 덜 쌉쌀하고 단맛이 부드러운 편이며, 파인트 기준 1만 원 초반대로 하겐다즈보다 대략 30% 정도 저렴하다는 평가가 있습니다 (국내 브랜드 중에서는 단연 나뚜루 녹차가 베스트셀러입니다. 하겐다즈에 비해 쌉싸름한 맛은 살짝 덜하지만, 한국인의 입맛에 맞춘 적당한 단맛과 부드러움이 특징이라고 소개됩니다).\n\n**2. 용량 대비 가장 저렴: 노브랜드 쿠키칩 / 초코칩 아이스크림**\n660ml에 4,980원이라는 가격과 진한 맛 때문에 가성비 제품으로 자주 꼽힙니다. 과자와 초코 시럽이 들어가 있어 씹는 재미도 있습니다.\n\n**3. 가장 싸게 많이 먹는 방법: 대용량 제품**\n이마트 트레이더스의 탤리스 바닐라처럼 1L 기준 3천 원 안팎인 제품도 있다는 소식이 있습니다. 다만 이 정보는 오래된 글이라 현재 가격을 확인해 보셔야 합니다.\n\n**4. 바 아이스크림 중 저렴한 선택지**\n메가톤바, 구구바, 아맛나, 메로나, 죠스바, 더위사냥 같은 바 제품이 개당 가격 대비 만족도가 높다는 의견이 많습니다. 여름에는 쭈쭈바류도 인기가 많습니다.\n\n정리하면, 혼자 진하게 즐기려면 **노브랜드 쿠키칩**, 맛과 가격의 균형을 원하면 **나뚜루 녹차**, 많이 쟁여 두고 먹으려면 **대용량 제품**이나 **바 아이스크림**이 좋습니다. 특정 맛(녹차, 바닐라, 초코 등)을 알려 주시면 더 맞춰서 추천해 드릴게요.",
+  "gemini": "가성비 좋은 아이스크림을 찾으실 때는 **① 대용량 컵·통 아이스크림**, **② 인터넷 대량 묶음 구매(막대바·콘)**, **③ PB(자체 브랜드) 상품** 위주로 살펴보시는 것이 좋습니다. 카테고리별로 추천하는 가성비 아이스크림은 다음과 같습니다.\n\n---\n\n### 1. 대용량 컵 / 파인트형 (퍼먹는 아이스크림)\n* **투게더 및 구구 크러스터:** 익숙한 맛이면서도 마트나 인터넷 특가, 대형마트 할인 행사 때 구매하면 용량 대비 가격이 매우 훌륭합니다.\n* **라벨리 프리미엄 (대용량 라인):** 4L 등의 대용량 업소용/가정용 제품으로, 일반 저가 대용량 아이스크림보다 유지방 함량이 높아 맛이 진하면서도 1리터당 환산 가격이 매우 저렴해 가성비 마니아들에게 인기가 높습니다.\n* **노브랜드 아이스크림 (밀크, 초코칩 등):** 이마트 노브랜드에서 판매하는 대용량 아이스크림으로, 가격이 저렴하면서도 기본에 충실한 맛을 내어 가성비가 매우 좋습니다.\n\n### 2. 막대 아이스크림 및 콘류 (인터넷 대량 구매)\n* **메로나, 돼지바, 죠스바, 스크류바, 옥동자 등 전통 스테디셀러 바(Bar) 혼합 묶음:** \n  * 동네 아이스크림 할인점이나 무인 매장도 저렴하지만, **쿠팡이나 오픈마켓 등에서 '막대 아이스크림 30~40개 묶음'** 또는 브랜드별 혼합 세트로 구매하면 개당 단가를 파격적으로 낮출 수 있습니다. \n* **월드콘, 구구콘 등 콘 아이스크림 묶음:** \n  * 편의점 정가로 사면 비싸지만, 인터넷에서 12개~20개 단위로 묶어 파는 상품을 구매하면 개당 가격을 크게 아낄 수 있습니다.\n\n### 3. 트렌디한 가성비 (저당·대용량 디저트)\n* **라라스윗 / 스키니피그 (파인트 및 모나카/바):** \n  * 일반 프리미엄 저당 아이스크림에 비해 칼로리와 당류는 낮추면서도 맛의 퀄리티가 높아, 다이어트 중 가성비 좋은 저당 디저트를 찾는 분들에게 꾸준히 사랑받고 있습니다.\n\n---\n\n**💡 꿀팁:**\n* 가장 저렴하게 사는 방법은 **이마트 트레이더스, 코스트코 같은 창고형 마트**를 이용하거나, **온라인에서 '아이스크림 30종 묶음' 또는 '막대바 대량 세트'**를 무료배송 조건에 맞춰 구매하는 것입니다. \n* 냉동실 공간이 여유롭다면 대용량(4L 이상) 통 아이스크림이나 30개 이상 대량 묶음이 단가 면에서 가장 유리합니다.",
+  "chatgpt": "**양으로 따지면 투게더 같은 대용량 컵 아이스크림**이 가성비 좋아요. 이마트몰에서 투게더 밀크&초콜릿 710ml가 6,000원으로 올라와 있어요(판매처·행사에 따라 달라질 수 있어요). ([emart.ssg.com](https://emart.ssg.com/disp/category.ssg?dispCtgId=6000223629&utm_source=openai))\n\n한 번에 하나씩 먹는 걸 원하면 **아이스크림 할인점의 바·콘 제품**을 골라보세요. 보통 편의점 정가보다 저렴한 편이에요.",
+  "google_aio": "국내에서 가성비 좋은 아이스크림을 고르려면 [강조 표시 시작] 무인 아이스크림 할인점·대형마트의 바/콘류를 노리거나, 대용량·멀티팩 묶음을 사는 게 가장 유리 [강조 표시 끝] 해요. 편의점 정가보다 단가를 확 낮출 수 있거든요.\n\n## 구매 채널별 가성비 전략\n\n- 무인 할인점·대형마트 단품: 스테디셀러 바·콘·샌드류는 개당 체감 단가가 낮아 소량씩 다양하게 먹기 좋아요(예: 부라보콘 같은 클래식 제품).\n\n- 대용량·업소용/믹스류: 가족 단위나 카페·파티용처럼 양을 채워야 할 때는 리터·팩 단위가 유리해요. 온라인 쇼핑 상품 중에는 롯데 스노블 아이스믹스 초코 1박스 10팩 아이스크림(10L 기준 쿠팡 상품 정보 약 36,700원)처럼 용량 대비 단가를 낮춘 구성도 있어요.\n\n- 묶음·프로모션 활용: 단품 모음전이나 행사 구성을 이용하면 개당 부담을 줄일 수 있어요. 올리브영의 롯데 인기/신상 아이스크림 바류 16종 모음(상품 정보 기준 1,800원 표기)처럼 기획 구성을 확인해 보세요 .\n\n## 프리미엄·특수 목적은 ‘할인가’ 기준\n\n- 프리미엄 파인트: 하겐다즈 파인트는 정가권이 높아서 가성비를 따진다면 기획전·할인가를 비교하는 편이 나아요(컬리 상품 정보 약 10,800원대 vs SSG닷컴 녹차 473ml 상품 정보 약 15,680원대).\n\n- 특수 제품: 아이스벅 12개(쿨아이스크림 상품 정보 약 37,800원)처럼 일반 가정용 아이스크림과 결이 다른 제품은 용도·보관 조건을 먼저 따져보세요.\n\n## 현실적인 가성비 팁\n\n- 장보기 동선 분리: 급할 때만 편의점을 쓰고, 쟁여둘 거면 할인점·마트 행사나 온라인 묶음을 섞어 보세요.\n\n- 보관 상태 확인: 온라인 배송은 드라이아이스·냉동 유지 상태에 따라 식감이나 탄산감 같은 차이가 생길 수 있어 수령 후 냉동고에서 안정화한 뒤 먹는 게 좋아요.\n\n- 목표별 선택: 다이어트용 저칼로리·저당 제품이나 최신 인기순은 일반 가성비와 기준이 다르니, 원하는 조건(당류·용량·1인분 소포장)을 정해 고르면 실패가 줄어요.",
+  "naver_aitab": "어느 지역에서 찾으시나요? 지역을 알려주시면 가성비 좋은 아이스크림 매장을 찾아볼게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가성비 좋은 아이스크림을 찾으신다면, 아이스크림 할인점이나 특정 프랜차이즈에서 저렴하게 판매하는 제품들을 고려해 볼 수 있습니다.\n\n### 가성비 아이스크림 구매처 및 제품 정보\n*   아이스크림 할인점에서는 누가바, 메가톤바, 구구바, 아맛나, 메론바, 월드콘, 아몬드봉봉바 등 다양한 제품이 저렴하게 판매되기도 합니다.[1]\n*   노브랜드에서는 대용량 아이스크림(예: 쿠키칩)을 5천 원 미만의 가격으로 구매할 수 있어 가성비가 좋으며, 젤라또와 유사한 쫀득한 식감을 제공합니다.[3]\n*   이케아에서는 소프트 아이스크림 콘을 700원에 직접 만들어 먹을 수 있는 옵션이 있습니다.[4]\n*   미쉐와 같은 프랜차이즈에서는 기본 소프트콘을 1,300원과 같은 저렴한 가격에 판매하고 있습니다.[10]\n\n### 주요 제품 비교[3] [6]\n| 제품 구분 | 주요 특징 | 가격대 (참고) |\n| :--- | :--- | :--- |\n| 노브랜드 대용량 아이스크림 | 젤라또 같은 쫀득한 식감, 대용량 | 4,980원 |\n| 이케아 소프트 아이스크림 | 셀프 제조 가능, 간편한 디저트 | 700원 |\n| 미쉐 소프트콘 | 저렴한 가격, 다양한 선데이 옵션 | 1,300원 |\n| 코스트코 커클랜드 아이스크림바 | 개당 저렴한 가격, 초콜릿 코팅 | 개당 약 861원 |"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.hansungshowcase.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "marieclairekorea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 6
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.nate.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "blog.hansungshowcase.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "emart.ssg.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "ssg.com",
+    "type": "commerce",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "emart.ssg.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "ssg.com",
+    "type": "commerce",
+    "count": 2
+   }
+  ]
+ }
+}

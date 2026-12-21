@@ -1,0 +1,757 @@
+{
+ "key": "software-ecommerce-secondhand",
+ "name": "중고거래 앱",
+ "group": "이커머스 및 쇼핑",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "중고거래 앱 뭐가 좋아?",
+ "questionSlug": "ecommerce-best-general-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "28dbc76a-2dd5-4167-9b78-701d99a7e000",
+   "slug": "번개장터",
+   "name": "번개장터",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 197.5439,
+   "mentionRate": 0.7083,
+   "byModel": {
+    "chatgpt": 0.6875,
+    "naver_briefing": 0.625,
+    "claude": 0.8125,
+    "gemini": 0.5625,
+    "google_aio": 0.8125,
+    "naver_aitab": 0.75
+   },
+   "trend": [
+    195.0007,
+    193.2462,
+    192.0395,
+    197.5439
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "f4919cdc-a413-4d0d-a265-81649d514d3b",
+   "slug": "당근",
+   "name": "당근",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 174.1598,
+   "mentionRate": 0.5104,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.375,
+    "claude": 0.6875,
+    "gemini": 0.5,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.4375
+   },
+   "trend": [
+    173.0571,
+    164.1571,
+    165.9913,
+    174.1598
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "0929f5fb-d878-4ca4-8a55-fef2dfb13e59",
+   "slug": "kream",
+   "name": "KREAM",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 131.1453,
+   "mentionRate": 0.3646,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.3125,
+    "claude": 0.6875,
+    "gemini": 0.3125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    128.2685,
+    130.6065,
+    130.0698,
+    131.1453
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "0573168e-9b8c-435a-a23d-83f9fa15fd5d",
+   "slug": "중고나라",
+   "name": "중고나라",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 107.5061,
+   "mentionRate": 0.4167,
+   "byModel": {
+    "chatgpt": 0.3125,
+    "naver_briefing": 0.4375,
+    "claude": 0.625,
+    "gemini": 0.4375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    117.8614,
+    111.3916,
+    110.2352,
+    107.5061
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "1f943468-8d54-4e67-b6f0-049aebc8a224",
+   "slug": "민팃",
+   "name": "민팃",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 69.4401,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    72.1132,
+    74.5506,
+    67.5011,
+    69.4401
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "c6caf872-1956-4213-86b2-b32979e40b23",
+   "slug": "chic",
+   "name": "CHIC",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 53.6573,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    54.4121,
+    60.3326,
+    54.7905,
+    53.6573
+   ],
+   "rankTrend": [
+    6,
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "aa79953b-72f0-47fb-915a-c9a2c984a09e",
+   "slug": "솔드아웃",
+   "name": "솔드아웃",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 53.5567,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.5625,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    53.2566,
+    57.5911,
+    63.24,
+    53.5567
+   ],
+   "rankTrend": [
+    8,
+    7,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "fd421645-f7b7-4c79-af45-1242199aaed7",
+   "slug": "stockx",
+   "name": "StockX",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 50.723,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0.1875,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    54.287,
+    53.4671,
+    51.9349,
+    50.723
+   ],
+   "rankTrend": [
+    7,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "0f1edc94-b60e-41b5-8449-a1619e6991f7",
+   "slug": "폰가비",
+   "name": "폰가비",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 38.8503,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.2054,
+    36.1314,
+    37.2387,
+    38.8503
+   ],
+   "rankTrend": [
+    11,
+    11,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "154782bc-e39d-486c-b87c-1129c97a42e1",
+   "slug": "셀로-중고폰-판매-앱",
+   "name": "셀로 (중고폰 판매 앱)",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 34.3502,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1875,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    38.4666,
+    41.4248,
+    40.2515,
+    34.3502
+   ],
+   "rankTrend": [
+    9,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "703e549b-f999-420a-93e5-34f2c5bbb566",
+   "slug": "구구스",
+   "name": "구구스",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 29.1761,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.132,
+    28.6304,
+    28.6304,
+    29.1761
+   ],
+   "rankTrend": [
+    10,
+    13,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "8d71041c-6ca7-4aaf-bf61-08789632bc38",
+   "slug": "카멜-명품-플랫폼",
+   "name": "카멜 (명품 플랫폼)",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 28.3156,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5133,
+    23.7205,
+    28.56,
+    28.3156
+   ],
+   "rankTrend": [
+    18,
+    15,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "a9fa0a00-234d-408b-8177-b58eaf1af93b",
+   "slug": "크리",
+   "name": "크리",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 26.1679,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    28.2422,
+    29.8605,
+    23.653,
+    26.1679
+   ],
+   "rankTrend": [
+    13,
+    12,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "8fd8bb0d-7678-4dd3-b4ec-d8badbb18c13",
+   "slug": "후루츠패밀리",
+   "name": "후루츠패밀리",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 24.8825,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.4375,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    22.0543,
+    16.2864,
+    23.1659,
+    24.8825
+   ],
+   "rankTrend": [
+    14,
+    17,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "2e8086e8-c4c2-4abb-9784-6c114897fc03",
+   "slug": "트렌비",
+   "name": "트렌비",
+   "rank": 15,
+   "previousRank": 20,
+   "score": 22.459,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8954,
+    13.9408,
+    13.9408,
+    22.459
+   ],
+   "rankTrend": [
+    20,
+    19,
+    20,
+    15
+   ]
+  },
+  {
+   "id": "c76c5d29-aaf3-4b51-bf9b-6de44364f72d",
+   "slug": "구구스-gugus",
+   "name": "구구스 (GUGUS)",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 20.9789,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9654,
+    25.4823,
+    20.9789,
+    20.9789
+   ],
+   "rankTrend": [
+    16,
+    14,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "5a7f5cac-1427-4e89-89ff-5c9cfe0ebe8c",
+   "slug": "필웨이-feelway",
+   "name": "필웨이 (FEELWAY)",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 20.9303,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.0661,
+    36.7562,
+    27.5999,
+    20.9303
+   ],
+   "rankTrend": [
+    12,
+    10,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "0d4f7a93-06e1-4ed7-91fe-a4dd6a86aae4",
+   "slug": "goat-sneaker-marketplace",
+   "name": "GOAT",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 20.8392,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    18.3887,
+    22.3867,
+    22.3867,
+    20.8392
+   ],
+   "rankTrend": [
+    15,
+    16,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "f1c758ff-7bd6-4c78-9796-5788d9fd834a",
+   "slug": "세티즌",
+   "name": "세티즌",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 15.9338,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2916,
+    14.1496,
+    16.7846,
+    15.9338
+   ],
+   "rankTrend": [
+    19,
+    18,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "0ae6f796-71d1-49e8-861d-40f5bcfd60c1",
+   "slug": "헬로마켓",
+   "name": "헬로마켓",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 13.0951,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9248,
+    10.072,
+    14.4414,
+    13.0951
+   ],
+   "rankTrend": [
+    21,
+    21,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "목적에 따라 답이 달라서, 주로 쓰는 물건과 거래 방식을 기준으로 골라 보시는 게 좋아요.\n\n- **동네 직거래를 원하면 당근:** 동네 기반 직거래에 강하고, 가까운 이웃과 만나서 거래하기 편하다는 평가가 많습니다. 소형 가전, 유아용품, 생활용품 등 부피가 크거나 택배비가 부담스러운 물품 거래에 특히 유리합니다.\n- **옷, 신발, 취미·수집품이면 번개장터:** 개인 간 안전결제 시스템인 '번개페이'를 통해 거래 안전성을 높인 것이 특징이고, 패션과 컬렉터블 거래에 강점이 있다고 소개되어 있습니다.\n- **다양한 물건을 폭넓게 찾거나 팔려면 중고나라:** 방대한 회원 수와 활발한 거래량을 바탕으로 희귀 아이템을 찾거나 빠른 판매를 기대할 수 있습니다. 다만 전자기기는 가품 의심을 줄이려고 영수증이나 보증서를 함께 올리는 게 좋다는 조언도 있습니다.\n- **빈티지나 디자이너 옷이면 후루츠패밀리:** 패션에 특화된 앱이고, 판매 수수료가 영원히 0원이라고 앱 소개에 적혀 있습니다.\n- **수수료 없이 택배 거래를 하려면 헬로마켓:** 앱 소개에는 수수료 없이 거래할 수 있는이라고 나와 있고, 안전결제 기능도 갖추고 있다고 합니다.\n- **명품·한정판 스니커즈는 전문 플랫폼(예: 크림, 솔드아웃):** 전문적인 검수 시스템을 통해 정품 여부를 확인하고, 시세 정보를 투명하게 제공하는 점이 장점입니다.\n\n정리하면, 가까운 곳에서 큰 물건을 처분하려면 당근, 패션·취미 물건을 전국 단위로 거래하려면 번개장터, 정품 확인이 중요한 고가 물품이면 전문 플랫폼을 고르는 것이 무난합니다. 여러 앱에 같이 올려 비교해 보는 방법도 많이 쓰입니다.\n\n참고로 위 내용은 블로그와 뉴스 비교 글을 바탕으로 한 것이라, 수수료와 결제 정책은 바뀔 수 있습니다. 거래 전에 각 앱의 최신 수수료 안내를 한 번 확인해 보세요. 어떤 물건을 주로 사거나 팔 予정인지 알려주시면 더 구체적으로 골라 드릴게요.",
+  "gemini": "국내에서 가장 많이 쓰이는 대표적인 중고거래 앱은 **당근, 번개장터, 중고나라** 3가지가 있습니다. 각각 특색과 장단점이 아주 뚜렷하기 때문에, **어떤 물건을 어떻게 거래하고 싶은지**에 따라 선택하는 것이 좋습니다.\n\n---\n\n### 1. 당근 (구 당근마켓) — \"가장 안전하고 편한 동네 직거래\"\n* **특징:** GPS 인증을 기반으로 내 동네(반경 수 km 내) 이웃들과 소통하고 거래하는 로컬 플랫폼입니다.\n* **추천 대상:** 택배 거래가 귀찮은 분, 사기 위험 없이 안전하게 직거래하고 싶은 초보자\n* **장점:** \n  * 택배비가 안 들고 포장할 필요 없이 동네에서 만나 바로 거래할 수 있어 매우 편리합니다.\n  * 매너 온도 시스템, 재거래 희망률 등이 잘 되어 있어 상대방의 신뢰도를 파악하기 쉽습니다.\n  * 중고거래뿐만 아니라 동네 커뮤니티(질문, 모임 등) 기능도 활성화되어 있습니다.\n* **단점:** 오직 거주하는 동네 위주이므로, 내가 찾는 특수한 물건이 우리 동네에 없으면 거래가 어렵습니다.\n\n### 2. 번개장터 — \"디지털 기기, 의류, 덕질 용품 거래 특화\"\n* **특징:** 스마트폰, 태블릿, 피규어, 명품, 한정판 의류/스니커즈(리셀) 등 취미·잡화류 거래가 매우 활발한 플랫폼입니다.\n* **추천 대상:** 전자기기나 아이돌 굿즈, 브랜드 의류를 사고팔고 싶은 분\n* **장점:** \n  * 안전결제 시스템인 '번개페이'가 잘 정착되어 있어 원거리 거래 시 사기 부담을 덜어줍니다.\n  * 안전한 중고 스마트폰 매입·판매 서비스나 검수 센터 등 자체 부가 서비스가 잘 되어 있습니다.\n* **단점:** 택배 거래 비중이 높고, 개인 간 안전결제 수수료 부담이나 간혹 발생하는 사기 수법에 주의해야 합니다.\n\n### 3. 중고나라 — \"압도적인 매물 수와 전국구 시장\"\n* **특징:** 오랜 역사와 대한민국 최대 규모의 회원 수를 자랑하는 원조 중고거래 플랫폼입니다. (네이버 카페 및 전용 앱 동시 운영)\n* **추천 대상:** 구하기 힘든 희귀템, 자동차, 가구 등 온 세상의 온갖 매물을 다 찾아보고 싶은 분\n* **장점:** \n  * 이용자가 워낙 많기 때문에 '세상에 존재하는 거의 모든 물건'이 올라온다고 보면 됩니다. \n  * 시세 조회나 편의점 픽업 서비스 등 다양한 편의 기능을 제공합니다.\n* **단점:** 이용자가 많은 만큼 사기꾼들의 타깃이 되기도 쉬워, 앱 내 안전거래 기능을 적극 활용하고 거래 전 주의를 기울여야 합니다.\n\n---\n\n💡 **요약 추천 가이드**\n* **중고거래가 처음이고 가벼운 살림살이를 정리하거나 사고 싶다?** ➔ **당근**\n* **스마트폰, 전자기기, 굿즈, 의류 등을 택배로 빠르게 거래하고 싶다?** ➔ **번개장터**\n* **시중에 잘 안 파는 유니크한 물건이나 대형 가전, 자동차 등을 전국 범위로 찾고 싶다?** ➔ **중고나라**",
+  "chatgpt": "하나만 고르라면 **당근** 추천해요. 동네에서 직접 만나 거래하기 편하고, 이용자도 많아요. ([m.easylaw.go.kr](https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?ccfNo=1&cciNo=1&cnpClsNo=1&csmSeq=2850&utm_source=openai))\n\n- **가구·생활용품, 가까운 직거래:** 당근  \n- **브랜드 옷·굿즈, 택배 거래:** 번개장터  \n- **물건 종류를 넓게 찾아보고 싶을 때:** 중고나라  \n\n택배 거래는 가능하면 **앱 안의 안전결제**를 쓰고, 직거래는 물건을 확인할 수 있는 공공장소에서 만나는 게 좋아요. ([easylaw.go.kr](https://www.easylaw.go.kr/CSP/csp1/lifeLawDetail/getCurrentPagePdf.do?csmfldSeq=2850&itrfldNo=2&itritmNo=1&itrrlNo=1&utm_source=openai#page=3))\n\n뭘 사고팔 건지 알려주면 딱 맞는 앱 하나로 골라드릴게요.",
+  "google_aio": "한국 기준으로는 [강조 표시 시작] 당근\n\n## 상황별 추천 앱\n\n- 동네 직거래·생활용품·가전/가구: 당근 — 월평균 사용자 수가 압도적으로 많고(2,319만 명 수준), 직접 보고 거래할 수 있어 부피 큰 물건이나 초보자에게 편해요. 대신 네고 요청이 잦은 편이에요.\n\n- 택배 거래·취향/굿즈/전자기기: 번개장터 — 2030 세대 비중이 높고 전국 단위 택배·안전결제 흐름이 익숙해 특정 카테고리 매물을 찾기 좋아요.\n\n- 카페 병행·다양한 매물 탐색: 중고나라 — 앱 외에 네이버 카페 접점이 있어 희귀·구형 매물이나 비교 대상이 많지만, 업자 필터링과 사기 주의가 필요해요.\n\n- 스니커즈·의류·리셀 중심: 크림(KREAM) — 일반 생활 중고보다는 정가품 검수·리셀 수요가 큰 패션/잡화 쪽에 맞춰져 있어요.\n\n- 중고 의류·세컨핸드 큐레이션: 후르츠패밀리 등 — 브랜드·사이즈·상태 필터가 세밀한 쪽을 선호할 때 대안으로 거론돼요.\n\n## 고를 때 체크할 것\n\n- 직거래 vs 택배: 파손 위험이 있거나 무거우면 직거래 위주, 희귀템이면 택배·안전결제 지원 여부를 먼저 보세요.\n\n- 거래 안전: 외부 링크 유도나 과도한 선입금 요구는 피하고, 앱 내 채팅·안전결제·매너 온도나 거래 후기 이력을 함께 확인하는 게 안전해요.\n\n거래 목적에 맞춰 더 좁혀드릴게요. 아래 중 편한 것만 알려주세요:\n\n- 팔기 위주 인지 사기 위주인지\n\n- 주력 품목 (가전/가구, 전자기기, 의류/굿즈 등)\n\n- 직거래 선호 여부",
+  "naver_aitab": "**동네에서 직접 거래하고 싶다면 당근**, 패션이나 취미용품을 택배로 거래하고 싶다면 **번개장터**를 추천해요. **중고나라**는 전자제품이나 취미용품을 전국 단위로 살펴볼 때 유용합니다. [1, 2, 3]\n\n### 거래 방식과 지역 범위별 특징\n\n당근은 가까운 동네 매물을 찾아 판매자와 만나 물건을 확인하고 가져오기 편해요. 번개장터는 다른 지역의 상품을 택배로 거래하기 좋고, 중고나라는 앱과 카페를 통해 전국 단위로 매물을 찾을 수 있습니다. [1, 3]\n\n### 수수료 및 안전결제 비용 비교\n\n| 플랫폼 | 일반 개인거래 수수료 | 안전결제 수수료 |\n|---|---|---|\n| 당근 | 0% | 구매자 3.3% |\n| 번개장터 | 일반상점 판매자 6% | 구매자 0% |\n| 중고나라 | 개인 판매자 2.5% | 구매자 3.5%, 2만 원 이하 면제 |\n\n [3]\n\n당근은 대면 직거래 자체에 수수료가 없지만, 안심결제를 이용하면 구매자가 부담합니다. 번개장터는 안전결제가 기본이며, 중고나라는 2만 원 이하 상품의 구매·판매 수수료가 면제돼요. [3]\n\n### 물건 종류별 추천 플랫폼\n\n**가구나 소형가전**처럼 직접 상태를 보고 가져오고 싶다면 당근이 편해요. **브랜드 의류나 아이돌 굿즈**는 번개장터에서, **노트북이나 카메라**는 중고나라에서 찾아볼 만합니다. [1, 2, 4]\n\n주로 어떤 물건을 거래하실 예정인가요? (명품, 가전, 운동기구 등) 거래하시려는 품목에 따라 더 안전하고 활성화된 앱을 추천해 드릴 수 있어요.\n\n[1] [중고거래 앱 TOP3 비교｜당근·번개장터·중고나라, 10만 원짜리 물건도 결제금액이 다르다?](https://blog.naver.com/danjung0729/224513942557)\n[2] [중고거래 사이트 순위 비교 2,300만 명이 쓰는 플랫폼과 세금 기준](https://blog.naver.com/hagotech/224506583875)\n[3] [당근마켓 vs 번개장터 vs 중고나라! 수수료·안전결제·장단점 비교](https://blog.naver.com/ideans87/224506538767)\n[4] [[중고거래 어플 추천] 당근마켓, 중고나라, 번개장터 내 물건은 어디서 팔아야 할까?](https://blog.naver.com/daily_info_hub/224381624663)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "중고거래 앱 선택은 사용 목적과 선호하는 거래 방식에 따라 달라지며, 각 앱마다 강점과 특징이 다릅니다.\n\n### 주요 중고거래 앱 비교[4] [10]\n| 앱 이름 | 주요 강점 | 거래 특징 |\n|---|---|---|\n| 당근마켓 | 위치 기반 거래로 신뢰감 높음, 동네 커뮤니티 기능 | 동네 직거래 중심, 생활 플랫폼으로 진화 |\n| 번개장터 | 안전결제 및 정품 인증 시스템 정교함, 전문 카테고리 강점 | 전자기기, 명품, 한정판 등 취향 기반 거래에 강함 |\n| 중고나라 | 오랜 역사와 넓은 사용자 풀, 다양한 품목 거래 가능 | 전국 단위 거래 지원, 가전/생활용품 등 광범위한 품목 |\n\n### 앱별 특징 상세[1] [4]\n*   당근마켓은 동네 중심의 거래로 신뢰감이 높으며, 커뮤니티 기능도 활용할 수 있습니다.[10]\n*   번개장터는 안전결제와 정품 검수 서비스가 잘 구축되어 있어 고가 제품 거래 시 유리합니다.[1] [10]\n*   중고나라는 오랜 역사를 가지고 있으며, 가전이나 생활용품 등 수요가 광범위한 품목에서 강점을 보입니다.[4] [8]\n*   어떤 앱을 사용하든 안전결제 시스템을 이용하고, 거래 전 상대방의 사기 이력을 확인하는 것이 중요합니다.[1]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "blog.criee.kr",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "criee.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "blog.criee.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "doyoushop.net",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "luxresellguide.blogspot.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 2
+   }
+  ],
+  "claude": [
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "chicpap.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cosmopolitan.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "chicpap.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cosmopolitan.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "criee.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

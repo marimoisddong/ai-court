@@ -1,0 +1,14 @@
+{
+  "name": "ai-court-genrank",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI 6인 말싸움 종결 재판소 — GenRank 데이터 기반 정적 웹앱",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node scripts/fetch-genrank.mjs",
+    "probe": "node scripts/fetch-genrank.mjs --probe",
+    "sample": "node scripts/make-sample-data.mjs",
+    "dev": "npx --yes http-server -c-1 -p 8080 ."
+  }
+}

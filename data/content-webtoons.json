@@ -1,0 +1,737 @@
+{
+ "key": "content-webtoons",
+ "name": "웹툰",
+ "group": "콘텐츠 및 미디어",
+ "root": "콘텐츠 및 미디어",
+ "question": "요즘 재밌는 웹툰 추천해 줘",
+ "questionSlug": "manga-best-webtoon",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "3046b9fe-b4d1-41e8-a6fa-c57c15901c89",
+   "slug": "전지적-독자-시점-웹툰",
+   "name": "전지적 독자 시점 (웹툰)",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 159.3581,
+   "mentionRate": 0.3036,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.4286,
+    "claude": 0.1071,
+    "gemini": 0.3571,
+    "google_aio": 0.3571,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    141.9562,
+    151.7282,
+    159.4048,
+    159.3581
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "cb984439-bd4a-4697-925b-cd635d5daecc",
+   "slug": "solo-leveling-webtoon",
+   "name": "나 혼자만 레벨업 (웹툰)",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 140.3966,
+   "mentionRate": 0.2738,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.4286,
+    "claude": 0.1429,
+    "gemini": 0.2857,
+    "google_aio": 0.3929,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    153.1097,
+    152.8142,
+    142.1885,
+    140.3966
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "1692a818-b18d-41b6-82a4-57a58239c165",
+   "slug": "유미의-세포들-이동건",
+   "name": "유미의 세포들 (이동건)",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 118.4311,
+   "mentionRate": 0.244,
+   "byModel": {
+    "chatgpt": 0.3929,
+    "naver_briefing": 0.2857,
+    "claude": 0.1429,
+    "gemini": 0.3214,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    133.3133,
+    133.3215,
+    131.3942,
+    118.4311
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "7fef9d63-774d-423d-bb54-4ea3637cbcb3",
+   "slug": "타인은-지옥이다",
+   "name": "타인은 지옥이다",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 115.7046,
+   "mentionRate": 0.2024,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.2857,
+    "claude": 0,
+    "gemini": 0.2857,
+    "google_aio": 0.2857,
+    "naver_aitab": 0
+   },
+   "trend": [
+    109.173,
+    118.4578,
+    117.4319,
+    115.7046
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "f847377b-6be3-4522-a488-5013524077f4",
+   "slug": "화산귀환",
+   "name": "화산귀환",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 88.3167,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.25,
+    "claude": 0.1071,
+    "gemini": 0.25,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    105.8289,
+    95.1226,
+    90.533,
+    88.3167
+   ],
+   "rankTrend": [
+    5,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "aa2d0876-dd23-4576-82c9-0adcdbc92e0f",
+   "slug": "sweet-home-webtoon",
+   "name": "스위트홈 (웹툰)",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 84.5518,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.25,
+    "claude": 0.1429,
+    "gemini": 0.3214,
+    "google_aio": 0.3571,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    99.5916,
+    95.3253,
+    90.5019,
+    84.5518
+   ],
+   "rankTrend": [
+    6,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "27d017ea-5410-444f-800a-fb0e60748f8b",
+   "slug": "미생-윤태호",
+   "name": "미생 (윤태호)",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 73.7544,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.2857,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    64.795,
+    77.7114,
+    84.5658,
+    73.7544
+   ],
+   "rankTrend": [
+    8,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "767149ea-68ba-4a57-be9e-e520d8ffb4e6",
+   "slug": "네이버웹툰",
+   "name": "네이버웹툰",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 68.8074,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    75.9798,
+    58.4698,
+    61.4394,
+    68.8074
+   ],
+   "rankTrend": [
+    7,
+    11,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "ff9a75f2-de20-4309-830a-54270ca8c24e",
+   "slug": "치즈인더트랩-웹툰",
+   "name": "치즈인더트랩 (웹툰)",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 66.9423,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.25,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    51.8076,
+    48.6582,
+    61.1238,
+    66.9423
+   ],
+   "rankTrend": [
+    13,
+    15,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "734738fc-6dd7-4aa6-b9ec-d8b74db8f7eb",
+   "slug": "똑닮은딸",
+   "name": "똑닮은딸",
+   "rank": 10,
+   "previousRank": 8,
+   "score": 65.3552,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1786,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    58.6921,
+    69.4632,
+    70.6955,
+    65.3552
+   ],
+   "rankTrend": [
+    10,
+    8,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "2c56522f-13fc-43b9-9219-c5574d1216c3",
+   "slug": "마음의-소리",
+   "name": "마음의 소리",
+   "rank": 11,
+   "previousRank": 9,
+   "score": 64.4456,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    50.2738,
+    58.8669,
+    63.8154,
+    64.4456
+   ],
+   "rankTrend": [
+    14,
+    10,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "0a035229-41b6-4f98-baa7-c7083cd548cc",
+   "slug": "최강의-영지-설계사",
+   "name": "최강의 영지 설계사",
+   "rank": 12,
+   "previousRank": 18,
+   "score": 61.5749,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.3571,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    29.0781,
+    34.2898,
+    44.2796,
+    61.5749
+   ],
+   "rankTrend": [
+    30,
+    26,
+    18,
+    12
+   ]
+  },
+  {
+   "id": "ab66d71f-3478-45b7-a12f-7c676883067d",
+   "slug": "신의-탑",
+   "name": "신의 탑",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 56.6182,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    52.336,
+    54.2394,
+    58.5555,
+    56.6182
+   ],
+   "rankTrend": [
+    12,
+    12,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "8593d353-229c-40ff-8975-74890bab94da",
+   "slug": "바른연애-길잡이-웹툰",
+   "name": "바른연애 길잡이 (웹툰)",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 52.3964,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0.2143,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.8123,
+    52.8236,
+    53.537,
+    52.3964
+   ],
+   "rankTrend": [
+    11,
+    13,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "79a4da52-0dfc-478c-98f8-5cae8772d235",
+   "slug": "무빙",
+   "name": "무빙",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 45.6455,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.7715,
+    41.1286,
+    44.9531,
+    45.6455
+   ],
+   "rankTrend": [
+    17,
+    17,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "1e5d0609-4930-48d5-bc70-00b514ca702f",
+   "slug": "나빌레라-웹툰",
+   "name": "나빌레라 (웹툰)",
+   "rank": 16,
+   "previousRank": 26,
+   "score": 43.5088,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.062,
+    34.9153,
+    33.4463,
+    43.5088
+   ],
+   "rankTrend": [
+    40,
+    25,
+    26,
+    16
+   ]
+  },
+  {
+   "id": "750359c4-0480-430d-83c1-2721b1203f87",
+   "slug": "44교시-생존수업",
+   "name": "44교시 생존수업",
+   "rank": 17,
+   "previousRank": 14,
+   "score": 42.4782,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1786,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    60.0216,
+    65.0798,
+    50.1292,
+    42.4782
+   ],
+   "rankTrend": [
+    9,
+    9,
+    14,
+    17
+   ]
+  },
+  {
+   "id": "eade1613-9aaf-4822-8986-18b06b9fdb38",
+   "slug": "작전명-순정",
+   "name": "작전명 순정",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 40.8393,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.5816,
+    36.5234,
+    42.4933,
+    40.8393
+   ],
+   "rankTrend": [
+    24,
+    21,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "e6573807-d81b-440f-9158-b743d61d9c26",
+   "slug": "이번-생도-잘-부탁해",
+   "name": "이번 생도 잘 부탁해",
+   "rank": 19,
+   "previousRank": 15,
+   "score": 40.2424,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    48.4197,
+    52.6189,
+    47.6764,
+    40.2424
+   ],
+   "rankTrend": [
+    15,
+    14,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "1bb30963-84d7-4908-b13d-5047979af56a",
+   "slug": "연애혁명-웹툰",
+   "name": "연애혁명 (웹툰)",
+   "rank": 20,
+   "previousRank": 25,
+   "score": 39.4226,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    33.3136,
+    36.3021,
+    34.6813,
+    39.4226
+   ],
+   "rankTrend": [
+    23,
+    22,
+    25,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "요즘 나온 작품 중에서 최근 화제가 된 웹툰을 골라 봤어요. 장르 취향에 따라 고르시면 됩니다.\n\n**1. 최신 신작 중 판타지 좋아하신다면**\n- **천마가 탑을 박살냄**: 정체불명의 '무한의 탑'이 등장한 지 10년 만에 플레이어로 각성한 이강한의 이야기를 그린 현대판타지입니다. 압도적인 신체 능력을 얻은 주인공이 탑마저 부수며 나아가는 통쾌함이 특징이에요. 공개 직후 카카오페이지 전체 일간 랭킹 1위에 올랐습니다.\n- **슬라임 합성으로 만능 농사꾼**: 최하위 1급 각성자가 던전에서 농사를 지으며 성장하는 현대판타지예요. 이건 19일에 론칭하는 작품이라 아직 초반입니다.\n\n**2. 가볍고 따뜻한 가족물을 원하신다면**\n- **최강 패밀리가 왔다!**: 학살범 누명을 쓰고 12년 만에 출소한 라이언과 딸을 자처하는 바니아의 이야기입니다. 복수극의 긴장감과 가족물의 따뜻함을 함께 담고 있다고 해요. 공개 사흘 만에 로맨스판타지 주간 랭킹 1위도 차지했어요.\n- **꼬마 며느리가 다 살림!**: 12월 카카오페이지 추천 신작 중 하나로, 역시 공작가 며느리를 자청한 꼬마가 등장하는 작품입니다.\n\n**3. 로맨스판타지 취향이라면**\n- 카카오페이지 주간 랭킹 1위를 기록한 **최강 패밀리가 왔다!**도 이 장르에 가깝고, 웹툰 쪽 추천 목록으로는 '아빠가 힘을 숨김'으로 합산 누적 조회수 1억 회 이상을 기록한 고은채 작가의 신작이라는 점도 참고하세요.\n\n**4. 커뮤니티에서 최근 많이 언급된 작품 (공포·스릴러·힐링)**\n루리웹 유머 게시판의 최근 추천 글에서는 아래 작품들이 언급되었습니다.\n- **개같이 탈출**: 개의 시점에서 본 좀비 스릴러예요.\n- **44교시 생존수업**: 공포와 스릴러 요소가 많지만 캐릭터는 둥글고 귀엽게 그려졌다고 해요.\n- **모닥불 친구들**: 아기자기한 분위기에 약간의 고어 묘사가 있고, 이번 주에 완결이 나서 후기도 올라왔어요.\n- **극야 : 애프터폴**: 좀비 웹툰 극야의 시즌3이에요. 앞선 시즌을 봐야 이해가 가능합니다.\n\n참고로 커뮤니티 추천은 개인 취향이 많이 반영된 목록이라 호불호가 갈릴 수 있어요. 다른 기준이 필요하면 말씀해 주세요. 예를 들어 완결작 위주, 무료 연재작 위주, 혹은 특정 플랫폼 기준으로도 다시 골라 드릴 수 있습니다.",
+  "gemini": "요즘 웹툰 시장에서 탄탄한 스토리와 화려한 작화로 엄청난 인기를 끌고 있는 작품들을 장르별로 골라 소개해 드릴게요. 취향에 맞는 작품으로 골라보세요!\n\n---\n\n### 1. 시원시원한 사이다와 액션 판타지 (추천: 네이버 / 카카오)\n\n*   **픽 미 업! (카카오웹툰 / 카카오페이지)**\n    *   **장르:** 게임 판타지, 액션, 서바이벌\n    *   **줄거리:** 모바일 가챠(뽑기) 게임 속 하드코어 캐릭터로 빙의한 주인공이, 단 한 번의 실패도 용납되지 않는 악랄한 던전들을 정복해 나가는 이야기.\n    *   **특징:** 주인공의 압도적인 피지컬과 전략, 긴장감 넘치는 연출 덕분에 몰입감이 대단합니다. 실패 없는 사이다 전개를 좋아하신다면 강력 추천합니다.\n*   **화산귀환 (네이버웹툰)**\n    *   **장르:** 무협, 회귀, 코미디/성장\n    *   **줄거리:** 천하제일파였던 화산파의 고수 '청명'이 수백 년 뒤 어린아이의 몸으로 환생하여, 망해버린 가문의 명예를 되찾고 화산파를 부흥시키기 위해 고군분투하는 무협 대작.\n    *   **특징:** 웹툰계의 '치트키'라 불릴 만큼 대중성과 작품성 모두 잡은 최고 인기작입니다. 웃음 포인트와 눈물 핑 도는 감동, 화려한 무협 액션이 완벽하게 조화되어 있습니다.\n\n---\n\n### 2. 머리 쓰며 보는 재미 & 신선한 설정 (추천: 네이버)\n\n*   **역대급 영지 설계사 (네이버웹툰)**\n    *   **장르:** 판타지, 회귀, 개그, 영지물\n    *   **줄거리:** 소설 속 망나니 귀족 '로이드'의 몸으로 빙의한 토목공학도 주인공이, 자신의 전공 지식과 특급 노동력을 활용해 빚더미에 앉은 영지를 발전시키고 살아남는 이야기.\n    *   **특징:** 주인공이 영지를 살리기 위해 온갖 '악덕 노동'과 기상천외한 토목 기술을 부리는데, 이때 짓는 **'근본 없는 찌그러진 표정(짤 부자 주인공)'**이 이 웹툰의 가장 큰 매력 포인트입니다. 개그와 실속을 다 잡은 웰메이드 작품입니다.\n*   **전지적 독자 시점 (네이버웹툰)**\n    *   **장르:** 현대 판타지, 아포칼립스, 서바이벌\n    *   **줄거리:** 자신이 10년 동안 꾸준히 읽어 온 완결된 웹소설 내용 그대로 세상이 멸망해 버리자, 소설의 결말을 알고 있는 유일한 독자 '김독자'가 이 세계에서 살아남는 이야기.\n    *   **특징:** 탄탄하고 거대한 세계관, 매력적인 동료들과의 케미, 그리고 뒤로 갈수록 몰아치는 반전 덕분에 두터운 팬층을 자랑하는 명작입니다.\n\n---\n\n### 3. 독특한 스릴러·일상·성장물 (추천: 네이버)\n\n*   **똑닮은딸 (네이버웹툰)**\n    *   **장르:** 스릴러, 심리 추리\n    *   **줄거리:** 완벽하고 다정해 보이는 엄마에게 숨겨진 섬뜩한 비밀을 우연히 알게 된 딸이, 엄마로부터 벗어나기 위해 치밀하게 맞서는 스릴러 웹툰.\n    *   **특징:** 회를 거듭할수록 조여오는 극도의 긴장감과 주인공의 심리 묘사가 뛰어",
+  "chatgpt": "요즘 볼 만한 걸로 취향별로 골라봤어!\n\n- **액션 뽕 차는 거** → **〈초인의 시대〉**: 괴물과 초인들이 맞붙는 정통 히어로 액션. 시원한 전투 좋아하면 추천! ([m.comic.naver.com](https://m.comic.naver.com/webtoon/list?titleId=730694&utm_source=openai))\n- **로맨스에 막장 한 스푼** → **〈작전명 순정〉**: 남친과 절친의 키스를 목격한 뒤, ‘사랑받을 양이 0’이라는 걸 알게 된 주인공의 로맨스. ([m.comic.naver.com](https://m.comic.naver.com/webtoon/list?page=1&titleId=793275&utm_source=openai))\n- **독특한 설정의 드라마** → **〈유부녀 킬러〉**: 육아와 회사 생활을 하는 엄마가 사실은 킬러라는 설정이라, 일상과 액션이 같이 굴러가. ([page.kakao.com](https://page.kakao.com/content/61641093?t_ch=mig_kw_rd_content_home&t_obj=mig_kp_content_home_61641093_261109&t_src=search_url_link&utm_source=openai))\n- **가볍게 웃고 싶을 때** → **〈극한견주 시즌2〉**: 강아지들과 작가의 일상을 그린 귀여운 일상툰. ([page.kakao.com](https://page.kakao.com/bridge/applink?lpuid=1795874560273&prurl=https%3A%2F%2Fpage.kakao.com%2Fcontent%2F65048686%3Fplpu%3Dhttps%253A%252F%252Flink-page.kakao.com%252Fopen%252Fcontent%253Fseries_id%253D65048686%2526alfallback%253Dstore&pscme=kakaopage%3A%2F%2Fopen%2Fcontent%3Fseries_id%3D65048686&utm_source=openai))\n\n**하나만 먼저 찍자면 〈초인의 시대〉!** 액션 좋아하면 특히 잘 맞을 거야. 로맨스·공포·개그 중에 뭘 좋아하는지 알려주면 더 취향 맞춰 골라줄게.",
+  "google_aio": "요즘 한국 웹툰 판에서는\n\n## 무협·판타지 (사이다·성장·세계관)\n\n- 화산귀환 — 네이버웹툰 상위권을 꾸준히 지키는 대표 무협작으로, 시원한 전개와 캐릭터 매력이 강점이에요.\n\n- 광마회귀 — 특유의 똘끼와 입담, 예측불가한 행동이 돋보이는 무협 회귀물이라 결이 맞는다면 쭉 달리게 됩니다.\n\n- 절대회귀 — 무협·회귀 흐름 속에서 완성도와 몰입감으로 자주 언급되는 작품이에요.\n\n- 픽 미 업! — 가챠 게임 속 1성 영웅으로 빙의해 전략과 육성으로 돌파하는 게임 판타지·액션물입니다.\n\n- 별을 품은 소드마스터 — 회귀·빙의나 상태창 일변도에서 벗어나 정통 판타지 감성을 찾는 분들께 잘 맞아요.\n\n## 스릴러·오컬트·드라마 (도파민·긴장감·현실 공감)\n\n- 괴담에 떨어져도 출근을 해야 하는구나 — 도시괴담이 실재하는 세계에서 살아남기 위해 출근하는 오컬트 현대 판타지 스릴러로, 신작·화제작 라인에서 존재감이 큽니다.\n\n- 44교시 생존수업 — 학교가 기이한 상황에 휘말리는 생존 스릴러로, 짧은 호흡으로 긴장감을 즐기기 좋아요.\n\n- 상남자 — 회사 내 수싸움과 인간관계를 다룬 오피스 드라마라 직장인 독자들에게 특히 반응이 좋습니다.\n\n- 육아일기 — 가볍게 숨 고르기 좋은 생활툰을 찾는다면 무난하게 챙겨볼 만해요.\n\n참고로 네이버 웹툰 순위 TOP50 2026년 12월 정리나 2026년 9월 인기 웹툰 BEST 10 같은 연말·하반기 요약글을 함께 훑어보면 요일별 연재 감을 잡기 편합니다.\n\n원하시는 방향을 알려주시면 더 딱 맞게 좁혀드릴게요:\n\n- 선호하는 장르 (로판·로맨스, 무협, 스릴러, 개그·일상 등)\n\n- 주로 쓰는 플랫폼 (네이버웹툰, 카카오페이지·카카오웹툰, 리디 등)\n\n- 연재 중 선호인지 완결 정주행 선호인지",
+  "naver_aitab": "[네이버웹툰](https://comic.naver.com/) 인기작으로는 **화산귀환**, **괴력난신**, **전지적 독자 시점**을 추천해요. 커뮤니티에서는 생존 스릴러인 **숨쉬지마**와 로맨스 판타지 **재혼황후**, 인간관계와 대사가 인상적이라는 **둘째에게**도 추천하고 있어요. [1, 2, 3, 4]\n\n### 인기 순위 웹툰과 추천 이유\n\n**화산귀환**은 [네이버웹툰](https://comic.naver.com/) 인기 순위 1위로, 무협 장르를 좋아한다면 먼저 살펴볼 만해요. **괴력난신**은 인기 순위 2위이며, **전지적 독자 시점**은 3위입니다. 세 작품 모두 인기 순위 기준이라, 취향에 맞는지는 장르를 보고 고르는 편이 좋아요. [1]\n\n### 장르별 추천 웹툰과 특징\n\n#### 숨쉬지마\n\n크루즈에서 벌어지는 생존 스릴러예요. **숨을 쉬면 괴물에게 공격당한다**는 설정이 긴장감을 만들고, 등장인물들이 정보를 모아 탈출을 시도하는 과정이 중심입니다. 다만 일부 독자는 인물들의 행동이 답답하다고 느꼈어요. [2]\n\n#### 둘째에게\n\n오세형 작가의 작품으로, **조직폭력과 인간관계, 철학적인 대사**가 어우러진다는 평이 있어요. 커뮤니티에서는 주인공 도진의 모습과 옷차림을 보는 재미도 언급합니다. [4]\n\n#### 수인보호소에서 남주를 입양해버렸다\n\n로맨스 판타지에 입문하기 좋은 작품으로 소개돼요. **설표 수인인 남자 주인공**이 등장하고, 복잡한 세계관보다 귀여운 그림체와 비교적 쉬운 이야기를 선호한다면 잘 맞을 수 있습니다. [3]\n\n평소에 좋아하시는 장르가 있으신가요? (로맨스, 판타지, 스릴러, 일상물) 취향을 알려주시면 더 취향에 맞는 작품으로 골라 드릴게요.\n\n[1] [인기 웹툰](https://search.naver.com/search.naver?query=%EC%9D%B8%EA%B8%B0+%EC%9B%B9%ED%88%B0&pkid=47&mra=bjQz)\n[2] [[웹툰리뷰] 숨쉬지마 _ 답답하긴한데 재밌는 생존 스릴러물](https://blog.naver.com/qneo1120/224523265424)\n[3] [로판 웹툰 추천 네이버 웹툰 로판 입문자가 추천하는 몇가지...](https://blog.naver.com/zldnld99/224493172853)\n[4] [웹툰 4개 추천](https://cafe.naver.com/dieselmania/47586539?art=ZXh0ZXJuYWwtc2VydmljZS1uYXZlci1haXRhYg.eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjYWZlVXJsIjoiZGllc2VsbWFuaWEiLCJhcnRpY2xlSWQiOjQ3NTg2NTM5LCJjYWZlVHlwZSI6IkNBRkVfVVJMIiwiaXNzdWVkQXQiOjE3OTc2OTQxOTUxMjV9.3JvejVrAPp-TF0Bi96Lno9JcpeCSLS7j6mmt3nomadQ)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "요즘 재미있는 웹툰을 찾으신다면, 취향에 따라 스릴러, 로맨스 판타지, 액션 판타지 등 다양한 장르의 작품들을 추천해 드릴 수 있습니다.\n\n### 장르별 추천 웹툰 목록[1] [2]\n\n| 장르 | 추천 웹툰 | 주요 특징 |\n|---|---|---|\n| 액션/판타지 | 전지적 독자 시점 | 세계관이 크고 몰입감이 높으며 강력 추천되는 작품입니다. |\n| 액션/스릴러 | 기생번식 | 3종류 반지 착용자를 중심으로 기묘한 사건이 일어나는 내용입니다. |\n| 로맨스 판타지 | 전남편의 미친개를 길들였다 | 회귀물로, 인물 간의 감정선 묘사가 뛰어나다는 평가가 있습니다. |\n| 힐링/일상 | 김오진과 이상한 동물들 | 특이한 동물들을 치료해주는 내용으로, 가볍게 보기 좋습니다. |\n| 스릴러/두뇌 | 피라미드 게임 | 스릴러 및 두뇌 싸움 요소가 있는 작품입니다. |\n\n### 기타 추천 작품 및 정보\n\n*   네이버 웹툰에서는 '나 혼자만 레벨업'이나 '약한영웅' 같은 작품이 인기가 많습니다.[1] [2]\n*   로맨스 판타지 장르에서는 '공작님의 아이만 필요합니다'와 같이 긴장감 있는 전개를 가진 작품들이 추천됩니다.[5]\n*   무협 장르를 선호하신다면, 네이버 웹툰 실시간 순위에서 '괴력 난신'이나 '절대회귀' 등이 언급되고 있습니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 3
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 4
+   },
+   {
+    "domain": "dreaminfo.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "fun-comics.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "comic.naver.com",
+    "type": "news",
+    "count": 5
+   },
+   {
+    "domain": "search.naver.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "comic.naver.com",
+    "type": "news",
+    "count": 5
+   },
+   {
+    "domain": "page.kakao.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "kmas.or.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "fun-comics.tistory.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "ilovecharacter.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kmas.or.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 4
+   },
+   {
+    "domain": "blacktoonjuso.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "fmkorea.com",
+    "type": "community",
+    "count": 2
+   }
+  ]
+ }
+}

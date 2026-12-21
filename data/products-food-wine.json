@@ -1,0 +1,747 @@
+{
+ "key": "products-food-wine",
+ "name": "와인",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "편의점에서 사기 좋은 와인 추천해 줘",
+ "questionSlug": "food-wine-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "5f9018eb-313e-4f9f-9540-5f3d318e1fa0",
+   "slug": "몬테스-알파-카베르네-소비뇽",
+   "name": "몬테스 알파 카베르네 소비뇽",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 71.0473,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    104.9231,
+    94.7441,
+    93.3201,
+    71.0473
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "5911eeaa-67e5-4a6e-b558-d75f2e6407e0",
+   "slug": "까시에로-디아블로-카베르네-소비뇽",
+   "name": "까시에로 디아블로 카베르네 소비뇽",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 57.088,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.2188,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    64.7498,
+    54.0793,
+    61.8406,
+    57.088
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "cead94d4-6f7f-41a2-af9d-950aac466dc3",
+   "slug": "montes-classic-cabernet-sauvignon",
+   "name": "몬테스 클래식 카베르네 소비뇽",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 43.7584,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.6473,
+    30.9532,
+    36.8542,
+    43.7584
+   ],
+   "rankTrend": [
+    4,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "b667f90b-32fe-464a-ae22-fe4096be20c3",
+   "slug": "montes-classic-chardonnay",
+   "name": "Montes Classic Chardonnay",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 41.9507,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.782,
+    23.0042,
+    31.4635,
+    41.9507
+   ],
+   "rankTrend": [
+    17,
+    9,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "d9b87c2d-2d29-4a6d-bf67-c368b3a995f6",
+   "slug": "gancia-moscato-d-asti",
+   "name": "Gancia Moscato d'Asti",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 39.102,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    27.0776,
+    30.8503,
+    33.3609,
+    39.102
+   ],
+   "rankTrend": [
+    7,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "7a48b9a3-08b2-4d2b-836f-952bd1554d8d",
+   "slug": "칸티-모스카토-다스티",
+   "name": "칸티 모스카토 다스티",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 34.5453,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    29.4989,
+    26.1039,
+    33.2969,
+    34.5453
+   ],
+   "rankTrend": [
+    5,
+    7,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "3bce02a2-4fa1-4db6-9c79-183f5e16c8cf",
+   "slug": "로저-구라트-브뤼-밀레짐",
+   "name": "로저 구라트 브뤼 밀레짐",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 32.3245,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3431,
+    18.8245,
+    27.5745,
+    32.3245
+   ],
+   "rankTrend": [
+    47,
+    16,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "cc7a2eb4-fbc2-44d1-9ee2-cff44b03f147",
+   "slug": "프레시넷-꼬든-네그로",
+   "name": "프레시넷 꼬든 네그로",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 30.7553,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.8687,
+    26.4154,
+    26.782,
+    30.7553
+   ],
+   "rankTrend": [
+    3,
+    6,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "81928812-273f-4ae4-bd39-febf8381b22f",
+   "slug": "브레드-앤-버터-샤르도네",
+   "name": "브레드 앤 버터 샤르도네",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 25.6492,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    21.3862,
+    29.1283,
+    30.2531,
+    25.6492
+   ],
+   "rankTrend": [
+    12,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "720827e2-523a-4b1b-a62e-490787fcce95",
+   "slug": "음mmm-까바",
+   "name": "음mmm! 까바",
+   "rank": 10,
+   "previousRank": 17,
+   "score": 24.7225,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8888,
+    11.9821,
+    16.4017,
+    24.7225
+   ],
+   "rankTrend": [
+    58,
+    32,
+    17,
+    10
+   ]
+  },
+  {
+   "id": "6ee3b3d1-e802-4719-9652-e75df385ac74",
+   "slug": "1865-까베르네-소비뇽",
+   "name": "1865 까베르네 소비뇽",
+   "rank": 11,
+   "previousRank": 31,
+   "score": 23.5654,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    20.5635,
+    8.5251,
+    12.0687,
+    23.5654
+   ],
+   "rankTrend": [
+    14,
+    52,
+    31,
+    11
+   ]
+  },
+  {
+   "id": "fc28dc36-c091-4cd8-9cc1-4ded2bdb564a",
+   "slug": "무초-마스-레드",
+   "name": "무초 마스 레드",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 23.5539,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5127,
+    18.75,
+    23.5539,
+    23.5539
+   ],
+   "rankTrend": [
+    24,
+    17,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "64ce3e7f-54ff-479e-9eaf-bba1c73ed6a8",
+   "slug": "롱반-샤르도네",
+   "name": "롱반 샤르도네",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 23.2315,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3316,
+    21.696,
+    22.6001,
+    23.2315
+   ],
+   "rankTrend": [
+    16,
+    12,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "ff2663d9-bf46-4fc5-ba92-b056ebbb68cf",
+   "slug": "g7-cabernet-sauvignon",
+   "name": "G7 Cabernet Sauvignon",
+   "rank": 14,
+   "previousRank": 23,
+   "score": 20.9016,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.1914,
+    5.2337,
+    12.9837,
+    20.9016
+   ],
+   "rankTrend": [
+    455,
+    99,
+    23,
+    14
+   ]
+  },
+  {
+   "id": "0419707a-b580-4a98-ae42-4740bcb2b19d",
+   "slug": "villa-m",
+   "name": "Villa M",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 20.5126,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.0977,
+    20.519,
+    16.5126,
+    20.5126
+   ],
+   "rankTrend": [
+    6,
+    13,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "6a2e2ceb-bbd6-4085-9b1a-e44494047c94",
+   "slug": "트라피체-브로켈-말벡",
+   "name": "트라피체 브로켈 말벡",
+   "rank": 16,
+   "previousRank": 28,
+   "score": 18.8738,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0001,
+    5.324,
+    12.6238,
+    18.8738
+   ],
+   "rankTrend": [
+    54,
+    97,
+    28,
+    16
+   ]
+  },
+  {
+   "id": "a666aa59-62f2-43a4-a1fd-4217e1eddfb5",
+   "slug": "러시안-잭-소비뇽-블랑",
+   "name": "러시안 잭 소비뇽 블랑",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 18.7897,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    11.3978,
+    9.8238,
+    19.5855,
+    18.7897
+   ],
+   "rankTrend": [
+    30,
+    42,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "dd378360-5073-42b3-b414-99ae897ad52a",
+   "slug": "옐로우-테일-쉬라즈",
+   "name": "옐로우 테일 쉬라즈",
+   "rank": 18,
+   "previousRank": 14,
+   "score": 18.2086,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.3068,
+    17.4917,
+    18.3714,
+    18.2086
+   ],
+   "rankTrend": [
+    15,
+    18,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "e4ab8a1d-7f1b-43c4-807a-ee0852a648f7",
+   "slug": "트라피체-오크-캐스크-블랙-에디션-말벡-2024",
+   "name": "트라피체 오크 캐스크 블랙 에디션 말벡 2024",
+   "rank": 19,
+   "previousRank": 49,
+   "score": 17.3103,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    null,
+    1.5372,
+    9.0815,
+    17.3103
+   ],
+   "rankTrend": [
+    null,
+    410,
+    49,
+    19
+   ]
+  },
+  {
+   "id": "da7b6dab-d303-4edf-b288-9a1438c1a245",
+   "slug": "루이-자도-보졸레-빌라쥬",
+   "name": "루이 자도 보졸레 빌라쥬",
+   "rank": 20,
+   "previousRank": 30,
+   "score": 17.0458,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.5458,
+    12.2958,
+    17.0458
+   ],
+   "rankTrend": [
+    144,
+    64,
+    30,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "편의점에서 살 만한 와인을 가격대와 취향별로 정리했습니다. 다만 가격과 재고는 매장과 시기에 따라 다르니 구매 전에 앱에서 확인하세요.\n\n**1. 와인 입문자에게 무난한 것**\n- **몬테스 클래식 샤도네이(화이트)**와 **몬테스 클래식 카버네 소비뇽(레드)**은 1만 원대이고, GS25·CU·세븐일레븐·이마트24에서 모두 살 수 있습니다. 맛이 튀지 않아 어떤 안주와도 무난하게 어울리고, 네 편의점 모두에서 취급해 구하기 쉽습니다.\n- 레드 중에서는 과일향과 적당한 탄닌감이 조화롭다는 평가를 받는 몬테스 클래식도 입문용으로 자주 언급됩니다.\n\n**2. 가성비 레드**\n- **음 스탠다드(CU)**: 한 블로거는 퇴근길에 집어 올 만한 편의점 와인으로 GS25의 넘버나인 크로이쳐와 CU의 음 스탠다드를 꼽았습니다.\n- **디아블로 까베르네 소비뇽**도 1만 원대 데일리 가성비 와인으로 소개됩니다(키자드 요약 기준).\n- **비냐 마이포 그란 리제르바**: 1만 원대임에도 탄탄한 기본기를 갖춘 레드 와인의 정석이라는 평가가 있습니다.\n- **슈발리에 드 글라낭 메를로**: 부드러운 목 넘김으로 와인 입문자에게 안전한 선택이라고 소개됩니다.\n\n**3. 화이트·스파클링·달콤한 와인**\n- **푸나무 소비뇽 블랑**: 깔끔하고 청량한 맛이라 단맛을 싫어하는 분께 추천됩니다.\n- **간치아 모스카토 다스티**: 달콤하고 가벼운 스파클링이라 파티나 가벼운 자리에 맞습니다.\n\n**4. 조금 더 좋은 와인을 원할 때**\n- **샤또라빌 2019(GS25 단독)**: 보르도 와이너리에서 만든 제품으로, 디캔터 평가에서 90점을 받았다고 합니다.\n\n**구매 팁**\n- 편의점 와인은 3만 원 이하 제품이 가격 경쟁이 치열해 가격 메리트가 괜찮은 편이라는 의견이 많습니다.\n- GS25는 와인 예약 앱이 잘 되어 있어 선택 폭이 넓고, CU는 가성비 레드와 모스카토가 강점이며, 이마트24는 묵직한 레드 라인업이 비교적 탄탄하다는 평가가 있습니다(편의점별 특징 정리).\n- 할인 행사는 시기별로 바뀌니, 앱에서 재고와 행사 여부를 먼저 확인하는 것이 좋습니다(우리동네GS 앱으로 재고를 확인하고 스마트오더로 미리 결제하는 방식이 많이 쓰입니다).\n\n처음 사신다면 **몬테스 클래식 카버네 소비뇽**(레드)이나 **몬테스 클래식 샤도네이**(화이트)부터 시작하시고, 취향이 생기면 음 스탠다드나 푸나무 소비뇽 블랑처럼 다른 품종이나 브랜드로 넓혀 보시는 것을 추천합니다.",
+  "gemini": "편의점은 이제 웬만한 와인숍 못지않게 가성비 좋고 퀄리티 높은 와인들을 많이 갖추고 있습니다. 실패 확률이 낮고 대중적으로 인기가 많은 **편의점 추천 와인**을 종류별(레드, 화이트, 가성비)로 정리해 드릴게요.\n\n---\n\n### 1. 실패 없는 베스트셀러 & 데일리 레드 와인\n*   **몬테스 클래식 카베르네 소비뇽 (Montes Classic Cabernet Sauvignon)**\n    *   **특징:** 편의점(GS25, CU, 세븐일레븐, 이마트24 등) 어디서나 쉽게 구할 수 있는 국민 와인입니다. \n    *   **맛:** 적당한 무게감에 블랙베리, 바닐라 향이 어우러져 무난하게 즐기기 좋습니다. 고기 요리나 배달 치킨, 피자와도 궁합이 훌륭합니다.\n    *   **가격대:** 1~2만 원대\n*   **라 크라사드 까베르네 시라 (La Crasade Cabernet Syrah)**\n    *   **특징:** 편의점 와인 추천 리스트에 항상 빠지지 않는 가성비 최고급 레드 와인 중 하나입니다.\n    *   **맛:** 부드러운 목 넘김과 진한 과일 향, 약간의 스파이시함이 조화를 이룹니다. 너무 무겁지도 가볍지도 않아 와인 입문자용으로도 좋습니다.\n    *   **가격대:** 1~2만 원대 (행사 때 사면 더 저렴함)\n\n### 2. 산뜻하고 향긋한 화이트 와인\n*   **롱반 샤도네이 (Long Barn Chardonnay)**\n    *   **특징:** 미국 나파 밸리 스타일의 풍미를 느낄 수 있는 가성비 좋은 화이트 와인입니다.\n    *   **맛:** 사과, 시트러스 향에 은은한 바닐라와 버터 풍미가 더해져 부드러우면서도 상큼합니다. 샐러드, 해산물, 가벼운 안주와 잘 어울립니다.\n    *   **가격대:** 1~2만 원대\n*   **푸나무 소비뇽 블랑 (Pounamu Sauvignon Blanc)** (주로 이마트24 등에서 인기)\n    *   **특징:** 최근 인기가 높은 뉴질랜드 말보로 지역의 소비뇽 블랑입니다.\n    *   **맛:** 싱그러운 풀 내음, 풋사과, 상큼한 시트러스 향과 강렬한 산미가 특징입니다. 해산물 회, 초밥과 환상의 조합을 보여줍니다.\n    *   **가격대:** 2~3만 원대\n\n### 3. 단돈 1만 원 이하! 극강의 가성비 와인\n*   **이마트24 '꼬모(COMO)' 시리즈**\n    *   **특징:** 이마트24의 자체 와인 브랜드로, 가격이 매우 저렴하면서도 기본 이상을 하는 라인업입니다.\n    *   **맛:** 까베네 소비뇽, 리슬링 등 품종별로 다양하게 나와 있으며, 가볍게 집에서 혼술 하거나 부담 없이 즐기기에 좋습니다.\n    *   **가격대:** 9,900원\n\n---\n\n### 💡 편의점 와인 구매 꿀팁\n1.  **스마트오더 앱 활용하기:** GS25의 '와인25플러스', CU의 'CUbar' 등 각 편의점 앱을 이용하면 훨씬 더 다양한 종류의 와인을 미리 예약하고 가까운 매장에서 픽업할 수 있습니다.\n2.  **행사 가격 노리기:** 편의점들",
+  "chatgpt": "편의점에서 **하나만 고르라면 CU ‘음mmm! 메를로’** 추천해요. 1만 원 안팎에 부드러운 편이라 레드 와인을 처음 마시거나 고기·한식과 곁들이기 무난해요. CU는 출시가 12,900원, 행사가는 9,900원으로 안내했는데 매장별 재고와 행사 여부는 다를 수 있어요. ([hankyung.com](https://www.hankyung.com/article/202609229438P?utm_source=openai))\n\n취향별로는 이렇게 골라 보세요.\n\n- **상큼하고 드라이한 화이트:** CU **음mmm! 리슬링** — 레몬·복숭아 향에 산뜻한 산미가 있어요. 12월 행사가는 12,900원으로 안내됐어요. ([slist.kr](https://www.slist.kr/news/articleView.html?idxno=788571&utm_source=openai))\n- **가볍고 부드러운 레드:** CU **음mmm! 피노누아** — 딸기·라즈베리 같은 향이 특징이고, 구운 닭이나 치즈와 잘 어울려요. 12월 행사가는 17,900원으로 안내됐어요. ([slist.kr](https://www.slist.kr/news/articleView.html?idxno=788571&utm_source=openai))\n- **탄산 있는 와인:** CU **음mmm! 까바** — 스페인산 스파클링 와인이라 모임이나 가벼운 안주에 좋아요. 출시 때 행사가 12,900원이었지만, 지금 가격은 매장에서 확인해 주세요. ([etnews.com](https://www.etnews.com/20260922000129?utm_source=openai))\n\n**달콤한 와인**을 찾는 거라면 위 제품들은 대체로 드라이한 편이라, 병에 ‘모스카토’나 ‘스위트’라고 적힌 걸 고르는 게 더 잘 맞아요.🥂",
+  "google_aio": "가성비와 대중성이 검증된 편의점 추천 와인들을 레드, 화이트, 스파클링으로 나누어 소개해 드립니다. (취향에 맞춰 고르실 수 있도록 주요 판매처와 특징을 정리했습니다.)\n\n## 레드 와인 (육류 및 기름진 안주와 찰떡궁합)\n\n- 카시예로 델 디아블로 까베르네 소비뇽: 대부분의 편의점(GS25, CU, 세븐일레븐 등)에서 쉽게 구할 수 있으며, 묵직한 과실향과 탄닌의 구조감이 탄탄해 스테이크나 붉은 육류와 잘 어울립니다.\n\n- 옐로우테일 쉬라즈: 떫은맛이 적고 풍부한 과일향과 부드러운 목넘김을 자랑해 와인 입문자도 데일리로 부담 없이 즐기기 좋습니다.\n\n- 스톤베이 피노누아: 주로 CU에서 만나볼 수 있으며, 해외 평균가 대비 가성비가 뛰어나고 묵직하지 않아 가벼운 안주와도 매칭하기 좋습니다.\n\n## 화이트 와인 (해산물, 파스타 및 산뜻한 한 잔)\n\n- 빈센트 반 고흐 더 스타리 나이트 말보로 소비뇽블랑: 세븐일레븐에서 판매하며, 신선한 풀 향과 상큼한 시트러스 산미가 살아 있어 회나 초밥, 해산물 요리와 훌륭한 조화를 이룹니다.\n\n- 몬테스 클래식 샤도네이: 주요 편의점에서 흔히 볼 수 있는 화이트 와인의 정석으로, 열대 과일 향과 은은한 바닐라·오크 여운이 어우러져 입문용으로 제격입니다.\n\n- 앙시앙땅 소비뇽 샤도네이: 당도가 낮고 산뜻한 풍미와 적당한 바디감을 갖추어 알리오 올리오 같은 오일 파스타와 곁들이기 좋습니다.\n\n## 스파클링 & 스위트 와인 (달콤함, 파티 분위기)\n\n- 페데리코 파테르니나 까바 브뤼: 샴페인 전통 방식으로 양조되어 섬세한 기포와 깔끔한 시트러스 산미가 입안을 개운하게 해주는 드라이 스파클링 와인입니다.\n\n- 몬도델비노 모스케토: 달콤한 열대 과일 향과 부드러운 탄산감이 특징인 세미 스파클링 와인으로, 과일이나 디저트와 함께 가볍게 마시기 좋습니다.",
+  "naver_aitab": "가볍게 한잔하기에는 **CU 토아 쉬라즈**를 추천해요. 과일 향이 풍부하고 묵직한 편이라 고기 안주와 잘 어울립니다. 화이트 와인을 원한다면 **CU 음mmm 리슬링**을 치즈나 크래커와 곁들여 보세요. [1, 2]\n\n### 편의점별 추천 와인 가격과 특징\n\n| 편의점 | 와인 | 가격 | 특징 |\n|---|---|---:|---|\n| CU | 토아 쉬라즈 | 4,300원 | 붉은 과일 향, 약간의 떫은맛 |\n| CU | 음mmm 리슬링 2025 | 7,740원 | 복숭아·살구 향, 산뜻한 산미 |\n| 이마트24 | 더 거브너 레드 | 가격 미확인 | 진한 과일 향, 부드러운 바닐라 향 |\n\n [1, 2, 3]\n\n표의 가격은 블로그 시음 후기 기준이에요. **더 거브너 레드**는 진한 과일 향과 부드러운 바닐라 향이 특징이라, 퇴근길에 고기 안주를 곁들일 때 고르기 좋아요. [1, 2, 3]\n\n### 맛과 안주별 추천 와인\n\n**삼겹살이나 스테이크**에는 칠레산 **디아블로 카베르네 소비뇽**이 잘 어울려요. 자두와 체리 같은 과일 향이 나고 떫은맛이 부드러운 편입니다. **해산물**에는 **CU 생미셸 샤도네이**를 추천해요. 사과와 배 같은 과일 향에 산뜻한 산미가 있어 해산물과 곁들이기 좋습니다. [4, 5]\n\n평소에 선호하시는 와인 스타일이 있으신가요? (레드, 화이트, 스파클링) 취향을 알려주시면 편의점에서 고르기 좋은 제품으로 추천해 드릴게요.\n\n[1] [먹자마자 2병 쟁여놓은 CU 레드와인 추천 4300원 호주 토아쉬라즈 편의점와인](https://blog.naver.com/eclimb1213/224511577322)\n[2] [[CU편의점 가성비 와인추천] 7,920원 실화? 독일 '음mmm 리슬링 2025' 시음후기, 치즈 샤인머스캣 크래커 와인페어링 ....](https://blog.naver.com/artmuse101/224515383164)\n[3] [[오늘의 와인] 이마트24 편의점 가성비 스페인 와인! '더 거브너 레드' 특징 및 추천 안주](https://blog.naver.com/hotgoet/224510548069)\n[4] [디아블로 카베르네 소비뇽](https://search.naver.com/search.naver?query=%EB%94%94%EC%95%84%EB%B8%94%EB%A1%9C+%EC%B9%B4%EB%B2%A0%EB%A5%B4%EB%84%A4+%EC%86%8C%EB%B9%84%EB%87%BD&pkid=888&mra=S2xDX0xRYg%3D%3D%5ES2xDX0xRaw%3D%3D%5ES2xDX0xRZA%3D%3D%5ETk9DX1hJUg%3D%3D)\n[5] [CU 편의점 화이트 와인 추천 샤도네이 깔끔한 가성비와인](https://blog.naver.com/blogdanielland/224494568774)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "편의점에서 가성비 좋게 구매할 수 있는 와인은 다양한 종류와 가격대의 제품들이 있으며, 상황과 취향에 맞춰 선택하는 것이 중요합니다.\n\n### 편의점 와인 선택 가이드\n*   가성비 와인을 고를 때는 일상용으로 1만 원에서 2만 원 정도의 예산을 정하는 것이 좋습니다.[2]\n*   와인을 고를 때 포도 품종과 당도를 확인하고, 드라이(Dry)는 단맛이 적고 스위트(Sweet)는 단맛이 있는 와인임을 참고할 수 있습니다.[2]\n*   치킨과 함께 즐길 경우 산도와 스파클링이 기름짐을 씻어주는 까바와 같은 스파클링 와인이 잘 어울립니다.[4]\n*   레드 와인을 선호한다면 칠레산 디아블로 까베르네 소비뇽은 블랙체리와 자두 향이 나며 삼겹살이나 햄버거에 잘 맞습니다.[1] [6]\n\n### 추천 와인 및 특징\n*   칠레산 디아블로 까베르네 소비뇽: 1만 원 안팎 가격대로 블랙체리와 자두 향, 초콜릿 같은 여운이 있으며 탄닌이 부드러워 입문자에게 부담이 적습니다.[1] [6]\n*   음 mmm! 까바: 1만 원 초반대의 스파클링 와인으로, 흰 꽃, 청사과, 복숭아 향이 나며 치킨과 잘 어울리는 데일리 와인으로 추천됩니다.[4]\n*   몬테스 클래식 샤도네이: 1만 원대에서 찾을 수 있는 화이트 와인의 기본으로, 파파야, 자몽, 망고 같은 열대 과일 향이 특징이며 화이트 와인 초보자에게 권해집니다.[7]\n\n### 구매 시 유의사항\n*   편의점 와인은 할인율보다 최종 결제 가격을 비교하는 것이 중요하며, 결제 수단에 따라 할인 폭이 달라질 수 있습니다.[2] [9]\n*   와인 구매 시에는 와인25플러스와 같은 앱을 통해 재고를 확인하거나, 매장 진열 상태(산화된 병 피하기 등)를 확인하는 것이 좋습니다.[1] [6]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "bar.support99year.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "freehealthier.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "naracellar.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "naracellar.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "instagram.com",
+    "type": "video",
+    "count": 2
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "search.naver.com",
+    "type": "news",
+    "count": 6
+   },
+   {
+    "domain": "bar.support99year.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "wine21.com",
+    "type": "official",
+    "count": 6
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "naracellar.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "note.com",
+    "type": "news",
+    "count": 3
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "wine21.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "naracellar.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "fnnews.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "freehealthier.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "naracellar.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "nosearch.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

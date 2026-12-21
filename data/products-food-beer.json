@@ -1,0 +1,752 @@
+{
+ "key": "products-food-beer",
+ "name": "맥주",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "편의점에서 살 수 있는 맛있는 수입 맥주 추천해 줘",
+ "questionSlug": "food-beer-best-convenience-store-beer",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "c6697dca-4db4-435f-bc2e-423f859c4100",
+   "slug": "guinness-draught-2",
+   "name": "Guinness Draught",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 142.8135,
+   "mentionRate": 0.2135,
+   "byModel": {
+    "chatgpt": 0.3438,
+    "naver_briefing": 0.2188,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.2813,
+    "naver_aitab": 0
+   },
+   "trend": [
+    118.6338,
+    125.309,
+    135.9581,
+    142.8135
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "7c59b057-bbd4-420f-9c3b-d49316000aff",
+   "slug": "아사히-슈퍼-드라이",
+   "name": "아사히 슈퍼 드라이",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 138.1206,
+   "mentionRate": 0.2188,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.2813,
+    "claude": 0.2813,
+    "gemini": 0.1875,
+    "google_aio": 0.2813,
+    "naver_aitab": 0
+   },
+   "trend": [
+    108.5272,
+    120.1716,
+    133.0707,
+    138.1206
+   ],
+   "rankTrend": [
+    5,
+    4,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "5b606fd8-b146-4114-8e00-a2636a20deef",
+   "slug": "하이네켄",
+   "name": "하이네켄",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 129.14,
+   "mentionRate": 0.2188,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.125,
+    "claude": 0.3438,
+    "gemini": 0.4063,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    121.13,
+    131.5381,
+    135.1901,
+    129.14
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "81ec0c8b-df1b-46e7-9849-1b061b0e8f5c",
+   "slug": "파울라너-바이스비어",
+   "name": "파울라너 바이스비어",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 128.0361,
+   "mentionRate": 0.1927,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.0938,
+    "claude": 0.25,
+    "gemini": 0.3438,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    93.88,
+    101.5267,
+    118.1833,
+    128.0361
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "ccc4287e-d0e6-4d7d-a985-c42e08b74bc4",
+   "slug": "호가든",
+   "name": "호가든",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 125.5314,
+   "mentionRate": 0.2188,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.2813,
+    "claude": 0.25,
+    "gemini": 0.2188,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    116.4067,
+    123.4664,
+    124.6802,
+    125.5314
+   ],
+   "rankTrend": [
+    3,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "76453a49-36e7-4e1f-bbd7-84c30d838394",
+   "slug": "테라",
+   "name": "테라",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 113.7548,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.3438,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    111.4761,
+    107.2793,
+    106.4476,
+    113.7548
+   ],
+   "rankTrend": [
+    4,
+    5,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "eb55626e-2723-441b-ae51-7f81b5b8378e",
+   "slug": "카스",
+   "name": "카스",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 101.2598,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.9802,
+    71.7544,
+    103.0617,
+    101.2598
+   ],
+   "rankTrend": [
+    15,
+    10,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "e4c10e58-2851-4ad8-bb70-a1561a03e1c2",
+   "slug": "하이트제로-0-00",
+   "name": "하이트제로 0.00",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 89.0796,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.2188,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    67.9694,
+    73.2431,
+    80.7926,
+    89.0796
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "aaddb33c-d7ba-4929-9d4f-b023acbe9975",
+   "slug": "크로넨버그-1664-블랑",
+   "name": "크로넨버그 1664 블랑",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 77.8639,
+   "mentionRate": 0.151,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0.0938,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    58.6087,
+    69.4914,
+    79.7508,
+    77.8639
+   ],
+   "rankTrend": [
+    14,
+    11,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "b3c16d52-9b9e-4f4f-b019-5d3bfbf2818b",
+   "slug": "칭따오-논알콜릭",
+   "name": "칭따오 논알콜릭",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 75.9813,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    62.6112,
+    72.1307,
+    77.3852,
+    75.9813
+   ],
+   "rankTrend": [
+    12,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "02044f15-c7d6-437a-a7a4-296df22f337a",
+   "slug": "kozel-dark",
+   "name": "Kozel Dark",
+   "rank": 11,
+   "previousRank": 13,
+   "score": 70.1601,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.6448,
+    69.3765,
+    70.7984,
+    70.1601
+   ],
+   "rankTrend": [
+    10,
+    12,
+    13,
+    11
+   ]
+  },
+  {
+   "id": "9d37c78f-63d1-4e4e-bad8-99f09113bf72",
+   "slug": "heineken-0-0",
+   "name": "Heineken 0.0",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 67.2233,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    62.6213,
+    67.8599,
+    72.1764,
+    67.2233
+   ],
+   "rankTrend": [
+    11,
+    13,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "4031a5e5-41bb-4de6-946a-3bf2775a2d16",
+   "slug": "카스-프레시",
+   "name": "카스 프레시",
+   "rank": 13,
+   "previousRank": 11,
+   "score": 66.7178,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    101.3783,
+    91.9775,
+    74.1767,
+    66.7178
+   ],
+   "rankTrend": [
+    6,
+    7,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "915322df-3981-46bd-b982-be0195b94847",
+   "slug": "제주맥주",
+   "name": "제주맥주",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 65.6034,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    60.7857,
+    63.2717,
+    62.7714,
+    65.6034
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "28aa135c-e1d8-43e7-995a-2d05aa4d7d10",
+   "slug": "블루문",
+   "name": "블루문",
+   "rank": 15,
+   "previousRank": 20,
+   "score": 61.2682,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.25,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.6504,
+    39.4091,
+    47.2243,
+    61.2682
+   ],
+   "rankTrend": [
+    24,
+    22,
+    20,
+    15
+   ]
+  },
+  {
+   "id": "c3cc52b8-fe3d-4405-9db8-7f262d9c3239",
+   "slug": "카스-올제로",
+   "name": "카스 올제로",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 57.2175,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    48.6818,
+    51.9602,
+    52.4254,
+    57.2175
+   ],
+   "rankTrend": [
+    18,
+    18,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "6d785c16-d63e-438a-90bf-4722784977cc",
+   "slug": "필스너-우르켈",
+   "name": "필스너 우르켈",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 55.2179,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    46.7038,
+    47.8396,
+    56.84,
+    55.2179
+   ],
+   "rankTrend": [
+    19,
+    19,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "bc1045f2-0ce0-4387-9c39-223587177121",
+   "slug": "버드와이저",
+   "name": "버드와이저",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 54.1836,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    65.3656,
+    62.8568,
+    56.0481,
+    54.1836
+   ],
+   "rankTrend": [
+    9,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "f99aba01-e03a-4146-99fa-1bda1357a9d5",
+   "slug": "바이엔슈테판-헤페바이스-맥주",
+   "name": "바이엔슈테판 헤페바이스 맥주",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 51.9167,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    50.1016,
+    53.5543,
+    53.6639,
+    51.9167
+   ],
+   "rankTrend": [
+    17,
+    17,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "a9d34008-0d80-4730-9fe5-0ae1c294b182",
+   "slug": "코로나",
+   "name": "코로나",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 51.0454,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.7558,
+    45.3052,
+    47.6095,
+    51.0454
+   ],
+   "rankTrend": [
+    21,
+    20,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "편의점에서 살 수 있는 수입 맥주를 취향별로 정리했습니다. 참고한 글들이 1~3년 전 것이 많아서, 지금 진열 여부와 가격은 매장에서 확인해 보세요.\n\n**1. 깔끔한 라거를 좋아한다면**\n- **하이네켄**: 가장 널리 알려진 수입 맥주입니다. 대표적인 라거 맥주로 페일 라거(일반적인 라거)에 속하고, 상쾌하고 청량감이 뛰어나다.\n- **기린 이치방, 아사히 슈퍼드라이**: 쓴맛이 적어 처음 수입 맥주를 마시는 사람에게 무난합니다. 한 리뷰는 깔끔한 탄산감과 고소한 보리 맛이 돋보이는 맥주로 소개합니다.\n- **브루클린 필스너**: 한 모금 마시면 이어지는 살짝 쌉싸름한 피니시가 특징입니다.\n\n**2. 밀맥주를 좋아한다면**\n- **호가든**: 오렌지 껍질과 고수 씨앗의 은은한 향이 어우러진 상큼하고 부드러운 맛으로, 벨기에식 밀맥주의 대표격입니다.\n- **파울라너 바이스**: 편의점 가격 대비 맛이 좋다는 평이 많습니다. 단맛, 쓴맛, 그리고 향의 균형이 잘 잡혀 있어서 고르기 편하다고 합니다.\n\n**3. 진하고 향이 강한 맥주를 좋아한다면**\n- **기네스**: 커피와 초콜릿, 숯 향 등 구수한 향미가 나는 흑맥주입니다. 거품이 부드러워서 따를 때 잔에 천천히 따르는 편이 좋다는 설명이 있습니다.\n- **구스 아일랜드 IPA**: 화사한 화이트 자몽, 과일 향과 함께 IPA 특유의 기분 좋은 쓴맛이 특징입니다. 쓴맛이 부담스럽다면 **덕덕구스 세션 IPA**가 도수와 쓴맛을 줄여 IPA 입문용으로 소개되어 있습니다.\n- **브루독 펑크 IPA**: 쓴맛이 약한 IPA라서 가볍게 마실 수 있고 레몬 향이 은은하다는 평이 있습니다.\n\n**4. 달콤한 맥주를 좋아한다면**\n- **타이거 라들러 자몽**: 맥주 특유의 쌉싸름한 맛이 거의 나지 않아 술을 잘 못 마시는 사람에게 좋습니다.\n- **예거 청포도, 에델바이스 피치**: 각각 청포도와 복숭아 맛의 과일 맥주로, 달콤한 과육을 한입 가득 베어 문 듯한 맛이 특징입니다.\n\n**5. 가성비를 생각한다면**\n- **클라우드**: 국산 맥주지만 수입 맥주에 견줄 만하다는 평이 많습니다. 한 후기는 가격이 다른 수입 맥주보다 저렴한게 엄청난 장점이라고 말합니다.\n- 편의점에서 수입 맥주를 4캔에 만 원에 행사하는 경우가 많지만, 이 가격은 대개 330ml 기준입니다. 대형마트 묶음 구매가 더 저렴한 경우도 있습니다.\n\n**처음이라면** 기린 이치방이나 하이네켄으로 시작해 보시고, 마음에 드는 스타일이 생기면 밀맥주나 IPA로 넓혀 가는 방법을 추천합니다.",
+  "gemini": "편의점(CU, GS25, 세븐일레븐, 이마트24 등)에서 쉽게 구매할 수 있으면서도, 뚜렷한 개성과 훌륭한 맛으로 사랑받는 대표 수입 맥주들을 취향별로 추천해 드립니다.\n\n---\n\n### 1. 부드러운 향과 목 넘김을 원한다면 (밀맥주 계열)\n* **파울라너 헤페바이스 (Paulaner Hefe-Weissbier / 독일)**\n  * **특징:** 편의점 밀맥주의 스테디셀러이자 베스트셀러입니다. 풍부한 바나나 향과 은은한 시트러스 향이 감돌며, 거품이 매우 부드럽습니다.\n  * **추천 이유:** 쓴맛이 적고 목 넘김이 부드러워 평소 쓴 맥주를 싫어하는 분들도 호불호 없이 맛있게 마실 수 있습니다.\n\n### 2. 깔끔하고 시원한 청량감을 원한다면 (라거 계열)\n* **하이네켄 (Heineken / 네덜란드) 또는 스텔라 아르투아 (Stella Artois / 벨기에)**\n  * **특징:** \n    * **하이네켄:** 특유의 쌉싸름함과 깔끔한 탄산감이 조화로워 기름진 안주(치킨, 피자 등)와 마셨을 때 입안을 싹 씻어줍니다.\n    * **스텔라 아르투아:** 맑고 경쾌한 풍미로 시작해 은은한 곡물 향과 깔끔한 쓴맛으로 마무리되는 정통 유럽식 라거입니다.\n  * **추천 이유:** 퇴근 후 시원하게 갈증을 해소하고 싶을 때 가장 무난하고 실패 없는 선택지입니다.\n\n### 3. 진하고 묵직한 풍미를 원한다면 (흑맥주 계열)\n* **기네스 드래프트 (Guinness Draught / 아일랜드)**\n  * **특징:** 캔 안에 들어있는 '위젯(작은 볼)' 덕분에 캔을 따는 순간 마법처럼 부드러운 크림 거품이 살아나는 대표적인 드라이 스타우트(흑맥주)입니다.\n  * **추천 이유:** 커피와 다크 초콜릿 같은 묵직하고 고소한 풍미를 느낄 수 있으며, 실크처럼 부드러운 질감이 매력적입니다.\n\n### 4. 향긋한 과일 향과 쌉싸름함을 즐긴다면 (IPA 계열)\n* **브루독 펑크 IPA (BrewDog Punk IPA / 영국) 또는 구스 아일랜드 IPA (Goose Island IPA / 미국)**\n  * **특징:** 자몽, 열대과일, 시트러스 향이 폭발적으로 느껴지며, 일반 라거보다 도수가 살짝 높고(약 5.6~5.9%) 쌉싸름한 홉의 맛이 강합니다.\n  * **추천 이유:** 향이 풍부하고 개성 있는 수제 맥주 스타일을 좋아하시는 분들께 강력 추천합니다.\n\n---\n\n💡 **알아두면 좋은 팁:**\n* 편의점에서는 대개 **'4캔 묶음 할인(또는 3~6캔 조합 할인)'** 행사를 상시 진행하므로, 위 추천 맥주들 중 평소 안 마셔본 종류를 골라 섞어 구매하시면 훨씬 합리적으로 즐기실 수 있습니다.",
+  "chatgpt": "편의점에서 보이면 이 다섯 가지 추천해요. 취향별로 고르기 쉽게 적어볼게요 🍺\n\n- **블루문** — 부드러운 밀맥주에 오렌지 같은 상큼한 향이 나요. 쓴맛이 세지 않아 **처음 마시는 수입맥주**로 추천해요. ([mobile.newsis.com](https://mobile.newsis.com/view/NISX20251031_0003385909?utm_source=openai))\n- **호가든 오리지널** — 은은한 오렌지 향과 부드러운 맛의 밀맥주예요. 블루문보다 향긋한 밀맥주를 찾을 때 좋아요. ([youtube.com](https://www.youtube.com/watch?v=hNuLQJfFqnk&utm_source=openai))\n- **하이네켄** — 깔끔하고 쌉쌀한 라거라 치킨이나 짭짤한 안주와 무난하게 잘 어울려요. ([heineken.com](https://www.heineken.com/kr/ko/%EC%9A%B0%EB%A6%AC%EC%9D%98-%EC%A0%9C%ED%92%88/%ED%95%98%EC%9D%B4%EB%84%A4%EC%BC%84-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90?utm_source=openai))\n- **기네스 드래프트** — 커피·초콜릿 같은 볶은 향에 부드러운 거품이 특징이에요. 평소 라거보다 묵직한 맥주가 당길 때 추천! ([guinness.com](https://www.guinness.com/ko-kr/beers/guinness-draught?utm_source=openai))\n- **구스 IPA** — 홉 향과 쌉쌀함이 더 도드라지는 편이라, 향 강하고 쓴 맥주를 좋아하면 골라보세요. GS25 픽업 상품으로도 확인돼요. ([m.gsshop.com](https://m.gsshop.com/search/searchSect.gs?mseq=406355&tq=%EB%A7%A5%EC%A3%BC24%EC%BA%94&utm_source=openai))\n\n**하나만 고른다면 블루문**, 시원하고 깔끔한 게 좋으면 **하이네켄**, 진한 맛을 원하면 **기네스**요. 점포마다 입고 제품은 다를 수 있으니 냉장고에서 안 보이면 편의점 앱 재고를 확인해 보세요.",
+  "google_aio": "무난하고 호불호가 적은\n\n## 1. 깔끔하고 청량한 라거 (갈증 해소, 기름진 안주)\n\n탄산감이 톡 쏘고 끝맛이 깔끔해 치킨, 튀김, 삼겹살 등과 가장 잘 어울립니다.\n\n- 아사히 수퍼드라이 (일본). 군더더기 없이 깔끔하고 드라이한 목넘김이 특징이며, 특히 거품이 풍부한 생맥주캔 제품이 인기가 높습니다.\n\n- 기린 이치방 (일본). 첫 번째로 짜낸 맥즙만 사용해 잡미가 없고 보리 본연의 고소한 풍미가 진하게 느껴집니다.\n\n- 스텔라 아르투아 (벨기에). 은은한 홉의 쌉쌀함과 고소함, 깔끔한 피니시가 균형을 이루는 정통 필스너 스타일입니다.\n\n- 파울라너 뮌헨 헬 (독일). 과하지 않은 탄산과 묵직하면서도 부드러운 맥아의 단맛이 조화로운 독일 정통 헬레스 라거입니다.\n\n## 2. 부드럽고 향긋한 밀맥주 (가벼운 혼술, 과일·치즈 안주)\n\n쓴맛이 적고 구름처럼 부드러운 거품과 과일·꽃 향이 감돌아 맥주 특유의 쓴맛을 싫어하는 분들에게 적합합니다.\n\n- 파울라너 바이스비어 (독일). 바나나와 정향의 은은한 아로마, 묵직하고 크리미한 거품이 일품인 독일 밀맥주의 정석입니다.\n\n- 크로넨버그 1664 블랑 (프랑스). 화사한 오렌지 껍질 향과 상큼한 시트러스 풍미가 도드라져 가볍고 향긋하게 마시기 좋습니다.\n\n- 호가든 (벨기에). 오렌지 껍질과 고수 씨앗이 어우러진 상큼하고 부드러운 맛으로 언제 마셔도 실패 없는 벨기에식 밀맥주입니다.\n\n## 3. 진한 풍미의 IPA & 흑맥주 (맥주 자체의 맛 음미)\n\n- 구스 아일랜드 IPA (미국). 화사한 자몽·열대과일 향과 함께 홉 특유의 기분 좋은 쌉쌀함이 매력적입니다. (쓴맛이 부담스럽다면 도수와 쓴맛을 낮춘 덕덕구스 세션 IPA를 추천합니다.)\n\n- 기네스 드래프트 (아일랜드). 캔 내부의 질소 볼이 만들어내는 크리미한 거품과 로스팅된 맥아의 커피·다크초콜릿 풍미가 돋보이는 흑맥주입니다.\n\n추천 스타일 | 대표 맥주 | 맛의 특징 | 잘 어울리는 안주\n\n라거 | 아사히, 기린 이치방, 스텔라 | 강한 탄산, 고소함, 깔끔한 끝맛 | 치킨, 피자, 전, 삼겹살\n\n밀맥주 | 파울라너, 1664 블랑, 호가든 | 적은 쓴맛, 부드러운 거품, 과일·꽃 향 | 과일, 치즈, 샐러드, 나초\n\nIPA / 흑맥주 | 구스 아일랜드, 기네스 | 진한 홉 향과 씁쓸함 또는 커피·초콜릿 풍미 | 스테이크, 소시지, 다크초콜릿\n\n더 딱 맞는 맥주를 추천해 드릴 수 있도록 아래 내용을 알려주세요:\n\n- 평소 선호하는 맛의 방향 (청량함, 달콤함, 진한 홉 향, 묵직함 등)\n\n- 함께 드실 안주 종류\n\n- 선호하는 알코올 도수 (가벼운 저도주 또는 일반 도수)",
+  "naver_aitab": "편의점에서 살 수 있는 수입 맥주는 **취향에 따라 고르는 편이 좋아요.** 다만 확인한 자료에는 편의점별 판매 상품 목록이 없어 특정 제품을 추천하기 어렵습니다.\n\n### 편의점 수입 맥주 구매 현황\n\n방문할 편의점의 **앱이나 매장 문의**로 원하는 수입 맥주의 재고를 확인해 보세요.\n\n### 대안: 온라인 쇼핑몰의 수입 맥주 및 안주\n\n온라인에서는 맥주와 함께 먹을 안주를 고를 수 있어요. 아래는 맥주가 아닌 **안주 상품**입니다. [1, 2, 3, 4, 5]\n\n#### 인기 수입 맥주 안주\n- [덴로쿠 스낵믹스 294g 대용량 일본 안주 수입과자 술안주 맥주안주 코스트코](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10222202326&tr=aitab)\n\n여러 종류를 한 봉지에 담은 **대용량 스낵**이에요. 여러 명이 나눠 먹을 때 고르기 좋아요. [1]\n\n#### 다른 추천 안주\n- [우티야마 카키노타네 165g 쌀스낵 감씨과자 일본 맥주안주 수입과자](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8866479965&tr=aitab)\n- [덴로쿠 스낵믹스 14봉 일본 수입 과자 간단 술안주 맥주안주 혼술 마른 안주](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10897997287&tr=aitab)\n- [슐츠 미니 프레첼 바삭한 짭짤 스낵 수입과자 간식 맥주안주 대용량 2.72kg](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=3268533510&tr=aitab)\n- [리코스 나초칩 454g 파티용 맥주 안주 스낵 수입과자 편리한 간식](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13387381834&tr=aitab)\n\n**카키노타네**는 쌀과 감자를 곁들인 일본식 과자이고, **미니 프레첼**은 짭짤한 맛을 원할 때 어울려요. **나초칩**은 여러 명이 나눠 먹을 때 고르기 좋습니다. [2, 4, 5]\n\n평소 선호하시는 맥주 스타일이 있으신가요? (깔끔한 맛, 묵직한 맛, 과일향) 취향을 알려주시면 편의점에서 고르기 좋은 제품으로 골라 드릴게요.\n\n[1] [덴로쿠 스낵믹스 294g 대용량 일본 안주 수입과자 술안주 맥주안주 코스트코](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10222202326&tr=aitab)\n[2] [우티야마 카키노타네 165g 쌀스낵 감씨과자 일본 맥주안주 수입과자](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8866479965&tr=aitab)\n[3] [덴로쿠 스낵믹스 14봉 일본 수입 과자 간단 술안주 맥주안주 혼술 마른 안주](https://product.shoppin",
+  "naver_briefing": "편의점에서 구매할 수 있는 맛있는 수입 맥주로는 라거 스타일의 깔끔한 맥주와 밀맥주/위트에일 스타일의 향긋한 맥주를 추천할 수 있습니다.\n\n### 추천 수입 맥주 종류 및 특징\n| 맥주 스타일 | 추천 맥주 | 특징 |\n|---|---|---|\n| 라거 (깔끔/청량) | 아사히 수퍼 드라이, 기린 이치방, 스텔라 아르투아 | 목넘김이 부드럽고 청량감이 뛰어나며 깔끔한 맛이 특징입니다. |\n| 밀맥주/위트에일 (향긋) | 파울라너 바이스비어, 크로넨버그 1664 블랑 | 쓴맛이 적고 바나나, 오렌지 등 과일이나 꽃 향이 감도는 부드러운 맛입니다. |\n| 흑맥주 | 기네스 드래프트 | 흑맥주 특유의 깊은 풍미와 부드러운 크림 거품이 매력적입니다. |\n\n### 맥주 선택 시 참고 사항\n*   라거 스타일의 맥주는 치킨이나 피자 같은 느끼한 안주와 잘 어울리며, 밀맥주는 상큼한 맛을 선호하는 분들에게 적합합니다.[1] [10]\n*   파울라너나 호가든 같은 밀맥주는 부드러운 목넘김이 특징이며, 기네스는 흑맥주 마니아들에게 인기가 있습니다.[4]\n*   편의점에서는 아사히 수퍼 드라이나 기린 이치방 같은 라거류가 무난하게 선택하기 좋으며, 달콤한 맛을 원한다면 타이거 자몽 같은 과일 맥주도 고려해 볼 수 있습니다.[1] [2]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "joongang.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "ppomppu.co.kr",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "guinness.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "magpiebrewing.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "joongang.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "publy.co",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "masism.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "publy.co",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 3
+   }
+  ]
+ }
+}

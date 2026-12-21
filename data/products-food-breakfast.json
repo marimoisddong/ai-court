@@ -1,0 +1,737 @@
+{
+ "key": "products-food-breakfast",
+ "name": "시리얼 및 아침식사 식품",
+ "group": "식품 및 음료",
+ "root": "제품",
+ "question": "단백질 함량 높은 시리얼 추천해 줘",
+ "questionSlug": "food-breakfast-best-protein-cereal",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d2fc3a65-bb5d-47ea-a52d-5f40701cbddd",
+   "slug": "켈로그-프로틴-그래놀라-제로슈거",
+   "name": "켈로그 프로틴 그래놀라 제로슈거",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 96.2802,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.2813,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.3438
+   },
+   "trend": [
+    82.28,
+    89.9918,
+    90.9454,
+    96.2802
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "42a8de85-c519-4ed0-a1c2-82d986ad525d",
+   "slug": "오리온-마켓오네이처-오-그래놀라-저당-통보리",
+   "name": "오리온 마켓오네이처 오 그래놀라 저당 통보리",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 59.522,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    55.7557,
+    51.4902,
+    54.4612,
+    59.522
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "17641bb0-0daa-40c4-96d3-b201746ad119",
+   "slug": "플라이밀-식사대용-단백질-쉐이크",
+   "name": "플라이밀 식사대용 단백질 쉐이크",
+   "rank": 3,
+   "previousRank": 5,
+   "score": 45.0454,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.2768,
+    38.1801,
+    35.4416,
+    45.0454
+   ],
+   "rankTrend": [
+    4,
+    3,
+    5,
+    3
+   ]
+  },
+  {
+   "id": "42d51230-e773-4bb0-a34f-6f6c3d674085",
+   "slug": "자연다움-퀵오트",
+   "name": "자연다움 퀵오트",
+   "rank": 4,
+   "previousRank": 6,
+   "score": 41.7795,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.5174,
+    23.648,
+    34.5432,
+    41.7795
+   ],
+   "rankTrend": [
+    20,
+    13,
+    6,
+    4
+   ]
+  },
+  {
+   "id": "56c4e501-4e0e-40ef-acc6-c73fc7c9a38f",
+   "slug": "포스트-그래놀라",
+   "name": "포스트 그래놀라",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 36.2559,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.2813
+   },
+   "trend": [
+    33.0781,
+    29.7218,
+    38.3401,
+    36.2559
+   ],
+   "rankTrend": [
+    6,
+    7,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "7c410a33-f25a-4238-bc16-abf103532edd",
+   "slug": "룩트-그래놀라",
+   "name": "룩트 그래놀라",
+   "rank": 6,
+   "previousRank": 13,
+   "score": 35.9724,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1875,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4486,
+    18.4598,
+    25.8854,
+    35.9724
+   ],
+   "rankTrend": [
+    21,
+    18,
+    13,
+    6
+   ]
+  },
+  {
+   "id": "a79b1248-92bb-4d56-be35-dc1232662437",
+   "slug": "오레오-오즈",
+   "name": "오레오 오즈",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 34.6208,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    37.917,
+    34.0232,
+    33.2965,
+    34.6208
+   ],
+   "rankTrend": [
+    3,
+    4,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "4d81effe-14ee-48f4-a61c-2531c472088a",
+   "slug": "켈로그-저당-그래놀라",
+   "name": "켈로그 저당 그래놀라",
+   "rank": 8,
+   "previousRank": 3,
+   "score": 33.7721,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    19.4537,
+    28.4496,
+    40.1666,
+    33.7721
+   ],
+   "rankTrend": [
+    15,
+    10,
+    3,
+    8
+   ]
+  },
+  {
+   "id": "27a90c76-d157-4448-8ed9-14a2bad739a1",
+   "slug": "콘푸로스트",
+   "name": "콘푸로스트",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 29.3423,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    31.0929,
+    30.5796,
+    28.0257,
+    29.3423
+   ],
+   "rankTrend": [
+    7,
+    6,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "c689bfed-d09d-40b6-8655-7ef6fe28c7e0",
+   "slug": "초코첵스",
+   "name": "초코첵스",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 28.6862,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.1209,
+    24.9239,
+    28.6862,
+    28.6862
+   ],
+   "rankTrend": [
+    8,
+    11,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "e3941a6f-beaf-4996-87c3-f01ab45a4b76",
+   "slug": "무화당-저당-프로틴-그래놀라",
+   "name": "무화당 저당 프로틴 그래놀라",
+   "rank": 11,
+   "previousRank": 15,
+   "score": 28.4124,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    25.5723,
+    28.6914,
+    24.8703,
+    28.4124
+   ],
+   "rankTrend": [
+    9,
+    9,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "73a16cd3-ff9e-4371-9f21-bd00d7f187ec",
+   "slug": "cinnamon-toast-crunch-2",
+   "name": "Cinnamon Toast Crunch",
+   "rank": 12,
+   "previousRank": 14,
+   "score": 28.0089,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.9032,
+    24.579,
+    25.3057,
+    28.0089
+   ],
+   "rankTrend": [
+    11,
+    12,
+    14,
+    12
+   ]
+  },
+  {
+   "id": "553cfa9a-7c44-4eed-9879-393bf32695f9",
+   "slug": "랩노쉬-슬림-쉐이크",
+   "name": "랩노쉬 슬림 쉐이크",
+   "rank": 13,
+   "previousRank": 11,
+   "score": 26.1248,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    13.9682,
+    19.6058,
+    27.3019,
+    26.1248
+   ],
+   "rankTrend": [
+    34,
+    16,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "db614744-6645-4ca5-be16-b0c4edd4f7ac",
+   "slug": "룩트-소보로-그래놀라",
+   "name": "룩트 소보로 그래놀라",
+   "rank": 14,
+   "previousRank": 16,
+   "score": 25.455,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5621,
+    17.2497,
+    24.4893,
+    25.455
+   ],
+   "rankTrend": [
+    31,
+    21,
+    16,
+    14
+   ]
+  },
+  {
+   "id": "9db9ccb2-3e0c-4875-8310-9a64ac73ab2d",
+   "slug": "포스트-아몬드-후레이크",
+   "name": "포스트 아몬드 후레이크",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 24.5586,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5149,
+    14.7018,
+    22.7013,
+    24.5586
+   ],
+   "rankTrend": [
+    76,
+    29,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "6952dd85-2108-4349-a6e7-ca1dfac8a804",
+   "slug": "포스트-그래놀라-저당-렌틸-오트",
+   "name": "포스트 그래놀라 저당 렌틸 오트",
+   "rank": 16,
+   "previousRank": 28,
+   "score": 23.8283,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.2696,
+    19.8013,
+    14.4453,
+    23.8283
+   ],
+   "rankTrend": [
+    32,
+    15,
+    28,
+    16
+   ]
+  },
+  {
+   "id": "8be21039-47d5-4f8c-9243-ccb1c05c483d",
+   "slug": "그래놀라하우스-오리지널",
+   "name": "그래놀라하우스 오리지널",
+   "rank": 17,
+   "previousRank": 24,
+   "score": 20.7995,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    15.2979,
+    14.3234,
+    15.6223,
+    20.7995
+   ],
+   "rankTrend": [
+    27,
+    32,
+    24,
+    17
+   ]
+  },
+  {
+   "id": "b5ec651a-4280-432d-85cf-7af33414a74a",
+   "slug": "테이크핏-맥스-초코",
+   "name": "테이크핏 맥스 초코",
+   "rank": 18,
+   "previousRank": 32,
+   "score": 19.8123,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0542,
+    15.3927,
+    14.0623,
+    19.8123
+   ],
+   "rankTrend": [
+    33,
+    27,
+    32,
+    18
+   ]
+  },
+  {
+   "id": "8a089f7c-6748-48d7-81b1-4f4e01a19313",
+   "slug": "그라놀로지-gr플러스-저당-프로틴-그래놀라-카카오-340g",
+   "name": "그라놀로지 Gr플러스 저당 프로틴 그래놀라 카카오 340g",
+   "rank": 19,
+   "previousRank": 12,
+   "score": 19.798,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0307,
+    29.2171,
+    26.3331,
+    19.798
+   ],
+   "rankTrend": [
+    10,
+    8,
+    12,
+    19
+   ]
+  },
+  {
+   "id": "5f999041-aaed-437a-8be1-f5b8eb8ef756",
+   "slug": "켈로그-저당-그래놀라-파로",
+   "name": "켈로그 저당 그래놀라 파로",
+   "rank": 20,
+   "previousRank": 25,
+   "score": 19.635,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    8.4958,
+    6.4212,
+    15.4212,
+    19.635
+   ],
+   "rankTrend": [
+    64,
+    103,
+    25,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "US 시장 기준으로 2026년 리뷰들에서 자주 언급되는 단백질 시리얼을 정리했습니다. 한국에서는 구하기 어려울 수 있어서 구매 가능 여부를 따로 확인하셔야 합니다.\n\n**1. Magic Spoon (마법 숟가락, 저당·고단백 대표 제품)**\n- 한 컵(35g) 기준 단백질 12g, 당 0g, 식이섬유 4g이라는 수치가 제시됩니다. 12g of protein per 35g cup, 0g of total sugar, 4g of fiber, and a complete-protein blend of milk protein isolate and whey protein concentrate.\n- 당을 거의 줄이고 싶은 분께 가장 많이 추천되는 제품입니다.\n\n**2. Post Premier Protein Mixed Berry Almond (프리미어 프로틴)**\n- 단백질 함량이 높은 편입니다. 한 자료에서는 20g protein, real fruit, mainstream price로 소개됩니다.\n- 대중적인 가격대와 맛이 장점으로 꼽힙니다.\n\n**3. Special K High Protein Chocolate Almond (스페셜K 고단백)**\n- Special K High Protein Chocolate Almond Cereal: 20 g protein, 9 g sugars, 240 calories, 4 g fiber per 59 g.\n- 슈퍼마켓에서 쉽게 살 수 있는 편이라 접근성이 좋습니다.\n\n**4. Wheaties Protein (위티스 프로틴)**\n- 한 자료에서는 Wheaties Protein Maple Almond Cereal leads with 22 g of protein.라고 정리합니다. 단백질 함량 자체는 최상위권입니다.\n\n**5. Kashi GO / Nature Valley 프로틴 그래놀라 (일반 식품형)**\n- 씨리얼보다 그래놀라에 가까워 맛이 익숙한 편입니다. 한 리뷰에서는 Nature Valley Oats and Honey Protein Granola scored the highest rating in our test at 4.7, with balanced sweetness and no artificial sweetener finish.라고 평가했습니다.\n- Kashi GO는 단백질이 상대적으로 낮은 편이라 기대치를 낮추는 것이 좋습니다. 한 목록에서는 Kashi Go - 9g protein로 소개됩니다.\n\n**고르실 때 참고할 점**\n- 단백질 함량은 제품마다 측정 기준(1컵 g수, 1회 분량)이 달라서 비교할 때 같은 중량 기준으로 보셔야 합니다.\n- 칼로리 대비 단백질 효율을 보면 당 함량이 낮은 제품이 유리합니다. 한 자료는 Magic Spoon Frosted (35g / ~1 cup) | 12g | 140 | 8.6g | 0g | 4g 식으로 칼로리 대비 단백질을 비교합니다.\n- 시리얼 중 일부는 견과류를 함유하므로 알레르기가 있다면 라벨을 확인하세요.\n\n**목적별 추천**\n- 당 줄이기·저탄수화물: Magic S",
+  "gemini": "단백질 함량이 높고 식단 관리용으로 인기가 많은 시리얼과 그래놀라 제품들을 대중성, 단백질 함량, 저당 여부에 따라 분류하여 추천해 드립니다. \n\n---\n\n### 1. 대형마트 및 편의점 대중적 브랜드 (접근성 우수)\n*   **켈로그 프로틴 그래놀라 (다크초코볼 / 미니번 등)**\n    *   **특징:** 시리얼 시장에서 가장 대중적인 고단백 라인업입니다. 단백질 함량이 높으면서도 초코볼이나 견과류 등이 섞여 있어 일반 시리얼과 큰 이질감 없이 맛있게 먹을 수 있습니다.\n    *   **추천 대상:** 프로틴 시리얼 입문자, 구하기 쉬운 제품을 찾는 분.\n*   **포스트 라이스앤 단백질 후레이크**\n    *   **특징:** 바삭한 후레이크 형태를 선호하는 분들에게 알맞으며, 단백질과 필수 영양소가 균형 있게 배합되어 있습니다.\n\n### 2. 고단백·저당 특화 브랜드 (성분 집중형)\n*   **키토라 저당 그래놀라 / 헤이씨리 프로틴 시리얼**\n    *   **특징:** 단백질 함량이 1회 제공량당 15g~20g 안팎으로 매우 높고, 설탕 대신 대체당(알룰로스, 스테비아 등)을 사용하여 당류를 0g~수 그램대로 낮춘 제품입니다.\n    *   **추천 대상:** 철저한 식단 관리, 당류 제한(키토제닉 등)이나 다이어트를 하시는 분.\n*   **레디블룸 프로틴 그래놀라 (피스타치오 초코 등)**\n    *   **특징:** 트렌디한 맛(두바이 초콜릿 스타일 등)을 살리면서도 높은 단백질과 낮은 당류를 잡아내어 SNS 등에서 평이 좋은 제품입니다.\n\n---\n\n💡 **구매 및 섭취 팁:**\n*   제품 뒤쪽의 **'영양성분표'**를 확인하실 때, 100g 기준인지 **1회 섭취량(보통 30~40g) 기준**인지 확인하시는 것이 좋습니다. \n*   그래놀라 형태는 견과류와 곡물이 밀집되어 있어 단백질과 식이섬유가 풍부하지만, 그만큼 칼로리도 일반 후레이크보다 높을 수 있으므로 **적정량을 계량해서 드시는 것**을 권장합니다.",
+  "chatgpt": "단백질 함량만 보면 **제로스푼 ‘헤이씨리’**를 먼저 추천해요.\n\n- **헤이씨리**: 1회 40g에 단백질 **약 16~17g**으로 높은 편이고, 무설탕 제품이에요. 오리지널·초코·바나나·옥수수·츄러스 맛이 있습니다. 다만 맛별 영양성분이 조금 다를 수 있으니 구매할 때 포장 표시를 확인하세요. ([gginiplan.kr](https://gginiplan.kr/mall/product/rankingdak/F000016715%23%EC%98%A5%EC%88%98%EC%88%98?utm_source=openai))\n- **켈로그 프로틴 그래놀라 제로슈거**: 100g당 단백질 **20.5g**, 당류 **0.48g**이에요. 40g을 먹으면 단백질 약 **8.2g**이라 헤이씨리보다는 적지만, 일반 그래놀라처럼 먹기 무난한 선택이에요. 말티톨·알룰로스가 들어 있습니다. ([kellogg.co.kr](https://www.kellogg.co.kr/BrandAndProductDetail?ProductSequence=66))\n- **키즐키즐 단백팝**: 30g당 단백질 **8~9g**이고, 현미·귀리 기반의 식물성 제품이에요. 초코맛은 8g, 오리지널·바나나는 9g이며 당류는 맛별로 6~8g입니다. ([kizzlekizzle.com](https://kizzlekizzle.com/product/detail.html?product_no=35))\n\n**한 줄 추천:** 단백질을 최우선으로 하면 **헤이씨리**, 당류가 적은 그래놀라를 원하면 **켈로그 제로슈거**, 식물성 제품을 원하면 **단백팝**이 좋아요. 우유를 부으면 단백질은 더 늘지만, 제품 자체 단백질 함량과는 따로 계산하는 게 좋습니다.",
+  "google_aio": "한국 기준으로는 [강조 표시 시작] 저당·고단백 설계의 프로틴 시리얼이나 프로틴 그래놀라 [강조 표시 끝] 를 고르는 것이 일반 시리얼보다 단백질 효율이 높습니다.\n\n## 추천 제품\n\n- 로슈얼 저당 시리얼 (카카오맛·옥수수맛): 35g 기준 140kcal 내외에 단백질 17~18g, 당류 약 0.8~1g 수준으로 소개되는 저당 고단백 라인입니다. 당류를 줄이면서 단백질 비중을 높이고 싶을 때 맞습니다.\n\n- 켈로그 프로틴 그래놀라 (요거트큐브&베리 등): 100g당 단백질 17g(50g과 우유 250ml 조합 시 17g 수준 안내)로, 그래놀라·건조 과일·큐브 식감을 선호할 때 무난합니다.\n\n- 마켓오 오! 그래놀라 단백질: 곡물·견과류 기반 그래놀라에 단백질을 더한 라인으로, 50g을 우유 250ml와 함께 먹으면 단백질 17g 수준을 채울 수 있도록 안내됩니다. (1봉 기준 149kcal·단백질 6g 등 세부 스펙은 맛·포장 단위에 따라 다를 수 있습니다.)\n\n## 고를 때 체크할 포인트\n\n- 단백질 vs 당류·칼로리: 1회 제공량(보통 30~50g) 기준 당류가 낮고 단백질이 높은지 확인하세요. 일반 시리얼은 탄수화물·당류 비중이 커 혈당이 빠르게 오를 수 있습니다.\n\n- 우유·두유 합산: 시리얼 자체 함량 외에 우유(200~250ml)나 무가당 두유를 더하면 한 끼 단백질을 쉽게 끌어올릴 수 있습니다.\n\n- 감미료·알레르기: 알룰로스·에리스리톨 등 대체당이나 대두·우유·견과류 알레르기 여부를 제품 상세 라벨에서 한 번 더 확인하는 편이 안전합니다.\n\n원하는 조건을 알려주시면 단백질 밀도·당류 기준으로 후보를 더 좁혀드릴게요:\n\n- 목표 (체중 감량, 근육 유지, 간편한 아침 대용)\n\n- 선호 맛·식감 (카카오/옥수수, 그래놀라, 알룰로스 등 대체당 여부)\n\n- 같이 마시는 음료 (우유, 두유, 그릭요거트)",
+  "naver_aitab": "단백질 시리얼로는 **켈로그 프로틴 그래놀라 제로슈거**, **헤이씨리 프로틴 시리얼**, **리얼마이즈 저당 프로틴 시리얼**을 추천해요. 세 제품 모두 단백질을 강조한 제품이지만, 제공된 상품 정보에는 1회 제공량당 단백질 함량이 없어 함량을 직접 비교하기는 어려워요. [1, 2, 3]\n\n### 추천 단백질 시리얼 비교\n\n| 제품 | 상품 구성 | 중량 |\n|---|---|---|\n| 켈로그 프로틴 그래놀라 제로슈거 | 350g 1팩 + 1팩, 다크초코 40g 2개 | 780g |\n| 헤이씨리 프로틴 시리얼 | 200g 5개 | 1,000g |\n| 리얼마이즈 저당 프로틴 시리얼 | 600g | 600g |\n\n [1, 2, 3]\n\n단백질 함량을 우선한다면 구매 전에 **영양정보란의 1회 제공량당 단백질 함량**을 확인해 보세요. 같은 양을 먹을 때 어느 제품이 더 많은지 비교하려면 1회 제공량이 같은지 먼저 확인하는 게 좋아요. [1, 2, 3]\n\n### 켈로그 프로틴 그래놀라 제로슈거 상세 정보\n- [켈로그 프로틴 그래놀라 제로슈거 350g 1팩 + 1팩(+프로틴 그래놀라 제로슈거 다크초코 40g 2개)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11739078264&tr=aitab)\n\n기본 그래놀라 외에 **다크초코 맛**도 함께 맛보고 싶을 때 고르기 좋아요. [1]\n\n### 헤이씨리 5SET 프로틴 시리얼 상세 정보\n- [헤이씨리 5SET 프로틴 시리얼 단백질 무설탕 식단 제로 그래놀라](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=6938841240&tr=aitab)\n\n**무설탕**을 내세운 제품으로, 여러 봉지를 묶음으로 구매해 두고 먹고 싶을 때 살펴볼 만해요. [2]\n\n### 리얼마이즈 저당 프로틴 시리얼 상세 정보\n- [리얼마이즈 저당 프로틴 시리얼 (고단백 알룰로스 단백질 씨리얼)](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13657357660&tr=aitab)\n\n**알룰로스**를 사용한 저당 제품이에요. 단백질 함량은 상품명에 ‘고단백’이라고 적혀 있지만, 제공된 정보에는 구체적인 수치가 없어요. [3]\n\n### 그릭데이 그래놀라 상세 정보\n- [그릭데이 그래놀라 1+1 (6종 택 2) 저당 시리얼 납작 플랫그래놀라 귀리 단백질](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=11338296845&tr=aitab)\n\n**귀리**를 주원료로 한 납작한 그래놀라예요. 단백질 함량은 상품명에 ‘단백질’이라고 적혀 있지만, 제공된 정보에서는 확인되지 않아요. [4]\n\n### 호두얌 수제 그래놀라 상세 정보\n- [호두얌 수제 그래놀라 500g 프로틴 시리얼](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9724808588",
+  "naver_briefing": "단백질 함량이 높은 시리얼을 선택할 때는 100g당 단백질 함량과 당류 함량을 비교하는 것이 중요하며, 개인의 식단 목표에 따라 적합한 제품이 다를 수 있습니다.\n\n### 단백질 함량 및 특징 비교[4] [10]\n\n| 제품명 | 단백질 함량 (100g당) | 당류 함량 (100g당) | 주요 특징 |\n|---|---|---|---|\n| 피코크 초코 프로틴 그래놀라 | 33g | 2.0g | 단백질 함량이 가장 높고, 벌크업 목적에 적합함 |\n| 제로핵 프로틴그래놀라 (초코맛) | 40g | 0g | 당류가 0g이며, 단백질과 식이섬유를 넉넉하게 함유 |\n| 위트빅스 프로틴 바이트 카라멜 크런치 | - | 19.1g | 15g 이상의 단백질을 간편하게 채울 수 있으나 당류 확인 필요 |\n| 헤이씨리 오리지널 | 16g | - | 식물성 단백질로 구성되어 있으며, 요거트와 함께 섭취 시 바삭함 유지 |\n\n### 시리얼 선택 시 고려 사항\n\n*   단백질 함량은 100g당 20g 이상이면 '고단백'으로 간주할 수 있으며, 단백질 1g당 단가로 비교하는 것이 유용합니다.[4]\n*   다이어트나 혈당 관리를 위해서는 당류 함량이 100g당 10g 이하인 제품을 우선 고려하는 것이 좋습니다.[4]\n*   시리얼만으로 모든 영양을 채우기보다, 무가당 그릭요거트나 견과류, 두유 등을 곁들여 섭취하는 것이 영양 균형에 도움이 됩니다.[8] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kizzlekizzle.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "display.cjonstyle.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "vivliv.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "medicaldaily.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "food.daily.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "kellogg.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "costco.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gsshop.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kurly.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "kizzlekizzle.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

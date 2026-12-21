@@ -1,0 +1,707 @@
+{
+ "key": "products-home-coffee-machines",
+ "name": "커피머신",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "관리 쉬운 전자동 커피머신 추천해 줘",
+ "questionSlug": "home-coffee-machines-best-fully-automatic",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "65c576f3-3a1d-41be-a558-19b9a60aec31",
+   "slug": "breville-barista-express",
+   "name": "Breville Barista Express",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 109.3939,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.0938,
+    "claude": 0.2188,
+    "gemini": 0.375,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    103.771,
+    103.7776,
+    111.0167,
+    109.3939
+   ],
+   "rankTrend": [
+    2,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "72c038fb-383c-46a4-83a0-8c5b2597c901",
+   "slug": "breville-bambino-plus-2",
+   "name": "Breville Bambino Plus",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 108.4362,
+   "mentionRate": 0.1979,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.2813,
+    "gemini": 0.25,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    97.9983,
+    98.7984,
+    99.3365,
+    108.4362
+   ],
+   "rankTrend": [
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "3458ce70-8b55-4dff-8a05-c86dde9551a3",
+   "slug": "필립스-1200-시리즈",
+   "name": "필립스 1200 시리즈",
+   "rank": 3,
+   "previousRank": 6,
+   "score": 95.5657,
+   "mentionRate": 0.151,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.2188,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    72.8501,
+    72.4574,
+    72.8956,
+    95.5657
+   ],
+   "rankTrend": [
+    7,
+    6,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "cef634e1-d452-4d09-85cc-0e6a80b660a3",
+   "slug": "드롱기-데디카",
+   "name": "드롱기 데디카",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 92.7133,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0.2813,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    81.0547,
+    89.6158,
+    91.3286,
+    92.7133
+   ],
+   "rankTrend": [
+    5,
+    4,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "447b915c-f042-4275-951a-5d6c60ba799d",
+   "slug": "네스카페-돌체구스토-지니오s",
+   "name": "네스카페 돌체구스토 지니오S",
+   "rank": 5,
+   "previousRank": 3,
+   "score": 91.6693,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.4063,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    86.6652,
+    85.3128,
+    95.2927,
+    91.6693
+   ],
+   "rankTrend": [
+    4,
+    5,
+    3,
+    5
+   ]
+  },
+  {
+   "id": "0621d871-9159-44b9-8cfe-7b11d27c643e",
+   "slug": "네스프레소-에센자-미니",
+   "name": "네스프레소 에센자 미니",
+   "rank": 6,
+   "previousRank": 4,
+   "score": 87.3051,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    107.1691,
+    96.4387,
+    94.1056,
+    87.3051
+   ],
+   "rankTrend": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "6183e55b-642d-48d1-857b-f0be97401c25",
+   "slug": "breville-barista-express-impress-2",
+   "name": "Breville Barista Express Impress",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 59.9806,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    74.8862,
+    64.08,
+    63.1696,
+    59.9806
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "64e4ec20-948a-473b-a70c-331bbf7d6d9e",
+   "slug": "breville-bambino-및-bambino-plus",
+   "name": "Breville Bambino 및 Bambino Plus",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 49.1863,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.8411,
+    41.1968,
+    47.0103,
+    49.1863
+   ],
+   "rankTrend": [
+    9,
+    10,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "89e02790-c76d-4add-9186-4d81aef6cad1",
+   "slug": "드롱기-마그니피카-s",
+   "name": "드롱기 마그니피카 S",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 44.9432,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    52.5353,
+    45.0373,
+    50.8771,
+    44.9432
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "f7ebff75-1c6f-422b-bcee-25e79c78c13c",
+   "slug": "브레빌-bes878",
+   "name": "브레빌 BES878",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 38.8904,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    34.6611,
+    41.4904,
+    41.797,
+    38.8904
+   ],
+   "rankTrend": [
+    12,
+    9,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "54244303-6d61-4178-a6e2-b13f6164d239",
+   "slug": "네스프레소-오리지널-라인",
+   "name": "네스프레소 오리지널 라인",
+   "rank": 11,
+   "previousRank": 21,
+   "score": 37.4902,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0765,
+    24.1427,
+    22.6395,
+    37.4902
+   ],
+   "rankTrend": [
+    44,
+    25,
+    21,
+    11
+   ]
+  },
+  {
+   "id": "3f2945b7-6858-4911-bf95-a2b689cc676f",
+   "slug": "유라-we6",
+   "name": "유라 WE6",
+   "rank": 12,
+   "previousRank": 11,
+   "score": 35.9841,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.9522,
+    29.5346,
+    31.7528,
+    35.9841
+   ],
+   "rankTrend": [
+    10,
+    14,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "7a4c1887-33d6-419c-bd70-c30eacbfd2c4",
+   "slug": "일렉트로룩스-얼티밋-테이스트-500",
+   "name": "일렉트로룩스 얼티밋 테이스트 500",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 35.6956,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.9517,
+    30.0647,
+    31.4146,
+    35.6956
+   ],
+   "rankTrend": [
+    17,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "21f3975a-a163-4d37-8129-90d3fcf16460",
+   "slug": "가찌아-클래식-프로",
+   "name": "가찌아 클래식 프로",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 29.6359,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.0264,
+    27.6217,
+    26.4724,
+    29.6359
+   ],
+   "rankTrend": [
+    19,
+    17,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "5341cc6a-4f9f-42e7-a6fb-abb4455361d2",
+   "slug": "de-longhi-rivelia-2",
+   "name": "De’Longhi Rivelia",
+   "rank": 15,
+   "previousRank": 22,
+   "score": 27.8273,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.6799,
+    18.3851,
+    22.5272,
+    27.8273
+   ],
+   "rankTrend": [
+    36,
+    34,
+    22,
+    15
+   ]
+  },
+  {
+   "id": "55162f04-7fe4-4080-9bf3-fe22e22cb4dd",
+   "slug": "technivorm-moccamaster-kbgv-select-2",
+   "name": "Technivorm Moccamaster KBGV Select",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 27.2545,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.3317,
+    32.2297,
+    27.2545,
+    27.2545
+   ],
+   "rankTrend": [
+    16,
+    11,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "fabcabb7-6d53-4dfc-906c-b7d5c8c56fcc",
+   "slug": "돌체구스토",
+   "name": "돌체구스토",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 26.1002,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3729,
+    21.823,
+    26.1686,
+    26.1002
+   ],
+   "rankTrend": [
+    43,
+    26,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "d74ac769-ea7d-4d93-89f9-0853fedac0f6",
+   "slug": "필립스-라떼고",
+   "name": "필립스 라떼고",
+   "rank": 18,
+   "previousRank": 13,
+   "score": 25.6718,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9843,
+    26.5035,
+    27.3174,
+    25.6718
+   ],
+   "rankTrend": [
+    31,
+    20,
+    13,
+    18
+   ]
+  },
+  {
+   "id": "a5644010-560f-4d59-be0c-b0891508bbf3",
+   "slug": "필립스-라떼고-2300-ep2330-19",
+   "name": "필립스 라떼고 2300 EP2330/19",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 25,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24,
+    25,
+    25,
+    25
+   ],
+   "rankTrend": [
+    20,
+    23,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "6b4ccb61-5c32-41c9-b14a-406a321da70a",
+   "slug": "카누-바리스타-페블",
+   "name": "카누 바리스타 페블",
+   "rank": 20,
+   "previousRank": 47,
+   "score": 24.1536,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    22.9035,
+    27.1809,
+    13.5158,
+    24.1536
+   ],
+   "rankTrend": [
+    21,
+    18,
+    47,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "관리가 편한 전자동 머신으로는 **필립스 1200 시리즈(EP1200/03)**를 가장 먼저 추천합니다. 우유를 자주 마시면 **필립스 라떼고 5400**, 드롱기 제품을 원하면 **ECAM22.110.B**가 무난합니다.\n\n**1. 필립스 1200 시리즈 (관리 편의성 1순위)**\n- 입문용으로 많이 꼽히며, 초보자의 조작 용이성과 가격 대비 성능 면에서 무난한 선택으로 평가됩니다.\n- 추출 그룹을 분리해 물로 헹굴 수 있어 위생 관리가 편하다는 평가가 있습니다(분리 가능한 추출 그룹으로 물로 헹구어 세척할 수 있다고 소개됨).\n- 분리형 구조 덕분에 관리가 어려워서 커피머신을 망설였던 분께도 부담 없어요라는 의견도 있습니다.\n- 우유 자동화는 없고 스팀봉 방식입니다. 원두 커피 위주라면 적합합니다.\n\n**2. 필립스 라떼고 5400 (라떼를 자주 마시는 경우)**\n- 우유통 구조가 비교적 단순해 관리 부담이 낮은 편이라고 소개되며, 라떼·카푸치노를 자주 마시는 집에서 많이 비교되는 모델입니다(라떼 메뉴를 자주 마시는 집에서 많이 비교됩니다).\n- 가격은 입문형보다 높습니다.\n\n**3. 드롱기 ECAM22.110.B (에스프레소·아메리카노 중심)**\n- 전자동치고 비교적 컴팩트한 사이즈라 작은 주방에도 부담 없고, 자동 세척 프로그램이 있는 제품으로 소개됩니다.\n- 우유 자동화는 없습니다.\n\n**4. 제니퍼룸 전자동 (스마트 알림을 원하는 경우)**\n- LED 디스플레이가 물·원두 부족, 찌꺼기통 청소, 세척 시기를 알려줘 관리가 편하다는 후기가 있습니다.\n- 물통을 한 손으로 뺄 수 있어 물 보충과 세척이 쉬운 편입니다.\n\n**관리 팁**\n- 전자동 머신은 자동 세척, 자동 디스케일링(석회질 제거) 기능이 있는 제품을 고르면 관리가 훨씬 수월합니다.\n- 라떼를 자주 만든다면 우유 라인을 꾸준히 세척해야 하는 점을 감안하세요(우유 라인 관리와 세척 루틴을 꾸준히 지켜야 합니다).\n\n**참고:** 위 자료는 블로그·쇼핑 비교 글 위주라 가격과 사양이 시기마다 다를 수 있습니다. 구매 전에 현재 가격과 최신 리뷰를 한 번 더 확인하세요. 사용 목적(에스프레소 위주인지, 라떼를 자주 마시는지)을 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "전자동 커피머신에서 **‘관리(세척)가 쉽다’**는 것은 다음 두 가지 조건을 만족해야 합니다.\n1. **추출 유닛(그룹)이 본체에서 쉽게 분리되어 물세척이 가능할 것** (내부 곰팡이 방지 핵심)\n2. **전원 On/Off 시 자동으로 내부 관로를 세척해 줄 것**\n\n우유 메뉴를 자주 마시는지, 아니면 블랙 커피(아메리카노/에스프레소) 위주로 마시는지에 따라 관리 편의성의 기준이 달라지므로, 이를 고려한 대표적인 추천 모델들을 정리해 드립니다.\n\n---\n\n### 1. 필립스 라인 (입문용·가장 대중적인 관리 편의성)\n* **추천 모델:** **필립스 1200 시리즈 (EP1200 등)**\n* **특징 및 관리 장점:**\n  * **100% 세라믹 그라인더:** 금속 그라인더보다 열 발생이 적어 원두 본연의 맛을 지켜주며, 내구성이 좋습니다.\n  * **완전 분리형 추출 그룹:** 필립스 머신의 가장 큰 장점은 옆면 커버를 열어 **추출 부품 전체를 통째로 빼낸 뒤 흐르는 수돗물에 슥슥 씻어내기만 하면 된다**는 점입니다. 구조가 직관적이어서 곰팡이 걱정 없이 위생적으로 관리하기 좋습니다.\n  * 자동 세척 및 간편한 조작부로 전자동 입문자들이 가장 많이 찾는 스테디셀러입니다.\n\n### 2. 드롱기 라인 (내구성·직관적인 세척)\n* **추천 모델:** **드롱기 마그니피카 S (ECAM22112) 또는 마그니피카 에보**\n* **특징 및 관리 장점:**\n  * **유지보수의 정석:** 드롱기 역시 본체 하단/측면에서 **추출기를 손쉽게 분리해 물세척**할 수 있습니다. \n  * **자동 헹굼 기능:** 전원을 켜고 끌 때 알아서 온수로 내부 관로를 씻어내기 때문에 매번 관로를 신경 쓸 필요가 없습니다.\n  * 부품 구조가 단순하여 고장이 잘 나지 않고 오래 쓰는 것으로 유명합니다. 우유 거품을 자주 안 드신다면 기본 스팀 노즐형(마그니피카 S)이 관리가 가장 단순합니다.\n\n### 3. 유라(JURA) 라인 (귀찮은 세척을 최소화하고 싶다면 - 프리미엄)\n* **추천 모델:** **유라 ENA 4 또는 ENA 8**\n* **특징 및 관리 장점:**\n  * **추출기 탈착이 필요 없는 시스템:** 유라 상급 모델들은 머신 내부의 추출 그룹을 **사용자가 직접 빼서 씻지 않도록 설계**되어 있습니다. 대신 머신 자체가 전원 On/Off 시 고온 자동 세척 프로그램을 완벽하게 수행하며, 정기적으로 '세척 알약'만 톡 넣어주면 내부 세세한 청소가 알아서 끝납니다.\n  * 추출기를 꺼내 씻는 번거로움마저 귀찮고, 버튼 하나로 완벽한 위생 관리를 원하시는 분들께 적합합니다. (단, 기기 가격대가 위 모델들보다 높습니다.)\n\n---\n\n### 💡 전자동 커피머신 관리 시 꿀팁 (어떤 제품을 사든 공통)\n1. **추출 유닛 물세척 주기:** 분리 가능한 모델(필립스, 드롱기 등)이라면 **1~2주에 한 번** 꺼내서 물로만 씻고 완전히 건조해 주세요. (세제는 금지, 물로만 헹구기)\n2. **커피 찌꺼기통 및 물받이:** 커피 찌꺼기통은 습기가 차면 곰",
+  "chatgpt": "**관리 편의성 우선이면 필립스 라떼고 2300(EP2330/19)**을 먼저 추천해요. 우유통이 튜브 없는 두 조각이라 분리해 헹구기 쉽고, 커피 추출 그룹도 꺼내 물로 씻을 수 있어요. 라떼고는 흐르는 물이나 식기세척기로 세척할 수 있습니다. ([philips.co.kr](https://www.philips.co.kr/c-p/EP2330_19?utm_source=openai))\n\n- **라떼·카푸치노를 자주 마신다면:** 라떼고 시스템이 편리해요. 다만 자동 세척만으로 끝나는 건 아니고, 우유 음료를 만든 뒤에는 헹구고 분리 세척해야 합니다. ([acc.philips.co.kr](https://acc.philips.co.kr/c-p/EP5547_93/series-5500-fully-automatic-espresso-machine?utm_source=openai))\n- **메뉴를 다양하게 즐긴다면:** **라떼고 5500(EP5547/93)**. 20가지 메뉴와 여러 사용자 설정을 지원하지만, 관리 방식은 2300과 비슷해요. 메뉴보다 관리 편의성이 우선이면 굳이 상위 모델로 갈 필요는 없습니다. ([acc.philips.co.kr](https://acc.philips.co.kr/c-p/EP5547_93/series-5500-fully-automatic-espresso-machine?utm_source=openai))\n- **우유 음료를 거의 안 마신다면:** 우유 시스템이 없는 기본형이 더 간단해요. 우유 부품을 씻을 일이 없으니까요.\n\n참고로 전자동 머신도 찌꺼기통·물받이를 비우고, 분리형 추출 그룹을 주기적으로 씻는 일은 필요합니다. **한 줄 결론: 집에서 라떼도 가끔 마시는 편이라면 라떼고 2300이 무난한 선택**이에요. 예산과 라떼를 얼마나 자주 마시는지 알려주시면 모델을 더 좁혀드릴게요.",
+  "google_aio": "관리 난이도를 낮추고 싶다면 [강조 표시 시작] 라떼용 우유 튜브 세척 부담이 적고, 추출기·찌꺼기 처리가 직관적인 모델 [강조 표시 끝] 을 고르는 게 핵심입니다.\n\n## 관리 편의성 기준 추천 모델\n\n- 필립스 라떼고 3200: 우유 라인이 튜브 없이 분리되는 구조라 흐르는 물로 헹구기 쉬워, 라떼를 자주 마시면서 세척 스트레스를 줄이고 싶은 사람에게 맞습니다.\n\n- 드롱기 마그니피카 S: 추출 유닛을 빼서 물로 씻어내는 방식이라 내부 상태를 직접 확인하며 관리하기 좋고, 에스프레소·아메리카노 위주 사용자에게 무난합니다.\n\n- 드롱기 리벨리아: 화면 안내에 맞춰 관리 타이밍을 챙기기 쉽고, 우유 라인 세척 동선이 비교적 단순한 편이라 조작·관리 피로를 낮추고 싶을 때 고려할 만합니다.\n\n- 유라 ENA 4: 블랙 커피 중심에 자동 세척·알림 흐름을 선호하는 쪽에 어울립니다. 다만 내부 추출기를 직접 꺼내 씻는 방식이 아니므로 소모품·정기 세척 안내를 따르는 전제가 필요합니다.\n\n## 관리가 쉬워지는 핵심 체크포인트\n\n- 매일: 찌꺼기통과 물받이는 곰팡이·냄새 예방을 위해 미루지 않고 비우고 헹구는 편이 안전합니다.\n\n- 우유 메뉴 사용 시: 사용 직후 헹굼·세척 루틴을 빼먹으면 잔여물이 굳기 쉬우니, 튜브형보다 분리 세척이 쉬운 구조가 유리합니다.\n\n- 주기 관리: 물때(석회) 제거와 세정 주기는 물 경도·사용량에 따라 달라지므로 기기 알림과 전용 소모품 기준을 맞추는 것이 좋습니다.\n\n- 원두 선택: 기름기가 과하거나 향이 첨가된 원두는 내부 오염과 막힘을 앞당길 수 있어 피하는 편이 무난합니다.\n\n전자동 커피머신 라인업별 특징과 선택 포인트를 한눈에 비교하려면 아래 영상을 참고해 보세요:",
+  "naver_aitab": "관리하기 쉬운 제품으로는 **필립스 라떼고 3000시리즈**를 추천해요. 분리형 우유통과 세척 시기 알림이 있어 우유 음료를 자주 마실 때 편리합니다. **드롱기 마그니피카 에보**는 자동 세척과 분리형 물탱크를 갖췄고, **필립스 1200시리즈**는 분리형 물탱크와 세척 시기 알림이 있어 기본 관리가 쉬워요. [1, 2, 3]\n\n### 필립스 라떼고 3000시리즈\n- [필립스 라떼고 전자동 커피머신 3000시리즈 EP3347/93 +전광수커피원두](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10353919283&tr=aitab)\n\n우유통을 분리해 관리할 수 있고, **세척 시기와 석회 제거 시기**를 알려줘요. 물탱크는 1.8L, 원두통은 275g입니다. [1]\n\n### 드롱기 마그니피카 에보\n- [드롱기 마그니피카 에보 전자동 커피머신 KRECAM290.31.SB](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7003202110&tr=aitab)\n\n**자동 세척** 기능이 있고, 물탱크는 분리형입니다. 원두 굵기는 13단계로 조절할 수 있어요. [2]\n\n### 필립스 1200시리즈\n- [필립스 1200시리즈 전자동 커피머신 라떼클래식 EP1220/19](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=5653546719&tr=aitab)\n\n우유통 대신 **회전 스팀 노즐**로 우유 거품을 내는 방식이에요. 물탱크는 분리형이고, 세척 시기와 석회 제거 시기를 알려줍니다. [3]\n\n### 제니퍼룸 전자동 커피머신\n- [제니퍼룸 전자동 커피머신19Bar 홈카페 에스프레소 원두 커피 가정용 사무실](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4832706635&tr=aitab)\n\n**자동 세척** 기능이 있고, 세척 시기와 찌꺼기통 비움 시기를 알려줘요. 원두통은 140g, 물탱크는 1.2L입니다. [4]\n\n### 캑터시 전자동 커피머신\n- [캑터시 전자동 커피머신 에스프레소 홈카페 커피메이커 CY-EM3062BW](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=13442410098&tr=aitab)\n\n**자동 세척** 기능이 있고, 세척 시기와 석회 제거 시기를 알려줘요. 원두통은 110g, 물탱크는 1.1L입니다. [5]\n\n### 관리 편의성 비교\n\n| 제품 | 우유 관리 | 세척 알림 |\n|---|---|---|\n| 필립스 라떼고 3000시리즈 | 분리형 우유통 | 세척 시기 |\n| 드롱기 마그니피카 에보 | 스팀 노즐 | 자동 세척 |\n| 필립스 1200시리즈 | 회전 스팀 노즐 | 세척 시기 |\n| 제니퍼룸 전자동 커피머신 | 스팀 노즐 | 세척 시기 |\n| 캑터시 전자동 커피머신 | 라떼크레마 시스템 | 세척 시기 |\n\n [1, 2,",
+  "naver_briefing": "관리하기 쉬운 전자동 커피머신을 선택할 때는 사용 환경, 선호하는 커피 종류, 그리고 세척 및 관리의 용이성을 종합적으로 고려해야 합니다.\n\n### 관리 용이성 및 특징 비교[2] [4]\n\n| 커피머신 종류 | 주요 관리 특징 | 추천 대상 |\n|---|---|---|\n| 필립스 1200시리즈 | 추출 유닛 분리 세척 가능, 간편한 물탱크 관리 | 세척이 간편한 가정용/사무실용 사용자 |\n| 크룹스 커피크러쉬 | 퍽 분리 세척이 간편함, 직관적 터치 패널 | 좁은 공간에 두고 사용하며 관리가 쉬운 분 |\n| 제니퍼룸 | 자동 간편 세척 및 구연산을 이용한 셀프 세척 기능 제공 | 위생 관리에 신경 쓰고 싶은 사용자 |\n\n### 주요 모델별 특징 요약\n\n*   필립스 1200시리즈는 추출 유닛을 통째로 분리하여 물로 헹굴 수 있어 세척이 간편하며, 아메리카노 위주 사용자에게 적합합니다.[2]\n*   크룹스 커피크러쉬는 폭 15cm의 슬림한 크기와 1.8L 대용량 물탱크를 갖추고 있으며, 퍽 분리 세척이 용이합니다.[5] [7]\n*   제니퍼룸 커피머신은 전원을 켜면 추출구를 자동으로 세척해주고, 구연산을 이용한 내부 수로 셀프 세척 기능이 있어 관리가 편리합니다.[6]\n\n### 선택 시 고려 사항\n\n*   라떼와 같이 우유가 들어가는 음료를 자주 만든다면, 자동 우유 시스템이 있거나 스팀 노즐 관리가 용이한 모델을 고려해야 합니다.[1] [2]\n*   사무실이나 상업 공간에서 사용한다면, 유라 GIGA X3 G2나 프랑케 A600과 같이 다양한 메뉴 구성과 운영 편의성을 갖춘 프리미엄 모델을 검토할 수 있습니다.[1]\n*   전자동 커피머신은 초기 구매 비용이 높지만, 장기적으로 캡슐 커피 대비 유지 비용이 저렴할 수 있습니다.[9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "cookcook8.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "influencenews.co.kr",
+    "type": "news",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 6
+   },
+   {
+    "domain": "grabitcoffee.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "plan.danawa.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "blog.alacartemall.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "blog.alacartemall.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "philips.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "breville.com",
+    "type": "official",
+    "count": 2
+   }
+  ]
+ }
+}

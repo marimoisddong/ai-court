@@ -1,0 +1,747 @@
+{
+ "key": "software-lifestyle-navigation",
+ "name": "지도 및 내비게이션 앱",
+ "group": "라이프스타일 및 유틸리티",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "무료인데 믿을 만한 내비게이션 앱은?",
+ "questionSlug": "free-navigation-apps-reliable-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "9209d012-45f3-494f-879c-f22839be3d4f",
+   "slug": "네이버-지도",
+   "name": "네이버 지도",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 352.7557,
+   "mentionRate": 0.7431,
+   "byModel": {
+    "chatgpt": 0.7083,
+    "naver_briefing": 0.6667,
+    "claude": 0.8333,
+    "gemini": 0.8333,
+    "google_aio": 0.75,
+    "naver_aitab": 0.6667
+   },
+   "trend": [
+    346.3351,
+    348.8774,
+    357.6719,
+    352.7557
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "bb827279-564c-48f6-91de-5679d56183a4",
+   "slug": "티맵",
+   "name": "티맵",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 316.7218,
+   "mentionRate": 0.5833,
+   "byModel": {
+    "chatgpt": 0.5417,
+    "naver_briefing": 0.625,
+    "claude": 0.6667,
+    "gemini": 0.5,
+    "google_aio": 0.5,
+    "naver_aitab": 0.6667
+   },
+   "trend": [
+    305.4532,
+    312.6532,
+    307.7439,
+    316.7218
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "3bf000df-96c3-43ce-a757-936525221ecc",
+   "slug": "구글-지도",
+   "name": "구글 지도",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 179.3172,
+   "mentionRate": 0.3542,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.375,
+    "claude": 0.6667,
+    "gemini": 0.2917,
+    "google_aio": 0.4583,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    184.9273,
+    190.1938,
+    189.4045,
+    179.3172
+   ],
+   "rankTrend": [
+    4,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "c46ea5d3-e11e-429c-a114-08eff6764cb8",
+   "slug": "카카오맵",
+   "name": "카카오맵",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 168.4064,
+   "mentionRate": 0.4028,
+   "byModel": {
+    "chatgpt": 0.3333,
+    "naver_briefing": 0.25,
+    "claude": 0.5833,
+    "gemini": 0.4583,
+    "google_aio": 0.5,
+    "naver_aitab": 0.2917
+   },
+   "trend": [
+    163.6126,
+    166.9423,
+    167.4646,
+    168.4064
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "145daf62-bd0c-42f2-b96d-e26ecf171e17",
+   "slug": "카카오내비",
+   "name": "카카오내비",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 161.701,
+   "mentionRate": 0.3889,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.4167,
+    "claude": 0.375,
+    "gemini": 0.4167,
+    "google_aio": 0.4167,
+    "naver_aitab": 0.4583
+   },
+   "trend": [
+    188.1057,
+    181.5887,
+    169.9392,
+    161.701
+   ],
+   "rankTrend": [
+    3,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "1004eb15-a7ef-43e5-85c5-413b6c551e01",
+   "slug": "램블러",
+   "name": "램블러",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 75.0457,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    80.6205,
+    77.7804,
+    76.4884,
+    75.0457
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "409e0a01-ee32-4e37-89e6-d8046cf4baa9",
+   "slug": "트랭글",
+   "name": "트랭글",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 74.411,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    74.6086,
+    76.3004,
+    73.0829,
+    74.411
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "184fb639-77e5-4802-a7b8-5ca8c359b877",
+   "slug": "산길샘나들이",
+   "name": "산길샘나들이",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 66.8061,
+   "mentionRate": 0.1597,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    57.3939,
+    66.3361,
+    66.1189,
+    66.8061
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "fd7c5eac-ee2a-4493-956e-eb5980b3ea3c",
+   "slug": "maps-me-2",
+   "name": "Maps.me",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 54.0038,
+   "mentionRate": 0.1389,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    51.8854,
+    44.6423,
+    48.2187,
+    54.0038
+   ],
+   "rankTrend": [
+    9,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "dd67fbd5-09d9-4495-a964-32f419941d28",
+   "slug": "apple-지도",
+   "name": "Apple 지도",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 49.7394,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.6877,
+    50.1213,
+    49.6007,
+    49.7394
+   ],
+   "rankTrend": [
+    10,
+    9,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "369779b5-437b-4264-90fe-43d852fbb126",
+   "slug": "organic-maps-2",
+   "name": "Organic Maps",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 40.4997,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.2917,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.458,
+    44.1954,
+    41.357,
+    40.4997
+   ],
+   "rankTrend": [
+    12,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "8658964d-a7d4-4950-8b80-dbc611c7579e",
+   "slug": "here-wego-2",
+   "name": "HERE WeGo",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 37.1818,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.3333,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5967,
+    25.2006,
+    31.176,
+    37.1818
+   ],
+   "rankTrend": [
+    19,
+    15,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "c72f2eae-8d99-4642-b01e-82828d0f1deb",
+   "slug": "osmand-2",
+   "name": "OsmAnd",
+   "rank": 13,
+   "previousRank": 14,
+   "score": 33.9583,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.5417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6825,
+    28.9679,
+    28.7649,
+    33.9583
+   ],
+   "rankTrend": [
+    15,
+    14,
+    14,
+    13
+   ]
+  },
+  {
+   "id": "7b32f9ff-6e63-4d8f-a7f3-d278620fc571",
+   "slug": "citymapper",
+   "name": "Citymapper",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 30.0276,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    26.0528,
+    29.8341,
+    36.8201,
+    30.0276
+   ],
+   "rankTrend": [
+    14,
+    13,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "1eefe8d4-8113-4a3a-a13e-2c46d575faca",
+   "slug": "baidu-maps-2",
+   "name": "Baidu Maps",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 25.7862,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.355,
+    24.2159,
+    19.7194,
+    25.7862
+   ],
+   "rankTrend": [
+    16,
+    16,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "1d63b280-2f97-4aa2-a3ac-0be1a5d65633",
+   "slug": "waze-2",
+   "name": "Waze",
+   "rank": 16,
+   "previousRank": 15,
+   "score": 23.6477,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.8719,
+    33.4095,
+    26.6825,
+    23.6477
+   ],
+   "rankTrend": [
+    11,
+    12,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "72d3f51f-45f4-4395-8d0b-9a7f5e48acf0",
+   "slug": "komoot-2",
+   "name": "Komoot",
+   "rank": 17,
+   "previousRank": 17,
+   "score": 18.4343,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2917,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0293,
+    15.6757,
+    16.9379,
+    18.4343
+   ],
+   "rankTrend": [
+    22,
+    19,
+    17,
+    17
+   ]
+  },
+  {
+   "id": "e42f834b-d678-429c-9047-8409f19ba147",
+   "slug": "amap",
+   "name": "Amap",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 16.9096,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7174,
+    9.7314,
+    13.3205,
+    16.9096
+   ],
+   "rankTrend": [
+    31,
+    24,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "01b74d89-d1f4-4fdb-b4c6-060b14486bab",
+   "slug": "국립공원-탐방알리미",
+   "name": "국립공원 탐방알리미",
+   "rank": 19,
+   "previousRank": 28,
+   "score": 15.8548,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5377,
+    5.6937,
+    8.6586,
+    15.8548
+   ],
+   "rankTrend": [
+    37,
+    33,
+    28,
+    19
+   ]
+  },
+  {
+   "id": "74cb46f0-cd3f-4792-bde2-7a3cad9eb05e",
+   "slug": "alltrails-2",
+   "name": "AllTrails",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 15.4128,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0266,
+    18.8095,
+    15.1129,
+    15.4128
+   ],
+   "rankTrend": [
+    17,
+    18,
+    18,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "한국에서 일반 운전자라면 **티맵, 카카오내비, 네이버 지도** 중 하나를 쓰는 것이 가장 무난합니다. 셋 다 무료이고 한국 도로와 실시간 교통정보에 최적화되어 있습니다. 앱스토어 소개글에서도 이들 앱이 실시간 교통정보와 경로 안내를 강조하고 있는 것을 확인할 수 있습니다. 다만 해외 앱 목록은 주로 한국어 지원이 제한적이라는 점을 감안해야 합니다. As of 2025, South Korean map services had limited language support, while available international options lacked features.\n\n**용도별 추천**\n- **국내 운전·대중교통**: 티맵, 카카오내비, 네이버 지도. 위 세 앱 중 어디를 선택해도 큰 차이는 없으니, 평소 쓰는 카카오톡이나 네이버 서비스에 맞춰 고르면 됩니다.\n- **해외 여행 (구글 기준)**: 구글 지도가 장소 검색, 교통, 대중교통을 한 앱에서 모두 해결해 줘서 가장 많이 추천되는 무료 앱입니다. Google Maps reroutes around live traffic, saves offline areas and searches over 250 million places는 평가가 있습니다.\n- **인터넷 없이 쓰는 오프라인 내비**: 데이터가 불안하거나 해외 산길·시골길을 다닐 때는 the app is designed to function without internet connectivity by downloading maps for offline use. 인 CoMaps나 Organic Maps가 적합합니다. 다만 실시간 교통 정보는 기대하기 어렵습니다.\n- **광고 없이 개인정보 보호를 중시한다면**: Organic Maps는 does not track user locations or collect personal data.\n- **OSM 기반 세밀한 지도가 필요하다면**: OsmAnd는 available in both free and paid versions; the latter unlocks the download limit for offline maps는 구조라 무료로 충분히 쓸 수 있습니다.\n\n**정리**\n- 국내 실시간 길안내 → 티맵 / 카카오내비 / 네이버 지도\n- 해외 여행 → 구글 지도\n- 오프라인 전용 → CoMaps 또는 Organic Maps\n\n참고로 제가 확인한 자료 중 한국 앱에 대한 최신 비교 평가는 많지 않아서, 국내 앱의 세부 기능이나 최신 요금 정책은 각 앱스토어 설명을 한 번 더 확인해 보시길 권합니다.",
+  "gemini": "국내에서 별도의 비용 없이(무료로) 이용할 수 있으면서도, 많은 운전자들이 믿고 쓰는 대표적인 내비게이션 앱은 크게 **세 가지**로 압축할 수 있습니다. 각각의 장단점이 다르므로 본인의 성향에 맞는 앱을 선택해 보세요.\n\n---\n\n### 1. 티맵 (TMAP) — \"가장 많은 이들이 쓰는 길안내 전문 앱\"\n* **특징:** 국내 스마트폰 내비게이션 점유율 부동의 1위 앱입니다. 방대한 사용자 데이터를 기반으로 한 실시간 교통정보와 빠른 경로 탐색 능력이 가장 큰 장점입니다.\n* **추천 대상:** 장거리 운전이 많거나, 정체 구간을 피하는 **가장 빠른 최적의 길**을 찾는 분.\n* **장점:** \n  * 막히는 골목길이나 우회 도로를 정확하게 짚어준다는 평이 많음.\n  * 안드로이드 오토 및 애플 카플레이 연동이 안정적임.\n  * 운전 습관 점수 연동 시 자동차 보험료 할인 혜택을 받을 수 있는 기능 제공.\n\n### 2. 네이버 지도 — \"길찾기와 주변 정보 검색을 동시에!\"\n* **특징:** 최근 몇 년간 사용자가 급증하며 매우 높은 신뢰도를 얻고 있는 올인원 앱입니다. 내비게이션 기능뿐만 아니라 맛집, 주차장 정보, 주변 상권 리뷰 등이 강력하게 결합되어 있습니다.\n* **추천 대상:** 목적지 주변의 **주차장 정보, 맛집, 세부 장소 정보**까지 한 번에 확인하고 싶은 분.\n* **장점:**\n  * UI가 깔끔하고 시인성이 좋음.\n  * 목적지 근처의 주차장 빈자리나 요금 정보를 비교하기 편함.\n  * 대중교통, 도보, 자전거 길찾기 기능도 훌륭해 운전 외의 용도로도 유용함.\n\n### 3. 카카오내비 — \"초보자도 쓰기 편한 직관적인 앱\"\n* **특징:** 카카오톡 및 카카오생태계와 연동되는 편의성이 극대화된 내비게이션입니다.\n* **추천 대상:** 복잡한 기능보다 **단순하고 친숙한 조작법**을 선호하는 초보 운전자.\n* **장점:**\n  * 카카오톡 채팅창에서 바로 목적지를 공유하거나 길 안내를 시작하기 매우 편리함.\n  * 시인성이 직관적이고 안내 음성이 친숙함.\n\n---\n\n### 요약 가이드\n* 길 안내 정확도와 **‘가장 빠른 길’**이 최우선이라면 👉 **티맵(TMAP)**\n* 목적지 주변 주차 정보나 **맛집 검색 등 부가적인 편의성**을 함께 원한다면 👉 **네이버 지도**\n* 조작이 쉽고 **카카오톡 연동** 등의 편의를 원한다면 👉 **카카오내비**\n\n세 앱 모두 **완전 무료**로 제공되므로, 스마트폰에 한두 개 정도 설치해 보시고 본인의 눈에 가장 잘 익고 편한 앱을 주력으로 사용하시는 것을 추천합니다.",
+  "chatgpt": "한국에서 **하나만 고르면 티맵(TMAP)**을 추천해요. 무료이고, 최근 조사에서도 운전자들이 가장 많이 쓰는 내비 앱으로 나타났습니다. 다만 이용자가 많다는 게 모든 경로에서 가장 정확하다는 뜻은 아니에요. ([yna.co.kr](https://www.yna.co.kr/view/AKR20261104109000017?section=industry%2Fall&utm_source=openai))\n\n- **티맵**: 운전 내비를 주로 쓸 때 무난한 선택  \n- **네이버지도**: 장소 검색·리뷰·대중교통까지 한 앱에서 쓰고 싶을 때 편리하고, 실시간 추천·무료 우선 경로도 고를 수 있어요. ([help.naver.com](https://help.naver.com/service/5637/contents/8289?lang=ko&osType=MOBILE&utm_source=openai))\n\n**결론: 운전용은 티맵, 지도와 장소 검색까지 함께 쓰려면 네이버지도**가 좋아요. 둘 다 무료로 이용할 수 있습니다. ([apps.apple.com](https://apps.apple.com/kr/app/%ED%8B%B0%EB%A7%B5-%EC%9E%A5%EC%86%8C%EC%B6%94%EC%B2%9C-%EC%A7%80%EB%8F%84-%EC%9A%B4%EC%A0%84%EC%A0%90%EC%88%98-%EB%8C%80%EC%A4%91%EA%B5%90%ED%86%B5-%EB%8C%80%EB%A6%AC/id431589174?platform=watch&utm_source=openai))",
+  "google_aio": "한국에서 무료로 사용할 수 있는 가장 믿을 만한 내비게이션 앱은 압도적인 데이터와 정확도를 자랑하는 [강조 표시 시작] 티맵\n\n국내 운전 환경에 최적화된 주요 무료 내비게이션 앱들의 특징을 비교해 드립니다.\n\n## 주요 무료 내비게이션 앱 비교\n\n앱 이름 | 주요 강점 | 추천 대상\n\n티맵(TMAP) | • 국내 1위 이용자 수 기반의 압도적인 실시간 교통량 데이터• 가장 정확한 도착 예정 시간(ETA) 예측• 주유, 주차, 전기차 충전 등 통합 모빌리티 기능 | • 가장 정확한 길 안내와 빠른 길 찾기를 원하는 운전자\n\n카카오내비 | • 카카오톡과 연동되어 장소 공유가 매우 편리함• 깔끔하고 직관적인 화면(UI) 구성• 미래 운행 정보(특정 날짜·시간대 예상 소요 시간) 확인 용이 | • 카카오톡을 자주 사용하거나 직관적인 화면을 선호하는 분\n\n네이버 지도 | • 국내 최대 규모의 장소(POI) 및 리뷰 데이터베이스• 맛집, 카페 검색 후 바로 내비게이션 실행 가능• 대중교통, 도보, 자동차 길 찾기를 한 앱에서 해결 | • 장소 검색과 맛집 탐방을 즐기며 앱 하나만 쓰고 싶은 분\n\n## 선택 가이드\n\n- 출퇴근 및 장거리 운전: 실시간 정체 구간 회피 능력이 가장 뛰어난 이 유리합니다.\n\n- 초보 운전자: 시인성이 좋고 화면 구성이 단순해 운전 중 길 파악이 쉬운 카카오내비나 네이버 지도 가 편할 수 있습니다.\n\n- 데이터 절약: 세 앱 모두 기본 무료이지만, 주행 중 실시간 지도 데이터를 소모합니다. 통신사(SKT 등)에 따라 티맵 데이터 무료 혜택을 제공하는 경우가 있으니 확인해 보시는 것도 좋습니다.\n\n더 딱 맞는 앱을 골라드리기 위해 아래 정보를 알려주실 수 있나요?\n\n- 주로 사용하는 스마트폰 기종 (아이폰/안드로이드) 및 차량 연동 여부 (애플 카플레이/안드로이드 오토)\n\n- 운전 시 가장 중요하게 생각하는 요소 (빠른 길 안내, 초보자를 위한 쉬운 화면 , 장소 검색 편의성 등)",
+  "naver_aitab": "무료 내비게이션으로는 **티맵, 네이버지도, 카카오내비**를 추천해요. 티맵은 운전 중심, 네이버지도는 장소 검색과 길찾기, 카카오내비는 운전 화면과 주변 장소 탐색에 강점이 있습니다. 대안으로는 항공지도와 그룹주행 기능을 갖춘 **아이나비 에어**도 있어요. [1, 2, 3]\n\n### 주요 무료 내비게이션 앱별 특징과 강점\n\n| 앱 | 주요 강점 |\n|---|---|\n| 티맵 | 실시간 교통정보와 운전점수 |\n| 네이버지도 | 장소 검색과 리뷰 확인 |\n| 카카오내비 | 운전 화면과 주변 장소 탐색 |\n| 아이나비 에어 | 항공지도와 그룹주행 |\n\n [1, 2, 3]\n\n기본 길안내와 지도 검색은 무료지만, **모바일 데이터 요금이나 일부 부가서비스 비용**은 별도로 들 수 있어요. [4, 5]\n\n### 사용 목적별 추천 내비게이션\n\n#### 출퇴근 및 운전 관리가 중요한 분\n\n매일 같은 길을 운전한다면 **티맵**이 잘 맞아요. 자주 가는 경로를 저장하고, 운전점수를 확인하며 출퇴근길의 교통 상황을 살펴볼 수 있습니다. [1]\n\n#### 맛집·카페 검색과 일상 이동이 많은 분\n\n**네이버지도**가 편리해요. 식당이나 카페를 검색한 뒤 방문자 리뷰와 사진을 보고, 바로 자동차 길안내를 시작할 수 있습니다. 대중교통과 도보 길찾기도 지원해요. [2]\n\n#### 카카오 서비스 연동과 전기차 충전이 필요한 분\n\n**카카오내비**는 카카오 서비스를 자주 이용하고, 길안내와 함께 주변 주차장이나 전기차 충전소를 찾을 때 살펴볼 만해요. [1, 2]\n\n#### 실사 항공지도와 그룹주행이 필요한 분\n\n**아이나비 에어**는 여러 대의 차량으로 함께 이동할 때 유용해요. 지도에서 일행의 현재 위치와 목적지까지 남은 거리를 확인할 수 있습니다. [3]\n\n주로 어떤 용도로 사용하시나요? (단거리 내비게이션, 장거리 여행, 등산·트레킹) 용도에 따라 더 적합한 앱을 추천해 드릴 수 있어요.\n\n[1] [티맵 vs 네이버지도 vs 카카오내비 장단점 비교, 자동차 내비게이션 앱 추천!](https://blog.naver.com/9onnabefine/224501240453)\n[2] [티맵 말고 쓸 만한 내비 앱 비교, 카카오내비·네이버지도 차이와 추천 (+무료,실시간 교통정보)](https://blog.naver.com/yjsy0809/224451479786)\n[3] [티맵 대신 아이나비 에어? 실제 도로가 보이는 내비게이션, 뭐가 다를까?](https://blog.naver.com/owsen/224494232069)\n[4] [티맵 VS 네이버지도 VS 카카오맵 비교｜내비게이션 추천과 상황별 장단점 총정리](https://blog.naver.com/eunjin9194/224438836004)\n[5] [네이버지도 vs 카카오맵 vs 티맵! 길찾기·내비게이션 비교](https://blog.naver.com/ideans87/224508434511)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "무료이면서 신뢰할 만한 내비게이션 앱으로는 티맵, 카카오내비, 네이버 지도, 그리고 Google 지도 등이 있으며, 각 앱마다 강점이 다릅니다.\n\n### 주요 무료 내비게이션 앱 비교[1] [2]\n\n| 앱 이름 | 주요 특징 및 장점 | 아쉬운 점 | 추천 운전자 유형 |\n|---|---|---|---|\n| 티맵 (TMAP) | 방대한 주행 빅데이터 기반의 정교한 실시간 정체 우회 및 운전점수 연계 보험료 할인 제공 | 앱 내 광고 및 다양한 탭 메뉴 배치로 인한 가시성 저하 | 장거리 운전자, 출퇴근 정체 우회 및 보험 할인 희망자 |\n| 카카오내비 | 카카오톡/카카오 T 연동이 우수하고, 시원한 UI 디자인과 '잘 보이기 모드'를 지원 | 티맵 대비 우회 경로 탐색 알고리즘에 대한 사용자 호불호 존재 | 초보 운전자, 카카오 생태계 주요 이용자 |\n| 네이버지도 내비 | 네이버 플레이스 장소 검색/리뷰 연동이 완벽하며 도보·대중교통 통합 제공 | 주행 전용 부가 서비스(운전점수 특약 등)가 미흡함 | 맛집/여행지 탐방을 즐기는 운전자, 초행길 장소 탐색자 |\n| Google Maps | 정확한 길 안내와 실시간 교통 정보를 제공하며 운전, 도보, 자전거, 대중교통 경로 이용 가능 | 한 번의 경로당 최대 10곳까지만 경유 가능하고 스트리트 뷰가 오래 보일 수 있음 | 범용적인 길 안내와 다양한 이동 수단 이용을 원하는 사용자 |\n\n### 기타 고려할 만한 앱\n\n*   아틀란 (Atlan): 가볍고 빠른 반응속도와 정교한 3D 지도, 차선 가이드가 강점이나 실시간 사용자 빅데이터 규모는 타 거대 플랫폼 대비 적습니다.[1]\n*   오프라인 지도 앱: 인터넷 연결 없이도 사용 가능한 MAPS.ME, 2GIS와 같은 앱들도 대안으로 고려될 수 있습니다.[9]\n*   카플레이 연동: Apple 사용자의 경우 Google 지도나 Waze 등이 CarPlay에서 믿을 만한 기본값으로 추천됩니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "googleplayapp.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "mayalibrarywiki.com",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "010car.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "yconnectkorea.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "100x100.tistory.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "mayalibrarywiki.com",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "010car.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "auntbaby.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "cellulardata.ubigi.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "gainknowledge.tistory.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "6nebula.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "apps.apple.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "mayalibrarywiki.com",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "yconnectkorea.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

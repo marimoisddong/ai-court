@@ -1,0 +1,742 @@
+{
+ "key": "products-fashion-eyewear",
+ "name": "선글라스 및 안경",
+ "group": "패션 및 의류",
+ "root": "제품",
+ "question": "가성비 좋은 선글라스는 어떤 제품인가요?",
+ "questionSlug": "sunglasses-offer-quality-price-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "43685628-52c4-43ee-a478-29abc1992a9c",
+   "slug": "oakley-2",
+   "name": "Oakley",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 238.8538,
+   "mentionRate": 0.3906,
+   "byModel": {
+    "chatgpt": 0.3438,
+    "naver_briefing": 0.3438,
+    "claude": 0.4375,
+    "gemini": 0.5313,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.3438
+   },
+   "trend": [
+    214.1963,
+    215.6383,
+    235.2597,
+    238.8538
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "dee97821-6883-4816-b48a-229b913ad4c4",
+   "slug": "ray-ban-2",
+   "name": "Ray-Ban",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 167.8829,
+   "mentionRate": 0.2813,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2813,
+    "claude": 0.375,
+    "gemini": 0.4688,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    161.9378,
+    159.5413,
+    160.5573,
+    167.8829
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "6659648b-4ec9-4f47-af20-4a6c03b587ca",
+   "slug": "젠틀몬스터",
+   "name": "젠틀몬스터",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 117.5104,
+   "mentionRate": 0.1823,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.1563,
+    "claude": 0.1875,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    104.4748,
+    104.6075,
+    107.2046,
+    117.5104
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "3fcabe90-9c02-4350-8c85-f83b0985fc1c",
+   "slug": "lindberg-2",
+   "name": "Lindberg",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 112.2947,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.0938,
+    "claude": 0.25,
+    "gemini": 0.2188,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    120.6983,
+    129.5677,
+    127.3226,
+    112.2947
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "446be830-7eac-46fb-b149-b7648c997bdd",
+   "slug": "tom-ford-2",
+   "name": "Tom Ford",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 109.0654,
+   "mentionRate": 0.1927,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.2813,
+    "claude": 0.2813,
+    "gemini": 0.2188,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    73.2708,
+    86.1971,
+    96.4773,
+    109.0654
+   ],
+   "rankTrend": [
+    7,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "7b877a53-ab9e-4c0f-b391-40e6b27debb8",
+   "slug": "gucci-2",
+   "name": "Gucci",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 88.3365,
+   "mentionRate": 0.1719,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    87.3131,
+    85.4093,
+    91.3472,
+    88.3365
+   ],
+   "rankTrend": [
+    5,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "5107a4bf-ba90-4393-9869-a7c570d4962a",
+   "slug": "케미렌즈",
+   "name": "케미렌즈",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 80.208,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    74.1623,
+    72.3619,
+    73.3589,
+    80.208
+   ],
+   "rankTrend": [
+    6,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "895cc728-ecbd-45ac-a076-98430709c445",
+   "slug": "셀린느",
+   "name": "셀린느",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 64.8005,
+   "mentionRate": 0.1198,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    60.5691,
+    59.5807,
+    62.2574,
+    64.8005
+   ],
+   "rankTrend": [
+    9,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "c9538ae7-b1e4-4b05-9e3f-f2784f749058",
+   "slug": "rudy-project-sports-eyewear-brand",
+   "name": "Rudy Project",
+   "rank": 9,
+   "previousRank": 10,
+   "score": 62.2402,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    40.1112,
+    49.2194,
+    58.6581,
+    62.2402
+   ],
+   "rankTrend": [
+    11,
+    10,
+    10,
+    9
+   ]
+  },
+  {
+   "id": "1bbadc90-32c2-47a1-93f0-4f6fbe4f351c",
+   "slug": "maui-jim-2",
+   "name": "Maui Jim",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 57.1865,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    63.6519,
+    60.1577,
+    61.627,
+    57.1865
+   ],
+   "rankTrend": [
+    8,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "71b9a02d-f3b5-4aff-a6bf-54dfaf57370f",
+   "slug": "chrome-hearts-2",
+   "name": "Chrome Hearts",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 54.1934,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.2202,
+    42.1313,
+    49.5159,
+    54.1934
+   ],
+   "rankTrend": [
+    14,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "0d207767-aa54-476b-be76-b903303f01be",
+   "slug": "프라다",
+   "name": "프라다",
+   "rank": 12,
+   "previousRank": 16,
+   "score": 43.2448,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.25,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.529,
+    32.9002,
+    35.0629,
+    43.2448
+   ],
+   "rankTrend": [
+    15,
+    16,
+    16,
+    12
+   ]
+  },
+  {
+   "id": "1e6dde89-f4c2-4d38-8617-e5c9587497fb",
+   "slug": "hoya-2",
+   "name": "Hoya",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 42.793,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.8602,
+    38.8548,
+    42.3703,
+    42.793
+   ],
+   "rankTrend": [
+    13,
+    14,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "609fa351-b526-41ed-a51f-b05d37513053",
+   "slug": "zeiss",
+   "name": "Zeiss",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 41.6717,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.2188,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    28.141,
+    31.0748,
+    36.1424,
+    41.6717
+   ],
+   "rankTrend": [
+    20,
+    18,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "ddaaeb84-f151-468a-9f28-03a5385a97da",
+   "slug": "cartier-2",
+   "name": "Cartier",
+   "rank": 15,
+   "previousRank": 12,
+   "score": 37.9286,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0977,
+    40.8567,
+    45.313,
+    37.9286
+   ],
+   "rankTrend": [
+    12,
+    12,
+    12,
+    15
+   ]
+  },
+  {
+   "id": "b4dab2b2-6efe-441f-aa8a-93becf1f2e92",
+   "slug": "자크-마리-마지",
+   "name": "자크 마리 마지",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 37.7513,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.3673,
+    31.7641,
+    34.6412,
+    37.7513
+   ],
+   "rankTrend": [
+    26,
+    17,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "cce7fe10-d09e-4cfb-9746-eee8ea9c7769",
+   "slug": "대명광학",
+   "name": "대명광학",
+   "rank": 17,
+   "previousRank": 14,
+   "score": 37.1194,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.1446,
+    39.2507,
+    36.5832,
+    37.1194
+   ],
+   "rankTrend": [
+    10,
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "id": "0deb77c0-522b-4a45-9d35-bff70f305d1c",
+   "slug": "가메마넨",
+   "name": "가메마넨",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 35.1833,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    24.6303,
+    25.7854,
+    33.3321,
+    35.1833
+   ],
+   "rankTrend": [
+    22,
+    25,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "a7aa6c2a-1f20-41f6-830c-bbf4c17b4147",
+   "slug": "래쉬",
+   "name": "래쉬",
+   "rank": 19,
+   "previousRank": 21,
+   "score": 32.0231,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    19.5443,
+    28.2549,
+    31.0408,
+    32.0231
+   ],
+   "rankTrend": [
+    31,
+    22,
+    21,
+    19
+   ]
+  },
+  {
+   "id": "fc2b11d1-df70-4e57-baf9-787bb5c3fbf5",
+   "slug": "100-sports-eyewear-brand",
+   "name": "100%",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 30.4499,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.4247,
+    28.6685,
+    33.0818,
+    30.4499
+   ],
+   "rankTrend": [
+    18,
+    20,
+    19,
+    20
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "가성비 선글라스는 용도에 따라 달라지지만, 최근 국내 가이드에서 자주 꼽히는 제품군은 아래와 같습니다. 다만 아래 자료 대부분이 쿠팡 파트너스 등 제휴 링크가 포함된 글이라 가격과 순위는 참고만 하시는 게 좋고, 가격은 수시로 바뀝니다.\n\n**먼저 확인할 기준**\n- **자외선 차단(UV400 이상)과 편광 기능**: UV400 이상의 자외선 차단과 편광 기능이 눈 보호에 필수적이라고 강조합니다. 편광 렌즈는 반사광을 줄여 운전이나 야외 활동에서 눈의 피로를 덜어줍니다.\n- **용도**: 운전이나 낚시에는 편광 기능이 있는 제품을, 장시간 운동 시에는 가볍고 착용감이 좋은 소재를 고르라고 권합니다.\n- **얼굴형**: 한 가이드는 얼굴이 긴 편이면 오버사이즈나 가로가 긴 프레임이, 역삼각형 얼굴이면 캣아이나 보잉 스타일이 턱선을 보완한다고 설명합니다.\n\n**용도별 가성비 제품 예시**\n- **데일리/패션용 (2만 원 안팎)**: 하루홀릭 오버사이즈 하금테 미러 편광 선글라스가 최저가 20,900원에 거론됩니다. 큰 프레임과 미러 렌즈를 원하는 분께 맞습니다.\n- **저가형 (1만 원대)**: 온더밸류 틴트 뿔테 선글라스가 최저가 12,900원으로 소개되어 있어 패션 소품처럼 가볍게 사기 좋습니다.\n- **브랜드 제품**: 유니클로 보스턴 선글라스는 가격 2만 9,900원이며, 둥근 보스턴 프레임은 얼굴형을 크게 타지 않아 데일리용으로 무난하다는 평가입니다.\n- **운동/야외 활동**: 앤글라스 UV400 편광 스포츠 선글라스 A2501은 가벼운 소재를 사용해 장시간 착용해도 부담이 적은 제품으로 소개되며, 최저가는 29,900원입니다.\n- **운전·낚시**: 루베이 ND 필터 조절 선글라스는 ND 필터를 적용해 상황에 따라 시야 조절이 가능한 제품으로, 1만 원대 가격대에 언급됩니다.\n- **가벼운 착용감 중시**: 트랜드파이 초경량 편광 선글라스는 장시간 착용 시 코 부담을 줄여준다는 점이 강조되며, 최저가는 가이드마다 3만 원대 중반으로 다르게 나옵니다.\n\n**구매 팁**\n- 관리용 하드 케이스와 세척을 함께 챙기면 렌즈 코팅을 오래 유지할 수 있습니다.\n- 가격은 판매처와 시기에 따라 크게 달라지므로, 구매 직전에 실제 가격과 UV 차단율 표기를 직접 확인하시는 것을 권합니다.\n\n원하시는 용도(운전, 낚시, 일상, 운동 등)나 예산을 알려주시면 더 좁혀서 추천해 드릴 수 있습니다.",
+  "gemini": "가성비 좋은 선글라스를 고를 때는 **① 자외선 차단(UV400 인증 여부)**이 확실한지, **② 내 얼굴형에 맞는 디자인**인지, 그리고 **③ 부담 없는 가격대**인지를 살펴보는 것이 중요합니다. \n\n용도와 예산에 따라 추천하는 가성비 선글라스 라인업은 다음과 같습니다.\n\n---\n\n### 1. 패션·데일리용 가성비 브랜드 (2만 원 ~ 10만 원대)\n* **국내 하우스 아이웨어 브랜드 (블루엘리펀트, 키블리, 더블러버스 등):**\n  * 최근 몇 년간 SNS와 패션 피플 사이에서 큰 인기를 끌고 있는 국내 브랜드들입니다. \n  * 트렌디한 디자인과 가벼운 무게감을 자랑하며, 가격대는 대개 5만 원~10만 원 사이로 명품 브랜드에 비해 훨씬 합리적이면서도 퀄리티가 뛰어납니다.\n* **SPA 브랜드 (유니클로, 자라, COS 등):**\n  * **유니클로(보스턴 프레임 등):** 3만 원 미만의 가격대로 얼굴형을 크게 타지 않는 베이직한 디자인을 선보입니다. UV400 자외선 차단 기능이 충실히 들어가 있어 가볍게 데일리로 쓰기 좋습니다.\n  * **자라 / COS:** 미니멀하고 트렌디한 스포티 무드나 직사각형(스퀘어) 프레임 선글라스를 합리적인 가격에 구매할 수 있습니다.\n\n### 2. 스포츠·아웃도어용 가성비 제품 (2만 원 ~ 3만 원대)\n* **온라인 가성비 스포츠 고글 / 편광 선글라스:**\n  * 등산, 자전거, 낚시, 운전용으로 찾으신다면 쿠팡 등 오픈마켓에서 인기 있는 **매트릭스(고글형), 슬로스, 원웨이, 오클랜즈** 같은 브랜드 제품들이 유명합니다.\n  * 2만 원~3만 원대 가격임에도 불구하고 **편광 기능(눈부심 방지)**이나 **변색 기능(햇빛에 따라 렌즈 색이 변함)**이 포함된 모델들이 많아 가성비가 매우 높습니다.\n\n### 3. 클래식 아이웨어 브랜드 (할인 직구 및 아울렛 활용)\n* **레이밴(Ray-Ban) / 오클리(Oakley):**\n  * 정가로 사면 20~30만 원대이지만, **코스트코, 면세점, 온라인 편집숍 할인 행사나 해외 직구**를 통하면 10만 원대 중후반에 구매할 수 있습니다. \n  * 튼튼한 내구성과 유행을 타지 않는 클래식한 디자인(레이밴 웨이페러·에비에이터 등)을 원한다면, 세일 기간을 노려 오래 쓰는 것이 오히려 장기적인 가성비가 될 수 있습니다.\n\n---\n\n💡 **구매 팁:** \n가격이 저렴하더라도 반드시 상세 페이지나 제품 택에 **'UV400' 또는 '자외선 99% 이상 차단'** 문구가 있는지 확인하셔야 합니다. 자외선 차단 코팅이 부실한 저가 렌즈를 착용하면 오히려 동공이 커져 눈에 더 악영향을 줄 수 있으므로 이 부분은 꼭 체크해 보세요!",
+  "chatgpt": "용도에 따라 다르지만, **가성비만 보면 데카트론 MH100**, 일상용으로는 **유니클로 보스턴 선글라스**가 무난한 선택입니다.\n\n- **최저가·등산/야외활동:** 데카트론 **MH100** — 현재 공식몰 표시가 **9,900원**. 18g으로 가볍고, 카테고리 3 렌즈와 UV 100% 차단을 내세웁니다. ([decathlon.co.kr](https://www.decathlon.co.kr/p/%EC%8A%A4%ED%8F%AC%EC%B8%A0-%EC%84%A0%EA%B8%80%EB%9D%BC%EC%8A%A4-mh100-decathlon-8738921.html?utm_source=openai))\n- **출퇴근·데일리:** 유니클로 **보스턴** — **29,900원**. UV400 렌즈로 UVA·UVB 차단율을 각각 99.9%로 표시하며, 기본형 디자인이라 일상에서 쓰기 편합니다. ([uniqlo.com](https://www.uniqlo.com/kr/ko/products/E481640-000/00?utm_source=openai))\n- **운전·물가처럼 반사광이 거슬릴 때:** 데카트론 **익스플로어 500** — 공식몰 표시가 **25,900원**, 편광 렌즈와 UV 100% 차단을 안내합니다. 다만 검색 시 배송 불가로 표시돼 재고를 먼저 확인하는 게 좋습니다. ([decathlon.co.kr](https://www.decathlon.co.kr/p/%EC%8A%A4%ED%8F%AC%EC%B8%A0-%ED%8E%B8%EA%B4%91%EB%A0%8C%EC%A6%88-%EC%8A%A4%ED%80%98%EC%96%B4-%EC%84%A0%EA%B8%80%EB%9D%BC%EC%8A%A4-%EC%9D%B5%EC%8A%A4%ED%94%8C%EB%A1%9C%EC%96%B4-500-decathlon-8937380.html?utm_source=openai))\n\n**하나만 고른다면:** 패션·일상용은 유니클로, 가볍게 야외에서 쓸 용도라면 MH100을 먼저 보세요. 구매할 때는 브랜드보다 **UV400 또는 UV 100% 차단 표시**를 확인하고, 착용했을 때 시야가 휘거나 코·귀가 눌리지 않는지도 살펴보세요. 편광은 반사 눈부심을 줄이는 데 유용하지만, 일반적인 자외선 차단 기능과는 별개입니다. ([kca.go.kr](https://www.kca.go.kr/webzine/fileDownload?fileGubun=prewebzine&menuId=journal&systemFileName=20151001034534847.pdf&userFileName=p06-11+%EC%83%81%ED%92%88+%ED%85%8C%EC%8A%A4%ED%8A%B8_%EC%84%A0%EA%B8%80%EB%9D%BC%EC%8A%A4.pdf&utm_source=openai#page=2))\n\n예산이나 주 용도(운전·패션·등산·낚시)를 알려주시면 그 조건에 맞춰 더 좁혀 추천해드릴게요.",
+  "google_aio": "국내 기준으로 가성비 좋은 선글라스는 [강조 표시 시작] 1만~6만 원대 편광·UV400 제품(초저가 패션용·운전/레저용)이거나, 브랜드 감성과 내구성을 함께 노린다면 10만~20만 원대 클래식 모델 [강조 표시 끝] 이 가장 무난해요.\n\n## 용도별 자주 언급되는 가성비 모델·라인업\n\n- 1만~2만 원대 패션·데일리용: 멜라크메 편광 오버사이즈 라운드 캣츠 선글라스(17,900원대)나 인디아드 자외선차단 99.9% 편광 선글라스(19,900원대)처럼 가볍게 쓰기 좋은 모델들이 자주 꼽혀요.\n\n- 4만~6만 원대 운전·레저·편광 중심: 국산 편광·TAC 렌즈를 내세운 제품군(예: 공군 파일럿 보잉 선글라스 45,600원대, 썬가드광학 수퍼편광 선글라스 ST2077 65,000원대)은 눈부심 억제가 목적일 때 비교 대상이 됩니다.\n\n- 10만 원대 이상 스테디셀러: 레이밴 대디오 RB2016(14만 원대)이나 웨이페어러 RB2140F(18만 원대)처럼 할인·정식수입 조건이 맞으면 오래 쓰기 좋은 클래식 선택지로 거론돼요.\n\n## 사기 전에 꼭 볼 기준\n\n- UV400 / 자외선 99.9% 표기: 패션용이라도 기본 차단 스펙이 있는지 먼저 확인하세요.\n\n- 편광(Polarized) 여부: 운전·낚시·눈길 반사가 잦으면 색감보다 편광 렌즈가 체감 만족도를 좌우해요.\n\n- 착용감과 코받침 : 싸도 흘러내리거나 관자놀이를 누르면 손이 안 가게 되니 프레임 폭과 무게를 우선 보세요.\n\n실제 구매 전에는 재경일보 가성비 선글라스 가이드 _Wawma6SuE4qh5NoP2azAwQs_31 처럼 가격대별 스펙 비교를 한 번 더 훑어보고, 판매처의 정품·반품 조건을 확인하는 편이 안전해요.",
+  "naver_aitab": "가성비 제품으로는 **투디터 BAUUS**, **투디터 오버사이즈**, **블라블 틴트 뿔테**를 추천해요. 세 제품 모두 자외선 차단 기능이 있고, BAUUS는 가벼운 데일리용, 오버사이즈는 큰 프레임, 블라블은 색안경 스타일을 원할 때 고르기 좋아요. [1, 2, 3]\n\n### 가성비 선글라스 추천 제품별 특징\n\n#### 투디터 가벼운 데일리 선글라스\n- [가벼운 데일리 블랙 자외선차단 선글라스 BAUUS](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9933519413&tr=aitab)\n\n검은색 렌즈에 사각형 뿔테를 적용한 **기본형 선글라스**예요. 평소에 편하게 쓸 제품을 찾는다면 이 제품부터 살펴보세요. [1]\n\n#### 투디터 오버사이즈 틴트 선글라스\n- [오버사이즈 가벼운 블랙 브라운 블루 틴트 선글라스 빅프레임 파인더 뿔테 자외선차단](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9906358103&tr=aitab)\n\n**큰 사각형 프레임**에 오렌지, 블루, 베이지 등 다양한 렌즈 색상을 고를 수 있어요. 기본형보다 프레임이 큰 스타일을 선호한다면 이쪽이 잘 맞아요. [2]\n\n#### 블라블 틴트 뿔테 선글라스\n- [가벼운 틴트 패션 뿔테 선글라스 남자 여자 커플 데일리 자외선차단 사각 색안경](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=9611810939&tr=aitab)\n\n**플라스틱 뿔테**에 오렌지, 그린, 핑크, 블랙 렌즈를 적용했어요. 렌즈 색상으로 포인트를 주고 싶을 때 고르기 좋아요. [3]\n\n#### 블루라이트 차단 안경전문샵 편광 선글라스\n- [편광 선글라스 낚시 운전 미러 골프 남자 여자 자외선차단 오버사이즈 야간 패션](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=2565927357&tr=aitab)\n\n**반사광을 줄이는 편광 렌즈**를 원한다면 이 제품이 후보예요. 사각형 프레임에 거울처럼 보이는 미러 렌즈를 적용했습니다. [4]\n\n#### 엘로키 클립온 편광 선글라스\n- [안경위에쓰는 바로쓰는 끼우는 오버글라스 클립온 편광 선글라스 안경착용자용](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4500925395&tr=aitab)\n\n**기존 안경 위에 끼워 쓰는 편광 선글라스**예요. 안경을 벗지 않고 선글라스를 쓰고 싶다면 이 제품이 잘 맞아요. [5]\n\n#### 리에티 플랫바 틴트 선글라스\n- [리에티 선글라스 ALDO 2색상 플랫바 틴트 선글라스](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=8488971579&tr=aitab)\n\n**평평한 렌즈**에 네이비와 브라운 색상을 적용했어요. 렌즈 색상으로 차이를 주고 싶다면 이 두 가지 ",
+  "naver_briefing": "가성비 좋은 선글라스는 사용 목적과 예산에 따라 다양한 제품들이 있으며, 저렴한 가격대부터 기능성을 갖춘 제품까지 선택의 폭이 넓습니다.\n\n### 가성비 선글라스 선택 가이드\n*   초저가 제품으로는 다이소에서 자외선 차단 스포츠 선글라스(UV400 등급, 99% 차단)를 1,000원에 구매할 수 있으며, 가벼운 무게감과 시야 확보에 충실합니다.[1]\n*   합리적인 가격대의 브랜드 제품으로는 유니클로 선글라스가 있으며, 빅스퀘어 등 다양한 셰입이 있어 얼굴형에 맞춰 선택하기 좋고 데일리용으로 활용하기 적합합니다.[2]\n*   특정 활동 목적에 맞춘다면, 골프 선글라스의 경우 편광 렌즈와 UV400 차단 기능, 약 30g 내외의 경량성과 조절식 노즈패드가 있는 1만원대 제품을 고려할 수 있습니다.[3]\n*   패션 아이템으로 접근 시에는 3,990원대의 트렌디한 디자인이나 9,800원대의 가벼운 컬러 패션 선글라스 등 저렴한 가격에 디자인 만족도가 높은 제품들이 있습니다.[9]\n\n### 기능별 추천 제품 특징\n| 구분 | 추천 제품 예시 | 주요 특징 | 적합한 환경 |\n| :--- | :--- | :--- | :--- |\n| 초저가/일상 | 다이소 선글라스 | 1,000원, UV400, 가벼움 | 가벼운 야외 활동, 임시 사용 |\n| 데일리/패션 | 유니클로 선글라스 | 합리적 가격, 다양한 셰입, 착용감 | 일상생활, 여행용 |\n| 스포츠/레저 | 락브로스 골프 선글라스 | 편광 렌즈, UV400, 경량성 | 골프, 강한 햇빛의 야외 활동 |\n| 패션/스타일 | 논픽 CODE_SBK 선글라스 | UV400, 오벌형 디자인, 초경량 | 웨딩 촬영, 스타일링 목적 |\n\n선글라스 선택 시에는 편광 렌즈로 반사광을 줄이거나, UV400 등급으로 자외선을 차단하는 기능, 그리고 장시간 착용 시 편안함을 주는 무게와 착용감을 고려하는 것이 중요합니다.[3] [8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "baporssa.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 5
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "rounz.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "decathlon.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "musinsa.com",
+    "type": "commerce",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "beautasteyewear.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "baporssa.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "esquirekorea.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "feelway.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "rounz.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "the-edit.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}
