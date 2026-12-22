@@ -599,6 +599,876 @@
     74,
     20
    ]
+  },
+  {
+   "id": "7be4edde-4bd9-48e7-93e4-6f2ffeeb2fba",
+   "slug": "아벤느-클리낭스-아쿠아-크림-인-젤",
+   "name": "아벤느 클리낭스 아쿠아 크림 인 젤",
+   "rank": 21,
+   "previousRank": 28,
+   "score": 17.6885,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    11.8135,
+    16.2643,
+    14.051,
+    17.6885
+   ],
+   "rankTrend": [
+    33,
+    19,
+    28,
+    21
+   ]
+  },
+  {
+   "id": "5832a853-2c1a-43b8-af58-4a0301cec9a9",
+   "slug": "토리든-셀메이징-저분자-콜라겐-탄력-크림-60ml",
+   "name": "토리든 셀메이징 저분자 콜라겐 탄력 크림 60ml",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 17.6013,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.946,
+    11.8016,
+    15.6129,
+    17.6013
+   ],
+   "rankTrend": [
+    38,
+    33,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "ee0bf23e-c3e7-4229-836f-250edb876e69",
+   "slug": "구달-흑당근-비타a-레티놀-탄력-아이크림",
+   "name": "구달 흑당근 비타A 레티놀 탄력 아이크림",
+   "rank": 23,
+   "previousRank": 38,
+   "score": 17.3039,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    11.0539,
+    17.3039
+   ],
+   "rankTrend": [
+    106,
+    103,
+    38,
+    23
+   ]
+  },
+  {
+   "id": "67ae0e94-800f-42f5-8991-60665a660bf9",
+   "slug": "아이오페-슈퍼바이탈-크림-리치",
+   "name": "아이오페 슈퍼바이탈 크림 리치",
+   "rank": 24,
+   "previousRank": 15,
+   "score": 16.1826,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    11.741,
+    12.7172,
+    21.9326,
+    16.1826
+   ],
+   "rankTrend": [
+    34,
+    30,
+    15,
+    24
+   ]
+  },
+  {
+   "id": "f9e1a1f3-7920-4ab4-b03c-d5bef7e84541",
+   "slug": "ahc-텐-레볼루션-리얼-아이크림-포-페이스",
+   "name": "AHC 텐 레볼루션 리얼 아이크림 포 페이스",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 15.0047,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7294,
+    22.8831,
+    17.868,
+    15.0047
+   ],
+   "rankTrend": [
+    20,
+    15,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "d992af2c-fb28-4f68-8c43-637e4966f743",
+   "slug": "cerave-moisturizing-cream-2",
+   "name": "CeraVe Moisturizing Cream",
+   "rank": 26,
+   "previousRank": 32,
+   "score": 14.9802,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8334,
+    11.6141,
+    12.4591,
+    14.9802
+   ],
+   "rankTrend": [
+    28,
+    34,
+    32,
+    26
+   ]
+  },
+  {
+   "id": "c2a21655-2f72-4f7c-b1e0-40e2deeae5f9",
+   "slug": "썸바이미-레티놀-인텐스",
+   "name": "썸바이미 레티놀 인텐스",
+   "rank": 27,
+   "previousRank": 54,
+   "score": 14.3912,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    0.875,
+    1,
+    8.104,
+    14.3912
+   ],
+   "rankTrend": [
+    356,
+    327,
+    54,
+    27
+   ]
+  },
+  {
+   "id": "7b402373-bff7-4b28-a0de-1848f9c68eea",
+   "slug": "라운드랩-자작나무-수분-크림",
+   "name": "라운드랩 자작나무 수분 크림",
+   "rank": 28,
+   "previousRank": 19,
+   "score": 13.8937,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6843,
+    22.2777,
+    18.2218,
+    13.8937
+   ],
+   "rankTrend": [
+    14,
+    16,
+    19,
+    28
+   ]
+  },
+  {
+   "id": "f0b7389d-8a4a-45bf-8434-4d67c466b45d",
+   "slug": "에스트라-리제덤365-밀도탄력-캡슐크림",
+   "name": "에스트라 리제덤365 밀도탄력 캡슐크림",
+   "rank": 29,
+   "previousRank": 25,
+   "score": 13.6284,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1861,
+    13.6076,
+    15.337,
+    13.6284
+   ],
+   "rankTrend": [
+    19,
+    25,
+    25,
+    29
+   ]
+  },
+  {
+   "id": "384841fd-409c-43db-9f0c-f0223fd31282",
+   "slug": "피지오겔-dmt-하이드로-젤-수분크림",
+   "name": "피지오겔 DMT 하이드로 젤 수분크림",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 12.8782,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.123,
+    13.0473,
+    12.1922,
+    12.8782
+   ],
+   "rankTrend": [
+    31,
+    28,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "e8be0b61-2a37-4009-ae90-5ad9c7d33bf9",
+   "slug": "이니스프리-그린티-씨드-크림",
+   "name": "이니스프리 그린티 씨드 크림",
+   "rank": 31,
+   "previousRank": 41,
+   "score": 12.413,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    11.1207,
+    11.614,
+    10.5375,
+    12.413
+   ],
+   "rankTrend": [
+    36,
+    35,
+    41,
+    31
+   ]
+  },
+  {
+   "id": "e3ace4d5-3e9d-446f-95d0-1303b02e5f5f",
+   "slug": "프럼네이처-더블빅울트라수분크림",
+   "name": "프럼네이처 더블빅울트라수분크림",
+   "rank": 32,
+   "previousRank": 18,
+   "score": 12.3123,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.0754,
+    27.0858,
+    19.0862,
+    12.3123
+   ],
+   "rankTrend": [
+    13,
+    13,
+    18,
+    32
+   ]
+  },
+  {
+   "id": "1f8bcb9b-db0e-4b44-97a7-feffc64fea25",
+   "slug": "ahc-슈프림-리얼-아이크림-포-페이스",
+   "name": "AHC 슈프림 리얼 아이크림 포 페이스",
+   "rank": 33,
+   "previousRank": 42,
+   "score": 12.1713,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6382,
+    9.1181,
+    10.2171,
+    12.1713
+   ],
+   "rankTrend": [
+    52,
+    45,
+    42,
+    33
+   ]
+  },
+  {
+   "id": "504fd0ec-95d4-4b14-9ad5-31e8b2b1c888",
+   "slug": "바이오힐보-프로바이오덤-3d-리프팅-아이크림",
+   "name": "바이오힐보 프로바이오덤 3D 리프팅 아이크림",
+   "rank": 34,
+   "previousRank": 29,
+   "score": 11.7796,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8431,
+    7.0745,
+    13.2828,
+    11.7796
+   ],
+   "rankTrend": [
+    50,
+    61,
+    29,
+    34
+   ]
+  },
+  {
+   "id": "424e08d2-876e-4848-9272-db19f8608594",
+   "slug": "메디큐브-딥-리프팅-펩타이드-아이크림",
+   "name": "메디큐브 딥 리프팅 펩타이드 아이크림",
+   "rank": 35,
+   "previousRank": 35,
+   "score": 11.6167,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    7.9657,
+    11.1814,
+    11.6167
+   ],
+   "rankTrend": [
+    180,
+    56,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "c73467b6-88b0-475d-9e4e-5a375af64cc3",
+   "slug": "아누아-pdrn-히알루론산-100-수분-크림",
+   "name": "아누아 PDRN 히알루론산 100 수분 크림",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 11.5508,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0876,
+    8.3351,
+    10.9095,
+    11.5508
+   ],
+   "rankTrend": [
+    94,
+    51,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "e73105f2-fec3-488a-ace6-ecd1a2af2f4c",
+   "slug": "마일드랩-데일리-진정-수분크림",
+   "name": "마일드랩 데일리 진정 수분크림",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 11.5508,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2478,
+    8.5043,
+    11.72,
+    11.5508
+   ],
+   "rankTrend": [
+    90,
+    49,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "121953a1-4504-46f4-84c5-34ba403ba0ab",
+   "slug": "히말라야-고보습-인텐시브-수분크림",
+   "name": "히말라야 고보습 인텐시브 수분크림",
+   "rank": 38,
+   "previousRank": 36,
+   "score": 11.5413,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    6.9649,
+    9.7217,
+    11.1813,
+    11.5413
+   ],
+   "rankTrend": [
+    65,
+    42,
+    36,
+    38
+   ]
+  },
+  {
+   "id": "498e516f-e7c7-4f0e-8f7c-3d19421aa3f9",
+   "slug": "닥터지-블랙-스네일-크림",
+   "name": "닥터지 블랙 스네일 크림",
+   "rank": 39,
+   "previousRank": 27,
+   "score": 11.4116,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    17.8053,
+    12.77,
+    14.1908,
+    11.4116
+   ],
+   "rankTrend": [
+    17,
+    29,
+    27,
+    39
+   ]
+  },
+  {
+   "id": "5aded129-2a81-4f29-926d-81c394abc7cc",
+   "slug": "올리브영",
+   "name": "올리브영",
+   "rank": 40,
+   "previousRank": 68,
+   "score": 10.4169,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0968,
+    2.2133,
+    6.2133,
+    10.4169
+   ],
+   "rankTrend": [
+    254,
+    244,
+    68,
+    40
+   ]
+  },
+  {
+   "id": "0e3110c8-a2a0-4340-a831-0450da4eb8d4",
+   "slug": "아이소이-콜라겐-올세라-탄력-크림",
+   "name": "아이소이 콜라겐 올세라 탄력 크림",
+   "rank": 41,
+   "previousRank": 39,
+   "score": 10.4103,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.0766,
+    12.0768,
+    11.0002,
+    10.4103
+   ],
+   "rankTrend": [
+    48,
+    32,
+    39,
+    41
+   ]
+  },
+  {
+   "id": "13ea8d3c-af56-4d1f-a80d-4d1150f62d8b",
+   "slug": "프리메이-진정한-수분-크림",
+   "name": "프리메이 진정한 수분 크림",
+   "rank": 42,
+   "previousRank": 43,
+   "score": 9.901,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2088,
+    9.901,
+    9.901,
+    9.901
+   ],
+   "rankTrend": [
+    117,
+    41,
+    43,
+    42
+   ]
+  },
+  {
+   "id": "31654153-054f-4a46-9fa9-a92296ee550d",
+   "slug": "키엘-쿨링-수분-젤-크림",
+   "name": "키엘 쿨링 수분 젤 크림",
+   "rank": 43,
+   "previousRank": 83,
+   "score": 9.5416,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    6.2085,
+    4.2452,
+    5.4936,
+    9.5416
+   ],
+   "rankTrend": [
+    72,
+    117,
+    83,
+    43
+   ]
+  },
+  {
+   "id": "485caa49-4a92-4deb-acb3-ddb47e9d6dfd",
+   "slug": "프리메이-비건-진정한-100시간-보습-수분크림",
+   "name": "프리메이 비건 진정한 100시간 보습 수분크림",
+   "rank": 44,
+   "previousRank": 92,
+   "score": 9.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.75,
+    null,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    367,
+    null,
+    92,
+    44
+   ]
+  },
+  {
+   "id": "09bdb918-7bed-4369-bd5f-5300cbb35de8",
+   "slug": "아크메르-프롬인그리디언트-젤-크림",
+   "name": "아크메르 프롬인그리디언트 젤 크림",
+   "rank": 45,
+   "previousRank": 127,
+   "score": 9.4283,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    null,
+    3.5891,
+    9.4283
+   ],
+   "rankTrend": [
+    234,
+    null,
+    127,
+    45
+   ]
+  },
+  {
+   "id": "40b7d2bd-629e-49db-99f1-d4f0e121abf4",
+   "slug": "조선미녀-붉은팥-수분-워터-젤",
+   "name": "조선미녀 붉은팥 수분 워터 젤",
+   "rank": 46,
+   "previousRank": 45,
+   "score": 9.0351,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    9.0351,
+    9.0351
+   ],
+   "rankTrend": [
+    104,
+    102,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "5562b685-f776-4483-80a7-c0074f30d0b9",
+   "slug": "동국제약-센텔리안24-마데카-크림",
+   "name": "동국제약 센텔리안24 마데카 크림",
+   "rank": 47,
+   "previousRank": 84,
+   "score": 9.0051,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7594,
+    2.708,
+    5.4159,
+    9.0051
+   ],
+   "rankTrend": [
+    208,
+    193,
+    84,
+    47
+   ]
+  },
+  {
+   "id": "11afbfba-954e-4e5d-bd9a-556907178313",
+   "slug": "헉슬리-리바운싱-크림-하이드로-쉐이드",
+   "name": "헉슬리 리바운싱 크림 하이드로 쉐이드",
+   "rank": 48,
+   "previousRank": 30,
+   "score": 8.4737,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8356,
+    13.6927,
+    13.2237,
+    8.4737
+   ],
+   "rankTrend": [
+    26,
+    24,
+    30,
+    48
+   ]
+  },
+  {
+   "id": "1828633c-ba38-45bb-ad18-ab8cf2d0e13d",
+   "slug": "닥터자르트-프리쥬비네이션-퍼밍-바쿠치올-아이크림",
+   "name": "닥터자르트 프리쥬비네이션 퍼밍 바쿠치올 아이크림",
+   "rank": 49,
+   "previousRank": 103,
+   "score": 8.4624,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.062,
+    4.2312,
+    4.2312,
+    8.4624
+   ],
+   "rankTrend": [
+    119,
+    118,
+    103,
+    49
+   ]
+  },
+  {
+   "id": "91283b54-6818-45a0-8d2f-7bc3520addc4",
+   "slug": "메디큐브-pdrn-핑크-콜라겐-캡슐-크림",
+   "name": "메디큐브 PDRN 핑크 콜라겐 캡슐 크림",
+   "rank": 50,
+   "previousRank": 232,
+   "score": 8.4179,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7099,
+    2.1679,
+    2.1679,
+    8.4179
+   ],
+   "rankTrend": [
+    210,
+    246,
+    232,
+    50
+   ]
   }
  ],
  "responses": {

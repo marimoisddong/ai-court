@@ -599,6 +599,876 @@
     31,
     20
    ]
+  },
+  {
+   "id": "f74a32f0-68e9-404c-a5d3-92aa9a65b13c",
+   "slug": "플립벨트-클래식",
+   "name": "플립벨트 클래식",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 28.3061,
+   "mentionRate": 0.06,
+   "byModel": {
+    "chatgpt": 0.08,
+    "naver_briefing": 0.04,
+    "claude": 0.08,
+    "gemini": 0.04,
+    "google_aio": 0.04,
+    "naver_aitab": 0.08
+   },
+   "trend": [
+    12.5609,
+    23.8442,
+    27.7855,
+    28.3061
+   ],
+   "rankTrend": [
+    45,
+    23,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "2e0ba51b-4cdd-4507-aa95-a2fc3571b881",
+   "slug": "나이키-레볼루션-시리즈-8",
+   "name": "나이키 레볼루션 시리즈 8",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 28.0603,
+   "mentionRate": 0.0933,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.08,
+    "claude": 0,
+    "gemini": 0.04,
+    "google_aio": 0,
+    "naver_aitab": 0.44
+   },
+   "trend": [
+    20.0821,
+    26.4182,
+    24.7538,
+    28.0603
+   ],
+   "rankTrend": [
+    26,
+    19,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "540e4424-ea43-4bef-b6d0-1028dab5e8c1",
+   "slug": "new-balance-fresh-foam-x-1080-시리즈",
+   "name": "New Balance Fresh Foam X 1080 시리즈",
+   "rank": 23,
+   "previousRank": 13,
+   "score": 27.4151,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.08,
+    "claude": 0.16,
+    "gemini": 0.16,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.0234,
+    42.0905,
+    34.5216,
+    27.4151
+   ],
+   "rankTrend": [
+    15,
+    10,
+    13,
+    23
+   ]
+  },
+  {
+   "id": "c80e843b-cb13-462a-8145-18f8bdefcce5",
+   "slug": "hoka-clifton-10-2",
+   "name": "Hoka Clifton 10",
+   "rank": 24,
+   "previousRank": 15,
+   "score": 25.3638,
+   "mentionRate": 0.0733,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.08,
+    "claude": 0.12,
+    "gemini": 0,
+    "google_aio": 0.24,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.4618,
+    31.1897,
+    32.2708,
+    25.3638
+   ],
+   "rankTrend": [
+    17,
+    16,
+    15,
+    24
+   ]
+  },
+  {
+   "id": "b40e369a-8129-48f5-8b88-e3fee1bce742",
+   "slug": "얼게이트-와이드-플립벨트",
+   "name": "얼게이트 와이드 플립벨트",
+   "rank": 25,
+   "previousRank": 29,
+   "score": 24.3063,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.16,
+    "gemini": 0.12,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6437,
+    21.8274,
+    19.871,
+    24.3063
+   ],
+   "rankTrend": [
+    20,
+    25,
+    29,
+    25
+   ]
+  },
+  {
+   "id": "b1749576-5773-4380-a8fb-d1f6cd0e68b9",
+   "slug": "아식스-젤-님버스",
+   "name": "아식스 젤 님버스",
+   "rank": 26,
+   "previousRank": 36,
+   "score": 22.3171,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0.08,
+    "gemini": 0.16,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2231,
+    13.4127,
+    16.4872,
+    22.3171
+   ],
+   "rankTrend": [
+    33,
+    41,
+    36,
+    26
+   ]
+  },
+  {
+   "id": "c4238181-f6d7-4ca4-bfed-318ae705e3c1",
+   "slug": "hoka-bondi",
+   "name": "HOKA Bondi",
+   "rank": 27,
+   "previousRank": 22,
+   "score": 22.1306,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0.04,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.5145,
+    21.1119,
+    24.5181,
+    22.1306
+   ],
+   "rankTrend": [
+    18,
+    26,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "b13b6240-91dd-4ed7-8703-f76998f14c1f",
+   "slug": "호카-클리프톤",
+   "name": "호카 클리프톤",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 22.1078,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0.04,
+    "claude": 0.08,
+    "gemini": 0.12,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4291,
+    32.3882,
+    22.1078,
+    22.1078
+   ],
+   "rankTrend": [
+    28,
+    14,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "41fe5d88-904a-43bb-988f-73ea6d5a5223",
+   "slug": "nike-vomero-18",
+   "name": "Nike Vomero 18",
+   "rank": 29,
+   "previousRank": 20,
+   "score": 21.3199,
+   "mentionRate": 0.0533,
+   "byModel": {
+    "chatgpt": 0.08,
+    "naver_briefing": 0,
+    "claude": 0.08,
+    "gemini": 0.04,
+    "google_aio": 0,
+    "naver_aitab": 0.12
+   },
+   "trend": [
+    34.5722,
+    25.9404,
+    26.9226,
+    21.3199
+   ],
+   "rankTrend": [
+    13,
+    20,
+    20,
+    29
+   ]
+  },
+  {
+   "id": "872f2e64-1b3b-4358-8135-1f707a001789",
+   "slug": "나이키-슬림-웨이스트백",
+   "name": "나이키 슬림 웨이스트백",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 20.6977,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0.04,
+    "gemini": 0.16,
+    "google_aio": 0.04,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.8859,
+    12.0973,
+    20.3441,
+    20.6977
+   ],
+   "rankTrend": [
+    96,
+    51,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "d09a3db4-ddff-466f-a515-7f0c71cbc066",
+   "slug": "씨로이-초경량-방수-러닝벨트",
+   "name": "씨로이 초경량 방수 러닝벨트",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 19,
+   "mentionRate": 0.0267,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.16,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3247,
+    23.1124,
+    19,
+    19
+   ],
+   "rankTrend": [
+    24,
+    24,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "81ac4973-affc-4f06-8809-2b7a0ba275c1",
+   "slug": "슈퍼노바-라이즈",
+   "name": "슈퍼노바 라이즈",
+   "rank": 32,
+   "previousRank": 28,
+   "score": 18.2725,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.08,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.9454,
+    19.9764,
+    19.9764,
+    18.2725
+   ],
+   "rankTrend": [
+    30,
+    27,
+    28,
+    32
+   ]
+  },
+  {
+   "id": "676f1309-4215-4930-812c-d652c93f01be",
+   "slug": "adidas-adizero-sl-2",
+   "name": "Adidas Adizero SL 2",
+   "rank": 33,
+   "previousRank": 32,
+   "score": 18.0704,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0,
+    "claude": 0.04,
+    "gemini": 0.08,
+    "google_aio": 0.04,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.25,
+    12.5,
+    18.0704,
+    18.0704
+   ],
+   "rankTrend": [
+    40,
+    47,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "00416ef8-4ddb-4b05-953f-f34144efad8e",
+   "slug": "카노-다이얼-러닝화",
+   "name": "카노 다이얼 러닝화",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 17.901,
+   "mentionRate": 0.0267,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.16,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    17.901,
+    17.901,
+    17.901
+   ],
+   "rankTrend": [
+    29,
+    30,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "9be10f05-272c-4a4a-b2ee-92669106fe81",
+   "slug": "puma",
+   "name": "Puma",
+   "rank": 35,
+   "previousRank": null,
+   "score": 17.6783,
+   "mentionRate": 0.0067,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    17.6783
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    35
+   ]
+  },
+  {
+   "id": "c5676bac-45aa-478e-a22a-d5e6ffd1f589",
+   "slug": "나이키-줌플라이-6",
+   "name": "나이키 줌플라이 6",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 16.6676,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0.08,
+    "claude": 0.04,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.04
+   },
+   "trend": [
+    8.7604,
+    12.7597,
+    16.6676,
+    16.6676
+   ],
+   "rankTrend": [
+    62,
+    46,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "9a160ec4-652a-421a-876a-61bce49fac69",
+   "slug": "온-클라우드-x4",
+   "name": "온 클라우드 X4",
+   "rank": 37,
+   "previousRank": null,
+   "score": 16.3905,
+   "mentionRate": 0.0133,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.04,
+    "gemini": 0,
+    "google_aio": 0.04,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    16.3905
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    37
+   ]
+  },
+  {
+   "id": "354bca3b-5611-47bc-8b7d-9eea787dc8fd",
+   "slug": "아디다스-아디제로-드롭셋",
+   "name": "아디다스 아디제로 드롭셋",
+   "rank": 38,
+   "previousRank": null,
+   "score": 15.5708,
+   "mentionRate": 0.0067,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    15.5708
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    38
+   ]
+  },
+  {
+   "id": "c546b4bd-9894-4f77-906f-7a8c59b10e9c",
+   "slug": "모락-러닝벨트",
+   "name": "모락 러닝벨트",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 15.4687,
+   "mentionRate": 0.04,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.12,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.12
+   },
+   "trend": [
+    7.7978,
+    14.1496,
+    16.3848,
+    15.4687
+   ],
+   "rankTrend": [
+    72,
+    40,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "4a745831-6fd1-45f8-b3b6-676d29508963",
+   "slug": "밸롭-썬더r2",
+   "name": "밸롭 썬더R2",
+   "rank": 40,
+   "previousRank": 46,
+   "score": 14.9893,
+   "mentionRate": 0.0467,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.28
+   },
+   "trend": [
+    14.5488,
+    15.7347,
+    13.3108,
+    14.9893
+   ],
+   "rankTrend": [
+    35,
+    32,
+    46,
+    40
+   ]
+  },
+  {
+   "id": "7eef2e7d-497b-4495-a648-57c9471ebffb",
+   "slug": "saucony-endorphin-pro-5",
+   "name": "Saucony Endorphin Pro 5",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 14.7627,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0,
+    "claude": 0.12,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.04
+   },
+   "trend": [
+    2.3646,
+    12.2605,
+    14.5873,
+    14.7627
+   ],
+   "rankTrend": [
+    238,
+    48,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "20e16919-74fa-4615-bce3-ee830ea45f57",
+   "slug": "나이키-알파플라이-4",
+   "name": "나이키 알파플라이 4",
+   "rank": 42,
+   "previousRank": 39,
+   "score": 14.6093,
+   "mentionRate": 0.0267,
+   "byModel": {
+    "chatgpt": 0.08,
+    "naver_briefing": 0,
+    "claude": 0.08,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6737,
+    15.2851,
+    14.7124,
+    14.6093
+   ],
+   "rankTrend": [
+    34,
+    33,
+    39,
+    42
+   ]
+  },
+  {
+   "id": "37d0fbb5-36d5-4403-8fbb-f8f34b2e3e53",
+   "slug": "밸롭-글라이드-쿠션화",
+   "name": "밸롭 글라이드 쿠션화",
+   "rank": 43,
+   "previousRank": 45,
+   "score": 14.5863,
+   "mentionRate": 0.04,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.08,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.16
+   },
+   "trend": [
+    12.5857,
+    14.1976,
+    13.463,
+    14.5863
+   ],
+   "rankTrend": [
+    44,
+    39,
+    45,
+    43
+   ]
+  },
+  {
+   "id": "78920f0c-23ce-4f7f-9243-237c10dbda09",
+   "slug": "까발로-ca011",
+   "name": "까발로 CA011",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 14.1686,
+   "mentionRate": 0.0267,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.16,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5354,
+    12.7965,
+    13.4826,
+    14.1686
+   ],
+   "rankTrend": [
+    46,
+    45,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "3b06c2fb-1a15-4d0b-ba1e-f16c74a0dc08",
+   "slug": "카르닉-러닝벨트",
+   "name": "카르닉 러닝벨트",
+   "rank": 45,
+   "previousRank": 49,
+   "score": 13.6478,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.12,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.08
+   },
+   "trend": [
+    3.5542,
+    8.3123,
+    12.5969,
+    13.6478
+   ],
+   "rankTrend": [
+    156,
+    72,
+    49,
+    45
+   ]
+  },
+  {
+   "id": "e098f4ab-b724-4655-80db-4c086db110d3",
+   "slug": "아식스-젤-카야노-시리즈",
+   "name": "아식스 젤 카야노 시리즈",
+   "rank": 46,
+   "previousRank": 54,
+   "score": 13.5311,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0.08,
+    "gemini": 0.08,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1994,
+    14.7554,
+    10.7353,
+    13.5311
+   ],
+   "rankTrend": [
+    54,
+    36,
+    54,
+    46
+   ]
+  },
+  {
+   "id": "b07c0a6f-4e68-4afc-aef5-75caef8c931a",
+   "slug": "뉴발란스-프레시폼-1080-시리즈",
+   "name": "뉴발란스 프레시폼 1080 시리즈",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 13.4748,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0.04,
+    "gemini": 0.12,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.328,
+    5.0624,
+    13.4748,
+    13.4748
+   ],
+   "rankTrend": [
+    91,
+    110,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "5cbc4cff-714f-4152-93f2-ce12418fad90",
+   "slug": "adidas-galaxy-8",
+   "name": "Adidas Galaxy 8",
+   "rank": 48,
+   "previousRank": 68,
+   "score": 13.0802,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.04,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.16
+   },
+   "trend": [
+    1.3451,
+    7.4299,
+    8.5547,
+    13.0802
+   ],
+   "rankTrend": [
+    275,
+    79,
+    68,
+    48
+   ]
+  },
+  {
+   "id": "8c806686-3269-4fca-b43e-9f5384e72a78",
+   "slug": "호카-클리프톤-11",
+   "name": "호카 클리프톤 11",
+   "rank": 49,
+   "previousRank": 67,
+   "score": 12.8294,
+   "mentionRate": 0.0267,
+   "byModel": {
+    "chatgpt": 0.04,
+    "naver_briefing": 0.04,
+    "claude": 0.08,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2486,
+    9.2403,
+    8.5982,
+    12.8294
+   ],
+   "rankTrend": [
+    68,
+    66,
+    67,
+    49
+   ]
+  },
+  {
+   "id": "47e0d260-aa89-4f46-911f-a7815a7a2df9",
+   "slug": "아식스-gel-cumulus-28",
+   "name": "아식스 GEL-CUMULUS 28",
+   "rank": 50,
+   "previousRank": 87,
+   "score": 12.5,
+   "mentionRate": 0.0133,
+   "byModel": {
+    "chatgpt": 0.08,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    6.25,
+    12.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    87,
+    50
+   ]
   }
  ],
  "responses": {

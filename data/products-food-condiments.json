@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "c9898eaa-a0c8-4591-a883-e53d07e637ec",
+   "slug": "샘표-진간장-금-f3",
+   "name": "샘표 진간장 금 F3",
+   "rank": 21,
+   "previousRank": 31,
+   "score": 21.1849,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4139,
+    15.9839,
+    15.1796,
+    21.1849
+   ],
+   "rankTrend": [
+    49,
+    31,
+    31,
+    21
+   ]
+  },
+  {
+   "id": "058c0c17-1e7e-4ecb-a26c-3f3daa549d54",
+   "slug": "햇살담은-두번달여-더-진한-진간장",
+   "name": "햇살담은 두번달여 더 진한 진간장",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 20.4869,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.294,
+    15.4607,
+    16.7529,
+    20.4869
+   ],
+   "rankTrend": [
+    25,
+    32,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "23d903aa-ceed-436a-9592-3ae9f48d63f2",
+   "slug": "자연한알-코인육수",
+   "name": "자연한알 코인육수",
+   "rank": 23,
+   "previousRank": 16,
+   "score": 19.3849,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.064,
+    21.1056,
+    25.1349,
+    19.3849
+   ],
+   "rankTrend": [
+    36,
+    22,
+    16,
+    23
+   ]
+  },
+  {
+   "id": "fe72496e-4af0-4a49-9030-77725b17a7ef",
+   "slug": "핵불닭소스",
+   "name": "핵불닭소스",
+   "rank": 24,
+   "previousRank": 35,
+   "score": 19.244,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3412,
+    13.9933,
+    12.9538,
+    19.244
+   ],
+   "rankTrend": [
+    42,
+    36,
+    35,
+    24
+   ]
+  },
+  {
+   "id": "441055d9-ab28-4bbf-bc47-c4f1b27b5258",
+   "slug": "청정원-맛선생-멸치디포리-국물내기-한알",
+   "name": "청정원 맛선생 멸치디포리 국물내기 한알",
+   "rank": 25,
+   "previousRank": 18,
+   "score": 18.0252,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    29.8477,
+    31.0384,
+    24.3104,
+    18.0252
+   ],
+   "rankTrend": [
+    10,
+    11,
+    18,
+    25
+   ]
+  },
+  {
+   "id": "d5652046-b0cc-4a14-9cc3-fc7fc9a1f751",
+   "slug": "백설-멸치디포리-육수에는-1분링",
+   "name": "백설 멸치디포리 육수에는 1분링",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 17.5156,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.44,
+    15.1244,
+    17.3744,
+    17.5156
+   ],
+   "rankTrend": [
+    19,
+    34,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "7fb80d2c-1904-43f1-8076-bcd1d6e38504",
+   "slug": "tabasco-2",
+   "name": "Tabasco",
+   "rank": 27,
+   "previousRank": 17,
+   "score": 16.738,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4333,
+    25.8146,
+    25.1248,
+    16.738
+   ],
+   "rankTrend": [
+    13,
+    16,
+    17,
+    27
+   ]
+  },
+  {
+   "id": "ac41c0fa-0f02-4df4-ae81-2b6249c9e38c",
+   "slug": "백설",
+   "name": "백설",
+   "rank": 28,
+   "previousRank": 73,
+   "score": 15.9091,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6133,
+    9.3604,
+    8.2765,
+    15.9091
+   ],
+   "rankTrend": [
+    57,
+    58,
+    73,
+    28
+   ]
+  },
+  {
+   "id": "065cfff3-f7f7-4d69-9447-6a1930a3cab6",
+   "slug": "청정원-순창",
+   "name": "청정원 순창",
+   "rank": 29,
+   "previousRank": 28,
+   "score": 14.7895,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9469,
+    16.3128,
+    16.3128,
+    14.7895
+   ],
+   "rankTrend": [
+    46,
+    29,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "db7c3546-b278-497d-8a58-fad4187c7f4b",
+   "slug": "해통령-육수한알-진한맛-플러스",
+   "name": "해통령 육수한알 진한맛 플러스",
+   "rank": 30,
+   "previousRank": 64,
+   "score": 14.5878,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2157,
+    8.8378,
+    14.5878
+   ],
+   "rankTrend": [
+    null,
+    182,
+    64,
+    30
+   ]
+  },
+  {
+   "id": "293a8f98-f49f-410b-aa30-af84ed2778f3",
+   "slug": "오뚜기-저칼로리-드레싱",
+   "name": "오뚜기 저칼로리 드레싱",
+   "rank": 31,
+   "previousRank": 34,
+   "score": 14.3607,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.4492,
+    14.3607,
+    13.9942,
+    14.3607
+   ],
+   "rankTrend": [
+    32,
+    35,
+    34,
+    31
+   ]
+  },
+  {
+   "id": "61237284-1b75-476a-9ec5-541419381267",
+   "slug": "오뚜기-프레스코-미트",
+   "name": "오뚜기 프레스코 미트",
+   "rank": 32,
+   "previousRank": 40,
+   "score": 14.3431,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    2.8683,
+    5.4159,
+    12.3431,
+    14.3431
+   ],
+   "rankTrend": [
+    211,
+    97,
+    40,
+    32
+   ]
+  },
+  {
+   "id": "b929b1c5-d468-4e03-882f-5de4e0eb66aa",
+   "slug": "삼양-불닭소스-오리지널",
+   "name": "삼양 불닭소스 오리지널",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 14.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5465,
+    23.7157,
+    14.25,
+    14.25
+   ],
+   "rankTrend": [
+    31,
+    19,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "d37ba58a-3f63-4888-b927-3840c626bee0",
+   "slug": "mccormick",
+   "name": "McCormick",
+   "rank": 34,
+   "previousRank": 24,
+   "score": 14.2006,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0066,
+    19.2182,
+    17.6532,
+    14.2006
+   ],
+   "rankTrend": [
+    37,
+    25,
+    24,
+    34
+   ]
+  },
+  {
+   "id": "9aa126e8-630f-4d3d-9aa1-5b627a7af156",
+   "slug": "후이펑-닭표-스리라차-핫-칠리소스",
+   "name": "후이펑 닭표 스리라차 핫 칠리소스",
+   "rank": 35,
+   "previousRank": 41,
+   "score": 13.719,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.845,
+    12.2383,
+    12.2383,
+    13.719
+   ],
+   "rankTrend": [
+    40,
+    44,
+    41,
+    35
+   ]
+  },
+  {
+   "id": "995ec96f-1d01-4274-bdf1-94360095afe9",
+   "slug": "소스락-백년육수-멸치",
+   "name": "소스락 백년육수 (멸치)",
+   "rank": 36,
+   "previousRank": 30,
+   "score": 13.5748,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    19.7235,
+    26.1287,
+    15.5748,
+    13.5748
+   ],
+   "rankTrend": [
+    21,
+    15,
+    30,
+    36
+   ]
+  },
+  {
+   "id": "63157b19-2446-4e2c-a19c-9cc0c680c2e6",
+   "slug": "오뚜기-라이트앤조이-저칼로리-드레싱-키위",
+   "name": "오뚜기 라이트앤조이 저칼로리 드레싱 키위",
+   "rank": 37,
+   "previousRank": 84,
+   "score": 13.5027,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    6.5333,
+    13.5027
+   ],
+   "rankTrend": [
+    null,
+    null,
+    84,
+    37
+   ]
+  },
+  {
+   "id": "887db3ae-ac72-4502-a6f6-d195b854482b",
+   "slug": "폰타나-밀라노-크림치즈-로제",
+   "name": "폰타나 밀라노 크림치즈 로제",
+   "rank": 38,
+   "previousRank": 61,
+   "score": 13.4028,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7692,
+    6.9377,
+    8.8615,
+    13.4028
+   ],
+   "rankTrend": [
+    117,
+    78,
+    61,
+    38
+   ]
+  },
+  {
+   "id": "4ac2b549-9dd9-47c3-921a-2806e612b01b",
+   "slug": "청정원-아라비아따-파스타-소스",
+   "name": "청정원 아라비아따 파스타 소스",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 13.2289,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8501,
+    12.7088,
+    12.7088,
+    13.2289
+   ],
+   "rankTrend": [
+    56,
+    41,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "44452605-c1e6-4216-aad7-2524f3ae49e9",
+   "slug": "폰타나-카르니아-베이컨-머쉬룸-크림",
+   "name": "폰타나 카르니아 베이컨&머쉬룸 크림",
+   "rank": 40,
+   "previousRank": 25,
+   "score": 13.1581,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.12,
+    21.1577,
+    17.3893,
+    13.1581
+   ],
+   "rankTrend": [
+    22,
+    21,
+    25,
+    40
+   ]
+  },
+  {
+   "id": "f9f05dbe-fe1c-48b2-a832-f19355f5d157",
+   "slug": "타바스코-오리지널-핫소스",
+   "name": "타바스코 오리지널 핫소스",
+   "rank": 41,
+   "previousRank": 36,
+   "score": 12.7166,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.02,
+    12.7166,
+    12.7166
+   ],
+   "rankTrend": [
+    null,
+    133,
+    36,
+    41
+   ]
+  },
+  {
+   "id": "46001e27-02b3-464b-934b-1780b5959bd4",
+   "slug": "tabasco-original",
+   "name": "Tabasco Original",
+   "rank": 42,
+   "previousRank": 85,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.4389,
+    8.8244,
+    6.25,
+    12.5
+   ],
+   "rankTrend": [
+    58,
+    63,
+    85,
+    42
+   ]
+  },
+  {
+   "id": "d259164c-5241-4e79-a415-a8e18b932bce",
+   "slug": "폰타나-파스타소스",
+   "name": "폰타나 파스타소스",
+   "rank": 43,
+   "previousRank": 38,
+   "score": 12.5,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    7.75,
+    12.5,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    63,
+    43,
+    38,
+    43
+   ]
+  },
+  {
+   "id": "d4791362-22e5-45cc-a343-cf41d1a91b57",
+   "slug": "더진한육수",
+   "name": "더진한육수",
+   "rank": 44,
+   "previousRank": 32,
+   "score": 12.3284,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.5003,
+    16.0162,
+    15.0364,
+    12.3284
+   ],
+   "rankTrend": [
+    26,
+    30,
+    32,
+    44
+   ]
+  },
+  {
+   "id": "b84628a9-31c1-4f7d-a455-be0123a66fc2",
+   "slug": "연두",
+   "name": "연두",
+   "rank": 45,
+   "previousRank": 29,
+   "score": 11.8545,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.8738,
+    15.3485,
+    16.0803,
+    11.8545
+   ],
+   "rankTrend": [
+    23,
+    33,
+    29,
+    45
+   ]
+  },
+  {
+   "id": "0d4b619c-1800-425a-a28a-ee31cf153519",
+   "slug": "감로이슬농원-100-국산콩-전통-재래식-조선-집-간장-5년-숙성",
+   "name": "(감로이슬농원) 100% 국산콩 전통 재래식 조선 집 간장(5년 숙성)",
+   "rank": 46,
+   "previousRank": 80,
+   "score": 11.6167,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    3.2157,
+    6.8667,
+    11.6167
+   ],
+   "rankTrend": [
+    196,
+    179,
+    80,
+    46
+   ]
+  },
+  {
+   "id": "01a94744-aeae-4548-a780-651b3b2262d3",
+   "slug": "코스트코-만능육수",
+   "name": "코스트코 만능육수",
+   "rank": 47,
+   "previousRank": 75,
+   "score": 11.5978,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    8.0087,
+    8.0087,
+    11.5978
+   ],
+   "rankTrend": [
+    177,
+    66,
+    75,
+    47
+   ]
+  },
+  {
+   "id": "0ae2c5ba-bd01-427d-b03f-b4f3fbd87ada",
+   "slug": "참맛있는가",
+   "name": "참맛있는가",
+   "rank": 48,
+   "previousRank": 94,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    11.5,
+    5.75,
+    11.5
+   ],
+   "rankTrend": [
+    28,
+    49,
+    94,
+    48
+   ]
+  },
+  {
+   "id": "c535a235-357d-4fc3-a8e3-708f891d3643",
+   "slug": "후이펑-스리라차소스",
+   "name": "후이펑 스리라차소스",
+   "rank": 49,
+   "previousRank": 44,
+   "score": 11.2337,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.4837,
+    11.2337,
+    11.2337
+   ],
+   "rankTrend": [
+    null,
+    95,
+    44,
+    49
+   ]
+  },
+  {
+   "id": "33a82344-8da6-4338-8aaa-8cefa1efba87",
+   "slug": "굽네-볼케이노-소스",
+   "name": "굽네 볼케이노 소스",
+   "rank": 50,
+   "previousRank": 43,
+   "score": 11.1984,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0712,
+    11.9314,
+    11.5649,
+    11.1984
+   ],
+   "rankTrend": [
+    45,
+    46,
+    43,
+    50
+   ]
   }
  ],
  "responses": {

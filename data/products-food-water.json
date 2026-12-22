@@ -599,6 +599,876 @@
     30,
     20
    ]
+  },
+  {
+   "id": "756a2552-d55f-4ddf-b6d5-094cbeb19434",
+   "slug": "천년동안-베이비워터",
+   "name": "천년동안 베이비워터",
+   "rank": 21,
+   "previousRank": 14,
+   "score": 15.9147,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    11.6547,
+    17.4814,
+    21.6647,
+    15.9147
+   ],
+   "rankTrend": [
+    25,
+    17,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "2c6d06e3-12db-4ed5-800c-ee39f2ded4a7",
+   "slug": "와일드알프-wildalp",
+   "name": "와일드알프 (Wildalp)",
+   "rank": 22,
+   "previousRank": 16,
+   "score": 15.4378,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    16.4056,
+    16.9778,
+    19.4378,
+    15.4378
+   ],
+   "rankTrend": [
+    19,
+    18,
+    16,
+    22
+   ]
+  },
+  {
+   "id": "93b81365-e9ee-484e-b419-b59a80af81a8",
+   "slug": "잼먹-끄링물",
+   "name": "잼먹 끄링물",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 15.1215,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    8.3451,
+    8.5356,
+    13.9968,
+    15.1215
+   ],
+   "rankTrend": [
+    31,
+    33,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "5921d31e-7837-4216-b3f1-a4c460ec14bf",
+   "slug": "지리산수",
+   "name": "지리산수",
+   "rank": 24,
+   "previousRank": 17,
+   "score": 14.9195,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5517,
+    23.5736,
+    19.3284,
+    14.9195
+   ],
+   "rankTrend": [
+    9,
+    10,
+    17,
+    24
+   ]
+  },
+  {
+   "id": "86598ba6-e46b-465d-88f7-4d38e93a90a0",
+   "slug": "풀무원샘물",
+   "name": "풀무원샘물",
+   "rank": 25,
+   "previousRank": 29,
+   "score": 14.2288,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    12.6459,
+    10.2853,
+    10.6973,
+    14.2288
+   ],
+   "rankTrend": [
+    23,
+    30,
+    29,
+    25
+   ]
+  },
+  {
+   "id": "739322ae-c3bf-4713-9ee2-5daa8c83217e",
+   "slug": "커클랜드-시그니처-생수",
+   "name": "커클랜드 시그니처 생수",
+   "rank": 26,
+   "previousRank": 23,
+   "score": 12.9672,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.0168,
+    11.9124,
+    13.0638,
+    12.9672
+   ],
+   "rankTrend": [
+    28,
+    24,
+    23,
+    26
+   ]
+  },
+  {
+   "id": "ab6616b6-9cd2-4629-be8c-cdf8d9d4c6f7",
+   "slug": "풀무원-워터루틴",
+   "name": "풀무원 워터루틴",
+   "rank": 27,
+   "previousRank": 37,
+   "score": 12.4681,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2826,
+    7.1695,
+    7.5922,
+    12.4681
+   ],
+   "rankTrend": [
+    37,
+    42,
+    37,
+    27
+   ]
+  },
+  {
+   "id": "32677215-4cf9-49b7-91c8-c02e0299e5e1",
+   "slug": "태초수-하이드로겐",
+   "name": "태초수 하이드로겐",
+   "rank": 28,
+   "previousRank": 19,
+   "score": 11.5,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    23,
+    17.25,
+    11.5
+   ],
+   "rankTrend": [
+    20,
+    11,
+    19,
+    28
+   ]
+  },
+  {
+   "id": "d1459f61-2089-4d1c-aca3-6a9eb78d5937",
+   "slug": "아임에코-티니핑워터-어린이용-생수",
+   "name": "아임에코 티니핑워터 (어린이용 생수)",
+   "rank": 29,
+   "previousRank": 45,
+   "score": 10.5325,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    5.1841,
+    2.708,
+    5.7825,
+    10.5325
+   ],
+   "rankTrend": [
+    50,
+    83,
+    45,
+    29
+   ]
+  },
+  {
+   "id": "2c478ee2-e61c-4def-a7be-2bd492a026b1",
+   "slug": "석수",
+   "name": "석수",
+   "rank": 30,
+   "previousRank": 34,
+   "score": 9.8597,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2475,
+    8.5353,
+    8.5353,
+    9.8597
+   ],
+   "rankTrend": [
+    49,
+    34,
+    34,
+    30
+   ]
+  },
+  {
+   "id": "b10a8211-2228-4cd5-80bf-ccb404423532",
+   "slug": "포프리-해양심층수-미네랄코드-경도180",
+   "name": "포프리 해양심층수 미네랄코드 경도180",
+   "rank": 31,
+   "previousRank": 40,
+   "score": 9.6471,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0929,
+    6.4314,
+    6.4314,
+    9.6471
+   ],
+   "rankTrend": [
+    43,
+    43,
+    40,
+    31
+   ]
+  },
+  {
+   "id": "fc754dbe-6198-4ac8-b4d2-1d75b379bb14",
+   "slug": "아임에코-고마운샘",
+   "name": "아임에코 고마운샘",
+   "rank": 32,
+   "previousRank": 44,
+   "score": 9.5519,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2457,
+    5.901,
+    5.901,
+    9.5519
+   ],
+   "rankTrend": [
+    41,
+    46,
+    44,
+    32
+   ]
+  },
+  {
+   "id": "2cef1759-320f-46e7-a9c7-c0717362b2aa",
+   "slug": "풀무원-샘물-해양심층수",
+   "name": "풀무원 샘물 해양심층수",
+   "rank": 33,
+   "previousRank": 38,
+   "score": 9.2893,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    0.9842,
+    2.3732,
+    7.2893,
+    9.2893
+   ],
+   "rankTrend": [
+    134,
+    97,
+    38,
+    33
+   ]
+  },
+  {
+   "id": "904c03f8-a157-45d5-8559-64f224973dae",
+   "slug": "탐사수-무라벨-2l-묶음",
+   "name": "탐사수 무라벨 2L 묶음",
+   "rank": 34,
+   "previousRank": 28,
+   "score": 8.9754,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    11.2254,
+    11.2254,
+    8.9754
+   ],
+   "rankTrend": [
+    99,
+    27,
+    28,
+    34
+   ]
+  },
+  {
+   "id": "b61bd086-db78-4680-a2d8-26f0c7eab42a",
+   "slug": "삼다수-무라벨",
+   "name": "삼다수 무라벨",
+   "rank": 35,
+   "previousRank": 33,
+   "score": 8.771,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    4.4929,
+    7.462,
+    8.546,
+    8.771
+   ],
+   "rankTrend": [
+    58,
+    39,
+    33,
+    35
+   ]
+  },
+  {
+   "id": "08aa1da2-e107-4074-a0c4-601edb6b6197",
+   "slug": "산펠레그리노",
+   "name": "산펠레그리노",
+   "rank": 36,
+   "previousRank": 32,
+   "score": 8.6806,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3111,
+    9.0924,
+    8.6806,
+    8.6806
+   ],
+   "rankTrend": [
+    32,
+    32,
+    32,
+    36
+   ]
+  },
+  {
+   "id": "f8092531-245a-4533-b025-f9069f5fa06b",
+   "slug": "동원-샘물-친환경-무라벨-생수",
+   "name": "동원 샘물 친환경 무라벨 생수",
+   "rank": 37,
+   "previousRank": 74,
+   "score": 8.6213,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    null,
+    1.1248,
+    3.1248,
+    8.6213
+   ],
+   "rankTrend": [
+    null,
+    134,
+    74,
+    37
+   ]
+  },
+  {
+   "id": "4ed21867-b915-48ab-985e-c6c8aa295ebd",
+   "slug": "스파클-생수-무라벨",
+   "name": "스파클 생수 (무라벨)",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 8.4812,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    4.2312,
+    6.4812,
+    8.4812
+   ],
+   "rankTrend": [
+    null,
+    60,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "a82f5013-3fc3-4058-b8bd-09e5c0bfaf42",
+   "slug": "지리산-물하나",
+   "name": "지리산 물하나",
+   "rank": 39,
+   "previousRank": 25,
+   "score": 8.386,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    5.092,
+    11.5663,
+    12.6172,
+    8.386
+   ],
+   "rankTrend": [
+    53,
+    26,
+    25,
+    39
+   ]
+  },
+  {
+   "id": "a312e8a9-4880-4b92-a68d-1a26cd068ac4",
+   "slug": "쿠팡",
+   "name": "쿠팡",
+   "rank": 40,
+   "previousRank": 26,
+   "score": 7.7987,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4382,
+    14.6985,
+    12.5837,
+    7.7987
+   ],
+   "rankTrend": [
+    16,
+    22,
+    26,
+    40
+   ]
+  },
+  {
+   "id": "8b04cc65-74d6-4814-a6ad-cb048417c2ec",
+   "slug": "풀무원-퓨어",
+   "name": "풀무원 퓨어",
+   "rank": 41,
+   "previousRank": 86,
+   "score": 7.4952,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0708,
+    4.8759,
+    2.6713,
+    7.4952
+   ],
+   "rankTrend": [
+    38,
+    54,
+    86,
+    41
+   ]
+  },
+  {
+   "id": "b241e0cf-bf19-476e-9734-612010b97629",
+   "slug": "오지베이비워터",
+   "name": "오지베이비워터",
+   "rank": 42,
+   "previousRank": 59,
+   "score": 7.4543,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.2495,
+    4.7463,
+    7.4543
+   ],
+   "rankTrend": [
+    null,
+    106,
+    59,
+    42
+   ]
+  },
+  {
+   "id": "1aa88410-eff3-4c35-882d-65ef25aa3a67",
+   "slug": "딥스-deep-s",
+   "name": "딥스 (Deep's)",
+   "rank": 43,
+   "previousRank": 41,
+   "score": 6.3991,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.385,
+    4.8759,
+    6.3991,
+    6.3991
+   ],
+   "rankTrend": [
+    73,
+    53,
+    41,
+    43
+   ]
+  },
+  {
+   "id": "61a4259a-2e3f-4996-b0dc-c678f416050a",
+   "slug": "팔도-뽀로로-샘물",
+   "name": "팔도 뽀로로 샘물",
+   "rank": 44,
+   "previousRank": 61,
+   "score": 5.7825,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    1.3451,
+    1.5372,
+    4.2452,
+    5.7825
+   ],
+   "rankTrend": [
+    116,
+    116,
+    61,
+    44
+   ]
+  },
+  {
+   "id": "2d4edc2a-7a91-47ac-b668-0f51940ab28c",
+   "slug": "디포레-무라벨-2l-12개-2팩",
+   "name": "디포레 무라벨 2L 12개 2팩",
+   "rank": 45,
+   "previousRank": 85,
+   "score": 5.6362,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5307,
+    5.3426,
+    2.6713,
+    5.6362
+   ],
+   "rankTrend": [
+    94,
+    50,
+    85,
+    45
+   ]
+  },
+  {
+   "id": "ed338b17-8e0b-46fb-bdd1-75625644b3d0",
+   "slug": "홈플러스-시그니처-생수",
+   "name": "홈플러스 시그니처 생수",
+   "rank": 46,
+   "previousRank": 48,
+   "score": 5.4289,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.943,
+    2.3544,
+    5.4289,
+    5.4289
+   ],
+   "rankTrend": [
+    87,
+    102,
+    48,
+    46
+   ]
+  },
+  {
+   "id": "1b6aba13-7902-44aa-bfb4-180a3cf84903",
+   "slug": "자연담-먹는샘물",
+   "name": "자연담 먹는샘물",
+   "rank": 47,
+   "previousRank": 66,
+   "score": 4.9756,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    1.3451,
+    2.7144,
+    3.8916,
+    4.9756
+   ],
+   "rankTrend": [
+    113,
+    79,
+    66,
+    47
+   ]
+  },
+  {
+   "id": "3e50cf0a-f41b-477c-b5a0-5a2902722913",
+   "slug": "아워홈-지리산수",
+   "name": "아워홈 지리산수",
+   "rank": 48,
+   "previousRank": 54,
+   "score": 4.8512,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.3544,
+    4.8512,
+    4.8512
+   ],
+   "rankTrend": [
+    null,
+    98,
+    54,
+    48
+   ]
+  },
+  {
+   "id": "6ad6c316-ab0d-45af-870e-8429c2bf1194",
+   "slug": "롯데칠성-아이시스-eco-2l-12개",
+   "name": "롯데칠성 아이시스 ECO 2L 12개",
+   "rank": 49,
+   "previousRank": 55,
+   "score": 4.8039,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2011,
+    12.1884,
+    4.8039,
+    4.8039
+   ],
+   "rankTrend": [
+    21,
+    23,
+    55,
+    49
+   ]
+  },
+  {
+   "id": "ad72a671-3b35-4a1a-9878-025d355db734",
+   "slug": "5k프라이스-생수",
+   "name": "5K프라이스 생수",
+   "rank": 50,
+   "previousRank": 56,
+   "score": 4.8039,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.8039,
+    4.8039,
+    4.8039
+   ],
+   "rankTrend": [
+    null,
+    55,
+    56,
+    50
+   ]
   }
  ],
  "responses": {

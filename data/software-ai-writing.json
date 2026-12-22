@@ -599,6 +599,876 @@
     27,
     20
    ]
+  },
+  {
+   "id": "57ea3869-2d4b-4c9f-aa9e-4ec446f05ec4",
+   "slug": "티오",
+   "name": "티오",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 17.834,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2127,
+    16.9135,
+    19.4102,
+    17.834
+   ],
+   "rankTrend": [
+    25,
+    29,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "e6686d8c-e908-453f-92e3-5ab83697f6dd",
+   "slug": "사람인",
+   "name": "사람인",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 17.834,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    14.5,
+    21.5,
+    22.584,
+    17.834
+   ],
+   "rankTrend": [
+    30,
+    20,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "f8bae338-7c97-436b-ac1d-90ea556042bc",
+   "slug": "잡메이커-ai",
+   "name": "잡메이커 AI",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 17.6242,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4073,
+    16.4457,
+    19.2353,
+    17.6242
+   ],
+   "rankTrend": [
+    39,
+    30,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "f283ee28-8864-4f46-9f2e-a43c9df118d6",
+   "slug": "semantic-scholar",
+   "name": "Semantic Scholar",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 15.8741,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7019,
+    13.7813,
+    16.9732,
+    15.8741
+   ],
+   "rankTrend": [
+    38,
+    33,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "9506ccbb-558a-41a9-a480-e043dfd2f6a4",
+   "slug": "naim-naim-cool",
+   "name": "Naim (naim.cool)",
+   "rank": 25,
+   "previousRank": 18,
+   "score": 14.9955,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1681,
+    23.3088,
+    23.5596,
+    14.9955
+   ],
+   "rankTrend": [
+    22,
+    19,
+    18,
+    25
+   ]
+  },
+  {
+   "id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+   "slug": "notebooklm-2",
+   "name": "NotebookLM",
+   "rank": 26,
+   "previousRank": 21,
+   "score": 14.7311,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    18.008,
+    17.3255,
+    20.1424,
+    14.7311
+   ],
+   "rankTrend": [
+    26,
+    26,
+    21,
+    26
+   ]
+  },
+  {
+   "id": "36d9d165-f3de-4338-89b0-f3e178dc4c71",
+   "slug": "서류합격부터",
+   "name": "서류합격부터",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 14.1266,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4351,
+    17.1497,
+    14.9818,
+    14.1266
+   ],
+   "rankTrend": [
+    31,
+    27,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "1cc17b53-417a-4b56-87d2-3cea81c34cb4",
+   "slug": "에듀스",
+   "name": "에듀스",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 13.6181,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3207,
+    18.934,
+    15.2822,
+    13.6181
+   ],
+   "rankTrend": [
+    27,
+    23,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "b548fdb0-f3e2-43a4-ba07-6d1aa735ee79",
+   "slug": "kimi-deep-research",
+   "name": "Kimi Deep Research",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 13.3869,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.6443,
+    10.5108,
+    13.8952,
+    13.3869
+   ],
+   "rankTrend": [
+    48,
+    37,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "e14dddd7-af5d-420c-afea-117d37ebdcf3",
+   "slug": "surfer-seo-2",
+   "name": "Surfer SEO",
+   "rank": 30,
+   "previousRank": 25,
+   "score": 13.2466,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.5329,
+    28.5888,
+    18.3794,
+    13.2466
+   ],
+   "rankTrend": [
+    18,
+    16,
+    25,
+    30
+   ]
+  },
+  {
+   "id": "795f2276-47da-4a97-bbac-c54f85ecd011",
+   "slug": "잡아바",
+   "name": "잡아바",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 13.0646,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    7.6985,
+    11.8111,
+    12.9883,
+    13.0646
+   ],
+   "rankTrend": [
+    46,
+    35,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "b91feee5-18f5-43aa-be6f-ddcc59eca323",
+   "slug": "frase-2",
+   "name": "Frase",
+   "rank": 32,
+   "previousRank": 33,
+   "score": 12.8458,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1926,
+    14.8789,
+    12.6767,
+    12.8458
+   ],
+   "rankTrend": [
+    40,
+    32,
+    33,
+    32
+   ]
+  },
+  {
+   "id": "51cddfe7-686b-441f-a778-7624e9692f99",
+   "slug": "하이잡",
+   "name": "하이잡",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 12.827,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1394,
+    5.2824,
+    10.4726,
+    12.827
+   ],
+   "rankTrend": [
+    42,
+    49,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "aac459d6-0efd-439e-a1b9-251e0d6bd100",
+   "slug": "에이닷올-라이너-에이전트",
+   "name": "에이닷올 라이너 에이전트",
+   "rank": 34,
+   "previousRank": 56,
+   "score": 12.4053,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    null,
+    null,
+    4.5125,
+    12.4053
+   ],
+   "rankTrend": [
+    null,
+    null,
+    56,
+    34
+   ]
+  },
+  {
+   "id": "14347382-efc1-4619-ab5b-5378e0a639ad",
+   "slug": "scispace-2",
+   "name": "SciSpace",
+   "rank": 35,
+   "previousRank": 34,
+   "score": 12.2354,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    23.266,
+    18.0663,
+    11.5127,
+    12.2354
+   ],
+   "rankTrend": [
+    21,
+    24,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "883d4e1a-51c3-421d-86fe-2f1a8f3c8cbc",
+   "slug": "zotero-2",
+   "name": "Zotero",
+   "rank": 36,
+   "previousRank": 31,
+   "score": 11.2176,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.9695,
+    17.0495,
+    13.4309,
+    11.2176
+   ],
+   "rankTrend": [
+    23,
+    28,
+    31,
+    36
+   ]
+  },
+  {
+   "id": "c994d250-7763-401a-b020-18078081f799",
+   "slug": "quillbot-paraphrasing-tool",
+   "name": "Quillbot Paraphrasing Tool",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 9.8269,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1664,
+    12.2199,
+    9.8825,
+    9.8269
+   ],
+   "rankTrend": [
+    32,
+    34,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "d1f46b06-732c-4df0-96a5-831a5293f394",
+   "slug": "무아레쥬메",
+   "name": "무아레쥬메",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 9.6757,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    6.3147,
+    5.4671,
+    9.6757,
+    9.6757
+   ],
+   "rankTrend": [
+    53,
+    48,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "f2640935-a140-46d1-bf9d-7435c978004a",
+   "slug": "connected-papers-2",
+   "name": "Connected Papers",
+   "rank": 39,
+   "previousRank": 51,
+   "score": 9.4916,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0354,
+    5.2146,
+    5.0034,
+    9.4916
+   ],
+   "rankTrend": [
+    55,
+    50,
+    51,
+    39
+   ]
+  },
+  {
+   "id": "f370b67d-af98-4144-837d-2ae5cf4de55d",
+   "slug": "koala-ai-2",
+   "name": "Koala AI",
+   "rank": 40,
+   "previousRank": 48,
+   "score": 7.8661,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3646,
+    2.4959,
+    5.2918,
+    7.8661
+   ],
+   "rankTrend": [
+    92,
+    85,
+    48,
+    40
+   ]
+  },
+  {
+   "id": "73d46cf4-e765-45a1-a74b-19a849397abb",
+   "slug": "trinka",
+   "name": "Trinka",
+   "rank": 41,
+   "previousRank": 52,
+   "score": 7.8417,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    1.5232,
+    1.5232,
+    4.9748,
+    7.8417
+   ],
+   "rankTrend": [
+    111,
+    105,
+    52,
+    41
+   ]
+  },
+  {
+   "id": "46d0b360-348f-4d75-acde-a12c8a93ad09",
+   "slug": "에듀스-ai-자기소개서",
+   "name": "에듀스 AI 자기소개서",
+   "rank": 42,
+   "previousRank": 101,
+   "score": 7.2777,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    1.5232,
+    7.2777
+   ],
+   "rankTrend": [
+    null,
+    null,
+    101,
+    42
+   ]
+  },
+  {
+   "id": "4b9dc18b-2201-4146-82bc-d7054aa10d8e",
+   "slug": "인크루트",
+   "name": "인크루트",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 7.2737,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    4.4196,
+    6.149,
+    7.2737,
+    7.2737
+   ],
+   "rankTrend": [
+    59,
+    47,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "ebc241ff-4ea2-4470-a900-d19239911e2f",
+   "slug": "overleaf",
+   "name": "Overleaf",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 7.185,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3304,
+    8.6204,
+    7.185,
+    7.185
+   ],
+   "rankTrend": [
+    52,
+    41,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "89131217-d0c4-4171-bbe8-f6b481238763",
+   "slug": "researchrabbit-2",
+   "name": "ResearchRabbit",
+   "rank": 45,
+   "previousRank": 61,
+   "score": 7.0555,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4681,
+    1.2654,
+    3.8397,
+    7.0555
+   ],
+   "rankTrend": [
+    158,
+    115,
+    61,
+    45
+   ]
+  },
+  {
+   "id": "ab90941f-254b-4a49-879f-780a760418cd",
+   "slug": "wordtune-2",
+   "name": "Wordtune",
+   "rank": 46,
+   "previousRank": 44,
+   "score": 6.9886,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6236,
+    6.9886,
+    6.9886,
+    6.9886
+   ],
+   "rankTrend": [
+    41,
+    44,
+    44,
+    46
+   ]
+  },
+  {
+   "id": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+   "slug": "notion-ai-2",
+   "name": "Notion AI",
+   "rank": 47,
+   "previousRank": 36,
+   "score": 6.4093,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    12.1016,
+    10.4582,
+    10.4582,
+    6.4093
+   ],
+   "rankTrend": [
+    37,
+    38,
+    36,
+    47
+   ]
+  },
+  {
+   "id": "4affb924-be1c-4339-94c1-2445cde1f6bc",
+   "slug": "google-docs",
+   "name": "Google Docs",
+   "rank": 48,
+   "previousRank": 47,
+   "score": 6.3318,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1842,
+    6.3318,
+    6.3318,
+    6.3318
+   ],
+   "rankTrend": [
+    36,
+    45,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "7e88fb97-37da-45d4-b200-c698ba822f80",
+   "slug": "잡코리아",
+   "name": "잡코리아",
+   "rank": 49,
+   "previousRank": 69,
+   "score": 6.0394,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8431,
+    3.0745,
+    3.0745,
+    6.0394
+   ],
+   "rankTrend": [
+    65,
+    66,
+    69,
+    49
+   ]
+  },
+  {
+   "id": "e7bb875d-5501-4342-baf8-aadd97b677bf",
+   "slug": "surfer",
+   "name": "Surfer",
+   "rank": 50,
+   "previousRank": 76,
+   "score": 5.887,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    null,
+    2.6713,
+    5.887
+   ],
+   "rankTrend": [
+    62,
+    null,
+    76,
+    50
+   ]
   }
  ],
  "responses": {

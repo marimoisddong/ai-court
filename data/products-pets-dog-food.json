@@ -599,6 +599,876 @@
     24,
     20
    ]
+  },
+  {
+   "id": "1e8b2aa1-03f7-4f01-9bf8-478c5c7dca47",
+   "slug": "인섹트도그-하이포알러지",
+   "name": "인섹트도그 하이포알러지",
+   "rank": 21,
+   "previousRank": 25,
+   "score": 21.1546,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.0577,
+    20.876,
+    21.5898,
+    21.1546
+   ],
+   "rankTrend": [
+    20,
+    29,
+    25,
+    21
+   ]
+  },
+  {
+   "id": "3bcaef0c-e036-4978-bc81-12a913dd4981",
+   "slug": "하림-더리얼",
+   "name": "하림 더리얼",
+   "rank": 22,
+   "previousRank": 19,
+   "score": 20.7769,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.4642,
+    15.5835,
+    24.1595,
+    20.7769
+   ],
+   "rankTrend": [
+    32,
+    43,
+    19,
+    22
+   ]
+  },
+  {
+   "id": "3aae6c9b-247c-4868-b2a0-a483bef27c74",
+   "slug": "오가닉스토리-하이포알러제닉-가수분해-연어",
+   "name": "오가닉스토리 하이포알러제닉 가수분해 연어",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 20.4839,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4934,
+    29.0094,
+    23.4042,
+    20.4839
+   ],
+   "rankTrend": [
+    19,
+    15,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "9dc771e7-99f7-4678-99dd-1229d4ea4ab4",
+   "slug": "cesar-dog-food-brand",
+   "name": "Cesar",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 20.2789,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.6864,
+    16.0565,
+    20.0718,
+    20.2789
+   ],
+   "rankTrend": [
+    46,
+    41,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "073c8569-3765-45e0-b836-288867070363",
+   "slug": "로얄캐닌-아날러제닉",
+   "name": "로얄캐닌 아날러제닉",
+   "rank": 25,
+   "previousRank": 29,
+   "score": 20.0131,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.2591,
+    8.7051,
+    18.8563,
+    20.0131
+   ],
+   "rankTrend": [
+    34,
+    78,
+    29,
+    25
+   ]
+  },
+  {
+   "id": "1a5a1992-b9db-475f-bdc2-4839cf491e0c",
+   "slug": "청담닥터스랩-데일리솔루션-스킨-코트",
+   "name": "청담닥터스랩 데일리솔루션 스킨&코트",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 19.7586,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.7548,
+    21.6119,
+    22.727,
+    19.7586
+   ],
+   "rankTrend": [
+    15,
+    26,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "b4f8260a-ae5f-41d1-9730-5529520a96b4",
+   "slug": "힐스-퍼피-스몰-앤-미니",
+   "name": "힐스 퍼피 스몰 앤 미니",
+   "rank": 27,
+   "previousRank": 39,
+   "score": 19.6214,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    15.9056,
+    21.2277,
+    14.9777,
+    19.6214
+   ],
+   "rankTrend": [
+    38,
+    28,
+    39,
+    27
+   ]
+  },
+  {
+   "id": "8a623180-a9c2-4849-a7f2-79634dc24ca1",
+   "slug": "웰츠",
+   "name": "웰츠",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 18.9534,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.4797,
+    17.4025,
+    19.4325,
+    18.9534
+   ],
+   "rankTrend": [
+    47,
+    34,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "da776d5d-e872-4a81-a2d4-03756f7329b9",
+   "slug": "탐사-6free-연어-레시피",
+   "name": "탐사 6Free 연어 레시피",
+   "rank": 29,
+   "previousRank": 45,
+   "score": 18.3735,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8089,
+    16.9882,
+    13.9539,
+    18.3735
+   ],
+   "rankTrend": [
+    42,
+    37,
+    45,
+    29
+   ]
+  },
+  {
+   "id": "404c84d2-e9fc-4ede-b9da-01faad53d2de",
+   "slug": "마이펫닥터-시그니처-2-0",
+   "name": "마이펫닥터 시그니처 2.0",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 17.3509,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    12.0547,
+    16.6354,
+    17.9969,
+    17.3509
+   ],
+   "rankTrend": [
+    50,
+    40,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "e1902384-e90c-4c8d-9055-894eaee5e642",
+   "slug": "이즈칸-독-하이포알러제닉-솔루션",
+   "name": "이즈칸 독 하이포알러제닉 솔루션",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 17.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21,
+    23,
+    17.25,
+    17.25
+   ],
+   "rankTrend": [
+    27,
+    22,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "7e223f6f-2415-48e8-b4cd-fbb4fc2a1382",
+   "slug": "나우-프레쉬",
+   "name": "나우 프레쉬",
+   "rank": 32,
+   "previousRank": 18,
+   "score": 16.8797,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    30.4423,
+    29.7234,
+    26.0522,
+    16.8797
+   ],
+   "rankTrend": [
+    11,
+    13,
+    18,
+    32
+   ]
+  },
+  {
+   "id": "6e693d88-defe-4a2b-8371-369c0e50b088",
+   "slug": "도비-퍼피",
+   "name": "도비 퍼피",
+   "rank": 33,
+   "previousRank": 54,
+   "score": 16.0174,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5541,
+    11.5978,
+    12.4283,
+    16.0174
+   ],
+   "rankTrend": [
+    86,
+    54,
+    54,
+    33
+   ]
+  },
+  {
+   "id": "0ddf6616-8999-46b6-8610-e56f4fc1879b",
+   "slug": "탐사-6free",
+   "name": "탐사 6free",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 16,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7294,
+    17.7294,
+    16,
+    16
+   ],
+   "rankTrend": [
+    37,
+    31,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "327d91a9-6ff6-4f09-acd7-4180a7850dbc",
+   "slug": "royal-canin-puppy",
+   "name": "Royal Canin Puppy",
+   "rank": 35,
+   "previousRank": 28,
+   "score": 16,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.1936,
+    21.3104,
+    19.0604,
+    16
+   ],
+   "rankTrend": [
+    17,
+    27,
+    28,
+    35
+   ]
+  },
+  {
+   "id": "ec2638a9-548a-4c8c-ae0e-ac3693d9b032",
+   "slug": "네츄럴코어-센시티브케어-d1-밀웜",
+   "name": "네츄럴코어 센시티브케어 D1 밀웜",
+   "rank": 36,
+   "previousRank": 34,
+   "score": 15.7668,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.662,
+    16.8659,
+    16.8659,
+    15.7668
+   ],
+   "rankTrend": [
+    29,
+    39,
+    34,
+    36
+   ]
+  },
+  {
+   "id": "3efd958d-af11-4e09-a3f3-d97fbd8d85ac",
+   "slug": "닥터클라우더",
+   "name": "닥터클라우더",
+   "rank": 37,
+   "previousRank": 53,
+   "score": 15.5894,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6246,
+    12.4283,
+    12.7319,
+    15.5894
+   ],
+   "rankTrend": [
+    44,
+    51,
+    53,
+    37
+   ]
+  },
+  {
+   "id": "60b39984-8f4c-4e1f-b353-293e0e3d0666",
+   "slug": "잘먹잘싸-6free-연어",
+   "name": "잘먹잘싸 6free 연어",
+   "rank": 38,
+   "previousRank": 38,
+   "score": 15.387,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6952,
+    20.137,
+    15.387,
+    15.387
+   ],
+   "rankTrend": [
+    21,
+    30,
+    38,
+    38
+   ]
+  },
+  {
+   "id": "944c62ad-4a6b-4ec8-9836-325dbf897ed6",
+   "slug": "나우프레시-퍼피",
+   "name": "나우프레시 퍼피",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 14.9217,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.506,
+    14.189,
+    14.3754,
+    14.9217
+   ],
+   "rankTrend": [
+    60,
+    47,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "c7b4e2f9-55fe-4bb2-80c6-2356098e4fef",
+   "slug": "닥터독-유기농-연어-사료",
+   "name": "닥터독 유기농 연어 사료",
+   "rank": 40,
+   "previousRank": 44,
+   "score": 14.6632,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9018,
+    17.1514,
+    14.1363,
+    14.6632
+   ],
+   "rankTrend": [
+    41,
+    35,
+    44,
+    40
+   ]
+  },
+  {
+   "id": "6c8b070f-68e6-4ef6-867e-f341432b37e0",
+   "slug": "잇츄",
+   "name": "잇츄",
+   "rank": 41,
+   "previousRank": 58,
+   "score": 14.4384,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5251,
+    14.4913,
+    11.7304,
+    14.4384
+   ],
+   "rankTrend": [
+    55,
+    46,
+    58,
+    41
+   ]
+  },
+  {
+   "id": "d128b996-c7cb-4230-9b04-f07c85fcdf43",
+   "slug": "이즈칸",
+   "name": "이즈칸",
+   "rank": 42,
+   "previousRank": 51,
+   "score": 12.9606,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7383,
+    13.1821,
+    12.7915,
+    12.9606
+   ],
+   "rankTrend": [
+    66,
+    50,
+    51,
+    42
+   ]
+  },
+  {
+   "id": "7b09f078-105a-48ec-9963-487a7aaf542f",
+   "slug": "anf-식스프리-플러스",
+   "name": "ANF 식스프리 플러스",
+   "rank": 43,
+   "previousRank": 46,
+   "score": 12.7892,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0712,
+    10.5863,
+    13.7619,
+    12.7892
+   ],
+   "rankTrend": [
+    52,
+    59,
+    46,
+    43
+   ]
+  },
+  {
+   "id": "6ae72e56-37ba-4f38-987f-762e812a9bed",
+   "slug": "인디고-에이지뉴트리션-독-어덜트7",
+   "name": "인디고 에이지뉴트리션 독 어덜트7+",
+   "rank": 44,
+   "previousRank": 80,
+   "score": 12.7319,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    8.8392,
+    12.7319
+   ],
+   "rankTrend": [
+    null,
+    151,
+    80,
+    44
+   ]
+  },
+  {
+   "id": "02c367b3-8bfc-4729-a6f7-ca69771bff9e",
+   "slug": "just-food-for-dogs",
+   "name": "Just Food For Dogs",
+   "rank": 45,
+   "previousRank": 40,
+   "score": 12.4649,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6021,
+    7.125,
+    14.8399,
+    12.4649
+   ],
+   "rankTrend": [
+    54,
+    89,
+    40,
+    45
+   ]
+  },
+  {
+   "id": "62a22eed-bcbc-47bb-bc8d-208938c75bfe",
+   "slug": "더마독",
+   "name": "더마독",
+   "rank": 46,
+   "previousRank": 75,
+   "score": 12.4649,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9044,
+    9.5,
+    9.5,
+    12.4649
+   ],
+   "rankTrend": [
+    100,
+    71,
+    75,
+    46
+   ]
+  },
+  {
+   "id": "cad1ed38-576a-4785-b3b3-ab3bd440ef10",
+   "slug": "본아페티-강아지-기능성-건식사료",
+   "name": "본아페티 강아지 기능성 건식사료",
+   "rank": 47,
+   "previousRank": 56,
+   "score": 12.3979,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.4497,
+    8.8088,
+    12.3979,
+    12.3979
+   ],
+   "rankTrend": [
+    139,
+    77,
+    56,
+    47
+   ]
+  },
+  {
+   "id": "4363ff20-cade-488f-a42e-d3fea8c25606",
+   "slug": "네츄럴코어",
+   "name": "네츄럴코어",
+   "rank": 48,
+   "previousRank": 33,
+   "score": 11.9392,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.6521,
+    9.5852,
+    17.1069,
+    11.9392
+   ],
+   "rankTrend": [
+    43,
+    69,
+    33,
+    48
+   ]
+  },
+  {
+   "id": "fd5250b9-fc0f-43e6-8dec-ece96f487081",
+   "slug": "피쉬포독-화이트피쉬-어덜트",
+   "name": "피쉬포독 화이트피쉬 어덜트",
+   "rank": 49,
+   "previousRank": 37,
+   "score": 11.9041,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.481,
+    13.7811,
+    15.5551,
+    11.9041
+   ],
+   "rankTrend": [
+    56,
+    48,
+    37,
+    49
+   ]
+  },
+  {
+   "id": "d90d2a20-b084-48c5-93fe-70314b699a4a",
+   "slug": "닥터맘마",
+   "name": "닥터맘마",
+   "rank": 50,
+   "previousRank": 69,
+   "score": 11.9037,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    6.9751,
+    5.9947,
+    10.1307,
+    11.9037
+   ],
+   "rankTrend": [
+    80,
+    107,
+    69,
+    50
+   ]
   }
  ],
  "responses": {

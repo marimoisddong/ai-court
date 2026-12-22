@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "5158a33f-5a9d-4c08-a52f-837bacb3852f",
+   "slug": "crossfit-invictus",
+   "name": "CrossFit Invictus",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 17.6783,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0051,
+    17.6783,
+    17.6783,
+    17.6783
+   ],
+   "rankTrend": [
+    19,
+    19,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "e1207b45-a926-4e77-82af-775ffe4f34da",
+   "slug": "la-fitness-2",
+   "name": "LA Fitness",
+   "rank": 22,
+   "previousRank": 26,
+   "score": 16.6696,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6822,
+    10.4889,
+    13.4539,
+    16.6696
+   ],
+   "rankTrend": [
+    35,
+    35,
+    26,
+    22
+   ]
+  },
+  {
+   "id": "b1bf3ef5-0c31-48d8-9eb6-8719c4cb2320",
+   "slug": "테크노짐",
+   "name": "테크노짐",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 15.4306,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.281,
+    15.2792,
+    12.7048,
+    15.4306
+   ],
+   "rankTrend": [
+    16,
+    23,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "24294348-e927-4632-bd10-2cd32a80cbec",
+   "slug": "뉴텍",
+   "name": "뉴텍",
+   "rank": 24,
+   "previousRank": 18,
+   "score": 15.2665,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3473,
+    12.9228,
+    19.6483,
+    15.2665
+   ],
+   "rankTrend": [
+    24,
+    29,
+    18,
+    24
+   ]
+  },
+  {
+   "id": "76340b87-2588-44d4-ac4a-e6b1120a1099",
+   "slug": "gym80",
+   "name": "Gym80",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 14.9524,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6822,
+    21.7607,
+    15.4286,
+    14.9524
+   ],
+   "rankTrend": [
+    17,
+    15,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "c7afd486-38c0-41bc-9753-2b5cc9514755",
+   "slug": "equinox",
+   "name": "Equinox",
+   "rank": 26,
+   "previousRank": 24,
+   "score": 14.8828,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1024,
+    16.1561,
+    15.1764,
+    14.8828
+   ],
+   "rankTrend": [
+    22,
+    21,
+    24,
+    26
+   ]
+  },
+  {
+   "id": "81c94eb2-491f-4c81-b546-193e2ecf84f8",
+   "slug": "에니타임피트니스",
+   "name": "에니타임피트니스",
+   "rank": 27,
+   "previousRank": 17,
+   "score": 14.863,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5902,
+    19.0439,
+    21.7297,
+    14.863
+   ],
+   "rankTrend": [
+    28,
+    17,
+    17,
+    27
+   ]
+  },
+  {
+   "id": "ef4f3ded-c909-491c-bed7-50ce029f43aa",
+   "slug": "크로스핏-수호-파주점",
+   "name": "크로스핏 수호 파주점",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 14.5816,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3553,
+    14.1464,
+    14.8324,
+    14.5816
+   ],
+   "rankTrend": [
+    33,
+    27,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "836c7dfc-dea1-41b1-89bf-1ddb55ddac36",
+   "slug": "채움-피트니스",
+   "name": "채움 피트니스",
+   "rank": 29,
+   "previousRank": 35,
+   "score": 13.2613,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.3663,
+    8.8239,
+    10.5533,
+    13.2613
+   ],
+   "rankTrend": [
+    69,
+    41,
+    35,
+    29
+   ]
+  },
+  {
+   "id": "51ee6063-4625-4454-bf70-bb7c2c66da4f",
+   "slug": "핏라밸-여성전용",
+   "name": "핏라밸 여성전용",
+   "rank": 30,
+   "previousRank": 34,
+   "score": 13.1705,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.1152,
+    12.166,
+    11.0669,
+    13.1705
+   ],
+   "rankTrend": [
+    30,
+    32,
+    34,
+    30
+   ]
+  },
+  {
+   "id": "4a45fbcb-85ad-4b24-b63e-f5f4136c9a06",
+   "slug": "404-피트니스",
+   "name": "404 피트니스",
+   "rank": 31,
+   "previousRank": 106,
+   "score": 12.8126,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.5891,
+    12.8126
+   ],
+   "rankTrend": [
+    null,
+    null,
+    106,
+    31
+   ]
+  },
+  {
+   "id": "41f681f2-2446-46e8-88cb-f23433e27e85",
+   "slug": "life-time",
+   "name": "Life Time",
+   "rank": 32,
+   "previousRank": 39,
+   "score": 12.5623,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0992,
+    6.9706,
+    9.7665,
+    12.5623
+   ],
+   "rankTrend": [
+    59,
+    53,
+    39,
+    32
+   ]
+  },
+  {
+   "id": "4866bd36-c9dc-4b93-8de8-f2fb4cfa780d",
+   "slug": "crossfit-zest",
+   "name": "CrossFit Zest",
+   "rank": 33,
+   "previousRank": 30,
+   "score": 12.1368,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2281,
+    9.7825,
+    12.1368,
+    12.1368
+   ],
+   "rankTrend": [
+    46,
+    37,
+    30,
+    33
+   ]
+  },
+  {
+   "id": "3c7fd7a7-b893-44ec-a7b5-0ce51d5a46e5",
+   "slug": "gold-s-gym",
+   "name": "Gold’s Gym",
+   "rank": 34,
+   "previousRank": 28,
+   "score": 11.9414,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4626,
+    12.3766,
+    12.6274,
+    11.9414
+   ],
+   "rankTrend": [
+    26,
+    30,
+    28,
+    34
+   ]
+  },
+  {
+   "id": "aeadf4db-72db-4224-8b44-3baf5ddcce2a",
+   "slug": "피트니스메이트",
+   "name": "피트니스메이트",
+   "rank": 35,
+   "previousRank": 51,
+   "score": 11.6967,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.6443,
+    3.3844,
+    7.804,
+    11.6967
+   ],
+   "rankTrend": [
+    51,
+    116,
+    51,
+    35
+   ]
+  },
+  {
+   "id": "44b80203-3e4a-4b06-8874-06eb0f17a29a",
+   "slug": "비율라이프짐",
+   "name": "비율라이프짐",
+   "rank": 36,
+   "previousRank": 32,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    71,
+    64,
+    32,
+    36
+   ]
+  },
+  {
+   "id": "d75c94fb-a1ac-4091-8359-c9c99767987a",
+   "slug": "뿌셔뿌셔짐",
+   "name": "뿌셔뿌셔짐",
+   "rank": 37,
+   "previousRank": 33,
+   "score": 11.3931,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.0087,
+    11.3931,
+    11.3931
+   ],
+   "rankTrend": [
+    93,
+    45,
+    33,
+    37
+   ]
+  },
+  {
+   "id": "526e3fcd-457c-4d48-a654-1370a5947382",
+   "slug": "고릴라멀티짐",
+   "name": "고릴라멀티짐",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 11.1984,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.7699,
+    5.4159,
+    8.4905,
+    11.1984
+   ],
+   "rankTrend": [
+    49,
+    72,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "2c9e03f6-c736-4baf-893f-e510cb2ac80c",
+   "slug": "엘투휘트니스-청량리점",
+   "name": "엘투휘트니스 청량리점",
+   "rank": 39,
+   "previousRank": 31,
+   "score": 10.8199,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.1597,
+    11.8433,
+    11.8433,
+    10.8199
+   ],
+   "rankTrend": [
+    42,
+    33,
+    31,
+    39
+   ]
+  },
+  {
+   "id": "36077815-afbd-4d10-86c4-157da89de2a6",
+   "slug": "웨이빗-피트니스",
+   "name": "웨이빗 피트니스",
+   "rank": 40,
+   "previousRank": 85,
+   "score": 10.1696,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.4196,
+    10.1696
+   ],
+   "rankTrend": [
+    null,
+    null,
+    85,
+    40
+   ]
+  },
+  {
+   "id": "28860909-ea46-40f0-9d4c-1782bdebeb7e",
+   "slug": "스포짐",
+   "name": "스포짐",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 9.9388,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    7.8718,
+    7.2317,
+    9.9397,
+    9.9388
+   ],
+   "rankTrend": [
+    43,
+    50,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "484ed59d-79a9-4aa1-a0cb-96c9a99dd57c",
+   "slug": "제이원골프피트니스",
+   "name": "제이원골프피트니스",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 9.6427,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    9.6427,
+    9.6427
+   ],
+   "rankTrend": [
+    null,
+    65,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "6cddb5ac-5b90-42da-bd39-bf9d912bcb99",
+   "slug": "unit-27",
+   "name": "UNIT 27",
+   "rank": 43,
+   "previousRank": 61,
+   "score": 9.6395,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7587,
+    3.0214,
+    6.2551,
+    9.6395
+   ],
+   "rankTrend": [
+    171,
+    134,
+    61,
+    43
+   ]
+  },
+  {
+   "id": "7efcc4b6-72db-4a6d-b6ef-877dc68f089e",
+   "slug": "짐박스-여의도점",
+   "name": "짐박스 여의도점",
+   "rank": 44,
+   "previousRank": 67,
+   "score": 9.1344,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    9.1344
+   ],
+   "rankTrend": [
+    null,
+    null,
+    67,
+    44
+   ]
+  },
+  {
+   "id": "4482b01a-05d3-4aff-b5f8-46f7a9e43074",
+   "slug": "크로스핏강남",
+   "name": "크로스핏강남",
+   "rank": 45,
+   "previousRank": 63,
+   "score": 8.3985,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.3113,
+    3.0745,
+    6.149,
+    8.3985
+   ],
+   "rankTrend": [
+    86,
+    130,
+    63,
+    45
+   ]
+  },
+  {
+   "id": "9cb29371-1b0a-4fd6-ba2c-20e0c8236c45",
+   "slug": "피트니스h",
+   "name": "피트니스H",
+   "rank": 46,
+   "previousRank": 29,
+   "score": 8.3123,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.717,
+    12.205,
+    12.205,
+    8.3123
+   ],
+   "rankTrend": [
+    27,
+    31,
+    29,
+    46
+   ]
+  },
+  {
+   "id": "bb303764-07f2-4213-928c-d4f4c981838c",
+   "slug": "더블와이짐",
+   "name": "더블와이짐",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 8.0087,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    8.0087,
+    8.0087,
+    8.0087
+   ],
+   "rankTrend": [
+    126,
+    44,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "4ed7eea9-ec7e-4e0e-9c2e-0834e5c6e127",
+   "slug": "리르핏",
+   "name": "리르핏",
+   "rank": 48,
+   "previousRank": 49,
+   "score": 7.9127,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.242,
+    7.7015,
+    7.9127,
+    7.9127
+   ],
+   "rankTrend": [
+    55,
+    47,
+    49,
+    48
+   ]
+  },
+  {
+   "id": "7047a54a-dc02-4dd6-bd3e-5a4e39ae94b1",
+   "slug": "운동닥터",
+   "name": "운동닥터",
+   "rank": 49,
+   "previousRank": 42,
+   "score": 7.8703,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0537,
+    5.2633,
+    9.1946,
+    7.8703
+   ],
+   "rankTrend": [
+    48,
+    73,
+    42,
+    49
+   ]
+  },
+  {
+   "id": "c89222bc-463b-444f-b791-02545f13a414",
+   "slug": "os-gym-lady",
+   "name": "OS GYM LADY",
+   "rank": 50,
+   "previousRank": 147,
+   "score": 7.5458,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.7958,
+    2.7958,
+    7.5458
+   ],
+   "rankTrend": [
+    null,
+    146,
+    147,
+    50
+   ]
   }
  ],
  "responses": {

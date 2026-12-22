@@ -599,6 +599,876 @@
     10,
     20
    ]
+  },
+  {
+   "id": "5d5e0521-5fe5-49fa-bbfa-b72a577aa20f",
+   "slug": "benq-pd2706u",
+   "name": "BenQ PD2706U",
+   "rank": 21,
+   "previousRank": 25,
+   "score": 15.6207,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7179,
+    18.624,
+    13.8201,
+    15.6207
+   ],
+   "rankTrend": [
+    20,
+    12,
+    25,
+    21
+   ]
+  },
+  {
+   "id": "6ac862f8-ccc9-4772-a264-f9dd6c2f6aec",
+   "slug": "lg-24ms500",
+   "name": "LG 24MS500",
+   "rank": 22,
+   "previousRank": 19,
+   "score": 14.8863,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5592,
+    11.2353,
+    14.8863,
+    14.8863
+   ],
+   "rankTrend": [
+    143,
+    38,
+    19,
+    22
+   ]
+  },
+  {
+   "id": "d334ce1b-8e79-4b77-b2c1-b5cbe0ba3b30",
+   "slug": "삼성-크리스탈-uhd-u8000f",
+   "name": "삼성 크리스탈 UHD U8000F",
+   "rank": 23,
+   "previousRank": 48,
+   "score": 14.5194,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    4.0383,
+    9.2269,
+    10.2805,
+    14.5194
+   ],
+   "rankTrend": [
+    168,
+    52,
+    48,
+    23
+   ]
+  },
+  {
+   "id": "4bb72312-5244-4277-ab86-370eae90f710",
+   "slug": "삼성-neo-qled",
+   "name": "삼성 Neo QLED",
+   "rank": 24,
+   "previousRank": 4,
+   "score": 14.4089,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.1031,
+    26.961,
+    27.0547,
+    14.4089
+   ],
+   "rankTrend": [
+    1,
+    4,
+    4,
+    24
+   ]
+  },
+  {
+   "id": "3bce4c0a-9aa6-4658-af68-5b3f6919e544",
+   "slug": "crystal-uhd",
+   "name": "Crystal UHD",
+   "rank": 25,
+   "previousRank": 162,
+   "score": 14.3886,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8257,
+    2.3544,
+    4,
+    14.3886
+   ],
+   "rankTrend": [
+    187,
+    316,
+    162,
+    25
+   ]
+  },
+  {
+   "id": "74aaa59c-7d01-46bd-a524-fedd6d0a51e8",
+   "slug": "benq",
+   "name": "BenQ",
+   "rank": 26,
+   "previousRank": 57,
+   "score": 14.3573,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8243,
+    6.4196,
+    8.8392,
+    14.3573
+   ],
+   "rankTrend": [
+    188,
+    85,
+    57,
+    26
+   ]
+  },
+  {
+   "id": "5f8a6db7-ba2f-48ae-898f-91af6d1d2b8b",
+   "slug": "삼성-22형-ls22c45k",
+   "name": "삼성 22형 LS22C45K",
+   "rank": 27,
+   "previousRank": 23,
+   "score": 14.25,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    19,
+    14.25,
+    14.25
+   ],
+   "rankTrend": [
+    18,
+    11,
+    23,
+    27
+   ]
+  },
+  {
+   "id": "ad056f0e-21b2-4a72-a823-6a3b5d385352",
+   "slug": "apolosign-32인치-4k-모델",
+   "name": "Apolosign 32인치 4K 모델",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 14.25,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1487,
+    12.2958,
+    14.25,
+    14.25
+   ],
+   "rankTrend": [
+    75,
+    32,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "eff3bba0-6352-44f5-8522-5a2322811520",
+   "slug": "lg-27ms500",
+   "name": "LG 27MS500",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 14.0188,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0951,
+    16.0303,
+    12.8146,
+    14.0188
+   ],
+   "rankTrend": [
+    19,
+    15,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "3e484720-5bc1-4095-880c-51acfa1a4260",
+   "slug": "삼성전자-qd-oled-시리즈",
+   "name": "삼성전자 QD-OLED 시리즈",
+   "rank": 30,
+   "previousRank": 15,
+   "score": 13.75,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8431,
+    11.0745,
+    16.8245,
+    13.75
+   ],
+   "rankTrend": [
+    58,
+    39,
+    15,
+    30
+   ]
+  },
+  {
+   "id": "7918660a-a84b-4ea0-a0b9-85cc0214115d",
+   "slug": "디엑스-dx275f100",
+   "name": "디엑스 DX275F100",
+   "rank": 31,
+   "previousRank": 54,
+   "score": 13.6557,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    3.9938,
+    5.8703,
+    9.086,
+    13.6557
+   ],
+   "rankTrend": [
+    178,
+    98,
+    54,
+    31
+   ]
+  },
+  {
+   "id": "d71070b2-415d-4d7a-a685-ec9b58417895",
+   "slug": "tcl-2",
+   "name": "TCL",
+   "rank": 32,
+   "previousRank": 39,
+   "score": 13.5324,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8963,
+    19.7819,
+    11.178,
+    13.5324
+   ],
+   "rankTrend": [
+    8,
+    8,
+    39,
+    32
+   ]
+  },
+  {
+   "id": "7164685b-38e2-4e60-956b-855aeb458496",
+   "slug": "lg-올레드-oled65b5",
+   "name": "LG 올레드 OLED65B5",
+   "rank": 33,
+   "previousRank": 22,
+   "score": 13.5005,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7999,
+    14.4117,
+    14.4117,
+    13.5005
+   ],
+   "rankTrend": [
+    44,
+    20,
+    22,
+    33
+   ]
+  },
+  {
+   "id": "5fc39d55-6b96-4cc1-8d16-9b3e325b12b8",
+   "slug": "pd3225u-2",
+   "name": "PD3225U",
+   "rank": 34,
+   "previousRank": 27,
+   "score": 13.3436,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8963,
+    13.3436,
+    13.3436,
+    13.3436
+   ],
+   "rankTrend": [
+    55,
+    29,
+    27,
+    34
+   ]
+  },
+  {
+   "id": "bb166c74-bb38-4753-9cc5-05be12634172",
+   "slug": "삼성-qled-75q7f",
+   "name": "삼성 QLED 75Q7F",
+   "rank": 35,
+   "previousRank": 51,
+   "score": 13.151,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.7615,
+    8.401,
+    9.5,
+    13.151
+   ],
+   "rankTrend": [
+    98,
+    61,
+    51,
+    35
+   ]
+  },
+  {
+   "id": "c5a9129d-ad7a-4f19-a8ff-956851c53510",
+   "slug": "sony-bravia-9-ii-true-rgb",
+   "name": "Sony BRAVIA 9 II (True RGB)",
+   "rank": 36,
+   "previousRank": 53,
+   "score": 12.6723,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.0145,
+    11.6925,
+    9.1181,
+    12.6723
+   ],
+   "rankTrend": [
+    52,
+    36,
+    53,
+    36
+   ]
+  },
+  {
+   "id": "1c7de228-3950-45f9-bc63-3bc4d8f426a3",
+   "slug": "한성-tfg32q10p",
+   "name": "한성 TFG32Q10P",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 12.618,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    7.9044,
+    7.6001,
+    11.2208,
+    12.618
+   ],
+   "rankTrend": [
+    68,
+    70,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "1d3619ab-f87b-4060-b45f-57328e467efe",
+   "slug": "lg전자-27mr400",
+   "name": "LG전자 27MR400",
+   "rank": 38,
+   "previousRank": 55,
+   "score": 12.5265,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1307,
+    7.208,
+    8.9374,
+    12.5265
+   ],
+   "rankTrend": [
+    76,
+    75,
+    55,
+    38
+   ]
+  },
+  {
+   "id": "6fdbc0ac-a79f-4188-afb1-110cc716480f",
+   "slug": "tcl-qm7l-2",
+   "name": "TCL QM7L",
+   "rank": 39,
+   "previousRank": 46,
+   "score": 11.6209,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4164,
+    16.5923,
+    10.8316,
+    11.6209
+   ],
+   "rankTrend": [
+    28,
+    14,
+    46,
+    39
+   ]
+  },
+  {
+   "id": "020460f3-908b-496a-945c-c59a8e791ea5",
+   "slug": "asus-proart-pa278qv-2",
+   "name": "ASUS ProArt PA278QV",
+   "rank": 40,
+   "previousRank": 58,
+   "score": 11.3817,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1487,
+    10.3416,
+    8.8073,
+    11.3817
+   ],
+   "rankTrend": [
+    74,
+    46,
+    58,
+    40
+   ]
+  },
+  {
+   "id": "321b648e-debe-4e51-b6b6-9c18e5f7176e",
+   "slug": "lg-스탠바이미",
+   "name": "LG 스탠바이미",
+   "rank": 41,
+   "previousRank": 18,
+   "score": 11.2732,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7088,
+    13.401,
+    14.9242,
+    11.2732
+   ],
+   "rankTrend": [
+    21,
+    27,
+    18,
+    41
+   ]
+  },
+  {
+   "id": "ef857e78-6a6e-41a3-835a-9726ea2f45d5",
+   "slug": "삼성-스마트-모니터-m5",
+   "name": "삼성 스마트 모니터 M5",
+   "rank": 42,
+   "previousRank": 56,
+   "score": 11.2395,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    8.8467,
+    8.9636,
+    8.8852,
+    11.2395
+   ],
+   "rankTrend": [
+    57,
+    56,
+    56,
+    42
+   ]
+  },
+  {
+   "id": "41833bd1-f32b-4695-9056-1458c75c98e4",
+   "slug": "삼성-크리스탈-uhd-du8000-시리즈",
+   "name": "삼성 크리스탈 UHD DU8000 시리즈",
+   "rank": 43,
+   "previousRank": 41,
+   "score": 11.0745,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8431,
+    11.0745,
+    11.0745,
+    11.0745
+   ],
+   "rankTrend": [
+    59,
+    40,
+    41,
+    43
+   ]
+  },
+  {
+   "id": "9637d8ad-b10f-4cf3-96f2-94c6b722e618",
+   "slug": "benq-ma270u",
+   "name": "BenQ MA270U",
+   "rank": 44,
+   "previousRank": 65,
+   "score": 10.571,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    5.4513,
+    6.4935,
+    8.0308,
+    10.571
+   ],
+   "rankTrend": [
+    108,
+    83,
+    65,
+    44
+   ]
+  },
+  {
+   "id": "c0ee4118-0e4d-428c-9d18-cdb7712d3eba",
+   "slug": "lg-27up850k",
+   "name": "LG 27UP850K",
+   "rank": 45,
+   "previousRank": 50,
+   "score": 10.3766,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.5065,
+    12.1142,
+    9.6929,
+    10.3766
+   ],
+   "rankTrend": [
+    6,
+    34,
+    50,
+    45
+   ]
+  },
+  {
+   "id": "6a5a3485-c860-4156-96a5-b356502f5be8",
+   "slug": "benq-pd2725u",
+   "name": "BenQ PD2725U",
+   "rank": 46,
+   "previousRank": 47,
+   "score": 10.333,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6688,
+    5.9594,
+    10.333,
+    10.333
+   ],
+   "rankTrend": [
+    61,
+    97,
+    47,
+    46
+   ]
+  },
+  {
+   "id": "bc83e010-84df-4e3d-96b8-cc8c03d8af22",
+   "slug": "삼성-crystal-uhd-55인치",
+   "name": "삼성 Crystal UHD 55인치",
+   "rank": 47,
+   "previousRank": 69,
+   "score": 10.2503,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.9657,
+    7.9657,
+    10.2503
+   ],
+   "rankTrend": [
+    149,
+    67,
+    69,
+    47
+   ]
+  },
+  {
+   "id": "c78e84de-73c1-4445-b20a-94bd072fe992",
+   "slug": "삼성-더무빙스타일",
+   "name": "삼성 더무빙스타일",
+   "rank": 48,
+   "previousRank": 9,
+   "score": 10.2345,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4303,
+    13.2074,
+    19.463,
+    10.2345
+   ],
+   "rankTrend": [
+    10,
+    30,
+    9,
+    48
+   ]
+  },
+  {
+   "id": "b809dae3-dfca-45a4-ab4e-ded25698bf3a",
+   "slug": "dell-pro-e2726ds",
+   "name": "Dell Pro E2726DS",
+   "rank": 49,
+   "previousRank": 36,
+   "score": 10.1512,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3243,
+    7.5743,
+    11.4756,
+    10.1512
+   ],
+   "rankTrend": [
+    71,
+    71,
+    36,
+    49
+   ]
+  },
+  {
+   "id": "5502d91c-ce98-45ef-b2a4-956e8d594b62",
+   "slug": "삼성-m5-32인치",
+   "name": "삼성 M5 32인치",
+   "rank": 50,
+   "previousRank": 40,
+   "score": 9.9812,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.275,
+    8.1232,
+    11.106,
+    9.9812
+   ],
+   "rankTrend": [
+    66,
+    64,
+    40,
+    50
+   ]
   }
  ],
  "responses": {

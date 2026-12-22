@@ -1,6 +1,18 @@
 {
  "reversals": [
   {
+   "key": "content-tv-reality",
+   "catName": "리얼리티 TV",
+   "group": "TV 및 스트리밍",
+   "winner": "나는 SOLO",
+   "winnerRank": 1,
+   "winnerPrev": 3,
+   "loser": "흑백요리사: 요리 계급 전쟁",
+   "loserRank": 2,
+   "loserPrev": 1,
+   "score": 1116
+  },
+  {
    "key": "products-food-condiments",
    "catName": "소스 및 조미료",
    "group": "식품 및 음료",
@@ -59,18 +71,6 @@
    "loserRank": 4,
    "loserPrev": 3,
    "score": 1000
-  },
-  {
-   "key": "content-tv-kdramas",
-   "catName": "K-드라마",
-   "group": "TV 및 스트리밍",
-   "winner": "비밀의 숲",
-   "winnerRank": 4,
-   "winnerPrev": 5,
-   "loser": "더 글로리",
-   "loserRank": 5,
-   "loserPrev": 4,
-   "score": 997
   }
  ]
 }

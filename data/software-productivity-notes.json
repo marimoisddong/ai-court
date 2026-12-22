@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "3b440444-44c3-4058-970f-f1792562c115",
+   "slug": "capacities-2",
+   "name": "Capacities",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 23.2081,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.5211,
+    35.4598,
+    31.0402,
+    23.2081
+   ],
+   "rankTrend": [
+    17,
+    20,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "31f30121-73f1-4f00-9000-28b88673e46c",
+   "slug": "simple-sticky-notes",
+   "name": "Simple Sticky Notes",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 22.6099,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7823,
+    17.6864,
+    21.3373,
+    22.6099
+   ],
+   "rankTrend": [
+    28,
+    27,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "5d92c1a7-aaaa-4200-b268-9b23ffb86e95",
+   "slug": "granola-ai-meeting-notes-app",
+   "name": "Granola (앱)",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 21.7503,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.2232,
+    27.9368,
+    23.7021,
+    21.7503
+   ],
+   "rankTrend": [
+    22,
+    21,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "761d40de-0460-4f19-81ab-bba8073135b7",
+   "slug": "stickies",
+   "name": "Stickies",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 21.2595,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6081,
+    20.6841,
+    21.085,
+    21.2595
+   ],
+   "rankTrend": [
+    23,
+    23,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "0968c272-0574-47d9-aab8-2ae6dcd7394a",
+   "slug": "헵타베이스",
+   "name": "헵타베이스",
+   "rank": 25,
+   "previousRank": 28,
+   "score": 21.1671,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7202,
+    9.0351,
+    14.9588,
+    21.1671
+   ],
+   "rankTrend": [
+    31,
+    38,
+    28,
+    25
+   ]
+  },
+  {
+   "id": "67497bc3-106c-4e1d-ba1f-9965ed77a5e8",
+   "slug": "hynote",
+   "name": "HyNote",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 18.9499,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    5.9716,
+    10.4841,
+    14.5376,
+    18.9499
+   ],
+   "rankTrend": [
+    54,
+    34,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+   "slug": "otter-ai-3",
+   "name": "Otter.ai",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 18.6462,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.9629,
+    21.0767,
+    18.8261,
+    18.6462
+   ],
+   "rankTrend": [
+    24,
+    22,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "0cab5ead-1e0d-4c43-a64c-4b9c719325ae",
+   "slug": "roam-research",
+   "name": "Roam Research",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 18.473,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4362,
+    19.7765,
+    18.473,
+    18.473
+   ],
+   "rankTrend": [
+    27,
+    24,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "4007b0a6-cde6-4c41-b750-26dc9a437275",
+   "slug": "스노우-위젯-pc-메모-프로그램",
+   "name": "스노우 위젯 (PC 메모 프로그램)",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 16.1848,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.032,
+    16.2121,
+    14.4554,
+    16.1848
+   ],
+   "rankTrend": [
+    29,
+    29,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "538d9372-0199-445f-8fcd-c3a39378c70a",
+   "slug": "reflect-2",
+   "name": "Reflect",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 15.8996,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0651,
+    18.7088,
+    17.4423,
+    15.8996
+   ],
+   "rankTrend": [
+    21,
+    25,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "a3f1134b-072b-4047-b799-6e56022f7f93",
+   "slug": "apple-icloud",
+   "name": "Apple iCloud",
+   "rank": 31,
+   "previousRank": 34,
+   "score": 12.5211,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5748,
+    5.9297,
+    12.5211,
+    12.5211
+   ],
+   "rankTrend": [
+    57,
+    53,
+    34,
+    31
+   ]
+  },
+  {
+   "id": "b1c3ef91-4a94-491f-b9c4-efe877394dd5",
+   "slug": "joplin-2",
+   "name": "Joplin",
+   "rank": 32,
+   "previousRank": 33,
+   "score": 12.3453,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3428,
+    8.9973,
+    14.3675,
+    12.3453
+   ],
+   "rankTrend": [
+    41,
+    39,
+    33,
+    32
+   ]
+  },
+  {
+   "id": "33ce3d3e-9213-495c-b4d4-1dbd4e1f4ec6",
+   "slug": "이지메모-ezmemo",
+   "name": "이지메모 (ezMemo)",
+   "rank": 33,
+   "previousRank": 43,
+   "score": 11.8627,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5552,
+    9.8355,
+    8.2118,
+    11.8627
+   ],
+   "rankTrend": [
+    32,
+    35,
+    43,
+    33
+   ]
+  },
+  {
+   "id": "6e6eeebc-12c5-4648-8c4a-9f9689eb3ea1",
+   "slug": "betterstickies",
+   "name": "BetterStickies",
+   "rank": 34,
+   "previousRank": 37,
+   "score": 10.3432,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2604,
+    7.7688,
+    10.3432,
+    10.3432
+   ],
+   "rankTrend": [
+    49,
+    43,
+    37,
+    34
+   ]
+  },
+  {
+   "id": "d3c712f6-b46c-449d-b959-ea67d49464a0",
+   "slug": "릴리스-lilys-ai",
+   "name": "릴리스 (Lilys AI)",
+   "rank": 35,
+   "previousRank": 36,
+   "score": 9.6599,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4236,
+    12.6708,
+    10.4952,
+    9.6599
+   ],
+   "rankTrend": [
+    30,
+    32,
+    36,
+    35
+   ]
+  },
+  {
+   "id": "ad338ff2-005d-4a8c-8900-49fee7689fe0",
+   "slug": "pinny-notes",
+   "name": "Pinny Notes",
+   "rank": 36,
+   "previousRank": 57,
+   "score": 9.6078,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.8039,
+    4.8039,
+    9.6078
+   ],
+   "rankTrend": [
+    null,
+    56,
+    57,
+    36
+   ]
+  },
+  {
+   "id": "1e769a5c-24f1-4e25-92f3-13bc79143083",
+   "slug": "notezilla",
+   "name": "Notezilla",
+   "rank": 37,
+   "previousRank": 42,
+   "score": 9.3684,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1846,
+    7.027,
+    9.3684,
+    9.3684
+   ],
+   "rankTrend": [
+    42,
+    45,
+    42,
+    37
+   ]
+  },
+  {
+   "id": "ed6ea148-cd24-4161-ada1-08d153bdea73",
+   "slug": "remnote-2",
+   "name": "RemNote",
+   "rank": 38,
+   "previousRank": 32,
+   "score": 9.1444,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.296,
+    16.8883,
+    14.437,
+    9.1444
+   ],
+   "rankTrend": [
+    25,
+    28,
+    32,
+    38
+   ]
+  },
+  {
+   "id": "fac7905d-9f56-431c-b6fc-c5b122808d2a",
+   "slug": "collanote",
+   "name": "CollaNote",
+   "rank": 39,
+   "previousRank": 40,
+   "score": 8.1904,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    6.6671,
+    8.656,
+    9.8332,
+    8.1904
+   ],
+   "rankTrend": [
+    51,
+    40,
+    40,
+    39
+   ]
+  },
+  {
+   "id": "4be820a1-13de-42da-8aff-b2165553e81b",
+   "slug": "프리폼",
+   "name": "프리폼",
+   "rank": 40,
+   "previousRank": 29,
+   "score": 8.1506,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    9.643,
+    14.7687,
+    14.7687,
+    8.1506
+   ],
+   "rankTrend": [
+    36,
+    31,
+    29,
+    40
+   ]
+  },
+  {
+   "id": "2d0a848b-e914-41ec-9d42-c5f931c97756",
+   "slug": "에스메모",
+   "name": "에스메모",
+   "rank": 41,
+   "previousRank": 54,
+   "score": 8.1322,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1993,
+    8.383,
+    5.1673,
+    8.1322
+   ],
+   "rankTrend": [
+    34,
+    42,
+    54,
+    41
+   ]
+  },
+  {
+   "id": "4f050b03-67aa-49cc-9a84-1a70ab57b9c1",
+   "slug": "업노트",
+   "name": "업노트",
+   "rank": 42,
+   "previousRank": 49,
+   "score": 8,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2724,
+    6.7346,
+    6.7346,
+    8
+   ],
+   "rankTrend": [
+    60,
+    48,
+    49,
+    42
+   ]
+  },
+  {
+   "id": "722133e1-6293-4eb7-aa65-eebe77b6a5ba",
+   "slug": "memos",
+   "name": "Memos",
+   "rank": 43,
+   "previousRank": 35,
+   "score": 7.7429,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    10.0779,
+    15.5468,
+    12.1624,
+    7.7429
+   ],
+   "rankTrend": [
+    35,
+    30,
+    35,
+    43
+   ]
+  },
+  {
+   "id": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+   "slug": "fireflies-ai-2",
+   "name": "Fireflies.ai",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 7.3677,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0008,
+    9.4251,
+    9.5505,
+    7.3677
+   ],
+   "rankTrend": [
+    44,
+    36,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "ae167508-a7e0-4dd8-9146-b3e88fb73e1c",
+   "slug": "ai공부노트",
+   "name": "AI공부노트",
+   "rank": 45,
+   "previousRank": 38,
+   "score": 7.1059,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0121,
+    11.688,
+    10.3216,
+    7.1059
+   ],
+   "rankTrend": [
+    33,
+    33,
+    38,
+    45
+   ]
+  },
+  {
+   "id": "3d76714c-7f29-452c-820b-1a2ecf22353c",
+   "slug": "google-drive-2",
+   "name": "Google Drive",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 7.0428,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.5738,
+    7.0428,
+    7.0428
+   ],
+   "rankTrend": [
+    null,
+    67,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "71ca7d29-ab4c-45b8-b14e-80da00a0cad0",
+   "slug": "fathom-ai-notetaker",
+   "name": "Fathom AI Notetaker",
+   "rank": 47,
+   "previousRank": 61,
+   "score": 6.9588,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0641,
+    7.0275,
+    4.7429,
+    6.9588
+   ],
+   "rankTrend": [
+    50,
+    44,
+    61,
+    47
+   ]
+  },
+  {
+   "id": "8073644f-0bf2-4dd1-a98a-53cd7e303cd7",
+   "slug": "notebooklm-google",
+   "name": "NotebookLM (Google)",
+   "rank": 48,
+   "previousRank": 48,
+   "score": 6.7958,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0428,
+    6.7958,
+    6.7958,
+    6.7958
+   ],
+   "rankTrend": [
+    43,
+    47,
+    48,
+    48
+   ]
+  },
+  {
+   "id": "1e04ea93-b8b6-4621-b685-1d7b21558955",
+   "slug": "bear-2",
+   "name": "Bear",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 6.5243,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    7.6246,
+    6.5243,
+    6.5243,
+    6.5243
+   ],
+   "rankTrend": [
+    47,
+    49,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "cd5dfdfe-ee7a-4bc1-961a-856f1d7d726f",
+   "slug": "톡메모",
+   "name": "톡메모",
+   "rank": 50,
+   "previousRank": 52,
+   "score": 6.2327,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8454,
+    6.2327,
+    6.2327,
+    6.2327
+   ],
+   "rankTrend": [
+    75,
+    50,
+    52,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "164a30fb-ee63-4365-904d-7f00cb223bca",
+   "slug": "고무나무류",
+   "name": "고무나무류",
+   "rank": 21,
+   "previousRank": 52,
+   "score": 15.5756,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.3844,
+    3.3844,
+    15.5756
+   ],
+   "rankTrend": [
+    null,
+    53,
+    52,
+    21
+   ]
+  },
+  {
+   "id": "623adb3e-dd31-4698-bd27-b3ee36576671",
+   "slug": "녹보수",
+   "name": "녹보수",
+   "rank": 22,
+   "previousRank": 17,
+   "score": 15.446,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1875,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    14.2069,
+    18.3545,
+    22.22,
+    15.446
+   ],
+   "rankTrend": [
+    25,
+    22,
+    17,
+    22
+   ]
+  },
+  {
+   "id": "a2415c70-7dfe-4f7c-99e5-d9c64af5535c",
+   "slug": "dracaena-marginata",
+   "name": "Dracaena marginata",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 15.0391,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    18.2307,
+    19.8702,
+    15.6791,
+    15.0391
+   ],
+   "rankTrend": [
+    22,
+    19,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "80f653f6-4c47-4909-a10e-ad0eb56fa197",
+   "slug": "관음죽",
+   "name": "관음죽",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 14.341,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6145,
+    13.8609,
+    17.9499,
+    14.341
+   ],
+   "rankTrend": [
+    26,
+    24,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "4ca01997-4444-40d9-9301-037851ddfd17",
+   "slug": "산호수",
+   "name": "산호수",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 13.7031,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    2.8089,
+    4.9753,
+    10.7382,
+    13.7031
+   ],
+   "rankTrend": [
+    58,
+    41,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "71fd4cc7-0d22-4238-98a9-5bc57d628382",
+   "slug": "호야",
+   "name": "호야",
+   "rank": 26,
+   "previousRank": 24,
+   "score": 12.6593,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5424,
+    9.9096,
+    12.5809,
+    12.6593
+   ],
+   "rankTrend": [
+    28,
+    28,
+    24,
+    26
+   ]
+  },
+  {
+   "id": "8aa9d414-a99d-4550-a950-041889a15a46",
+   "slug": "몬스테라-델리시오사",
+   "name": "몬스테라 델리시오사",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 11.1065,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4935,
+    10.6336,
+    11.3537,
+    11.1065
+   ],
+   "rankTrend": [
+    29,
+    26,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "df2ff587-7d29-4fcb-bf66-4eb85c9d9b5c",
+   "slug": "해피트리",
+   "name": "해피트리",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 10.1584,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6988,
+    10.6177,
+    10.3646,
+    10.1584
+   ],
+   "rankTrend": [
+    38,
+    27,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "09d9251c-2943-4191-8db1-69e0923bcb01",
+   "slug": "아글라오네마",
+   "name": "아글라오네마",
+   "rank": 29,
+   "previousRank": 34,
+   "score": 8.507,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4616,
+    5.5916,
+    6.1802,
+    8.507
+   ],
+   "rankTrend": [
+    49,
+    37,
+    34,
+    29
+   ]
+  },
+  {
+   "id": "2235661b-94be-4dd4-a6a3-18082a0892ed",
+   "slug": "아이비",
+   "name": "아이비",
+   "rank": 30,
+   "previousRank": 38,
+   "score": 8.2207,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6796,
+    5.0703,
+    5.005,
+    8.2207
+   ],
+   "rankTrend": [
+    31,
+    39,
+    38,
+    30
+   ]
+  },
+  {
+   "id": "4016383b-894c-4302-baa3-f9ba15cd1c49",
+   "slug": "셰플레라",
+   "name": "셰플레라",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 8.0837,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    19.4532,
+    19.3534,
+    7.7531,
+    8.0837
+   ],
+   "rankTrend": [
+    20,
+    21,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "8767fc53-9fe8-4f0b-ac26-8f2cf343136b",
+   "slug": "안시리움",
+   "name": "안시리움",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 7.6154,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2337,
+    6.3501,
+    7.6154
+   ],
+   "rankTrend": [
+    null,
+    56,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "043f1d9f-f0fc-471c-9eb4-04f8b7ac2323",
+   "slug": "드라세나-드라코",
+   "name": "드라세나 드라코",
+   "rank": 33,
+   "previousRank": 28,
+   "score": 6.9735,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9043,
+    5.691,
+    9.0754,
+    6.9735
+   ],
+   "rankTrend": [
+    36,
+    36,
+    28,
+    33
+   ]
+  },
+  {
+   "id": "2d4b5ceb-1540-4b36-948e-ac2afca112a0",
+   "slug": "켄차야자",
+   "name": "켄차야자",
+   "rank": 34,
+   "previousRank": 31,
+   "score": 6.2531,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.2354,
+    8.4548,
+    7.3783,
+    6.2531
+   ],
+   "rankTrend": [
+    23,
+    30,
+    31,
+    34
+   ]
+  },
+  {
+   "id": "d28eee37-e1d6-43ef-b2b7-3f9acbefe3ff",
+   "slug": "공기청정기",
+   "name": "공기청정기",
+   "rank": 35,
+   "previousRank": 33,
+   "score": 6.25,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9237,
+    13.4289,
+    6.25,
+    6.25
+   ],
+   "rankTrend": [
+    24,
+    25,
+    33,
+    35
+   ]
+  },
+  {
+   "id": "bed95068-7be6-40fe-8b93-0d9765dedf76",
+   "slug": "군자란",
+   "name": "군자란",
+   "rank": 36,
+   "previousRank": 29,
+   "score": 6.1806,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.9657,
+    7.9657,
+    6.1806
+   ],
+   "rankTrend": [
+    43,
+    31,
+    29,
+    36
+   ]
+  },
+  {
+   "id": "2b940871-d433-42e2-8a59-d51b5c0673e3",
+   "slug": "스파이더-플랜트",
+   "name": "스파이더 플랜트",
+   "rank": 37,
+   "previousRank": 35,
+   "score": 5.7901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.726,
+    3.2157,
+    5.7901,
+    5.7901
+   ],
+   "rankTrend": [
+    40,
+    58,
+    35,
+    37
+   ]
+  },
+  {
+   "id": "1e3ae216-32cf-4511-9ed0-229b01fe8a3f",
+   "slug": "틸란드시아",
+   "name": "틸란드시아",
+   "rank": 38,
+   "previousRank": 36,
+   "score": 5.75,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    5.75,
+    5.75
+   ],
+   "rankTrend": [
+    null,
+    35,
+    36,
+    38
+   ]
+  },
+  {
+   "id": "9a8d107d-676c-4b8b-b19e-b5345edbed76",
+   "slug": "안스리움",
+   "name": "안스리움",
+   "rank": 39,
+   "previousRank": 39,
+   "score": 4.9935,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.8725,
+    4.9935,
+    4.9935,
+    4.9935
+   ],
+   "rankTrend": [
+    80,
+    40,
+    39,
+    39
+   ]
+  },
+  {
+   "id": "8141427a-f812-4626-a8ca-35e20eb459d6",
+   "slug": "주방-후드",
+   "name": "주방 후드",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 4.8039,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    4.8039,
+    4.8039
+   ],
+   "rankTrend": [
+    41,
+    42,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "b4a8b66b-4612-46be-a80c-dc80dacd16ac",
+   "slug": "켄티아야자",
+   "name": "켄티아야자",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 4.8039,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    4.8039,
+    4.8039
+   ],
+   "rankTrend": [
+    42,
+    43,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "7c149290-98d0-4752-a0a9-b1802c763746",
+   "slug": "호랑가시나무",
+   "name": "호랑가시나무",
+   "rank": 42,
+   "previousRank": null,
+   "score": 4.75,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    4.75
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    42
+   ]
+  },
+  {
+   "id": "0690c7ef-29f0-4a42-a9dc-c2776c804492",
+   "slug": "유주나무",
+   "name": "유주나무",
+   "rank": 43,
+   "previousRank": null,
+   "score": 4.4196,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    4.4196
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    43
+   ]
+  },
+  {
+   "id": "2f9623f2-4196-4b7e-9213-fe692cb793eb",
+   "slug": "여인초-혹은-자이언트-극락조",
+   "name": "여인초 (혹은 자이언트 극락조)",
+   "rank": 44,
+   "previousRank": 45,
+   "score": 4,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4,
+    4
+   ],
+   "rankTrend": [
+    null,
+    null,
+    45,
+    44
+   ]
+  },
+  {
+   "id": "ef368e56-3d18-46cc-987e-98c0d733cb71",
+   "slug": "파키라-외목대",
+   "name": "파키라 외목대",
+   "rank": 45,
+   "previousRank": 47,
+   "score": 3.8927,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    3.8927,
+    3.8927
+   ],
+   "rankTrend": [
+    null,
+    47,
+    47,
+    45
+   ]
+  },
+  {
+   "id": "0ea06256-b177-4f8b-a581-f88a39df94b7",
+   "slug": "박쥐란",
+   "name": "박쥐란",
+   "rank": 46,
+   "previousRank": null,
+   "score": 3.8203,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3027,
+    2.4306,
+    null,
+    3.8203
+   ],
+   "rankTrend": [
+    72,
+    70,
+    null,
+    46
+   ]
+  },
+  {
+   "id": "f73a6d81-aa42-4be9-bbcd-83fb79822e28",
+   "slug": "바이올린고무나무",
+   "name": "바이올린고무나무",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 3.6787,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5316,
+    3.6787,
+    3.6787,
+    3.6787
+   ],
+   "rankTrend": [
+    46,
+    49,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "18e9f98a-cab8-4790-b488-0f2fc065fe58",
+   "slug": "만냥금",
+   "name": "만냥금",
+   "rank": 48,
+   "previousRank": 54,
+   "score": 3.2337,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2378,
+    7.6533,
+    3.2337,
+    3.2337
+   ],
+   "rankTrend": [
+    27,
+    32,
+    54,
+    48
+   ]
+  },
+  {
+   "id": "86a54bdf-f766-4edb-80df-5e6707c42d4b",
+   "slug": "조화화분",
+   "name": "조화화분",
+   "rank": 49,
+   "previousRank": null,
+   "score": 3.2337,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    3.2337
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    49
+   ]
+  },
+  {
+   "id": "7642c386-7dbf-43c2-b978-09d1e1044099",
+   "slug": "페토스",
+   "name": "페토스",
+   "rank": 50,
+   "previousRank": 55,
+   "score": 3.2157,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.2157,
+    3.2157
+   ],
+   "rankTrend": [
+    null,
+    null,
+    55,
+    50
+   ]
   }
  ],
  "responses": {

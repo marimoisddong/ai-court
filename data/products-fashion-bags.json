@@ -599,6 +599,876 @@
     26,
     20
    ]
+  },
+  {
+   "id": "0a4981e5-7ba1-47fa-bf09-df490da360cd",
+   "slug": "보테가-베네타-bottega-veneta",
+   "name": "보테가 베네타 (Bottega Veneta)",
+   "rank": 21,
+   "previousRank": 17,
+   "score": 30.0272,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.2871,
+    29.9885,
+    32.4156,
+    30.0272
+   ],
+   "rankTrend": [
+    17,
+    20,
+    17,
+    21
+   ]
+  },
+  {
+   "id": "076f4a6e-deef-4662-b517-b5ae9d7b9506",
+   "slug": "baggu-2",
+   "name": "BAGGU",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 29.2094,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.9573,
+    23.1827,
+    27.774,
+    29.2094
+   ],
+   "rankTrend": [
+    27,
+    27,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "095237ea-65c4-4ede-9062-11e386753415",
+   "slug": "national-geographic-apparel-brand",
+   "name": "National Geographic apparel brand",
+   "rank": 23,
+   "previousRank": 19,
+   "score": 28.752,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.112,
+    33.695,
+    31.1228,
+    28.752
+   ],
+   "rankTrend": [
+    23,
+    18,
+    19,
+    23
+   ]
+  },
+  {
+   "id": "a2394a43-6750-420d-9c65-0bf628ddcd01",
+   "slug": "마크-제이콥스",
+   "name": "마크 제이콥스",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 26.5699,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.821,
+    25.956,
+    21.8548,
+    26.5699
+   ],
+   "rankTrend": [
+    29,
+    24,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "1c0477cf-5102-4766-a65e-46543b32bef2",
+   "slug": "르마스크-동행-미니크로스백-002",
+   "name": "르마스크 동행 미니크로스백 #002",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 26.5541,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0589,
+    28.7149,
+    28.7149,
+    26.5541
+   ],
+   "rankTrend": [
+    33,
+    22,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "da5bddf4-abd6-4904-9bbf-ce7822ed7bbb",
+   "slug": "tory-burch-2",
+   "name": "Tory Burch",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 25.0531,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.7523,
+    38.8775,
+    26.0031,
+    25.0531
+   ],
+   "rankTrend": [
+    15,
+    16,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "a9e2b6a7-43d8-49d7-b191-d4cb46dddb4a",
+   "slug": "미우미우",
+   "name": "미우미우",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 25.0057,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.912,
+    30.8045,
+    24.6191,
+    25.0057
+   ],
+   "rankTrend": [
+    20,
+    19,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "493f8332-ae77-4514-b123-d1614470e882",
+   "slug": "자라",
+   "name": "자라",
+   "rank": 28,
+   "previousRank": 32,
+   "score": 24.7178,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0582,
+    22.1907,
+    21.3334,
+    24.7178
+   ],
+   "rankTrend": [
+    34,
+    29,
+    32,
+    28
+   ]
+  },
+  {
+   "id": "168cb2fe-f9fa-4f48-af37-1876077a2a8b",
+   "slug": "폴스부띠끄",
+   "name": "폴스부띠끄",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 23,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    17.25,
+    23,
+    23
+   ],
+   "rankTrend": [
+    59,
+    41,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "befe7fb4-8423-4483-a343-f23d01f11694",
+   "slug": "마르넬-방수-16인치-크로스백",
+   "name": "마르넬 방수 16인치 크로스백",
+   "rank": 30,
+   "previousRank": 34,
+   "score": 22.651,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9588,
+    13.151,
+    17.901,
+    22.651
+   ],
+   "rankTrend": [
+    91,
+    48,
+    34,
+    30
+   ]
+  },
+  {
+   "id": "40729efc-0933-4a82-81af-d4f3ad887f8c",
+   "slug": "마시모두띠",
+   "name": "마시모두띠",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 21.8999,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.002,
+    22.2589,
+    21.8416,
+    21.8999
+   ],
+   "rankTrend": [
+    35,
+    28,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "1fa16912-ee55-4ca2-a86b-2b9c057c6a41",
+   "slug": "아페세",
+   "name": "아페세",
+   "rank": 32,
+   "previousRank": 21,
+   "score": 20.7209,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7467,
+    27.597,
+    30.7648,
+    20.7209
+   ],
+   "rankTrend": [
+    24,
+    23,
+    21,
+    32
+   ]
+  },
+  {
+   "id": "f98cc992-2c95-47c4-9bf7-0925fe51eab7",
+   "slug": "커버낫",
+   "name": "커버낫",
+   "rank": 33,
+   "previousRank": 28,
+   "score": 20.6013,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.9313,
+    21.7967,
+    23.2633,
+    20.6013
+   ],
+   "rankTrend": [
+    31,
+    30,
+    28,
+    33
+   ]
+  },
+  {
+   "id": "d76f8ac1-1722-4cd9-bceb-fe7f56b2a794",
+   "slug": "사르투",
+   "name": "사르투",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 19.2247,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3996,
+    9.177,
+    18.4484,
+    19.2247
+   ],
+   "rankTrend": [
+    114,
+    75,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "08b327fe-a726-40ad-82f8-e29dcff78ab8",
+   "slug": "디스커버리",
+   "name": "디스커버리",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 19.1782,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.6282,
+    20.0824,
+    17.0091,
+    19.1782
+   ],
+   "rankTrend": [
+    41,
+    34,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "0b48d9ca-5989-42aa-abd6-c3eed6f7c5b0",
+   "slug": "루에브르",
+   "name": "루에브르",
+   "rank": 36,
+   "previousRank": 58,
+   "score": 18.3847,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6103,
+    11.5479,
+    10.4995,
+    18.3847
+   ],
+   "rankTrend": [
+    47,
+    55,
+    58,
+    36
+   ]
+  },
+  {
+   "id": "dcfaf35f-a118-459e-9905-8a86ff2d447c",
+   "slug": "야키-오리지널-미니-크로스백",
+   "name": "야키 오리지널 미니 크로스백",
+   "rank": 37,
+   "previousRank": 57,
+   "score": 17.5547,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    4.1966,
+    10.07,
+    10.5563,
+    17.5547
+   ],
+   "rankTrend": [
+    189,
+    66,
+    57,
+    37
+   ]
+  },
+  {
+   "id": "79e0e3e8-dbd9-4b74-b844-b1fae339ce81",
+   "slug": "polène",
+   "name": "Polène",
+   "rank": 38,
+   "previousRank": 61,
+   "score": 16.8581,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2181,
+    11.5236,
+    10.1915,
+    16.8581
+   ],
+   "rankTrend": [
+    43,
+    56,
+    61,
+    38
+   ]
+  },
+  {
+   "id": "257606c9-3e7b-4482-b174-dee9c2dc33c9",
+   "slug": "킨더살몬",
+   "name": "킨더살몬",
+   "rank": 39,
+   "previousRank": 40,
+   "score": 16.6858,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3545,
+    16.5156,
+    14.5158,
+    16.6858
+   ],
+   "rankTrend": [
+    42,
+    43,
+    40,
+    39
+   ]
+  },
+  {
+   "id": "b523d2be-a672-4563-beef-09398969fb47",
+   "slug": "루이까또즈",
+   "name": "루이까또즈",
+   "rank": 40,
+   "previousRank": 41,
+   "score": 16.6048,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.422,
+    18.9536,
+    14.4493,
+    16.6048
+   ],
+   "rankTrend": [
+    50,
+    37,
+    41,
+    40
+   ]
+  },
+  {
+   "id": "fce74da7-0792-4501-9da0-12303cddc923",
+   "slug": "투미",
+   "name": "투미",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 16.3031,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.519,
+    14.2938,
+    16.8808,
+    16.3031
+   ],
+   "rankTrend": [
+    58,
+    45,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "b90c178d-ead8-4a14-8ddb-4dc145ac4f0e",
+   "slug": "로에베",
+   "name": "로에베",
+   "rank": 42,
+   "previousRank": 49,
+   "score": 15.6484,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.9271,
+    11.9703,
+    11.9703,
+    15.6484
+   ],
+   "rankTrend": [
+    76,
+    54,
+    49,
+    42
+   ]
+  },
+  {
+   "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+   "slug": "스타벅스",
+   "name": "스타벅스",
+   "rank": 43,
+   "previousRank": 36,
+   "score": 15.467,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    16.3501,
+    19.1309,
+    17.3859,
+    15.467
+   ],
+   "rankTrend": [
+    40,
+    35,
+    36,
+    43
+   ]
+  },
+  {
+   "id": "5fc6965c-60df-46e5-bede-d045c5fca6c3",
+   "slug": "로에베-아마조나-180-스몰",
+   "name": "로에베 아마조나 180 스몰",
+   "rank": 44,
+   "previousRank": 39,
+   "score": 14.6488,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9588,
+    19,
+    16.8244,
+    14.6488
+   ],
+   "rankTrend": [
+    36,
+    36,
+    39,
+    44
+   ]
+  },
+  {
+   "id": "af79e0c5-4bf4-4aef-8ec9-dcbb3967f98e",
+   "slug": "닥스",
+   "name": "닥스",
+   "rank": 45,
+   "previousRank": 35,
+   "score": 13.8684,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    16.4759,
+    20.7116,
+    17.5195,
+    13.8684
+   ],
+   "rankTrend": [
+    39,
+    32,
+    35,
+    45
+   ]
+  },
+  {
+   "id": "bf5eec4c-a0be-47ca-8046-423213d126dd",
+   "slug": "burberry",
+   "name": "Burberry",
+   "rank": 46,
+   "previousRank": 70,
+   "score": 13.6003,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.923,
+    9.2982,
+    9.2143,
+    13.6003
+   ],
+   "rankTrend": [
+    77,
+    74,
+    70,
+    46
+   ]
+  },
+  {
+   "id": "4cd94ae5-e237-4457-8c14-f5e9610936b7",
+   "slug": "the-row-2",
+   "name": "The Row",
+   "rank": 47,
+   "previousRank": 69,
+   "score": 13.1692,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.884,
+    9.5222,
+    9.2765,
+    13.1692
+   ],
+   "rankTrend": [
+    66,
+    72,
+    69,
+    47
+   ]
+  },
+  {
+   "id": "569e80bb-7f07-4236-b937-a6bffb7180d2",
+   "slug": "멀버리",
+   "name": "멀버리",
+   "rank": 48,
+   "previousRank": 95,
+   "score": 13.0972,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    null,
+    5.4627,
+    7.5081,
+    13.0972
+   ],
+   "rankTrend": [
+    null,
+    135,
+    95,
+    48
+   ]
+  },
+  {
+   "id": "6f609d7e-920b-43ee-9eb2-11c219198c98",
+   "slug": "키플링",
+   "name": "키플링",
+   "rank": 49,
+   "previousRank": 88,
+   "score": 13.0947,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.7297,
+    2.708,
+    7.7407,
+    13.0947
+   ],
+   "rankTrend": [
+    229,
+    296,
+    88,
+    49
+   ]
+  },
+  {
+   "id": "a947f5da-d97e-416e-b00b-dbd5347db55d",
+   "slug": "366백-b3-045b",
+   "name": "366백 B3-045B",
+   "rank": 50,
+   "previousRank": 111,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    6.25,
+    12.5
+   ],
+   "rankTrend": [
+    121,
+    112,
+    111,
+    50
+   ]
   }
  ],
  "responses": {

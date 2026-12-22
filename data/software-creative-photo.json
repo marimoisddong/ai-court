@@ -599,6 +599,876 @@
     23,
     20
    ]
+  },
+  {
+   "id": "ac2b8fb5-b810-4d76-a75d-9cd9dcefee06",
+   "slug": "imagen-ai-2",
+   "name": "Imagen AI",
+   "rank": 21,
+   "previousRank": 26,
+   "score": 37.6955,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2083,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    30.6667,
+    33.6734,
+    29.1127,
+    37.6955
+   ],
+   "rankTrend": [
+    26,
+    23,
+    26,
+    21
+   ]
+  },
+  {
+   "id": "4d4a0acf-22ef-4db6-a358-1dd564d83596",
+   "slug": "evoto-ai",
+   "name": "evoto.ai",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 37.3267,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    23.6181,
+    31.0425,
+    39.1332,
+    37.3267
+   ],
+   "rankTrend": [
+    32,
+    24,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "f7c6f305-7f59-4ca5-bc1e-706bda78631f",
+   "slug": "beautyplus-selfie-app",
+   "name": "BeautyPlus",
+   "rank": 23,
+   "previousRank": 19,
+   "score": 34.5779,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    36.0751,
+    36.573,
+    40.7276,
+    34.5779
+   ],
+   "rankTrend": [
+    22,
+    21,
+    19,
+    23
+   ]
+  },
+  {
+   "id": "b483b674-24c8-4620-9d40-01a48081581a",
+   "slug": "foodie",
+   "name": "Foodie",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 34.0596,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    45.3884,
+    43.9057,
+    37.6439,
+    34.0596
+   ],
+   "rankTrend": [
+    18,
+    17,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "f49baee8-9e93-4dc6-910a-c6a6bebefdd2",
+   "slug": "epik-photo-editing-app",
+   "name": "EPIK",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 33.9869,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    34.5902,
+    35.3822,
+    40.6936,
+    33.9869
+   ],
+   "rankTrend": [
+    23,
+    22,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "c0b585bd-5d3f-43cf-9525-43c2ba36854c",
+   "slug": "luminar-neo-2",
+   "name": "Luminar Neo",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 31.7676,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    27.7551,
+    22.0922,
+    28.2767,
+    31.7676
+   ],
+   "rankTrend": [
+    29,
+    30,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "25fa631d-a465-44cd-8d7a-c78774bd04d5",
+   "slug": "on1-photo-raw-2",
+   "name": "ON1 Photo RAW",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 29.9469,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.375,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3457,
+    18.9395,
+    24.3105,
+    29.9469
+   ],
+   "rankTrend": [
+    37,
+    38,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "a5abf1b5-d453-4c16-bdc6-856ddda27587",
+   "slug": "dazz-cam",
+   "name": "Dazz Cam",
+   "rank": 28,
+   "previousRank": 32,
+   "score": 28.7198,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.5215,
+    19.5716,
+    21.8173,
+    28.7198
+   ],
+   "rankTrend": [
+    28,
+    36,
+    32,
+    28
+   ]
+  },
+  {
+   "id": "40cab483-f123-485c-9049-94358e30367e",
+   "slug": "pixlr-2",
+   "name": "Pixlr",
+   "rank": 29,
+   "previousRank": 25,
+   "score": 26.5041,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    36.2431,
+    20.6181,
+    32.874,
+    26.5041
+   ],
+   "rankTrend": [
+    21,
+    32,
+    25,
+    29
+   ]
+  },
+  {
+   "id": "b14e0772-2eab-42ad-91e9-4301b6dcdb9a",
+   "slug": "faststone-photo-resizer",
+   "name": "FastStone Photo Resizer",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 25.2236,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1738,
+    20.5275,
+    20.4736,
+    25.2236
+   ],
+   "rankTrend": [
+    33,
+    33,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "a48e98f0-5925-46db-84b7-a29a32957a2d",
+   "slug": "rawtherapee-2",
+   "name": "RawTherapee",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 24.3692,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    33.5719,
+    29.3674,
+    23.8788,
+    24.3692
+   ],
+   "rankTrend": [
+    24,
+    25,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "3d269178-4b1f-4432-93b6-5899934cbf79",
+   "slug": "capture-one-2",
+   "name": "Capture One",
+   "rank": 32,
+   "previousRank": 48,
+   "score": 21.055,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    null,
+    null,
+    11.2667,
+    21.055
+   ],
+   "rankTrend": [
+    null,
+    null,
+    48,
+    32
+   ]
+  },
+  {
+   "id": "f1b04f18-2d6a-4323-93e1-cfa82620afb4",
+   "slug": "paint-net-2",
+   "name": "Paint.NET",
+   "rank": 33,
+   "previousRank": 31,
+   "score": 19.0778,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    25.6423,
+    22.4051,
+    21.8362,
+    19.0778
+   ],
+   "rankTrend": [
+    30,
+    29,
+    31,
+    33
+   ]
+  },
+  {
+   "id": "fbc5b401-1100-4bab-bfbe-e159752e1ab5",
+   "slug": "filmhwa",
+   "name": "filmhwa",
+   "rank": 34,
+   "previousRank": 38,
+   "score": 18.8165,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.1898,
+    10.3952,
+    18.8165,
+    18.8165
+   ],
+   "rankTrend": [
+    74,
+    45,
+    38,
+    34
+   ]
+  },
+  {
+   "id": "f0f219b1-d270-41e8-a140-f742236be467",
+   "slug": "iloveimg",
+   "name": "iLoveIMG",
+   "rank": 35,
+   "previousRank": 40,
+   "score": 17.5947,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1916,
+    14.9682,
+    16.1103,
+    17.5947
+   ],
+   "rankTrend": [
+    40,
+    40,
+    40,
+    35
+   ]
+  },
+  {
+   "id": "694f8c1b-fbaa-4ae5-96bb-eb109aa6c7a9",
+   "slug": "affinity-photo-2",
+   "name": "Affinity Photo",
+   "rank": 36,
+   "previousRank": 36,
+   "score": 17.5887,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.3894,
+    19.1489,
+    19.4592,
+    17.5887
+   ],
+   "rankTrend": [
+    20,
+    37,
+    36,
+    36
+   ]
+  },
+  {
+   "id": "13e18f90-849f-469f-aba6-888a89afb9ee",
+   "slug": "affinity-photo-2-3",
+   "name": "Affinity Photo 2",
+   "rank": 37,
+   "previousRank": 30,
+   "score": 17.386,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    11.4036,
+    18.3089,
+    22.4117,
+    17.386
+   ],
+   "rankTrend": [
+    45,
+    39,
+    30,
+    37
+   ]
+  },
+  {
+   "id": "ad7a869b-0d45-45d6-8df3-05056cfe4495",
+   "slug": "picnic-2",
+   "name": "PICNIC",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 17.3769,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9135,
+    13.6792,
+    13.5754,
+    17.3769
+   ],
+   "rankTrend": [
+    42,
+    41,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "ead14be4-2bc9-4d3f-8f2b-c32589bd9336",
+   "slug": "픽스아트",
+   "name": "픽스아트",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 16.8609,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    18.6736,
+    11.933,
+    13.9186,
+    16.8609
+   ],
+   "rankTrend": [
+    36,
+    44,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "7b134270-0cb1-47fb-9a3c-cea611c4944b",
+   "slug": "facetune-photo-editing-app",
+   "name": "Facetune",
+   "rank": 40,
+   "previousRank": 34,
+   "score": 16.6787,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.9025,
+    23.2824,
+    20.3175,
+    16.6787
+   ],
+   "rankTrend": [
+    27,
+    27,
+    34,
+    40
+   ]
+  },
+  {
+   "id": "31c64732-482c-440e-9c97-bb72b2e47321",
+   "slug": "알씨",
+   "name": "알씨",
+   "rank": 41,
+   "previousRank": 35,
+   "score": 16.4399,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    17.2468,
+    19.7847,
+    19.5148,
+    16.4399
+   ],
+   "rankTrend": [
+    39,
+    35,
+    35,
+    41
+   ]
+  },
+  {
+   "id": "1eac4d55-a72f-486e-8351-9a0154fdbc11",
+   "slug": "berryfilm",
+   "name": "Berryfilm",
+   "rank": 42,
+   "previousRank": 37,
+   "score": 14.8185,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    17.5396,
+    22.0169,
+    19.2381,
+    14.8185
+   ],
+   "rankTrend": [
+    38,
+    31,
+    37,
+    42
+   ]
+  },
+  {
+   "id": "38572e46-4180-426a-8710-481243ce50b5",
+   "slug": "luminar-skylum-photo-editor",
+   "name": "Luminar",
+   "rank": 43,
+   "previousRank": 46,
+   "score": 13.4927,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0367,
+    12.7445,
+    12.2101,
+    13.4927
+   ],
+   "rankTrend": [
+    41,
+    42,
+    46,
+    43
+   ]
+  },
+  {
+   "id": "724e85f1-ecab-40ca-9473-57d3b05d4d0a",
+   "slug": "irfanview-2",
+   "name": "IrfanView",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 12.701,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6429,
+    9.05,
+    12.701,
+    12.701
+   ],
+   "rankTrend": [
+    48,
+    50,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "08f16816-be79-44c0-9ac3-a2f45054fab0",
+   "slug": "warm-snap",
+   "name": "warm.snap",
+   "rank": 45,
+   "previousRank": 58,
+   "score": 11.7445,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    4.8364,
+    5.1264,
+    8.5108,
+    11.7445
+   ],
+   "rankTrend": [
+    68,
+    66,
+    58,
+    45
+   ]
+  },
+  {
+   "id": "b0586e6b-bdc8-4fe6-918d-a879f42dcdaa",
+   "slug": "fotor",
+   "name": "Fotor",
+   "rank": 46,
+   "previousRank": 47,
+   "score": 11.6781,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4992,
+    7.7854,
+    11.6781,
+    11.6781
+   ],
+   "rankTrend": [
+    65,
+    54,
+    47,
+    46
+   ]
+  },
+  {
+   "id": "4b85a528-2b19-4993-951e-1d38b929ee46",
+   "slug": "photoroom",
+   "name": "Photoroom",
+   "rank": 47,
+   "previousRank": 51,
+   "score": 10.8319,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7843,
+    8.3351,
+    10.6895,
+    10.8319
+   ],
+   "rankTrend": [
+    47,
+    53,
+    51,
+    47
+   ]
+  },
+  {
+   "id": "3e0aa7a3-cafe-4699-9635-51a29fd18a5f",
+   "slug": "faceapp",
+   "name": "FaceApp",
+   "rank": 48,
+   "previousRank": 52,
+   "score": 10.7657,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4606,
+    7.4759,
+    10.4409,
+    10.7657
+   ],
+   "rankTrend": [
+    66,
+    56,
+    52,
+    48
+   ]
+  },
+  {
+   "id": "5f45b592-e970-4541-9d2c-2a2721421da5",
+   "slug": "photocraft",
+   "name": "Photocraft",
+   "rank": 49,
+   "previousRank": 80,
+   "score": 10.3828,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    null,
+    null,
+    3.3844,
+    10.3828
+   ],
+   "rankTrend": [
+    null,
+    null,
+    80,
+    49
+   ]
+  },
+  {
+   "id": "63c04469-9478-457c-a581-5ad9a0377688",
+   "slug": "photopad",
+   "name": "PhotoPad",
+   "rank": 50,
+   "previousRank": 39,
+   "score": 10.3579,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9972,
+    22.5731,
+    17.2426,
+    10.3579
+   ],
+   "rankTrend": [
+    35,
+    28,
+    39,
+    50
+   ]
   }
  ],
  "responses": {

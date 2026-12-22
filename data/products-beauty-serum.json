@@ -599,6 +599,876 @@
     23,
     20
    ]
+  },
+  {
+   "id": "7d687b42-faf9-4508-9dff-9cd0017c05c2",
+   "slug": "메디힐-pdrn-피디알엔-모공-탄력-세럼",
+   "name": "메디힐 PDRN 피디알엔 모공 탄력 세럼",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 18.6631,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4141,
+    16.8443,
+    20.8443,
+    18.6631
+   ],
+   "rankTrend": [
+    25,
+    24,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "5e0ff856-f514-43d3-a2f6-03a80771957e",
+   "slug": "리덴스-톤앤스팟-코렉터-앰플",
+   "name": "리덴스 톤앤스팟 코렉터 앰플",
+   "rank": 22,
+   "previousRank": 45,
+   "score": 18.0792,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.4044,
+    7.5534,
+    9.5334,
+    18.0792
+   ],
+   "rankTrend": [
+    254,
+    57,
+    45,
+    22
+   ]
+  },
+  {
+   "id": "6de89eed-21c8-4d5f-92ec-fb3c6c282523",
+   "slug": "미구하라-울트라-화이트닝-앰플-오리진-35ml",
+   "name": "미구하라 울트라 화이트닝 앰플 오리진 35ml",
+   "rank": 23,
+   "previousRank": 38,
+   "score": 17.3039,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.25,
+    11.0539,
+    17.3039
+   ],
+   "rankTrend": [
+    null,
+    76,
+    38,
+    23
+   ]
+  },
+  {
+   "id": "3c7d0ac4-b80b-4a8a-9a44-8d506aaf8c26",
+   "slug": "cnp-더마앤서-액티브-부스트-pdrn-앰플",
+   "name": "CNP 더마앤서 액티브 부스트 PDRN 앰플",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 16.2513,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4735,
+    9.6078,
+    15.881,
+    16.2513
+   ],
+   "rankTrend": [
+    39,
+    45,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "396acefa-978f-4e4a-a39d-b62031c28e15",
+   "slug": "이니스프리-레티놀-pdrn-스킨부스터-앰플",
+   "name": "이니스프리 레티놀 PDRN 스킨부스터 앰플",
+   "rank": 25,
+   "previousRank": 14,
+   "score": 15.8009,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    22.0547,
+    26.7977,
+    26.7977,
+    15.8009
+   ],
+   "rankTrend": [
+    19,
+    15,
+    14,
+    25
+   ]
+  },
+  {
+   "id": "5aded129-2a81-4f29-926d-81c394abc7cc",
+   "slug": "올리브영",
+   "name": "올리브영",
+   "rank": 26,
+   "previousRank": 21,
+   "score": 15.1883,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3387,
+    23.1236,
+    20.3828,
+    15.1883
+   ],
+   "rankTrend": [
+    18,
+    19,
+    21,
+    26
+   ]
+  },
+  {
+   "id": "b5a31525-377b-4162-9c5d-413a2f2008a2",
+   "slug": "센텔리안24-마데카-멜라캡쳐",
+   "name": "센텔리안24 마데카 멜라캡쳐",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 14.6882,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    13.7319,
+    11.7682,
+    15.643,
+    14.6882
+   ],
+   "rankTrend": [
+    29,
+    36,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "d792a7de-b93e-4875-bfc4-985f545dac28",
+   "slug": "디오디너리-레티놀-0-2-인-스쿠알란",
+   "name": "디오디너리 레티놀 0.2% 인 스쿠알란",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 14.4616,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6855,
+    13.292,
+    14.6728,
+    14.4616
+   ],
+   "rankTrend": [
+    37,
+    29,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "edf71ba0-8bc1-4469-943e-9540c9633a13",
+   "slug": "스킨1004-마다가스카르-센텔라-톤-브라이트닝-캡슐-앰플",
+   "name": "스킨1004 마다가스카르 센텔라 톤 브라이트닝 캡슐 앰플",
+   "rank": 29,
+   "previousRank": 20,
+   "score": 14.2294,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    12.5,
+    20.4794,
+    14.2294
+   ],
+   "rankTrend": [
+    36,
+    33,
+    20,
+    29
+   ]
+  },
+  {
+   "id": "c1234b98-5749-414e-97d9-1d62827eae42",
+   "slug": "리덴스-히알루론-엑토인-세럼",
+   "name": "리덴스 히알루론 엑토인 세럼",
+   "rank": 30,
+   "previousRank": 40,
+   "score": 13.7333,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5465,
+    11.1814,
+    10.0824,
+    13.7333
+   ],
+   "rankTrend": [
+    57,
+    38,
+    40,
+    30
+   ]
+  },
+  {
+   "id": "d79a4271-a44e-4ec8-be85-f55089e13669",
+   "slug": "네뉴-적포도-pdrn-3층-탄력-세럼",
+   "name": "네뉴 적포도 PDRN 3층 탄력 세럼",
+   "rank": 31,
+   "previousRank": 41,
+   "score": 12.7965,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2347,
+    8.5961,
+    9.8316,
+    12.7965
+   ],
+   "rankTrend": [
+    52,
+    48,
+    41,
+    31
+   ]
+  },
+  {
+   "id": "30336e8b-10a6-4981-938a-9c6b9809acdf",
+   "slug": "썸바이미-레티놀-인텐스-리액티베이팅-세럼",
+   "name": "썸바이미 레티놀 인텐스 리액티베이팅 세럼",
+   "rank": 32,
+   "previousRank": 26,
+   "score": 12.5663,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    18.1086,
+    19.8263,
+    16.6551,
+    12.5663
+   ],
+   "rankTrend": [
+    23,
+    22,
+    26,
+    32
+   ]
+  },
+  {
+   "id": "2a57bcd9-b370-4664-a7af-917845a2339b",
+   "slug": "마일드랩-딥-멜라케어",
+   "name": "마일드랩 딥 멜라케어",
+   "rank": 33,
+   "previousRank": 24,
+   "score": 12.3459,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    21.0586,
+    20.8864,
+    18.6332,
+    12.3459
+   ],
+   "rankTrend": [
+    20,
+    21,
+    24,
+    33
+   ]
+  },
+  {
+   "id": "18228508-9f11-46d5-9d85-441ddfc0d4d8",
+   "slug": "아이오페-비타민c-엑스퍼트-25",
+   "name": "아이오페 비타민C 엑스퍼트 25%",
+   "rank": 34,
+   "previousRank": 30,
+   "score": 12.3354,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    5.0596,
+    11.6375,
+    13.8726,
+    12.3354
+   ],
+   "rankTrend": [
+    88,
+    37,
+    30,
+    34
+   ]
+  },
+  {
+   "id": "2ba75e06-b317-4061-9464-35f338d8dabd",
+   "slug": "마일드랩-딥-멜라케어-기미-잡티-미백-색소침착-앰플",
+   "name": "마일드랩 딥 멜라케어 기미 잡티 미백 색소침착 앰플",
+   "rank": 35,
+   "previousRank": 71,
+   "score": 12.2144,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    0.7471,
+    6.2872,
+    6.2872,
+    12.2144
+   ],
+   "rankTrend": [
+    327,
+    72,
+    71,
+    35
+   ]
+  },
+  {
+   "id": "caac6e1e-8480-4494-9f99-e02d37c59532",
+   "slug": "에스트라-아토베리어365-하이드라-인텐시브-앰플",
+   "name": "에스트라 아토베리어365 하이드라 인텐시브 앰플",
+   "rank": 36,
+   "previousRank": 55,
+   "score": 12,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4,
+    8,
+    12
+   ],
+   "rankTrend": [
+    null,
+    123,
+    55,
+    36
+   ]
+  },
+  {
+   "id": "dc90bdcb-510a-497b-8d8c-3d6459fc62fc",
+   "slug": "아벤느-시칼파트-플러스-인텐스-세럼",
+   "name": "아벤느 시칼파트 플러스 인텐스 세럼",
+   "rank": 37,
+   "previousRank": 32,
+   "score": 11.4869,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    12.4435,
+    12.4938,
+    12.8539,
+    11.4869
+   ],
+   "rankTrend": [
+    34,
+    34,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "f559eb65-2550-4806-bf47-96c78151fabe",
+   "slug": "셀퓨전씨-토닝-c-잡티세럼",
+   "name": "셀퓨전씨 토닝 C 잡티세럼",
+   "rank": 38,
+   "previousRank": 31,
+   "score": 11.4092,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    10.8178,
+    13.8425,
+    13.7846,
+    11.4092
+   ],
+   "rankTrend": [
+    41,
+    28,
+    31,
+    38
+   ]
+  },
+  {
+   "id": "3577e69c-8475-43f5-92a5-f20c07c0255c",
+   "slug": "코스알엑스-더-비타민c-13-미백-잡티-세럼",
+   "name": "코스알엑스 더 비타민C 13 미백 잡티 세럼",
+   "rank": 39,
+   "previousRank": 36,
+   "score": 11.3889,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9048,
+    14.6046,
+    11.3889,
+    11.3889
+   ],
+   "rankTrend": [
+    50,
+    27,
+    36,
+    39
+   ]
+  },
+  {
+   "id": "38383ae1-8b76-4a16-a1b5-11d926296315",
+   "slug": "폴라초이스-c15-슈퍼-부스터-앰플",
+   "name": "폴라초이스 C15 슈퍼 부스터 앰플",
+   "rank": 40,
+   "previousRank": 37,
+   "score": 11.0539,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    11.0539,
+    11.0539
+   ],
+   "rankTrend": [
+    75,
+    75,
+    37,
+    40
+   ]
+  },
+  {
+   "id": "7ca89c6f-8e4f-4ca9-955e-2cc93bfbdf93",
+   "slug": "멜로스킨-글루타치온-샷",
+   "name": "멜로스킨 글루타치온 샷",
+   "rank": 41,
+   "previousRank": 34,
+   "score": 10.1939,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    8.1441,
+    8.7545,
+    12.4699,
+    10.1939
+   ],
+   "rankTrend": [
+    53,
+    47,
+    34,
+    41
+   ]
+  },
+  {
+   "id": "a0d033d5-9add-413e-918e-1d1ae6fffb4b",
+   "slug": "어셈블릭-홍조세럼-키트",
+   "name": "어셈블릭 홍조세럼 키트",
+   "rank": 42,
+   "previousRank": 85,
+   "score": 10.1696,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    10.1696
+   ],
+   "rankTrend": [
+    null,
+    null,
+    85,
+    42
+   ]
+  },
+  {
+   "id": "fff6a99e-08d5-4f05-88a8-d737ae5b1109",
+   "slug": "아이오페-레티놀-엑스퍼트-0-1-링클-코렉터",
+   "name": "아이오페 레티놀 엑스퍼트 0.1% 링클 코렉터",
+   "rank": 43,
+   "previousRank": 72,
+   "score": 9.9382,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    null,
+    null,
+    6.2872,
+    9.9382
+   ],
+   "rankTrend": [
+    null,
+    null,
+    72,
+    43
+   ]
+  },
+  {
+   "id": "76853584-8811-45cf-95b9-43944e8cae95",
+   "slug": "에스네이처-아쿠아-스쿠알란-수분-세럼",
+   "name": "에스네이처 아쿠아 스쿠알란 수분 세럼",
+   "rank": 44,
+   "previousRank": 42,
+   "score": 9.6551,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2921,
+    10.6336,
+    9.6551,
+    9.6551
+   ],
+   "rankTrend": [
+    33,
+    39,
+    42,
+    44
+   ]
+  },
+  {
+   "id": "abb7bce3-80e1-44c9-87a3-48fdbae51a0c",
+   "slug": "에포셀-코어3-세럼",
+   "name": "에포셀 코어3 세럼",
+   "rank": 45,
+   "previousRank": 130,
+   "score": 9.6427,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    3.8927,
+    9.6427
+   ],
+   "rankTrend": [
+    null,
+    126,
+    130,
+    45
+   ]
+  },
+  {
+   "id": "72435624-2946-42fd-8301-b507280e04e6",
+   "slug": "낫투머치-세라마이드-세럼",
+   "name": "낫투머치 세라마이드 세럼",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 9.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.75,
+    9.5,
+    9.5
+   ],
+   "rankTrend": [
+    null,
+    107,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "4e45d75b-c3bb-44b5-9ad2-e70f1c43ee1e",
+   "slug": "닥터지-블랙스네일-레티놀-앰플",
+   "name": "닥터지 블랙스네일 레티놀 앰플",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 9.3924,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.846,
+    12.2382,
+    9.5669,
+    9.3924
+   ],
+   "rankTrend": [
+    47,
+    35,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "7540475f-4cdd-4717-b168-e3e026be5c69",
+   "slug": "이즈앤트리-초저분자-히아루론산-세럼-50ml",
+   "name": "이즈앤트리 초저분자 히아루론산 세럼 50ml",
+   "rank": 48,
+   "previousRank": 243,
+   "score": 9.1777,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.4044,
+    1.4044,
+    1.4044,
+    9.1777
+   ],
+   "rankTrend": [
+    255,
+    252,
+    243,
+    48
+   ]
+  },
+  {
+   "id": "10fa0edb-5309-4439-b7dc-d7849675532f",
+   "slug": "에스트라-아토베리어365-하이드로-에센스",
+   "name": "에스트라 아토베리어365 하이드로 에센스",
+   "rank": 49,
+   "previousRank": 69,
+   "score": 9.0351,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.5232,
+    6.3271,
+    6.3271,
+    9.0351
+   ],
+   "rankTrend": [
+    240,
+    70,
+    69,
+    49
+   ]
+  },
+  {
+   "id": "877abcda-0fb3-42f0-92d1-e8ac74dfbb04",
+   "slug": "뷰레이미-나이아신아마이드-앰플",
+   "name": "뷰레이미 나이아신아마이드 앰플",
+   "rank": 50,
+   "previousRank": 50,
+   "score": 8.9427,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3646,
+    5.2918,
+    8.9427,
+    8.9427
+   ],
+   "rankTrend": [
+    208,
+    96,
+    50,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "4242ce07-b3ff-42cb-9df6-2e71307dad0b",
+   "slug": "원할머니-보쌈족발",
+   "name": "원할머니 보쌈족발",
+   "rank": 21,
+   "previousRank": 18,
+   "score": 42.6692,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    51.264,
+    52.5332,
+    49.6008,
+    42.6692
+   ],
+   "rankTrend": [
+    15,
+    14,
+    18,
+    21
+   ]
+  },
+  {
+   "id": "b802303f-8c4c-4e6d-8143-8b5f95fe7423",
+   "slug": "롯데리아",
+   "name": "롯데리아",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 37.3097,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    44.8372,
+    45.6479,
+    37.4606,
+    37.3097
+   ],
+   "rankTrend": [
+    21,
+    21,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "2afacffa-9383-4c06-b220-71bc4ff75b56",
+   "slug": "60계치킨",
+   "name": "60계치킨",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 37.2185,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.0393,
+    31.006,
+    34.5918,
+    37.2185
+   ],
+   "rankTrend": [
+    25,
+    27,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "8b131d61-fa1b-4319-b053-42b0c4adfae4",
+   "slug": "한솥도시락",
+   "name": "한솥도시락",
+   "rank": 24,
+   "previousRank": 31,
+   "score": 35.4637,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9377,
+    21.9396,
+    30.5823,
+    35.4637
+   ],
+   "rankTrend": [
+    42,
+    42,
+    31,
+    24
+   ]
+  },
+  {
+   "id": "7b6dce0d-a3db-4909-b70a-f2b05263c362",
+   "slug": "더맛있는족발보쌈",
+   "name": "더맛있는족발보쌈",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 33.1954,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.1209,
+    32.2504,
+    34.4013,
+    33.1954
+   ],
+   "rankTrend": [
+    33,
+    25,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "3054322e-8a10-44dc-8fc1-47c33953203b",
+   "slug": "노랑통닭",
+   "name": "노랑통닭",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 33.0982,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.472,
+    34.8753,
+    33.9567,
+    33.0982
+   ],
+   "rankTrend": [
+    27,
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "1994981a-be57-4eaf-8d62-6b36b153e263",
+   "slug": "라홍방마라탕",
+   "name": "라홍방마라탕",
+   "rank": 27,
+   "previousRank": 26,
+   "score": 32.6488,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.1815,
+    27.9197,
+    32.9176,
+    32.6488
+   ],
+   "rankTrend": [
+    32,
+    35,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "05fae5bb-79a2-4cdd-84f1-59411c023de5",
+   "slug": "피자헛",
+   "name": "피자헛",
+   "rank": 28,
+   "previousRank": 32,
+   "score": 32.594,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.515,
+    29.2239,
+    30.0573,
+    32.594
+   ],
+   "rankTrend": [
+    36,
+    33,
+    32,
+    28
+   ]
+  },
+  {
+   "id": "ecda6cdd-fc92-4281-9ef4-c7002b252541",
+   "slug": "마라공방",
+   "name": "마라공방",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 31.4778,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.4842,
+    30.1925,
+    31.177,
+    31.4778
+   ],
+   "rankTrend": [
+    31,
+    30,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "f0cb6089-9e5b-43d2-ad77-3ad00231fb1f",
+   "slug": "슬로우캘리",
+   "name": "슬로우캘리",
+   "rank": 30,
+   "previousRank": 35,
+   "score": 31.412,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    24.7913,
+    18.9575,
+    29.1629,
+    31.412
+   ],
+   "rankTrend": [
+    38,
+    50,
+    35,
+    30
+   ]
+  },
+  {
+   "id": "5f9df11a-ad4d-4b5e-864b-d78206c3f39c",
+   "slug": "춘리마라탕",
+   "name": "춘리마라탕",
+   "rank": 31,
+   "previousRank": 34,
+   "score": 31.3102,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5139,
+    25.054,
+    29.811,
+    31.3102
+   ],
+   "rankTrend": [
+    40,
+    39,
+    34,
+    31
+   ]
+  },
+  {
+   "id": "74cf1a47-6ab0-4fba-9ece-8bef2d4b89eb",
+   "slug": "족발야시장",
+   "name": "족발야시장",
+   "rank": 32,
+   "previousRank": 39,
+   "score": 31.1748,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.0851,
+    28.6645,
+    27.5755,
+    31.1748
+   ],
+   "rankTrend": [
+    34,
+    34,
+    39,
+    32
+   ]
+  },
+  {
+   "id": "d3d1463c-ca46-44d3-ae73-8f0ccd1d8f47",
+   "slug": "포케올데이",
+   "name": "포케올데이",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 31.0114,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    38.818,
+    36.1042,
+    30.0393,
+    31.0114
+   ],
+   "rankTrend": [
+    23,
+    23,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "2c441e63-29f9-4098-ad0e-30a228c02e07",
+   "slug": "컴포즈커피",
+   "name": "컴포즈커피",
+   "rank": 34,
+   "previousRank": 42,
+   "score": 30.3975,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    21.5473,
+    20.9417,
+    26.2464,
+    30.3975
+   ],
+   "rankTrend": [
+    46,
+    45,
+    42,
+    34
+   ]
+  },
+  {
+   "id": "5580dcc7-89b3-4b80-bc3b-418882a47c9d",
+   "slug": "소림마라",
+   "name": "소림마라",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 29.5035,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.7486,
+    30.6881,
+    28.7162,
+    29.5035
+   ],
+   "rankTrend": [
+    29,
+    28,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "1d835ccb-5c3f-40a2-93ec-85802531aacb",
+   "slug": "우리할매떡볶이",
+   "name": "우리할매떡볶이",
+   "rank": 36,
+   "previousRank": 29,
+   "score": 29.4907,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.8441,
+    30.6701,
+    31.4614,
+    29.4907
+   ],
+   "rankTrend": [
+    28,
+    29,
+    29,
+    36
+   ]
+  },
+  {
+   "id": "5d39011a-7d9e-4a52-b391-bb73ad1d2aba",
+   "slug": "배떡",
+   "name": "배떡",
+   "rank": 37,
+   "previousRank": 43,
+   "score": 29.2529,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7045,
+    24.5242,
+    24.8541,
+    29.2529
+   ],
+   "rankTrend": [
+    50,
+    40,
+    43,
+    37
+   ]
+  },
+  {
+   "id": "bcdfbd35-b18b-4f73-b89c-2fffd7592d0a",
+   "slug": "두끼",
+   "name": "두끼",
+   "rank": 38,
+   "previousRank": 27,
+   "score": 29.0738,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.35,
+    30.0063,
+    32.8979,
+    29.0738
+   ],
+   "rankTrend": [
+    24,
+    31,
+    27,
+    38
+   ]
+  },
+  {
+   "id": "cb27d1d1-c850-4a28-b7e8-c0f81f475046",
+   "slug": "페리카나",
+   "name": "페리카나",
+   "rank": 39,
+   "previousRank": 28,
+   "score": 28.5029,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.9785,
+    30.0058,
+    32.1584,
+    28.5029
+   ],
+   "rankTrend": [
+    35,
+    32,
+    28,
+    39
+   ]
+  },
+  {
+   "id": "ca7838ba-c3bf-4af7-9f27-4670d8b839d9",
+   "slug": "프레퍼스-다이어트-푸드",
+   "name": "프레퍼스 다이어트 푸드",
+   "rank": 40,
+   "previousRank": 36,
+   "score": 27.4602,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9551,
+    27.6478,
+    28.8325,
+    27.4602
+   ],
+   "rankTrend": [
+    41,
+    36,
+    36,
+    40
+   ]
+  },
+  {
+   "id": "637c108c-e84a-4647-be8f-f06d3712ac67",
+   "slug": "청년피자",
+   "name": "청년피자",
+   "rank": 41,
+   "previousRank": 49,
+   "score": 26.7476,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6465,
+    20.0099,
+    19.3649,
+    26.7476
+   ],
+   "rankTrend": [
+    39,
+    49,
+    49,
+    41
+   ]
+  },
+  {
+   "id": "175fb18e-870f-42f2-aef2-c0d34b9f8221",
+   "slug": "가마치통닭",
+   "name": "가마치통닭",
+   "rank": 42,
+   "previousRank": 37,
+   "score": 26.2,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.6982,
+    32.0868,
+    28.772,
+    26.2
+   ],
+   "rankTrend": [
+    30,
+    26,
+    37,
+    42
+   ]
+  },
+  {
+   "id": "314eb8fe-06f5-4b99-98e7-aeab37e4d3c2",
+   "slug": "반올림피자",
+   "name": "반올림피자",
+   "rank": 43,
+   "previousRank": 46,
+   "score": 26.1268,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.6615,
+    20.3351,
+    20.6935,
+    26.1268
+   ],
+   "rankTrend": [
+    45,
+    47,
+    46,
+    43
+   ]
+  },
+  {
+   "id": "fc549cbe-9d73-45d5-a0db-deb6b98c9f0f",
+   "slug": "귀한족발",
+   "name": "귀한족발",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 24.0416,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.1089,
+    24.3155,
+    22.1184,
+    24.0416
+   ],
+   "rankTrend": [
+    26,
+    41,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "92a75812-70e8-44e4-982b-f501a50105ff",
+   "slug": "네네치킨",
+   "name": "네네치킨",
+   "rank": 45,
+   "previousRank": 41,
+   "score": 23.778,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    26.3367,
+    26.3897,
+    26.2974,
+    23.778
+   ],
+   "rankTrend": [
+    37,
+    38,
+    41,
+    45
+   ]
+  },
+  {
+   "id": "fec3589b-7711-4461-b54b-4835dea836df",
+   "slug": "노모어피자",
+   "name": "노모어피자",
+   "rank": 46,
+   "previousRank": 50,
+   "score": 22.6222,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    15.2104,
+    16.2754,
+    19.2512,
+    22.6222
+   ],
+   "rankTrend": [
+    58,
+    54,
+    50,
+    46
+   ]
+  },
+  {
+   "id": "829cbb43-cf2c-4343-af10-5dcfb10cc7b9",
+   "slug": "파이브가이즈",
+   "name": "파이브가이즈",
+   "rank": 47,
+   "previousRank": 51,
+   "score": 21.3774,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.4115,
+    20.2758,
+    18.6183,
+    21.3774
+   ],
+   "rankTrend": [
+    44,
+    48,
+    51,
+    47
+   ]
+  },
+  {
+   "id": "15fca835-60b6-41ee-92e2-9b883890f1f5",
+   "slug": "샐러리아",
+   "name": "샐러리아",
+   "rank": 48,
+   "previousRank": 53,
+   "score": 20.7092,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4291,
+    20.6605,
+    18.2712,
+    20.7092
+   ],
+   "rankTrend": [
+    61,
+    46,
+    53,
+    48
+   ]
+  },
+  {
+   "id": "19437e4c-5cc3-4b6c-b24d-43be14340495",
+   "slug": "자담치킨",
+   "name": "자담치킨",
+   "rank": 49,
+   "previousRank": 48,
+   "score": 20.3623,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    13.2185,
+    13.1132,
+    19.9329,
+    20.3623
+   ],
+   "rankTrend": [
+    63,
+    64,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "1aff3fba-7306-40b6-83fb-532720e6b455",
+   "slug": "도미노-피자-프랜차이즈",
+   "name": "도미노 (피자 프랜차이즈)",
+   "rank": 50,
+   "previousRank": 40,
+   "score": 19.7998,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2367,
+    27.3995,
+    27.3995,
+    19.7998
+   ],
+   "rankTrend": [
+    48,
+    37,
+    40,
+    50
+   ]
   }
  ],
  "responses": {

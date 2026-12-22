@@ -599,6 +599,876 @@
     39,
     20
    ]
+  },
+  {
+   "id": "73bf3442-db23-4d60-8d50-c2ac166716ef",
+   "slug": "포천-대회산-캠핑장",
+   "name": "포천 대회산 캠핑장",
+   "rank": 21,
+   "previousRank": 11,
+   "score": 21.5907,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    25.4205,
+    32.4387,
+    25.8643,
+    21.5907
+   ],
+   "rankTrend": [
+    11,
+    7,
+    11,
+    21
+   ]
+  },
+  {
+   "id": "815938f4-25f2-4b31-8d27-d66c08a1e4d8",
+   "slug": "개똥이네애견캠핑장",
+   "name": "개똥이네애견캠핑장",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 20.5225,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6064,
+    22.0979,
+    19.0193,
+    20.5225
+   ],
+   "rankTrend": [
+    17,
+    17,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "1dd0f0da-7c35-4d21-84c7-542091349e00",
+   "slug": "가평-너의-아지트가-되어줄게",
+   "name": "가평 너의 아지트가 되어줄게",
+   "rank": 23,
+   "previousRank": 15,
+   "score": 20.4837,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1487,
+    17.5295,
+    23.2795,
+    20.4837
+   ],
+   "rankTrend": [
+    48,
+    25,
+    15,
+    23
+   ]
+  },
+  {
+   "id": "d13dcf62-6e3b-4367-bfa8-b150a2181770",
+   "slug": "신불산베이스캠프",
+   "name": "신불산베이스캠프",
+   "rank": 24,
+   "previousRank": 63,
+   "score": 19.4121,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5541,
+    11.071,
+    11.3745,
+    19.4121
+   ],
+   "rankTrend": [
+    128,
+    60,
+    63,
+    24
+   ]
+  },
+  {
+   "id": "e2d6d6d3-3db6-4b8e-847e-d7456d6d1e24",
+   "slug": "월악산-닷돈재-야영장",
+   "name": "월악산 닷돈재 야영장",
+   "rank": 25,
+   "previousRank": 18,
+   "score": 19.365,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1178,
+    19.365,
+    19.365,
+    19.365
+   ],
+   "rankTrend": [
+    27,
+    20,
+    18,
+    25
+   ]
+  },
+  {
+   "id": "67951565-a258-4c69-81af-753b292d279a",
+   "slug": "소금강",
+   "name": "소금강",
+   "rank": 26,
+   "previousRank": 29,
+   "score": 18.8796,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.323,
+    16.9959,
+    16.9959,
+    18.8796
+   ],
+   "rankTrend": [
+    29,
+    28,
+    29,
+    26
+   ]
+  },
+  {
+   "id": "8f1c03a8-68d3-4daf-a4cc-eaeea98a372e",
+   "slug": "지리산-달궁1-야영장",
+   "name": "지리산 달궁1 야영장",
+   "rank": 27,
+   "previousRank": 48,
+   "score": 18.0835,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3264,
+    11.9556,
+    13.2797,
+    18.0835
+   ],
+   "rankTrend": [
+    63,
+    58,
+    48,
+    27
+   ]
+  },
+  {
+   "id": "d9bd1c01-7cea-42a1-aa31-8014de9eae02",
+   "slug": "태안해안-몽산포-야영장",
+   "name": "태안해안 몽산포 야영장",
+   "rank": 28,
+   "previousRank": 40,
+   "score": 17.9927,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.978,
+    14.0094,
+    14.3426,
+    17.9927
+   ],
+   "rankTrend": [
+    56,
+    42,
+    40,
+    28
+   ]
+  },
+  {
+   "id": "8b43fb03-84bb-4bae-b871-bce359fe5c46",
+   "slug": "나조스트-캠핑장",
+   "name": "나조스트 캠핑장",
+   "rank": 29,
+   "previousRank": 24,
+   "score": 17.6901,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.774,
+    10.3264,
+    17.6901,
+    17.6901
+   ],
+   "rankTrend": [
+    70,
+    66,
+    24,
+    29
+   ]
+  },
+  {
+   "id": "86065123-0d8c-41aa-bdf5-f1408d119309",
+   "slug": "코코비발디글램핑-카라반",
+   "name": "코코비발디글램핑 카라반",
+   "rank": 30,
+   "previousRank": 46,
+   "score": 17.3416,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    3.5542,
+    8.8363,
+    13.4489,
+    17.3416
+   ],
+   "rankTrend": [
+    240,
+    91,
+    46,
+    30
+   ]
+  },
+  {
+   "id": "5d43f39d-e546-4523-9121-916098196594",
+   "slug": "서정캠프카라반",
+   "name": "서정캠프카라반",
+   "rank": 31,
+   "previousRank": 60,
+   "score": 17.25,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    11.5,
+    11.5,
+    17.25
+   ],
+   "rankTrend": [
+    162,
+    59,
+    60,
+    31
+   ]
+  },
+  {
+   "id": "a3ada4c7-836b-4aba-aae2-bd283fd0e31f",
+   "slug": "가화2372-카라반글램핑",
+   "name": "가화2372 카라반글램핑",
+   "rank": 32,
+   "previousRank": 41,
+   "score": 17.1514,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.22,
+    10.1931,
+    14.0858,
+    17.1514
+   ],
+   "rankTrend": [
+    164,
+    69,
+    41,
+    32
+   ]
+  },
+  {
+   "id": "42abce70-40ce-4aa9-a1d0-c8144e1d1a31",
+   "slug": "가평-새연-카라반-글램핑",
+   "name": "가평 새연 카라반 글램핑",
+   "rank": 33,
+   "previousRank": 13,
+   "score": 16.8245,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8896,
+    14.2902,
+    24.0402,
+    16.8245
+   ],
+   "rankTrend": [
+    58,
+    39,
+    13,
+    33
+   ]
+  },
+  {
+   "id": "93d757a1-13cd-44db-9fb9-d979a728d22b",
+   "slug": "동해-추암오토캠핑장",
+   "name": "동해 추암오토캠핑장",
+   "rank": 34,
+   "previousRank": 17,
+   "score": 16.603,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.8149,
+    18.5541,
+    20.6477,
+    16.603
+   ],
+   "rankTrend": [
+    8,
+    21,
+    17,
+    34
+   ]
+  },
+  {
+   "id": "4a25242c-84eb-4cfc-93b0-1d3c1314a288",
+   "slug": "덕유산-덕유대3-야영장",
+   "name": "덕유산 덕유대3 야영장",
+   "rank": 35,
+   "previousRank": 55,
+   "score": 16.1629,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2572,
+    8.716,
+    11.9317,
+    16.1629
+   ],
+   "rankTrend": [
+    103,
+    93,
+    55,
+    35
+   ]
+  },
+  {
+   "id": "3c34f1ef-53b5-4e6c-bdc9-7f79408ca1b2",
+   "slug": "인제-미산분교-캠핑장",
+   "name": "인제 미산분교 캠핑장",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 16.0891,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    22.3391,
+    16.0891,
+    16.0891
+   ],
+   "rankTrend": [
+    55,
+    15,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "8b8b7e66-294d-4aec-ac67-78d212322b30",
+   "slug": "포천-캠프오후4시",
+   "name": "포천 캠프오후4시",
+   "rank": 37,
+   "previousRank": 19,
+   "score": 16.0723,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6201,
+    21.9102,
+    19.1143,
+    16.0723
+   ],
+   "rankTrend": [
+    18,
+    18,
+    19,
+    37
+   ]
+  },
+  {
+   "id": "af047fd1-601d-4ec7-9d18-b4e59b3706ec",
+   "slug": "내장산-내장호야영장",
+   "name": "내장산 내장호야영장",
+   "rank": 38,
+   "previousRank": 20,
+   "score": 16.0155,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7002,
+    12.7047,
+    19.0281,
+    16.0155
+   ],
+   "rankTrend": [
+    72,
+    50,
+    20,
+    38
+   ]
+  },
+  {
+   "id": "e9860684-1206-49b9-9b2e-fe0157adac21",
+   "slug": "가평-선택적고립",
+   "name": "가평 선택적고립",
+   "rank": 39,
+   "previousRank": 61,
+   "score": 15.9196,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    11.5,
+    15.9196
+   ],
+   "rankTrend": [
+    null,
+    158,
+    61,
+    39
+   ]
+  },
+  {
+   "id": "c94eabb4-02d2-4637-8d3b-e8f552b1f42b",
+   "slug": "양주르",
+   "name": "양주르",
+   "rank": 40,
+   "previousRank": 44,
+   "score": 15.5712,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.162,
+    15.6362,
+    13.4753,
+    15.5712
+   ],
+   "rankTrend": [
+    25,
+    34,
+    44,
+    40
+   ]
+  },
+  {
+   "id": "5f60d18d-2de3-4193-b876-4571189407f3",
+   "slug": "여주-두리-캠핑장",
+   "name": "여주 두리 캠핑장",
+   "rank": 41,
+   "previousRank": 56,
+   "score": 14.6226,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9412,
+    9.031,
+    11.8268,
+    14.6226
+   ],
+   "rankTrend": [
+    68,
+    84,
+    56,
+    41
+   ]
+  },
+  {
+   "id": "5cf04831-8329-4d12-bd82-68a18931ee70",
+   "slug": "제천-캠핑랜드",
+   "name": "제천 캠핑랜드",
+   "rank": 42,
+   "previousRank": 28,
+   "score": 14.5071,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.0678,
+    12.3933,
+    17.0038,
+    14.5071
+   ],
+   "rankTrend": [
+    78,
+    53,
+    28,
+    42
+   ]
+  },
+  {
+   "id": "10af1b86-be73-4ad6-a7a2-d44de25e41b7",
+   "slug": "노마드-글램핑",
+   "name": "노마드 글램핑",
+   "rank": 43,
+   "previousRank": 37,
+   "score": 14.401,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8865,
+    12.6479,
+    14.8979,
+    14.401
+   ],
+   "rankTrend": [
+    110,
+    51,
+    37,
+    43
+   ]
+  },
+  {
+   "id": "c5c7c727-c416-43fc-b529-6d1c297cb729",
+   "slug": "대부도-글램탑-럭셔리-글램핑-키즈-수영장-캠핑장",
+   "name": "대부도 글램탑 럭셔리 글램핑 & 키즈 수영장 캠핑장",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 14.25,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    10.7654,
+    13.5154,
+    13.5154,
+    14.25
+   ],
+   "rankTrend": [
+    71,
+    48,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "83117630-fcbc-45f0-b5ce-f02a7fcb5e96",
+   "slug": "양주잼잼-글램핑-카라반",
+   "name": "양주잼잼 글램핑&카라반",
+   "rank": 45,
+   "previousRank": 50,
+   "score": 14.0936,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    3.3071,
+    4.8635,
+    12.5179,
+    14.0936
+   ],
+   "rankTrend": [
+    265,
+    176,
+    50,
+    45
+   ]
+  },
+  {
+   "id": "3172f4cf-1089-4f51-b079-e6de63a2cf1d",
+   "slug": "덕유산-덕유대-야영장",
+   "name": "덕유산 덕유대 야영장",
+   "rank": 46,
+   "previousRank": 57,
+   "score": 13.9852,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.436,
+    21.2914,
+    11.7357,
+    13.9852
+   ],
+   "rankTrend": [
+    38,
+    19,
+    57,
+    46
+   ]
+  },
+  {
+   "id": "dd5c8746-771c-440d-a97b-3f241ebdd2c0",
+   "slug": "가평-캠플레이",
+   "name": "가평 캠플레이",
+   "rank": 47,
+   "previousRank": 26,
+   "score": 13.7999,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1357,
+    13.5334,
+    17.1843,
+    13.7999
+   ],
+   "rankTrend": [
+    26,
+    47,
+    26,
+    47
+   ]
+  },
+  {
+   "id": "6584c4f5-c4a5-4425-9202-8682a527876d",
+   "slug": "가평-펫트리-캠핑파크",
+   "name": "가평 펫트리 캠핑파크",
+   "rank": 48,
+   "previousRank": 32,
+   "score": 13.151,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.2265,
+    15.0168,
+    16.1159,
+    13.151
+   ],
+   "rankTrend": [
+    39,
+    36,
+    32,
+    48
+   ]
+  },
+  {
+   "id": "92b417f6-6775-4f1e-b737-0dba4241add9",
+   "slug": "월악산-덕주-야영장",
+   "name": "월악산 덕주 야영장",
+   "rank": 49,
+   "previousRank": 74,
+   "score": 12.7895,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0929,
+    10.6626,
+    10.1182,
+    12.7895
+   ],
+   "rankTrend": [
+    141,
+    63,
+    74,
+    49
+   ]
+  },
+  {
+   "id": "850288e0-4837-47ec-aff8-731a22921d2d",
+   "slug": "홍천-비발디카라반캠프",
+   "name": "홍천 비발디카라반캠프",
+   "rank": 50,
+   "previousRank": 78,
+   "score": 12.4045,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5071,
+    7.5533,
+    9.8801,
+    12.4045
+   ],
+   "rankTrend": [
+    190,
+    110,
+    78,
+    50
+   ]
   }
  ],
  "responses": {

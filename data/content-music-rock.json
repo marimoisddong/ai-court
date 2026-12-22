@@ -1,0 +1,1612 @@
+{
+ "key": "content-music-rock",
+ "name": "록 및 얼터너티브 아티스트",
+ "group": "음악 아티스트",
+ "root": "인물",
+ "question": "가장 영향력 있는 얼터너티브 아티스트는?",
+ "questionSlug": "alternative-artists-influential-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "ba3b9e09-2b13-4550-a64a-7349bbbbcc71",
+   "slug": "the-beatles-2",
+   "name": "The Beatles",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 172.0793,
+   "mentionRate": 0.3917,
+   "byModel": {
+    "chatgpt": 0.4,
+    "naver_briefing": 0.3,
+    "claude": 0.4,
+    "gemini": 0.4,
+    "google_aio": 0.35,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    164.7945,
+    164.2072,
+    168.9366,
+    172.0793
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "e4b64ba6-e965-4d44-82e1-998d08b7ce7b",
+   "slug": "nirvana-2",
+   "name": "Nirvana",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 144.8108,
+   "mentionRate": 0.3917,
+   "byModel": {
+    "chatgpt": 0.4,
+    "naver_briefing": 0.4,
+    "claude": 0.4,
+    "gemini": 0.5,
+    "google_aio": 0.25,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    134.4088,
+    130.644,
+    146.376,
+    144.8108
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "aa6e5dd8-7786-4ac9-9412-5d101b97f7d1",
+   "slug": "퀸",
+   "name": "퀸",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 113.2425,
+   "mentionRate": 0.325,
+   "byModel": {
+    "chatgpt": 0.3,
+    "naver_briefing": 0.05,
+    "claude": 0.4,
+    "gemini": 0.4,
+    "google_aio": 0.4,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    113.8926,
+    107.977,
+    110.3987,
+    113.2425
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "bc3d97ad-f65b-4cb0-9fda-9a30f580a815",
+   "slug": "레드-제플린",
+   "name": "레드 제플린",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 100.2532,
+   "mentionRate": 0.3,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.3,
+    "claude": 0.35,
+    "gemini": 0.3,
+    "google_aio": 0.35,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    95.3492,
+    87.9641,
+    94.8563,
+    100.2532
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "fc0a72fe-bd5f-4edc-891f-0dfcad113994",
+   "slug": "radiohead-2",
+   "name": "Radiohead",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 97.2323,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.45,
+    "claude": 0.3,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.4
+   },
+   "trend": [
+    80.4309,
+    92.5959,
+    95.0793,
+    97.2323
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "effc2792-d124-48d6-99a2-6a53e5daef24",
+   "slug": "silica-gel-2",
+   "name": "Silica Gel",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 86.3828,
+   "mentionRate": 0.2333,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.55,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.3,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    61.7555,
+    68.0546,
+    76.0666,
+    86.3828
+   ],
+   "rankTrend": [
+    12,
+    9,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "da2bac2a-18c8-477b-b029-31cd4bcdaf3b",
+   "slug": "산울림",
+   "name": "산울림",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 83.6963,
+   "mentionRate": 0.1833,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.25,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    75.9845,
+    77.3121,
+    75.4052,
+    83.6963
+   ],
+   "rankTrend": [
+    6,
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "57a3faa8-35ec-4350-b31c-0852d0828261",
+   "slug": "들국화",
+   "name": "들국화",
+   "rank": 8,
+   "previousRank": 10,
+   "score": 71.4448,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    67.089,
+    68.0744,
+    66.2191,
+    71.4448
+   ],
+   "rankTrend": [
+    8,
+    8,
+    10,
+    8
+   ]
+  },
+  {
+   "id": "8f440957-a6c4-4c62-847e-32d213d3d0d0",
+   "slug": "the-rolling-stones-2",
+   "name": "The Rolling Stones",
+   "rank": 9,
+   "previousRank": 8,
+   "score": 70.1684,
+   "mentionRate": 0.2,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.25,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    67.4194,
+    70.0996,
+    69.4225,
+    70.1684
+   ],
+   "rankTrend": [
+    7,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "35479b9e-303a-4115-91ea-05ddc09d2f46",
+   "slug": "boohwal-rock-band",
+   "name": "Boohwal",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 65.6601,
+   "mentionRate": 0.2,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.25,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    63.7711,
+    65.9562,
+    66.8599,
+    65.6601
+   ],
+   "rankTrend": [
+    10,
+    10,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "98ea43c1-ae5d-4f69-9bc3-e59fca21e886",
+   "slug": "시나위",
+   "name": "시나위",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 65.5785,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.2,
+    "claude": 0.25,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    61.7796,
+    63.1967,
+    64.5893,
+    65.5785
+   ],
+   "rankTrend": [
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "58374609-6d44-4316-b030-6c940e4d8fb8",
+   "slug": "자우림",
+   "name": "자우림",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 51.5743,
+   "mentionRate": 0.175,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0.15,
+    "claude": 0.35,
+    "gemini": 0.1,
+    "google_aio": 0.2,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    65.101,
+    56.2377,
+    52.1319,
+    51.5743
+   ],
+   "rankTrend": [
+    9,
+    12,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "4a83648c-5d8b-425b-80fc-839bcbc47682",
+   "slug": "크라잉넛",
+   "name": "크라잉넛",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 50.5415,
+   "mentionRate": 0.1917,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.15,
+    "claude": 0.4,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    47.7918,
+    53.8759,
+    53.8063,
+    50.5415
+   ],
+   "rankTrend": [
+    14,
+    13,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "1b040338-4173-4fc1-aa93-936774aae4b1",
+   "slug": "터치드",
+   "name": "터치드",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 44.9382,
+   "mentionRate": 0.1417,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    45.3971,
+    40.2308,
+    46.8806,
+    44.9382
+   ],
+   "rankTrend": [
+    15,
+    16,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "a9b491af-7bf8-428b-bc21-0d3c9937818c",
+   "slug": "pink-floyd-2",
+   "name": "Pink Floyd",
+   "rank": 15,
+   "previousRank": 17,
+   "score": 41.4708,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.25,
+    "gemini": 0.2,
+    "google_aio": 0.25,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    39.0696,
+    34.6475,
+    38.9494,
+    41.4708
+   ],
+   "rankTrend": [
+    19,
+    20,
+    17,
+    15
+   ]
+  },
+  {
+   "id": "0964435a-5feb-4cf2-b3a5-033d0b413e5e",
+   "slug": "r-e-m-2",
+   "name": "R.E.M.",
+   "rank": 16,
+   "previousRank": 14,
+   "score": 41.0021,
+   "mentionRate": 0.1417,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    49.6627,
+    49.5355,
+    48.5771,
+    41.0021
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    16
+   ]
+  },
+  {
+   "id": "9bba367c-846d-4cca-9924-69da27151b5a",
+   "slug": "오아시스-밴드",
+   "name": "오아시스 (밴드)",
+   "rank": 17,
+   "previousRank": 21,
+   "score": 40.1162,
+   "mentionRate": 0.1333,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    33.6714,
+    31.9534,
+    33.3614,
+    40.1162
+   ],
+   "rankTrend": [
+    21,
+    23,
+    21,
+    17
+   ]
+  },
+  {
+   "id": "1d02b138-0f7a-4351-af68-f089131c09a4",
+   "slug": "데이식스",
+   "name": "데이식스",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 38.9523,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.3,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.15,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    42.2937,
+    44.7546,
+    41.2159,
+    38.9523
+   ],
+   "rankTrend": [
+    17,
+    15,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "6c80c00b-857c-4061-9751-f2359273972c",
+   "slug": "yb",
+   "name": "YB",
+   "rank": 19,
+   "previousRank": 18,
+   "score": 38.6138,
+   "mentionRate": 0.1583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0.1,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    28.3734,
+    34.2387,
+    38.4101,
+    38.6138
+   ],
+   "rankTrend": [
+    26,
+    21,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "b738045a-ca3f-42f3-8aa5-663a3e63fa7f",
+   "slug": "wave-to-earth",
+   "name": "wave to earth",
+   "rank": 20,
+   "previousRank": 19,
+   "score": 36.2364,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.7103,
+    37.4915,
+    37.6714,
+    36.2364
+   ],
+   "rankTrend": [
+    25,
+    19,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "b01ee413-a1c4-461a-bd2d-c407a3706c33",
+   "slug": "루시",
+   "name": "루시",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 36.0058,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.15,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    42.4029,
+    33.5215,
+    28.7076,
+    36.0058
+   ],
+   "rankTrend": [
+    16,
+    22,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "d291caac-c2b6-4931-b4c3-032f42374c0b",
+   "slug": "jannabi",
+   "name": "Jannabi",
+   "rank": 22,
+   "previousRank": 25,
+   "score": 33.0219,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.2,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.2,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    14.5556,
+    22.7318,
+    27.959,
+    33.0219
+   ],
+   "rankTrend": [
+    47,
+    29,
+    25,
+    22
+   ]
+  },
+  {
+   "id": "e3d7f8a1-33d8-41cb-9ef7-a0310f798408",
+   "slug": "deli-spice-rock-band",
+   "name": "Deli Spice",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 31.2521,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    15.4782,
+    17.2431,
+    25.079,
+    31.2521
+   ],
+   "rankTrend": [
+    43,
+    43,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "cd1731a5-ec8d-4e68-83cf-c394bb611bb4",
+   "slug": "pixies-2",
+   "name": "Pixies",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 29.4909,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.3654,
+    28.1723,
+    27.7203,
+    29.4909
+   ],
+   "rankTrend": [
+    27,
+    26,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "e75f8bc6-152a-4da3-9e0f-c7c53f7c5602",
+   "slug": "green-day-2",
+   "name": "Green Day",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 28.1183,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    40.6952,
+    39.0151,
+    33.585,
+    28.1183
+   ],
+   "rankTrend": [
+    18,
+    17,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "84f47207-7202-4cca-b19e-5a0ae75137e6",
+   "slug": "nell",
+   "name": "Nell",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 27.6008,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.3,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.533,
+    30.9375,
+    27.355,
+    27.6008
+   ],
+   "rankTrend": [
+    22,
+    24,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "88943b57-7ee4-4f6d-83b4-a12ce99e9e8f",
+   "slug": "coldplay-2",
+   "name": "Coldplay",
+   "rank": 27,
+   "previousRank": 24,
+   "score": 25.6522,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    29.8813,
+    30.0691,
+    28.6126,
+    25.6522
+   ],
+   "rankTrend": [
+    24,
+    25,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "dcfc74eb-469b-4830-a2fd-5e784125f13e",
+   "slug": "n-ex-t",
+   "name": "N.EX.T",
+   "rank": 28,
+   "previousRank": 33,
+   "score": 24.6554,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.7451,
+    25.512,
+    23.4355,
+    24.6554
+   ],
+   "rankTrend": [
+    23,
+    27,
+    33,
+    28
+   ]
+  },
+  {
+   "id": "29a447f4-c309-43fc-86f7-0225847a7a7d",
+   "slug": "foo-fighters-2",
+   "name": "Foo Fighters",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 23.4907,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8571,
+    22.4833,
+    24.7666,
+    23.4907
+   ],
+   "rankTrend": [
+    33,
+    31,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "c279a867-c652-4adb-9d42-e046d3bc57fc",
+   "slug": "sonic-youth-2",
+   "name": "Sonic Youth",
+   "rank": 30,
+   "previousRank": 32,
+   "score": 23.3188,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9179,
+    20.4901,
+    24.0749,
+    23.3188
+   ],
+   "rankTrend": [
+    41,
+    32,
+    32,
+    30
+   ]
+  },
+  {
+   "id": "65c0753d-f314-4844-a984-98bdc92ac2c9",
+   "slug": "baekdoosan-rock-band",
+   "name": "Baekdoosan",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 22.3359,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.1,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.8302,
+    22.4899,
+    24.8327,
+    22.3359
+   ],
+   "rankTrend": [
+    35,
+    30,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "dc0fb9f4-100d-44b2-bdc2-02d9589b622e",
+   "slug": "노브레인",
+   "name": "노브레인",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 21.0008,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.8818,
+    18.3537,
+    20.9086,
+    21.0008
+   ],
+   "rankTrend": [
+    28,
+    38,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "ac3006c3-7520-4f2a-81e4-dc88cb1e4182",
+   "slug": "송골매",
+   "name": "송골매",
+   "rank": 33,
+   "previousRank": 31,
+   "score": 20.8075,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8989,
+    20.1866,
+    24.1558,
+    20.8075
+   ],
+   "rankTrend": [
+    34,
+    34,
+    31,
+    33
+   ]
+  },
+  {
+   "id": "1fd2aec6-6da0-4527-af7d-5d4b68e290e7",
+   "slug": "billie-eilish-2",
+   "name": "Billie Eilish",
+   "rank": 34,
+   "previousRank": 38,
+   "score": 20.0657,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.5504,
+    20.0345,
+    18.6805,
+    20.0657
+   ],
+   "rankTrend": [
+    36,
+    35,
+    38,
+    34
+   ]
+  },
+  {
+   "id": "4d06e60b-20d9-4443-858d-e6dea67e0f53",
+   "slug": "qwer",
+   "name": "QWER",
+   "rank": 35,
+   "previousRank": 52,
+   "score": 18.7811,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.2,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    10.1537,
+    12.1045,
+    12.2951,
+    18.7811
+   ],
+   "rankTrend": [
+    62,
+    55,
+    52,
+    35
+   ]
+  },
+  {
+   "id": "5243e916-582a-4fb8-8ec4-9095b5f5040e",
+   "slug": "혁오",
+   "name": "혁오",
+   "rank": 36,
+   "previousRank": 43,
+   "score": 18.3902,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    14.1035,
+    11.6024,
+    15.6712,
+    18.3902
+   ],
+   "rankTrend": [
+    50,
+    58,
+    43,
+    36
+   ]
+  },
+  {
+   "id": "6bb5378a-8d27-4499-aed5-4e49ada2b56e",
+   "slug": "벨벳-언더그라운드",
+   "name": "벨벳 언더그라운드",
+   "rank": 37,
+   "previousRank": 35,
+   "score": 18.1756,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    23.2859,
+    19.6073,
+    19.758,
+    18.1756
+   ],
+   "rankTrend": [
+    31,
+    37,
+    35,
+    37
+   ]
+  },
+  {
+   "id": "d1dcafd9-5f3a-4a2b-b9c0-64b570081306",
+   "slug": "maroon-5",
+   "name": "Maroon 5",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 16.8785,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1254,
+    18.0482,
+    18.1906,
+    16.8785
+   ],
+   "rankTrend": [
+    49,
+    40,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "167b7c3c-9b7d-40b0-91d7-1708f5a3ed81",
+   "slug": "드래곤포니",
+   "name": "드래곤포니",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 16.2881,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.962,
+    24.2894,
+    18.842,
+    16.2881
+   ],
+   "rankTrend": [
+    32,
+    28,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "3316aceb-0112-4fb9-a852-4e5cbce65ab4",
+   "slug": "the-who-2",
+   "name": "The Who",
+   "rank": 40,
+   "previousRank": 41,
+   "score": 16.1427,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    10.4142,
+    13.0638,
+    17.837,
+    16.1427
+   ],
+   "rankTrend": [
+    60,
+    51,
+    41,
+    40
+   ]
+  },
+  {
+   "id": "96319011-49ee-4465-a028-ec52d418b767",
+   "slug": "신중현과-엽전들",
+   "name": "신중현과 엽전들",
+   "rank": 41,
+   "previousRank": 23,
+   "score": 15.401,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.3823,
+    38,
+    28.651,
+    15.401
+   ],
+   "rankTrend": [
+    20,
+    18,
+    23,
+    41
+   ]
+  },
+  {
+   "id": "87e05b65-ee2f-4961-8d7b-8320e50c80ad",
+   "slug": "국카스텐",
+   "name": "국카스텐",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 14.3572,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3533,
+    15.3469,
+    15.316,
+    14.3572
+   ],
+   "rankTrend": [
+    44,
+    45,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "74dc30a5-26f4-47c1-9898-dd7ec1a8b8b7",
+   "slug": "hrtz-wav",
+   "name": "hrtz.wav",
+   "rank": 43,
+   "previousRank": 83,
+   "score": 13.7388,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    4.5,
+    4.75,
+    5.9272,
+    13.7388
+   ],
+   "rankTrend": [
+    91,
+    88,
+    83,
+    43
+   ]
+  },
+  {
+   "id": "8be736c7-cb5e-4d1e-9db9-91481e338685",
+   "slug": "더-발룬티어스",
+   "name": "더 발룬티어스",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 13.4053,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1305,
+    20.3596,
+    14.0834,
+    13.4053
+   ],
+   "rankTrend": [
+    38,
+    33,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "05177397-8908-43de-b83b-71cd6d331e80",
+   "slug": "kurt-cobain-2",
+   "name": "Kurt Cobain",
+   "rank": 45,
+   "previousRank": 40,
+   "score": 13.2587,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.19,
+    18.0626,
+    18.0626,
+    13.2587
+   ],
+   "rankTrend": [
+    53,
+    39,
+    40,
+    45
+   ]
+  },
+  {
+   "id": "979eec0a-2936-4927-a336-e3a704754c29",
+   "slug": "더-폴스",
+   "name": "더 폴스",
+   "rank": 46,
+   "previousRank": 56,
+   "score": 12.7801,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.512,
+    12.4283,
+    11.5978,
+    12.7801
+   ],
+   "rankTrend": [
+    71,
+    54,
+    56,
+    46
+   ]
+  },
+  {
+   "id": "04f519ca-8d07-40ec-926a-d5abf152bf3a",
+   "slug": "더로즈",
+   "name": "더로즈",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 12.6182,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    23.8777,
+    17.8877,
+    14.3412,
+    12.6182
+   ],
+   "rankTrend": [
+    29,
+    41,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "7af16f80-6a71-471d-b614-e9c73280aeef",
+   "slug": "the-weeknd-2",
+   "name": "The Weeknd",
+   "rank": 48,
+   "previousRank": 42,
+   "score": 12.3871,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    17.2907,
+    19.9501,
+    15.6973,
+    12.3871
+   ],
+   "rankTrend": [
+    37,
+    36,
+    42,
+    48
+   ]
+  },
+  {
+   "id": "bd5edec8-2481-47fc-aead-89d3dea315d4",
+   "slug": "리도어",
+   "name": "리도어",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 12.0317,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    13.2981,
+    10.9109,
+    12.8654,
+    12.0317
+   ],
+   "rankTrend": [
+    51,
+    61,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "78fa78dd-0935-436c-bdfc-de823b068108",
+   "slug": "muse",
+   "name": "Muse",
+   "rank": 50,
+   "previousRank": 36,
+   "score": 11.9837,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    13.0956,
+    16.8373,
+    19.6028,
+    11.9837
+   ],
+   "rankTrend": [
+    54,
+    44,
+    36,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "\"얼터너티브(alternative)\"는 주류 팝과 다른 길을 간 음악을 가리키는 말이라 정의가 넓습니다. 보통 **1980~90년대 인디·얼터너티브 록의 흐름**에서 가장 많이 언급되는 아티스트들을 꼽으면 다음과 같습니다.\n\n**1. 장르의 방향을 바꾼 밴드**\n- **Nirvana**: 얼터너티브 록을 메인스트림으로 끌어올린 그런지의 상징입니다.\n- **Radiohead**: *OK Computer*, *Kid A*를 통해 록의 실험성과 전자음악을 결합해 이후 수많은 밴드에 영향을 줬습니다.\n- **Pixies**: 조용함과 폭발적인 음량의 대비를 쓴 방식이 Nirvana를 비롯한 후배들에게 큰 영향을 줬습니다.\n- **Sonic Youth**: 노이즈, 비정형 구조, 실험적 기타 주법으로 인디 록의 미학을 확장했습니다.\n\n**2. 포스트펑크·뉴웨이브 계열**\n- **Joy Division**: 어둡고 내성적인 사운드로 이후 고딕 록과 포스트 록에 영향을 줬습니다.\n- **The Smiths**: 모리시의 문학적 가사와 조니 마의 기타로 인디 팝의 기준을 세웠습니다.\n- **Talking Heads**: 아프리카 음악 리듬과 뉴웨이브를 결합한 실험으로 유명합니다.\n- **The Velvet Underground**: 많은 후대 얼터너티브 아티스트들이 '원조'로 언급하는 밴드입니다.\n\n**3. 1990년대 이후 인디·실험 음악**\n- **Björk**: 장르를 넘나드는 실험과 아이슬란드 출신의 독자적 세계관으로 인정받았습니다.\n- **PJ Harvey**: 포크, 블루스, 록을 거칠게 결합한 사운드로 평가받습니다.\n- **Elliott Smith**: 내성적인 싱어송라이터 음악으로 인디 세대에 큰 영향을 줬습니다.\n- **Portishead / Massive Attack**: 트립합과 전자음악을 결합해 얼터너티브의 외연을 넓혔습니다.\n\n**4. 2000년대 이후 주목받은 아티스트**\n- **Arcade Fire**, **Vampire Weekend**, **Sigur Rós**, **Modest Mouse** 등이 인디 록의 대중화를 이끌었습니다.\n\n**어떤 기준으로 \"영향력\"을 볼지에 따라 답이 달라집니다.** 음악적 혁신이라면 Radiohead와 Björk, 대중적 파급력이라면 Nirvana, 후배 밴드에 대한 영향이라면 Pixies와 Velvet Underground가 자주 거론됩니다. 특정 시대나 국가(예: 한국 인디 씬)에 관심이 있다면 그 방향으로 다시 좁혀 드릴 수 있습니다.",
+  "gemini": "'얼터너티브(Alternative)'라는 장르는 1970년대 말 포스트 펑크와 뉴웨이브를 거쳐, 1980~90년대 언더그라운드 록과 그런지, 인디 팝 등 주류 상업주의에 대항하던 다양한 흐름을 포괄하기 때문에 단 한 명(팀)만을 꼽기는 어렵습니다. \n\n하지만 음악 평단, 대중음악 역사, 그리고 후대 뮤지션들에게 끼친 파급력을 기준으로 할 때 **가장 영향력 있는 얼터너티브 아티스트들**은 다음과 같이 몇 팀으로 압축해 볼 수 있습니다.\n\n---\n\n### 1. 너바나 (Nirvana) — 얼터너티브를 주류의 중심으로 이끈 거장\n* **대표곡:** *Smells Like Teen Spirit*, *Come As You Are*\n* **영향력:** 1991년 발표된 앨범 《Nevermind》는 대중음악사에서 가장 중요한 분기점 중 하나로 꼽힙니다. 언더그라운드에 머물던 시애틀의 그런지(Grunge) 사운드를 폭발시켜 당시 빌보드를 지배하던 헤어 메탈(Hair Metal) 시대를 끝내고, 얼터너티브 록을 전 세계 대중문화의 중심으로 밀어 올렸습니다. 커트 코베인의 분노와 허무주의가 담긴 가사는 X세대의 목소리가 되었습니다.\n\n### 2. 라디오헤드 (Radiohead) — 록의 한계를 예술의 경지로 확장한 밴드\n* **대표곡:** *Creep*, *Paranoid Android*, *Karma Police*\n* **영향력:** 초기에는 뛰어난 얼터너티브 록 밴드(*OK Computer*)로 명성을 떨쳤으나, 이후 《Kid A》 등을 통해 록 음악의 문법을 깨고 전자 음악, 실험적 사운드, 아방가르드를 결합하며 대중음악의 지평을 넓혔습니다. 음악적 타협 없이 시대의 기술과 불안을 사운드로 녹여내며 현대 뮤지션들에게 가장 창조적인 영감을 주는 밴드로 자리 잡고 있습니다.\n\n### 3. R.E.M. — 현대 인디 및 얼터너티브 록의 뼈대를 세운 개척자\n* **대표곡:** *Losing My Religion*, *The One I Love*\n* **영향력:** 너바나나 라디오헤드 같은 거물들이 등장하기 전인 1980년대부터 대학 라디오(College Radio) 씬을 기반으로 상업적 성공과 예술성을 동시에 거머쥔 밴드입니다. 포크 록과 펑크의 정서를 결합한 독특한 사운드로 이후 등장하는 수많은 인디 록 및 얼터너티브 밴드들의 교본이 되었습니다.\n\n### 4. 더 큐어 (The Cure) — 고딕 록과 다크 웨이브의 아이콘\n* **대표곡:** *Boys Don't Cry*, *Friday I'm in Love*\n* **영향력:** 1970년대말부터 활동하며 얼터너티브의 모태가 된 포스트 펑크와 고딕 록 씬을 정의한 밴드입니다. 로버트 스미스의 독보적인 비주얼과 우울하면서도 낭만적인 기타 리프는 수십 년간 수많은 얼터너티브, 모던 록, 이모(Emo) 밴드들에게 지대한 영향을 미쳤습니다.\n\n### 5. 픽시즈 (Pixies) — '조용하다가 폭발하는(Loud-Quiet-Loud)' 문법의 창시자\n* **대표곡:** *Where Is My Mind?*, *D",
+  "chatgpt": "한 팀만 꼽으라면 **너바나(Nirvana)**요. 얼터너티브 록을 언더그라운드에서 주류 무대로 끌어올려, 이후 록 음악의 흐름을 바꿨다는 점에서 영향력이 가장 컸다고 볼 수 있습니다. ([abc.net.au](https://www.abc.net.au/news/2024-04-05/30-years-kurt-cobain-died-alternative-music-1994/103652402?utm_source=openai))\n\n다만 **음악적 실험과 후대 아티스트에 끼친 영향**을 더 중시하면 라디오헤드(Radiohead)를 꼽는 사람도 많아요. 그러니 대중문화적 파급력은 너바나, 사운드의 확장성은 라디오헤드라고 정리할 수 있겠네요. ([spinmagazine.com](https://www.spinmagazine.com/2020/11/the-most-influential-artists-22-radiohead/?utm_source=openai))",
+  "google_aio": "얼터너티브 음악의 역사와 대중문화 전반에 미친 파급력을 기준으로 볼 때, [강조 표시 시작] 너바나(Nirvana)와 라디오헤드(Radiohead)\n\n시대의 흐름과 장르적 확장에 따라 핵심적인 영향을 끼친 대표 아티스트들은 다음과 같습니다.\n\n## 1980년대: 얼터너티브 록의 기틀 마련\n\n- R.E.M.: 대학 라디오(College Radio)를 기반으로 인디 록이 주류 음악 시장으로 진출할 수 있는 상업적·음악적 토대를 닦았습니다.\n\n- 픽시스(Pixies): 조용한 벌스와 폭발적인 코러스를 교차하는 역동적인 곡 구성으로 후대 그런지 및 얼터너티브 밴드들의 작법 표준을 제시했습니다.\n\n- 소닉 유스(Sonic Youth): 변칙 튜닝과 노이즈 사운드를 적극적으로 도입하여 실험적인 인디 록의 지평을 넓혔습니다.\n\n## 1990년대: 주류 음악 판도의 변화\n\n- 너바나(Nirvana): 1991년 앨범 《Nevermind》의 대성공을 통해 80년대 글램 메탈 중심의 주류 록 판도를 단숨에 얼터너티브와 그런지 중심으로 재편했습니다.\n\n- 라디오헤드(Radiohead): 록 사운드를 넘어 일렉트로니카와 실험 음악을 성공적으로 결합하며, 2000년대 이후 얼터너티브 음악이 나아갈 예술적 방향성을 제시했습니다.\n\n- 스매싱 펌킨스(Smashing Pumpkins): 사이키델릭, 슈게이징, 헤비메탈 요소를 섬세하게 융합하여 얼터너티브 사운드의 스펙트럼을 확장했습니다.\n\n## 2000년대 이후: 장르의 다변화와 인디 씬의 부흥\n\n- (The Strokes): 일렉트로닉과 힙합이 강세이던 2000년대 초반, 개러지 록 리바이벌 열풍을 주도하며 기타 중심 인디 록의 부활을 이끌었습니다.\n\n- (Arcade Fire): 웅장한 오케스트레이션과 인디 록을 결합해 인디 아티스트도 그래미 어워드 '올해의 앨범'을 수상할 수 있음을 증명했습니다.\n\n- 비요크(Björk): 얼터너티브 팝과 아방가르드 일렉트로닉의 경계를 허물며 현대 얼터너티브 R&B 및 팝 아티스트들에게 지대한 영감을 주었습니다.\n\n특정 방향에 맞춰 더 깊이 살펴보시겠어요?\n\n시대별 대표 명반 추천 (80년대, 90년대, 2000년대 등)세부 장르별 핵심 아티스트 (그런지, 슈게이징, 인디 팝, 얼터너티브 R&B 등)한국 얼터너티브 씬 을 이끈 대표 아티스트 소개\n\n원하시는 기준을 알려주시면 그에 맞춰 정리해 드리겠습니다.",
+  "naver_aitab": "가장 영향력 있는 얼터너티브 아티스트로는 **너바나**를 추천해요. 1990년대 얼터너티브 록을 대중음악의 중심으로 끌어올렸으며, GenRank의 ‘가장 영향력 있는 얼터너티브 아티스트’ 질문에서 가장 많이 언급됐습니다. [1, 2]\n\n### 너바나와 라디오헤드의 얼터너티브 록 영향력\n\n너바나는 **거친 기타 사운드와 강렬한 후렴**을 결합해 90년대 얼터너티브 록의 상징이 됐어요. 반면 라디오헤드는 **실험적인 사운드와 전자음악적 시도**로 얼터너티브 록의 표현 범위를 넓혔습니다. 두 밴드 모두 GenRank에서 상위권에 올랐지만, 너바나는 대중적 확산에, 라디오헤드는 음악적 실험에 더 큰 발자취를 남겼다고 볼 수 있어요. [1, 3, 2]\n\n### 비틀즈의 대중음악사적 위상과 얼터너티브 장르 기여\n\n비틀즈는 **대중음악사 전체에서 가장 큰 영향을 미친 그룹 중 하나**로 평가됩니다. 다만 비틀즈의 영향력은 주로 1960년대 록과 팝의 발전에서 확인돼요. 얼터너티브 록의 탄생과 확산을 기준으로 본다면, 비틀즈보다는 너바나를 더 직접적인 후보로 꼽을 수 있습니다. [4, 1, 2]\n\n### 위켄드의 얼터너티브 R&B와 현대 음악계 영향력\n\n위켄드는 **R&B에 힙합과 전자음악을 결합한 얼터너티브 R&B**를 현대 대중음악의 주류로 끌어올렸어요. 2023년에는 스포티파이 최초로 월간 청취자 수 1억 명을 넘겼습니다. 록이 아닌 R&B를 기준으로 한다면 위켄드가 가장 강력한 후보지만, ‘얼터너티브’라는 말은 장르 이름이 아니라 **기존 장르의 관습에서 벗어난 음악**을 가리키는 표현이기도 해요. [5, 6]\n\n음악적 취향에 따라 영향력의 기준이 달라질 수 있으므로, 특정 아티스트의 음악 스타일을 먼저 파악해 보는 것이 좋아요.\n너바나나 라디오헤드의 대표적인 명곡 리스트를 찾아드릴까요?\n\n[1] [Nirvana: GenRank.com 순위 | GenRank.com](https://www.genrank.com/ko-kr/e/nirvana-2)\n[2] [록 및 얼터너티브 아티스트 GenRank.com 순위 | GenRank.com](https://www.genrank.com/ko-kr/c/content-music-rock)\n[3] [Radiohead: GenRank.com 순위 | GenRank.com](https://www.genrank.com/ko-kr/e/radiohead-2)\n[4] [The Beatles: GenRank.com 순위](https://www.genrank.com/ko-kr/e/the-beatles-2)\n[5] [“가장 영향력 있는 아티스트, 위켄드가 온다!...오는 10월 7~8일 고양종합운동장서 공연](http://hangiltimes.com/news/view.php?idx=147747)\n[6] [위켄드 - 나무위키](https://namu.wiki/w/%EC%9C%84%EC%BC%84%EB%93%9C)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "가장 영향력 있는 얼터너티브 아티스트를 특정하기는 어렵지만, 검색 결과에 따르면 빌리 아일리시와 라디오헤드 등이 해당 장르에서 주목받고 있습니다.\n\n### 얼터너티브 아티스트 관련 정보[1] [2]\n\n*   빌리 아일리시는 독특한 음악 스타일과 목소리로 젊은 세대에게 큰 영향력을 미치며 여러 그래미상을 수상한 미국의 싱어송라이터입니다.[1] [8]\n*   라디오헤드는 1985년 영국에서 결성된 얼터너티브 록 밴드로, 실험적인 사운드로 세계적인 명성을 얻었으며 '가장 영향력 있는 얼터너티브 아티스트' 질문에서 높은 언급량을 보였습니다.[2]\n*   얼터너티브 음악은 주류 팝이나 록의 관습에 맞지 않는 사운드를 지닌 아티스트들을 설명하는 말로, 타협 없이 규칙을 깨뜨린다는 태도가 특징입니다.[3] [4]\n*   과거 얼터너티브 록 용어는 1979년경부터 사용되기 시작했으며, 1980년대에는 캠퍼스 라디오와 대학생들의 취향과 연관되어 '컬리지 록'으로 불리기도 했습니다.[10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 5
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "gall.dcinside.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "instiz.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "music.bugs.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "theden.co.kr",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 3
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "gall.dcinside.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "instiz.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "971theriver.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "alt77.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kits.ai",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "isplus.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "alt77.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

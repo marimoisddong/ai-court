@@ -599,6 +599,876 @@
     40,
     20
    ]
+  },
+  {
+   "id": "a2558365-6e88-4792-a959-072a3d49f9a6",
+   "slug": "멥시",
+   "name": "멥시",
+   "rank": 21,
+   "previousRank": 24,
+   "score": 17.901,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6026,
+    14.3899,
+    16.8086,
+    17.901
+   ],
+   "rankTrend": [
+    22,
+    25,
+    24,
+    21
+   ]
+  },
+  {
+   "id": "4c980aed-17ae-4914-9969-d05c72b7ecda",
+   "slug": "에클라헤어",
+   "name": "에클라헤어",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 17.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    11.5,
+    17.25,
+    17.25
+   ],
+   "rankTrend": [
+    106,
+    35,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "a61af426-1fd6-4633-a04b-7539d538edca",
+   "slug": "박승철-헤어-스튜디오",
+   "name": "박승철 헤어 스튜디오",
+   "rank": 23,
+   "previousRank": 19,
+   "score": 17.1151,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.2524,
+    25.2675,
+    27.6219,
+    17.1151
+   ],
+   "rankTrend": [
+    16,
+    19,
+    19,
+    23
+   ]
+  },
+  {
+   "id": "5dbfae7e-2b29-430f-b55c-c7ff96f44907",
+   "slug": "르모헤어",
+   "name": "르모헤어",
+   "rank": 24,
+   "previousRank": 29,
+   "score": 17.0458,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9,
+    14.25,
+    14.25,
+    17.0458
+   ],
+   "rankTrend": [
+    54,
+    27,
+    29,
+    24
+   ]
+  },
+  {
+   "id": "88165a51-5abe-490c-9b3f-a7ae17e1a676",
+   "slug": "준오헤어-홍대1호점",
+   "name": "준오헤어 홍대1호점",
+   "rank": 25,
+   "previousRank": 21,
+   "score": 16.6689,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.3125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.2058,
+    22.9329,
+    19.6385,
+    16.6689
+   ],
+   "rankTrend": [
+    17,
+    21,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "8ef2daf4-b9d3-41a9-873f-16208126d312",
+   "slug": "밀본",
+   "name": "밀본",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 16.639,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1579,
+    16.172,
+    15.347,
+    16.639
+   ],
+   "rankTrend": [
+    32,
+    22,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "c563f4f1-10d0-4a61-b447-b9f9e56a98ff",
+   "slug": "세이프존-뷰티-프랜차이즈",
+   "name": "세이프존 (뷰티 프랜차이즈)",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 16.2823,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5758,
+    11.3372,
+    16.2823,
+    16.2823
+   ],
+   "rankTrend": [
+    28,
+    38,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "7e0587d9-3c8c-4818-8e99-7edb3f4b5cc2",
+   "slug": "jung-saem-mool-inspiration-beauty-salon",
+   "name": "Jung Saem Mool Inspiration",
+   "rank": 28,
+   "previousRank": 22,
+   "score": 16.1411,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.4582,
+    11.9795,
+    17.3233,
+    16.1411
+   ],
+   "rankTrend": [
+    69,
+    34,
+    22,
+    28
+   ]
+  },
+  {
+   "id": "26bf6dd7-7d55-4d45-bfeb-9159a5096113",
+   "slug": "이가자헤어비스",
+   "name": "이가자헤어비스",
+   "rank": 29,
+   "previousRank": 34,
+   "score": 16.0647,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.3854,
+    12.2494,
+    12.1944,
+    16.0647
+   ],
+   "rankTrend": [
+    23,
+    31,
+    34,
+    29
+   ]
+  },
+  {
+   "id": "4ae16845-e859-42b1-9d67-c5987f28021a",
+   "slug": "어낵툴-청담점",
+   "name": "어낵툴 청담점",
+   "rank": 30,
+   "previousRank": 49,
+   "score": 15.7468,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.8035,
+    8.7213,
+    8.8967,
+    15.7468
+   ],
+   "rankTrend": [
+    120,
+    55,
+    49,
+    30
+   ]
+  },
+  {
+   "id": "a5c5c9ad-a208-4c75-84ad-03d57760bfb7",
+   "slug": "순수",
+   "name": "순수",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 15.3724,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.616,
+    14.1809,
+    12.2979,
+    15.3724
+   ],
+   "rankTrend": [
+    24,
+    28,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "75dc4f21-bfc0-4591-8d09-2ed21010f184",
+   "slug": "수인스타일-헤드스파",
+   "name": "수인스타일 헤드스파",
+   "rank": 32,
+   "previousRank": 26,
+   "score": 14.5685,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10,
+    12,
+    15.4941,
+    14.5685
+   ],
+   "rankTrend": [
+    47,
+    33,
+    26,
+    32
+   ]
+  },
+  {
+   "id": "9ab0d748-8850-49a9-8bcd-50edeb70d34d",
+   "slug": "차홍",
+   "name": "차홍",
+   "rank": 33,
+   "previousRank": 36,
+   "score": 14.3607,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7109,
+    10.8278,
+    11.2863,
+    14.3607
+   ],
+   "rankTrend": [
+    50,
+    39,
+    36,
+    33
+   ]
+  },
+  {
+   "id": "89bc5580-576c-4bf5-af24-0086583bde95",
+   "slug": "구피샵",
+   "name": "구피샵",
+   "rank": 34,
+   "previousRank": 28,
+   "score": 14.3322,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    10.5169,
+    14.3322,
+    14.3322,
+    14.3322
+   ],
+   "rankTrend": [
+    44,
+    26,
+    28,
+    34
+   ]
+  },
+  {
+   "id": "4ac7b31f-6afb-494e-879b-d7ed51731523",
+   "slug": "리챠드프로헤어",
+   "name": "리챠드프로헤어",
+   "rank": 35,
+   "previousRank": 20,
+   "score": 13.6023,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2955,
+    24.8904,
+    19.8193,
+    13.6023
+   ],
+   "rankTrend": [
+    19,
+    20,
+    20,
+    35
+   ]
+  },
+  {
+   "id": "4fd080ff-dfc5-4deb-8ef1-430cff46e143",
+   "slug": "카카오헤어샵",
+   "name": "카카오헤어샵",
+   "rank": 36,
+   "previousRank": 63,
+   "score": 13.4681,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3944,
+    10.2933,
+    7.1878,
+    13.4681
+   ],
+   "rankTrend": [
+    26,
+    43,
+    63,
+    36
+   ]
+  },
+  {
+   "id": "6813e9d8-211b-41a5-be13-3f484fb059bb",
+   "slug": "뮤에르청담-경기광주점",
+   "name": "뮤에르청담 경기광주점",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 13.1889,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5053,
+    10.5176,
+    13.1889,
+    13.1889
+   ],
+   "rankTrend": [
+    77,
+    41,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "3b6c49a9-efa9-4888-8ae6-e791e0bc2c2c",
+   "slug": "스캐터라운지-강남본점",
+   "name": "스캐터라운지 강남본점",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 13.151,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    4.75,
+    9.5,
+    13.151
+   ],
+   "rankTrend": [
+    105,
+    115,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "0320dfd9-d113-42ec-96ba-774174f5359d",
+   "slug": "김활란-뮤제네프",
+   "name": "김활란 뮤제네프",
+   "rank": 39,
+   "previousRank": 39,
+   "score": 12.5906,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.3137,
+    3.5057,
+    10.3576,
+    12.5906
+   ],
+   "rankTrend": [
+    99,
+    201,
+    39,
+    39
+   ]
+  },
+  {
+   "id": "be1a6bae-9dbf-49a0-b45f-ae4b0a761be1",
+   "slug": "프리프헤어-잠실본점",
+   "name": "프리프헤어 잠실본점",
+   "rank": 40,
+   "previousRank": 32,
+   "score": 12.4283,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3123,
+    8.0087,
+    12.4283,
+    12.4283
+   ],
+   "rankTrend": [
+    71,
+    65,
+    32,
+    40
+   ]
+  },
+  {
+   "id": "ee3a75a8-a348-408a-a180-3a80a27a13e6",
+   "slug": "타마시헤어-태전점",
+   "name": "타마시헤어 태전점",
+   "rank": 41,
+   "previousRank": 35,
+   "score": 12.1922,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.8553,
+    9.3964,
+    12.1922,
+    12.1922
+   ],
+   "rankTrend": [
+    88,
+    51,
+    35,
+    41
+   ]
+  },
+  {
+   "id": "1f6c96af-63fe-40d5-9365-ea5650bb1c4f",
+   "slug": "hair-426",
+   "name": "Hair#426",
+   "rank": 42,
+   "previousRank": 64,
+   "score": 11.9306,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.4306,
+    7.1806,
+    11.9306
+   ],
+   "rankTrend": [
+    null,
+    292,
+    64,
+    42
+   ]
+  },
+  {
+   "id": "bc1e909d-ac83-42a2-80b4-8f233a6a93ed",
+   "slug": "위위아뜰리에-ouioui-atelier",
+   "name": "위위아뜰리에 (OuiOui Atelier)",
+   "rank": 43,
+   "previousRank": 51,
+   "score": 11.5431,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.943,
+    6.5856,
+    8.8351,
+    11.5431
+   ],
+   "rankTrend": [
+    245,
+    76,
+    51,
+    43
+   ]
+  },
+  {
+   "id": "f7bdc077-7125-404b-81e4-76233f9e56c6",
+   "slug": "차홍아르더-플래그십",
+   "name": "차홍아르더 플래그십",
+   "rank": 44,
+   "previousRank": 58,
+   "score": 11.0361,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.6787,
+    7.3574,
+    11.0361
+   ],
+   "rankTrend": [
+    null,
+    172,
+    58,
+    44
+   ]
+  },
+  {
+   "id": "18e2ae0a-d84c-4db2-9f91-f95cd1e66e33",
+   "slug": "고정현헤어-청라-1호점",
+   "name": "고정현헤어 청라 1호점",
+   "rank": 45,
+   "previousRank": 62,
+   "score": 10.8969,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3646,
+    2.4959,
+    7.2459,
+    10.8969
+   ],
+   "rankTrend": [
+    298,
+    287,
+    62,
+    45
+   ]
+  },
+  {
+   "id": "63e3046d-0a9e-4865-9a6c-98bab29c226a",
+   "slug": "에이바이봄",
+   "name": "에이바이봄",
+   "rank": 46,
+   "previousRank": 131,
+   "score": 10.6432,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    7.9279,
+    9.6837,
+    4.4285,
+    10.6432
+   ],
+   "rankTrend": [
+    67,
+    45,
+    131,
+    46
+   ]
+  },
+  {
+   "id": "0b58b34f-21a9-454c-b925-809de68c5c64",
+   "slug": "청담-본샵-hair-salon",
+   "name": "청담 본샵",
+   "rank": 47,
+   "previousRank": 45,
+   "score": 10.6248,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.4233,
+    15.9625,
+    9.4831,
+    10.6248
+   ],
+   "rankTrend": [
+    25,
+    23,
+    45,
+    47
+   ]
+  },
+  {
+   "id": "4b8f7cb2-a051-4a52-a412-cd843d092d98",
+   "slug": "네이버-플레이스",
+   "name": "네이버 플레이스",
+   "rank": 48,
+   "previousRank": 171,
+   "score": 10.3764,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0249,
+    6.6159,
+    3.651,
+    10.3764
+   ],
+   "rankTrend": [
+    64,
+    74,
+    171,
+    48
+   ]
+  },
+  {
+   "id": "14eeb447-62e3-4770-b698-8dfcf1339f73",
+   "slug": "차홍룸-강남점",
+   "name": "차홍룸 강남점",
+   "rank": 49,
+   "previousRank": 37,
+   "score": 10.2392,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0748,
+    10.5232,
+    11.0848,
+    10.2392
+   ],
+   "rankTrend": [
+    37,
+    40,
+    37,
+    49
+   ]
+  },
+  {
+   "id": "ff7c6926-d314-4262-9cc9-0ea04a1b98bd",
+   "slug": "순시키헤어-본점",
+   "name": "순시키헤어 (본점)",
+   "rank": 50,
+   "previousRank": 38,
+   "score": 10.1118,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5943,
+    9.6046,
+    10.5905,
+    10.1118
+   ],
+   "rankTrend": [
+    59,
+    47,
+    38,
+    50
+   ]
   }
  ],
  "responses": {

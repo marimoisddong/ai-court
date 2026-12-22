@@ -599,6 +599,876 @@
     28,
     20
    ]
+  },
+  {
+   "id": "0cded7c8-1424-4e74-8708-4c4f2cbbc699",
+   "slug": "타니-홈트레이닝-기구-브랜드",
+   "name": "타니 (홈트레이닝 기구 브랜드)",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 19,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5,
+    19,
+    19,
+    19
+   ],
+   "rankTrend": [
+    34,
+    20,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "a5e80c53-b627-426b-90aa-1e218bd5f747",
+   "slug": "titan-fitness-2",
+   "name": "Titan Fitness",
+   "rank": 22,
+   "previousRank": 25,
+   "score": 18.875,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2985,
+    13.1204,
+    16.3361,
+    18.875
+   ],
+   "rankTrend": [
+    35,
+    32,
+    25,
+    22
+   ]
+  },
+  {
+   "id": "bb006101-5a56-4f10-9e1b-23b73541ebae",
+   "slug": "manduka-the-pro",
+   "name": "Manduka The Pro",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 17.1442,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    2.3544,
+    17.1442,
+    17.1442
+   ],
+   "rankTrend": [
+    137,
+    240,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "8e8fb676-f4d6-48a2-aa3a-ab7c662b7c29",
+   "slug": "엑사이더-ew504",
+   "name": "엑사이더 EW504",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 17.0712,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    14.7317,
+    14.316,
+    14.4804,
+    17.0712
+   ],
+   "rankTrend": [
+    29,
+    27,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "7df3bab0-72fc-43ac-9f1f-39ee581ac1b1",
+   "slug": "이노이-요가매트-천연고무-pu-논슬립-5mm",
+   "name": "이노이 요가매트 천연고무 PU 논슬립 5mm",
+   "rank": 25,
+   "previousRank": 34,
+   "score": 16.0699,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    9.25,
+    9.2732,
+    13.5232,
+    16.0699
+   ],
+   "rankTrend": [
+    64,
+    62,
+    34,
+    25
+   ]
+  },
+  {
+   "id": "0daf35b6-f7ba-4810-972f-964e98fe9543",
+   "slug": "만두카-프로라이트",
+   "name": "만두카 프로라이트",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 15.9297,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1329,
+    16.0204,
+    14.291,
+    15.9297
+   ],
+   "rankTrend": [
+    24,
+    23,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "40dbef9c-6abf-4ccc-beec-5e6198d9e643",
+   "slug": "엑사이더-운동기구-브랜드",
+   "name": "엑사이더 (운동기구 브랜드)",
+   "rank": 27,
+   "previousRank": 101,
+   "score": 15.4857,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.4887,
+    2.1643,
+    5.843,
+    15.4857
+   ],
+   "rankTrend": [
+    302,
+    275,
+    101,
+    27
+   ]
+  },
+  {
+   "id": "83c0124c-a4c7-49f7-9250-c11430af86a9",
+   "slug": "바이줌-5단-무게조절-덤벨-5-6kg",
+   "name": "바이줌 5단 무게조절 덤벨 5.6kg",
+   "rank": 28,
+   "previousRank": 86,
+   "score": 15.3151,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    6.6001,
+    15.3151
+   ],
+   "rankTrend": [
+    null,
+    null,
+    86,
+    28
+   ]
+  },
+  {
+   "id": "794a301a-d4fe-4ca2-8630-655d3989b78e",
+   "slug": "보우플렉스",
+   "name": "보우플렉스",
+   "rank": 29,
+   "previousRank": 20,
+   "score": 15.2835,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7966,
+    8.6828,
+    18.0794,
+    15.2835
+   ],
+   "rankTrend": [
+    47,
+    68,
+    20,
+    29
+   ]
+  },
+  {
+   "id": "ceae0605-7c44-428a-a5d5-91a2e366facd",
+   "slug": "롤튼-무게조절-덤벨",
+   "name": "롤튼 무게조절 덤벨",
+   "rank": 30,
+   "previousRank": 49,
+   "score": 14.9164,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    6.9641,
+    9.5713,
+    11.5713,
+    14.9164
+   ],
+   "rankTrend": [
+    82,
+    53,
+    49,
+    30
+   ]
+  },
+  {
+   "id": "cd790e30-e220-425e-ba85-b7bd7a0339f6",
+   "slug": "컨셉2-concept2",
+   "name": "컨셉2 (Concept2)",
+   "rank": 31,
+   "previousRank": 27,
+   "score": 14.5608,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.7262,
+    13.1884,
+    15.6852,
+    14.5608
+   ],
+   "rankTrend": [
+    30,
+    31,
+    27,
+    31
+   ]
+  },
+  {
+   "id": "7f95f3ea-f82c-415a-afdd-9d81f509ab1d",
+   "slug": "밸런시스-tpe-pro-7mm",
+   "name": "밸런시스 TPE PRO 7mm",
+   "rank": 32,
+   "previousRank": 45,
+   "score": 13.6448,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.195,
+    12.1105,
+    11.8597,
+    13.6448
+   ],
+   "rankTrend": [
+    50,
+    38,
+    45,
+    32
+   ]
+  },
+  {
+   "id": "9fb68da4-ac7d-488b-a9b7-bf38278b0856",
+   "slug": "플러그피트니스",
+   "name": "플러그피트니스",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 13.4278,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3208,
+    14.6966,
+    14.4904,
+    13.4278
+   ],
+   "rankTrend": [
+    44,
+    25,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "6ed5dc5d-6a8e-43f1-8e1c-1356905fd00d",
+   "slug": "파워블럭",
+   "name": "파워블럭",
+   "rank": 34,
+   "previousRank": 24,
+   "score": 13.2734,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7173,
+    16.9624,
+    16.4891,
+    13.2734
+   ],
+   "rankTrend": [
+    26,
+    22,
+    24,
+    34
+   ]
+  },
+  {
+   "id": "be91f5a5-211c-456a-9b8a-91a263183894",
+   "slug": "뮤트-tpe-천연-코르크-매트",
+   "name": "뮤트 TPE 천연 코르크 매트",
+   "rank": 35,
+   "previousRank": 41,
+   "score": 12.7537,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7561,
+    11.9139,
+    12.3338,
+    12.7537
+   ],
+   "rankTrend": [
+    68,
+    40,
+    41,
+    35
+   ]
+  },
+  {
+   "id": "a80130dd-38b0-41df-87bb-e2c3864aa170",
+   "slug": "tonal-2",
+   "name": "Tonal",
+   "rank": 36,
+   "previousRank": 37,
+   "score": 12.6362,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1723,
+    9.312,
+    12.6362,
+    12.6362
+   ],
+   "rankTrend": [
+    51,
+    59,
+    37,
+    36
+   ]
+  },
+  {
+   "id": "4aa82ff9-7935-486f-b067-e698e1558423",
+   "slug": "멜킨-스마트-스핀바이크-18kg",
+   "name": "멜킨 스마트 스핀바이크 18kg",
+   "rank": 37,
+   "previousRank": 74,
+   "score": 12.5205,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4681,
+    null,
+    7.5997,
+    12.5205
+   ],
+   "rankTrend": [
+    422,
+    null,
+    74,
+    37
+   ]
+  },
+  {
+   "id": "b1bf3ef5-0c31-48d8-9eb6-8719c4cb2320",
+   "slug": "테크노짐",
+   "name": "테크노짐",
+   "rank": 38,
+   "previousRank": 35,
+   "score": 12.3602,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5373,
+    12.7465,
+    12.7465,
+    12.3602
+   ],
+   "rankTrend": [
+    21,
+    35,
+    35,
+    38
+   ]
+  },
+  {
+   "id": "c9e731a9-55bc-4249-abf1-22656ee35ae0",
+   "slug": "드래곤핏",
+   "name": "드래곤핏",
+   "rank": 39,
+   "previousRank": 38,
+   "score": 12.3338,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4575,
+    8.9765,
+    12.6274,
+    12.3338
+   ],
+   "rankTrend": [
+    110,
+    66,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "cc56e06f-d86a-41ec-9850-b2f04db68014",
+   "slug": "이고진-원형-다이얼-덤벨-24kg",
+   "name": "이고진 원형 다이얼 덤벨 24kg",
+   "rank": 40,
+   "previousRank": 42,
+   "score": 12.3157,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9967,
+    7.5119,
+    12.3157,
+    12.3157
+   ],
+   "rankTrend": [
+    74,
+    78,
+    42,
+    40
+   ]
+  },
+  {
+   "id": "08fbe6c6-a7d6-4c1c-a478-f0b162f17c60",
+   "slug": "숀리-엑스바이크-e4-메타",
+   "name": "숀리 엑스바이크 E4 메타",
+   "rank": 41,
+   "previousRank": 46,
+   "score": 12.1799,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.121,
+    2.4968,
+    11.7117,
+    12.1799
+   ],
+   "rankTrend": [
+    65,
+    216,
+    46,
+    41
+   ]
+  },
+  {
+   "id": "76a81ec4-c3d6-46bc-a88d-c7dd7ce796d0",
+   "slug": "엑사이더-cf-918b",
+   "name": "엑사이더 CF-918B",
+   "rank": 42,
+   "previousRank": 43,
+   "score": 11.9568,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    6.5951,
+    8,
+    11.9568,
+    11.9568
+   ],
+   "rankTrend": [
+    85,
+    73,
+    43,
+    42
+   ]
+  },
+  {
+   "id": "b0153509-29e3-4b6f-9cb3-6ff497e3bd22",
+   "slug": "즈위프트",
+   "name": "즈위프트",
+   "rank": 43,
+   "previousRank": 32,
+   "score": 11.8823,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0636,
+    13.608,
+    13.9292,
+    11.8823
+   ],
+   "rankTrend": [
+    25,
+    29,
+    32,
+    43
+   ]
+  },
+  {
+   "id": "b8886637-b01b-443a-94ec-5697c9ca1bd9",
+   "slug": "멜킨스포츠-15단계-24kg",
+   "name": "멜킨스포츠 15단계 24KG",
+   "rank": 44,
+   "previousRank": 26,
+   "score": 11.6755,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.596,
+    25.5522,
+    16.0865,
+    11.6755
+   ],
+   "rankTrend": [
+    8,
+    12,
+    26,
+    44
+   ]
+  },
+  {
+   "id": "bc7589b4-08e9-45a0-b53f-c588b7abdf73",
+   "slug": "타니-무게조절-덤벨-바벨-조립식-세트",
+   "name": "타니 무게조절 덤벨 바벨 조립식 세트",
+   "rank": 45,
+   "previousRank": 72,
+   "score": 11.3659,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2677,
+    2.9649,
+    7.7149,
+    11.3659
+   ],
+   "rankTrend": [
+    92,
+    187,
+    72,
+    45
+   ]
+  },
+  {
+   "id": "0e3d8f4b-8323-4878-98c8-5d8e20abed80",
+   "slug": "스포틀러-애슬레틱-런닝머신",
+   "name": "스포틀러 애슬레틱 런닝머신",
+   "rank": 46,
+   "previousRank": 52,
+   "score": 11.14,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6567,
+    7.7883,
+    10.4596,
+    11.14
+   ],
+   "rankTrend": [
+    48,
+    77,
+    52,
+    46
+   ]
+  },
+  {
+   "id": "c64ffcfc-e054-4c7b-aed1-3d91596789b7",
+   "slug": "스피디앙스",
+   "name": "스피디앙스",
+   "rank": 47,
+   "previousRank": 56,
+   "score": 11.0895,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5301,
+    6.8909,
+    10.0871,
+    11.0895
+   ],
+   "rankTrend": [
+    72,
+    82,
+    56,
+    47
+   ]
+  },
+  {
+   "id": "75da09f0-4a67-4517-a07d-79589bb8ac4a",
+   "slug": "nordictrack-2",
+   "name": "NordicTrack",
+   "rank": 48,
+   "previousRank": 23,
+   "score": 11.0607,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.6529,
+    13.0883,
+    16.7134,
+    11.0607
+   ],
+   "rankTrend": [
+    39,
+    33,
+    23,
+    48
+   ]
+  },
+  {
+   "id": "766e3247-a5f4-4719-b8b0-516d08aa64e7",
+   "slug": "아리프-네오프렌-선인장-아령",
+   "name": "아리프 네오프렌 선인장 아령",
+   "rank": 49,
+   "previousRank": 51,
+   "score": 10.9266,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    5.7117,
+    10.9266,
+    10.9266
+   ],
+   "rankTrend": [
+    197,
+    100,
+    51,
+    49
+   ]
+  },
+  {
+   "id": "5c698e24-2bd6-4ebe-8445-cd63a2c74eae",
+   "slug": "멜킨-스마트-폴민-바이크",
+   "name": "멜킨 스마트 폴민 바이크",
+   "rank": 50,
+   "previousRank": 53,
+   "score": 10.4589,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0673,
+    10.8502,
+    10.4589,
+    10.4589
+   ],
+   "rankTrend": [
+    37,
+    45,
+    53,
+    50
+   ]
   }
  ],
  "responses": {

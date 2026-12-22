@@ -599,6 +599,876 @@
     23,
     20
    ]
+  },
+  {
+   "id": "7949ea7a-c6c2-41c3-87ad-80a0fa4570af",
+   "slug": "ck-one",
+   "name": "CK ONE",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 28.6236,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    12.8179,
+    20.1889,
+    27.7348,
+    28.6236
+   ],
+   "rankTrend": [
+    68,
+    37,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "27f5155a-6a1f-4dc9-9d99-f1a6961b0c2d",
+   "slug": "몽블랑-익스플로러",
+   "name": "몽블랑 – 익스플로러",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 28.2106,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    21.8913,
+    28.0803,
+    26.9555,
+    28.2106
+   ],
+   "rankTrend": [
+    31,
+    19,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "144f1bf4-de9c-44e0-b8f6-3837bfcd3ca6",
+   "slug": "크리드-어벤투스",
+   "name": "크리드 어벤투스",
+   "rank": 23,
+   "previousRank": 35,
+   "score": 27.8476,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.8507,
+    17.7415,
+    20.7769,
+    27.8476
+   ],
+   "rankTrend": [
+    56,
+    41,
+    35,
+    23
+   ]
+  },
+  {
+   "id": "e49c925d-3155-4684-9ac0-bde7f60e4dda",
+   "slug": "에르메스-운-자르댕-수르-누일",
+   "name": "에르메스 – 운 자르댕 수르 누일",
+   "rank": 24,
+   "previousRank": 14,
+   "score": 27.687,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.9828,
+    29.8385,
+    36.08,
+    27.687
+   ],
+   "rankTrend": [
+    17,
+    18,
+    14,
+    24
+   ]
+  },
+  {
+   "id": "e36b2dbf-31a8-4def-9075-e3ce8d33bdcb",
+   "slug": "hibiscus-mahajád",
+   "name": "Hibiscus Mahajád",
+   "rank": 25,
+   "previousRank": 33,
+   "score": 27.3219,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7099,
+    13.2218,
+    21.9184,
+    27.3219
+   ],
+   "rankTrend": [
+    87,
+    64,
+    33,
+    25
+   ]
+  },
+  {
+   "id": "70b32250-5389-491e-963a-e9c8df8c4b22",
+   "slug": "아쿠아-디-파르마-콜로니아",
+   "name": "아쿠아 디 파르마 콜로니아",
+   "rank": 26,
+   "previousRank": 38,
+   "score": 24.7623,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5954,
+    12.1622,
+    19.0123,
+    24.7623
+   ],
+   "rankTrend": [
+    227,
+    69,
+    38,
+    26
+   ]
+  },
+  {
+   "id": "e5e713af-ba0a-41f5-9e67-64d73fc46711",
+   "slug": "디올-미스-디올-블루밍-부케",
+   "name": "디올 미스 디올 블루밍 부케",
+   "rank": 27,
+   "previousRank": 16,
+   "score": 24.4952,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.5686,
+    30.1512,
+    32.5561,
+    24.4952
+   ],
+   "rankTrend": [
+    16,
+    17,
+    16,
+    27
+   ]
+  },
+  {
+   "id": "c0a91b4d-9720-4cb5-a764-90619159a80e",
+   "slug": "러쉬-솔리드-퍼퓸",
+   "name": "러쉬 솔리드 퍼퓸",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 24.4125,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.8646,
+    22.7032,
+    22.0551,
+    24.4125
+   ],
+   "rankTrend": [
+    27,
+    30,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "52b139ea-bd87-4f1f-b1e6-0a1980ad1b37",
+   "slug": "포맨트-시그니처-퍼퓸-코튼허그",
+   "name": "포맨트 시그니처 퍼퓸 코튼허그",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 24.1525,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8458,
+    20.6856,
+    24.8454,
+    24.1525
+   ],
+   "rankTrend": [
+    32,
+    35,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "f15369d0-b38f-4b63-9dd0-bee358a4bb11",
+   "slug": "스멜럽-고체향수-프라이빗검",
+   "name": "스멜럽 고체향수 프라이빗검",
+   "rank": 30,
+   "previousRank": 24,
+   "score": 22.8468,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.9255,
+    25.2006,
+    25.2006,
+    22.8468
+   ],
+   "rankTrend": [
+    26,
+    23,
+    24,
+    30
+   ]
+  },
+  {
+   "id": "3d6c9996-563c-48e1-98ff-b08bbc4d95c9",
+   "slug": "조말론-라임-바질-앤-맨다린",
+   "name": "조말론 – 라임 바질 앤 맨다린",
+   "rank": 31,
+   "previousRank": 54,
+   "score": 22.6302,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1434,
+    11.4136,
+    14.8057,
+    22.6302
+   ],
+   "rankTrend": [
+    37,
+    71,
+    54,
+    31
+   ]
+  },
+  {
+   "id": "3aa2e213-c371-4ce7-a57c-bf36e172bfbd",
+   "slug": "jo-malone-myrrh-tonka",
+   "name": "Jo Malone - Myrrh & Tonka",
+   "rank": 32,
+   "previousRank": 27,
+   "score": 22.1427,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6204,
+    24.5143,
+    24.8037,
+    22.1427
+   ],
+   "rankTrend": [
+    25,
+    27,
+    27,
+    32
+   ]
+  },
+  {
+   "id": "0dbe3ef7-7bab-4295-bfa6-86f9653c3bde",
+   "slug": "돌체앤가바나-라이트-블루",
+   "name": "돌체앤가바나 라이트 블루",
+   "rank": 33,
+   "previousRank": 40,
+   "score": 22.0742,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    14.5629,
+    16.906,
+    18.4632,
+    22.0742
+   ],
+   "rankTrend": [
+    58,
+    44,
+    40,
+    33
+   ]
+  },
+  {
+   "id": "651e6a06-1063-426d-b10c-f415c024bd3a",
+   "slug": "어뮤즈-24-7",
+   "name": "어뮤즈 24/7",
+   "rank": 34,
+   "previousRank": 21,
+   "score": 19.0196,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.6621,
+    23.725,
+    27.1792,
+    19.0196
+   ],
+   "rankTrend": [
+    52,
+    28,
+    21,
+    34
+   ]
+  },
+  {
+   "id": "6b492d56-d176-4ca1-a0fd-17ad9548c253",
+   "slug": "딥디크-오르페옹",
+   "name": "딥디크 오르페옹",
+   "rank": 35,
+   "previousRank": 34,
+   "score": 18.3396,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.8427,
+    12.8049,
+    21.724,
+    18.3396
+   ],
+   "rankTrend": [
+    18,
+    66,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "abcfa457-6355-4b35-b561-85277eecbefb",
+   "slug": "메종-프란시스-커르켕-바카라-루즈-540-엑스트레",
+   "name": "메종 프란시스 커르켕 바카라 루즈 540 엑스트레",
+   "rank": 36,
+   "previousRank": 25,
+   "score": 18.0163,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.9552,
+    20.3913,
+    25.1952,
+    18.0163
+   ],
+   "rankTrend": [
+    38,
+    36,
+    25,
+    36
+   ]
+  },
+  {
+   "id": "6627b080-f104-4c40-826e-23dca82ca521",
+   "slug": "chanel-chance-eau-tendre",
+   "name": "Chanel Chance Eau Tendre",
+   "rank": 37,
+   "previousRank": 49,
+   "score": 17.9527,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6763,
+    16.8528,
+    15.5221,
+    17.9527
+   ],
+   "rankTrend": [
+    39,
+    45,
+    49,
+    37
+   ]
+  },
+  {
+   "id": "5b134f4a-2555-4c4d-94ff-2df15d228055",
+   "slug": "르라보-베르가못-22",
+   "name": "르라보 베르가못 22",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 17.868,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.8168,
+    26.5001,
+    19.0125,
+    17.868
+   ],
+   "rankTrend": [
+    28,
+    22,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "b3aa34d2-ca6f-4062-9d36-d93a1ade7a16",
+   "slug": "조-말론-jo-malone-english-pear-freesia",
+   "name": "조 말론 (Jo Malone) English Pear & Freesia",
+   "rank": 39,
+   "previousRank": 30,
+   "score": 17.8091,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.5318,
+    23.0544,
+    23.0544,
+    17.8091
+   ],
+   "rankTrend": [
+    41,
+    29,
+    30,
+    39
+   ]
+  },
+  {
+   "id": "60226b27-704e-4a28-812d-465020c94a8c",
+   "slug": "클린-퓨어-솝",
+   "name": "클린 – 퓨어 솝",
+   "rank": 40,
+   "previousRank": 48,
+   "score": 16.6901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5847,
+    13.8497,
+    16.521,
+    16.6901
+   ],
+   "rankTrend": [
+    57,
+    60,
+    48,
+    40
+   ]
+  },
+  {
+   "id": "83d88990-082d-4365-99e3-f982318abe96",
+   "slug": "조-말론-런던-라임-바질-앤-만다린",
+   "name": "조 말론 런던 - 라임 바질 앤 만다린",
+   "rank": 41,
+   "previousRank": 28,
+   "score": 16.5577,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.016,
+    26.7237,
+    24.0157,
+    16.5577
+   ],
+   "rankTrend": [
+    35,
+    21,
+    28,
+    41
+   ]
+  },
+  {
+   "id": "df2522a5-ceed-4015-9c81-21e5d97c5977",
+   "slug": "giorgio-armani-acqua-di-giò",
+   "name": "Giorgio Armani Acqua di Giò",
+   "rank": 42,
+   "previousRank": 98,
+   "score": 16.051,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0428,
+    9.2651,
+    8.1688,
+    16.051
+   ],
+   "rankTrend": [
+    135,
+    90,
+    98,
+    42
+   ]
+  },
+  {
+   "id": "4cb354a8-49da-4a49-a48b-976952243edb",
+   "slug": "탐니크-러셀브",
+   "name": "탐니크 러셀브",
+   "rank": 43,
+   "previousRank": 126,
+   "score": 15.7232,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    2.6713,
+    6.3223,
+    15.7232
+   ],
+   "rankTrend": [
+    398,
+    318,
+    126,
+    43
+   ]
+  },
+  {
+   "id": "5758f462-3e4f-4df2-aed8-9e646025d393",
+   "slug": "frédéric-malle-the-moon",
+   "name": "Frédéric Malle — The Moon",
+   "rank": 44,
+   "previousRank": 71,
+   "score": 15.5485,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7452,
+    7.8025,
+    11.3173,
+    15.5485
+   ],
+   "rankTrend": [
+    220,
+    102,
+    71,
+    44
+   ]
+  },
+  {
+   "id": "cbe6de40-28ca-4872-9e2f-586ee76d7d9d",
+   "slug": "센녹-sennoc-애프터-배스-after-bath",
+   "name": "센녹 (Sennoc) - '애프터 배스' (After Bath)",
+   "rank": 45,
+   "previousRank": 45,
+   "score": 15.5116,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    15.086,
+    15.6992,
+    16.9339,
+    15.5116
+   ],
+   "rankTrend": [
+    55,
+    50,
+    45,
+    45
+   ]
+  },
+  {
+   "id": "ee96ac35-8107-4e57-8c97-bf715fbca8ac",
+   "slug": "squid",
+   "name": "Squid",
+   "rank": 46,
+   "previousRank": 51,
+   "score": 15.2494,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8071,
+    11.3481,
+    15.2494,
+    15.2494
+   ],
+   "rankTrend": [
+    105,
+    72,
+    51,
+    46
+   ]
+  },
+  {
+   "id": "1a45fb5e-9172-4216-8bc0-9b38375178d0",
+   "slug": "에르메스-떼르-데르메스",
+   "name": "에르메스 떼르 데르메스",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 15.166,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    10.9361,
+    15.1807,
+    16.7551,
+    15.166
+   ],
+   "rankTrend": [
+    77,
+    53,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "d780120d-0ca5-473c-a321-c9e5802502e0",
+   "slug": "톰-포드-오드-우드",
+   "name": "톰 포드 오드 우드",
+   "rank": 48,
+   "previousRank": 41,
+   "score": 13.8118,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.659,
+    15.5985,
+    18.2108,
+    13.8118
+   ],
+   "rankTrend": [
+    33,
+    51,
+    41,
+    48
+   ]
+  },
+  {
+   "id": "86bc43d2-0dc0-4a78-9482-072d52f1f707",
+   "slug": "몽블랑-레전드-edt",
+   "name": "몽블랑 레전드 EDT",
+   "rank": 49,
+   "previousRank": 63,
+   "score": 13.6144,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    8.3774,
+    7.334,
+    12.2605,
+    13.6144
+   ],
+   "rankTrend": [
+    94,
+    115,
+    63,
+    49
+   ]
+  },
+  {
+   "id": "7aaf3e57-8cf8-4e05-b51b-e0832afe288c",
+   "slug": "딥티크-탐-다오",
+   "name": "딥티크 - 탐 다오",
+   "rank": 50,
+   "previousRank": 32,
+   "score": 13.5689,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    30.5459,
+    21.9609,
+    21.9402,
+    13.5689
+   ],
+   "rankTrend": [
+    15,
+    31,
+    32,
+    50
+   ]
   }
  ],
  "responses": {

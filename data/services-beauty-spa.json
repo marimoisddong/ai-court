@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "78344cf6-ed17-4558-9d8a-c0980c14cce1",
+   "slug": "spa-gogyeol",
+   "name": "Spa Gogyeol",
+   "rank": 21,
+   "previousRank": 14,
+   "score": 17.1242,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0986,
+    19.5977,
+    22.4279,
+    17.1242
+   ],
+   "rankTrend": [
+    13,
+    15,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "3ddd7996-1e2f-458d-93ee-3d2590481374",
+   "slug": "아쿠아필드",
+   "name": "아쿠아필드",
+   "rank": 22,
+   "previousRank": 28,
+   "score": 16.4158,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7807,
+    10.2171,
+    13.4508,
+    16.4158
+   ],
+   "rankTrend": [
+    68,
+    38,
+    28,
+    22
+   ]
+  },
+  {
+   "id": "1607c155-11c3-4068-bfdf-f20a53264aa4",
+   "slug": "헤드스파-지니-청담",
+   "name": "헤드스파 지니 청담",
+   "rank": 23,
+   "previousRank": 39,
+   "score": 16.3667,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5772,
+    6.8667,
+    11.6167,
+    16.3667
+   ],
+   "rankTrend": [
+    54,
+    87,
+    39,
+    23
+   ]
+  },
+  {
+   "id": "356204cb-2209-48b4-a695-a38a2eb59bf3",
+   "slug": "크리스찬유앤브이",
+   "name": "크리스찬유앤브이",
+   "rank": 24,
+   "previousRank": 21,
+   "score": 16.2799,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9502,
+    16.1742,
+    16.2799,
+    16.2799
+   ],
+   "rankTrend": [
+    17,
+    20,
+    21,
+    24
+   ]
+  },
+  {
+   "id": "e5f7ac74-40a4-4be5-98b5-7eef96a8f9ef",
+   "slug": "참손길지압마사지힐링센터",
+   "name": "참손길지압마사지힐링센터",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 15.6026,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1033,
+    10.7987,
+    15.6026,
+    15.6026
+   ],
+   "rankTrend": [
+    50,
+    33,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "e2067309-60f6-4d17-af53-854a8af5c80a",
+   "slug": "massage-envy-2",
+   "name": "Massage Envy",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 15.5003,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3671,
+    16.1885,
+    14.4035,
+    15.5003
+   ],
+   "rankTrend": [
+    18,
+    19,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "4353433b-a10b-45ad-beae-55f1f81f9756",
+   "slug": "더스파-그랜드하얏트서울",
+   "name": "더스파 그랜드하얏트서울",
+   "rank": 27,
+   "previousRank": 217,
+   "score": 14.3617,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    4.4194,
+    3.5372,
+    3.5372,
+    14.3617
+   ],
+   "rankTrend": [
+    152,
+    227,
+    217,
+    27
+   ]
+  },
+  {
+   "id": "12ef76eb-d0de-4ea8-8a51-ee08bb07d767",
+   "slug": "guerlain-wellness-spa-at-waldorf-astoria-new-york",
+   "name": "Guerlain Wellness Spa at Waldorf Astoria New York",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 14.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9588,
+    8.401,
+    13.151,
+    14.25
+   ],
+   "rankTrend": [
+    65,
+    64,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "44141f69-cdc3-43b2-84ff-9e9ce548c076",
+   "slug": "하이타이",
+   "name": "하이타이",
+   "rank": 29,
+   "previousRank": 63,
+   "score": 13.9372,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3404,
+    10.3871,
+    8.0669,
+    13.9372
+   ],
+   "rankTrend": [
+    43,
+    36,
+    63,
+    29
+   ]
+  },
+  {
+   "id": "3847ecf7-f383-43c8-8f9f-e3d5b143b13a",
+   "slug": "lefay-spa-world",
+   "name": "Lefay SPA World",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 13.9178,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7729,
+    13.4826,
+    13.4826,
+    13.9178
+   ],
+   "rankTrend": [
+    25,
+    24,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "febcbd35-7cfa-4c0c-a1d3-231915d5bbdc",
+   "slug": "좋은타이-마사지-동탄점",
+   "name": "좋은타이 마사지 동탄점",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 13.7423,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9355,
+    13.4743,
+    13.7423,
+    13.7423
+   ],
+   "rankTrend": [
+    107,
+    25,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "9f7e4a24-92fa-4753-9bf0-a889b36d5c62",
+   "slug": "디오리엔탈스파-마사지-압구정점",
+   "name": "디오리엔탈스파 마사지 압구정점",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 13.2881,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7688,
+    8.6364,
+    12.7465,
+    13.2881
+   ],
+   "rankTrend": [
+    32,
+    58,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "82a27797-3cce-40d5-9e9a-c95ec0668879",
+   "slug": "아리스파-스파",
+   "name": "아리스파 스파",
+   "rank": 33,
+   "previousRank": 18,
+   "score": 12.8764,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5629,
+    18.4141,
+    18.4141,
+    12.8764
+   ],
+   "rankTrend": [
+    27,
+    17,
+    18,
+    33
+   ]
+  },
+  {
+   "id": "661669dc-2618-44ec-b424-7abee7e20aee",
+   "slug": "아이레스파-강남",
+   "name": "아이레스파 강남",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.25,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    null,
+    98,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "c8b78b85-b025-436f-9ff1-0e63416cb030",
+   "slug": "palazzo-fiuggi",
+   "name": "Palazzo Fiuggi",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 12.443,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.504,
+    12.1922,
+    12.1922,
+    12.443
+   ],
+   "rankTrend": [
+    56,
+    29,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "ccb78e43-9535-4648-a4ba-c6639a40e896",
+   "slug": "그랜드-하얏트-서울",
+   "name": "그랜드 하얏트 서울",
+   "rank": 36,
+   "previousRank": 36,
+   "score": 12.3516,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4096,
+    8.4589,
+    12.3516,
+    12.3516
+   ],
+   "rankTrend": [
+    218,
+    61,
+    36,
+    36
+   ]
+  },
+  {
+   "id": "1e7a1319-2c09-44a1-919c-c0d8a59e0815",
+   "slug": "아베다-익스피어리언스-센터",
+   "name": "아베다 익스피어리언스 센터",
+   "rank": 37,
+   "previousRank": 58,
+   "score": 12.1543,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.943,
+    5.4289,
+    8.5033,
+    12.1543
+   ],
+   "rankTrend": [
+    290,
+    130,
+    58,
+    37
+   ]
+  },
+  {
+   "id": "e97c21b0-b926-44a7-8305-c930d3834077",
+   "slug": "마짱-mazzang",
+   "name": "마짱 (Mazzang)",
+   "rank": 38,
+   "previousRank": 65,
+   "score": 12,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4,
+    8,
+    12
+   ],
+   "rankTrend": [
+    null,
+    178,
+    65,
+    38
+   ]
+  },
+  {
+   "id": "37a1acf7-65a2-4ac7-8377-12de4f99d2ce",
+   "slug": "시수하우스",
+   "name": "시수하우스",
+   "rank": 39,
+   "previousRank": 57,
+   "score": 11.6346,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    8.6923,
+    11.6346
+   ],
+   "rankTrend": [
+    null,
+    118,
+    57,
+    39
+   ]
+  },
+  {
+   "id": "ca541284-d0f4-4309-8f11-6c5ec5682118",
+   "slug": "파크-하얏트-서울-스파",
+   "name": "파크 하얏트 서울 스파",
+   "rank": 40,
+   "previousRank": 44,
+   "score": 11.602,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8888,
+    8.2635,
+    10.8404,
+    11.602
+   ],
+   "rankTrend": [
+    26,
+    68,
+    44,
+    40
+   ]
+  },
+  {
+   "id": "06b28d0c-634c-463b-8ec0-0a29b5523e98",
+   "slug": "스칼프잇-압구정점",
+   "name": "스칼프잇 압구정점",
+   "rank": 41,
+   "previousRank": 40,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    null,
+    115,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "12cc1d85-c309-40b8-8796-de79c43f4db6",
+   "slug": "천하제일마사지샵",
+   "name": "천하제일마사지샵",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    null,
+    116,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "4c1eae07-a357-4d18-bc34-4d7190475b7a",
+   "slug": "더풋샵-송도유원지점",
+   "name": "더풋샵 송도유원지점",
+   "rank": 43,
+   "previousRank": 104,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    5.75,
+    11.5
+   ],
+   "rankTrend": [
+    126,
+    120,
+    104,
+    43
+   ]
+  },
+  {
+   "id": "559a947a-1ca9-43a6-95fd-bbc286e8b14c",
+   "slug": "spa-the-osol-songdo-branch",
+   "name": "Spa The Osol Songdo Branch",
+   "rank": 44,
+   "previousRank": 64,
+   "score": 11.3931,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2025,
+    10.1696,
+    8.0087,
+    11.3931
+   ],
+   "rankTrend": [
+    62,
+    39,
+    64,
+    44
+   ]
+  },
+  {
+   "id": "4de200aa-f10f-44cb-844e-2d6bc4263be7",
+   "slug": "루타이-천안신불당점",
+   "name": "루타이 천안신불당점",
+   "rank": 45,
+   "previousRank": 84,
+   "score": 11.2831,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4779,
+    9.9702,
+    6.4435,
+    11.2831
+   ],
+   "rankTrend": [
+    93,
+    41,
+    84,
+    45
+   ]
+  },
+  {
+   "id": "2d54e37a-2d30-40de-94d5-37d5c188ba33",
+   "slug": "프로방스-스파-바이-록시땅",
+   "name": "프로방스 스파 바이 록시땅",
+   "rank": 46,
+   "previousRank": 116,
+   "score": 10.6207,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.341,
+    7.1276,
+    5.2048,
+    10.6207
+   ],
+   "rankTrend": [
+    23,
+    84,
+    116,
+    46
+   ]
+  },
+  {
+   "id": "c4a0508e-d011-41e2-a02f-c5eb7f1361c5",
+   "slug": "닥터스-두피케어-프랜차이즈",
+   "name": "닥터스 두피케어 프랜차이즈",
+   "rank": 47,
+   "previousRank": 66,
+   "score": 10.3937,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6487,
+    5.4671,
+    7.8977,
+    10.3937
+   ],
+   "rankTrend": [
+    351,
+    129,
+    66,
+    47
+   ]
+  },
+  {
+   "id": "22a5b7ae-718d-413e-9686-6a46a535e087",
+   "slug": "미스터힐링",
+   "name": "미스터힐링",
+   "rank": 48,
+   "previousRank": 33,
+   "score": 9.8382,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.09,
+    12.6471,
+    12.7659,
+    9.8382
+   ],
+   "rankTrend": [
+    21,
+    26,
+    33,
+    48
+   ]
+  },
+  {
+   "id": "9a6a2697-5302-404c-9cdd-0777d8db3b57",
+   "slug": "안양-팜타이청화",
+   "name": "안양 팜타이청화",
+   "rank": 49,
+   "previousRank": 45,
+   "score": 9.8316,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4588,
+    7.3019,
+    10.5176,
+    9.8316
+   ],
+   "rankTrend": [
+    213,
+    82,
+    45,
+    49
+   ]
+  },
+  {
+   "id": "5776f69c-3d0f-464f-90ba-2209fae97769",
+   "slug": "송파-파크하비오-스파",
+   "name": "송파 파크하비오 스파",
+   "rank": 50,
+   "previousRank": 30,
+   "score": 9.5808,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2677,
+    10.2668,
+    13.2318,
+    9.5808
+   ],
+   "rankTrend": [
+    98,
+    37,
+    30,
+    50
+   ]
   }
  ],
  "responses": {

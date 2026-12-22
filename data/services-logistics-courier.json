@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "d4f7282e-de69-43f0-bee7-749e3263b684",
+   "slug": "대신택배",
+   "name": "대신택배",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 25.3723,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.871,
+    32.5338,
+    25.5549,
+    25.3723
+   ],
+   "rankTrend": [
+    19,
+    18,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "05b130ac-7861-4388-a4dc-292e73f8c1b1",
+   "slug": "경동물류",
+   "name": "경동물류",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 23.841,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    38.9596,
+    28.8668,
+    23.7684,
+    23.841
+   ],
+   "rankTrend": [
+    16,
+    20,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "f2066628-15c4-44b7-970b-f50ef6841916",
+   "slug": "합동물류-organization",
+   "name": "합동물류 (기관·단체)",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 22.8927,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    20.7366,
+    29.6315,
+    25.2677,
+    22.8927
+   ],
+   "rankTrend": [
+    24,
+    19,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "4c2d0d88-3768-4a5f-a803-8dc1fb32c278",
+   "slug": "일양로지스",
+   "name": "일양로지스",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 22.1071,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    21.3031,
+    21.7314,
+    23.6443,
+    22.1071
+   ],
+   "rankTrend": [
+    22,
+    24,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "d9f876cf-cab4-418b-b666-12df0aca82a3",
+   "slug": "dhl-express-2",
+   "name": "DHL Express",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 20.766,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.0255,
+    22.4117,
+    22.4117,
+    20.766
+   ],
+   "rankTrend": [
+    17,
+    23,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "942276c6-1ae5-4868-978e-b7042920a1c0",
+   "slug": "cu포스트",
+   "name": "CU포스트",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 20.239,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    9.6263,
+    15.143,
+    16.6026,
+    20.239
+   ],
+   "rankTrend": [
+    35,
+    26,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "86f66ee2-9326-4999-b07e-4cd5a8bc86aa",
+   "slug": "카카오페이",
+   "name": "카카오페이",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 14.9523,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.553,
+    10.793,
+    13.8701,
+    14.9523
+   ],
+   "rankTrend": [
+    36,
+    34,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "e8a565cc-1120-4569-9c93-af28d83884c2",
+   "slug": "컬리-기업",
+   "name": "컬리 (기업)",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 13.85,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5178,
+    12.0203,
+    14.0191,
+    13.85
+   ],
+   "rankTrend": [
+    34,
+    31,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "850f3d55-6cc5-4b1b-bc1a-2bc5e221226a",
+   "slug": "우체국-방문택배",
+   "name": "우체국 방문택배",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 12.958,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.1847,
+    12.958,
+    12.958,
+    12.958
+   ],
+   "rankTrend": [
+    91,
+    30,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "7658eeb6-9241-4d8c-9fa4-c1a91c6eae5b",
+   "slug": "move-it",
+   "name": "Move it",
+   "rank": 30,
+   "previousRank": 38,
+   "score": 11.6234,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2375,
+    8.3562,
+    8.0495,
+    11.6234
+   ],
+   "rankTrend": [
+    51,
+    41,
+    38,
+    30
+   ]
+  },
+  {
+   "id": "eb0986eb-c822-4b17-8600-f731031d104d",
+   "slug": "쿠팡cls",
+   "name": "쿠팡CLS",
+   "rank": 31,
+   "previousRank": 35,
+   "score": 11.4925,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.778,
+    7.6544,
+    9.1175,
+    11.4925
+   ],
+   "rankTrend": [
+    56,
+    43,
+    35,
+    31
+   ]
+  },
+  {
+   "id": "f2316075-56a4-4f54-bfd5-614a3112febb",
+   "slug": "에이투지-해외특송",
+   "name": "에이투지 해외특송",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 10.3836,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    19.3152,
+    14.6122,
+    9.9711,
+    10.3836
+   ],
+   "rankTrend": [
+    25,
+    28,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "b7a212b4-e3a2-4ce3-85cf-39d6a84bef9e",
+   "slug": "이지포스트",
+   "name": "이지포스트",
+   "rank": 33,
+   "previousRank": 32,
+   "score": 9.7988,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.999,
+    9.4913,
+    9.7988,
+    9.7988
+   ],
+   "rankTrend": [
+    33,
+    38,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "81ad9175-d40a-401c-9ced-3c29af6e7efc",
+   "slug": "용마",
+   "name": "용마",
+   "rank": 34,
+   "previousRank": 40,
+   "score": 9.5099,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.0839,
+    6.9333,
+    7.0793,
+    9.5099
+   ],
+   "rankTrend": [
+    66,
+    49,
+    40,
+    34
+   ]
+  },
+  {
+   "id": "b5a45f24-b3c9-4e46-b24e-54975edb6357",
+   "slug": "용마로지스",
+   "name": "용마로지스",
+   "rank": 35,
+   "previousRank": 41,
+   "score": 8.0807,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9358,
+    8.6745,
+    6.8612,
+    8.0807
+   ],
+   "rankTrend": [
+    37,
+    40,
+    41,
+    35
+   ]
+  },
+  {
+   "id": "ed43dd26-74ec-4116-a939-fb04353400ad",
+   "slug": "셀러오션",
+   "name": "셀러오션",
+   "rank": 36,
+   "previousRank": 39,
+   "score": 7.7533,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.9633,
+    5.8345,
+    7.9363,
+    7.7533
+   ],
+   "rankTrend": [
+    49,
+    53,
+    39,
+    36
+   ]
+  },
+  {
+   "id": "09b9f9b6-38a5-4ca5-917e-826649a21076",
+   "slug": "나우물류",
+   "name": "나우물류",
+   "rank": 37,
+   "previousRank": 30,
+   "score": 7.3844,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    16.019,
+    13.2535,
+    12.2184,
+    7.3844
+   ],
+   "rankTrend": [
+    27,
+    29,
+    30,
+    37
+   ]
+  },
+  {
+   "id": "f2b95037-d530-4cf7-9b31-07af0a0669b8",
+   "slug": "보따리익스프레스",
+   "name": "보따리익스프레스",
+   "rank": 38,
+   "previousRank": 45,
+   "score": 7.3004,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    5.4392,
+    6.3514,
+    6.2495,
+    7.3004
+   ],
+   "rankTrend": [
+    47,
+    51,
+    45,
+    38
+   ]
+  },
+  {
+   "id": "a49055f8-dfb0-416f-957a-6f2eb7d31138",
+   "slug": "naver-pay",
+   "name": "Naver Pay",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 6.5193,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1404,
+    11.4767,
+    9.2272,
+    6.5193
+   ],
+   "rankTrend": [
+    29,
+    33,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "0fd95ff3-0f2b-48c7-9dce-6ffde0191aa5",
+   "slug": "보광ems",
+   "name": "보광EMS",
+   "rank": 40,
+   "previousRank": 46,
+   "score": 6.4586,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    6.7298,
+    6.9564,
+    6.1555,
+    6.4586
+   ],
+   "rankTrend": [
+    42,
+    48,
+    46,
+    40
+   ]
+  },
+  {
+   "id": "bf96402c-cbc0-49fe-8046-cbb3e2024129",
+   "slug": "cafe24",
+   "name": "Cafe24",
+   "rank": 41,
+   "previousRank": 58,
+   "score": 6.4585,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.4493,
+    1.9594,
+    4.209,
+    6.4585
+   ],
+   "rankTrend": [
+    78,
+    90,
+    58,
+    41
+   ]
+  },
+  {
+   "id": "62e00628-9161-4799-8e8f-e80dee2d37f7",
+   "slug": "토스",
+   "name": "토스",
+   "rank": 42,
+   "previousRank": 36,
+   "score": 6.4124,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    7.6134,
+    9.6787,
+    8.6946,
+    6.4124
+   ],
+   "rankTrend": [
+    38,
+    37,
+    36,
+    42
+   ]
+  },
+  {
+   "id": "3a97f13c-b411-4ccb-b690-14509b2907b3",
+   "slug": "오늘도착",
+   "name": "오늘도착",
+   "rank": 43,
+   "previousRank": 44,
+   "score": 6.3501,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.905,
+    9.7011,
+    6.4674,
+    6.3501
+   ],
+   "rankTrend": [
+    45,
+    36,
+    44,
+    43
+   ]
+  },
+  {
+   "id": "547e7e46-df77-44bd-94a2-68c38d87890b",
+   "slug": "카카오페이-배송",
+   "name": "카카오페이 배송",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 5.9323,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.9323,
+    5.9323,
+    5.9323
+   ],
+   "rankTrend": [
+    null,
+    52,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "797eacdb-f448-4e9b-9fd4-b9a111005d6a",
+   "slug": "express-l-해외배송",
+   "name": "EXPRESS L (해외배송)",
+   "rank": 45,
+   "previousRank": 37,
+   "score": 5.8234,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    3.5891,
+    8.1472,
+    5.8234
+   ],
+   "rankTrend": [
+    62,
+    56,
+    37,
+    45
+   ]
+  },
+  {
+   "id": "65396290-5d15-4d21-adf2-b8dfc987cf32",
+   "slug": "택배로",
+   "name": "택배로",
+   "rank": 46,
+   "previousRank": 43,
+   "score": 5.1672,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7737,
+    3.9208,
+    6.5921,
+    5.1672
+   ],
+   "rankTrend": [
+    57,
+    54,
+    43,
+    46
+   ]
+  },
+  {
+   "id": "03aed9d7-5d48-48d5-9e4e-d762efea3534",
+   "slug": "포스트박스",
+   "name": "포스트박스",
+   "rank": 47,
+   "previousRank": 51,
+   "score": 5.005,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5221,
+    2.4306,
+    5.005,
+    5.005
+   ],
+   "rankTrend": [
+    59,
+    73,
+    51,
+    47
+   ]
+  },
+  {
+   "id": "388cbdea-3d59-4f4c-b7da-0e435dfd9cb6",
+   "slug": "gs25-편의점택배",
+   "name": "GS25 편의점택배",
+   "rank": 48,
+   "previousRank": 33,
+   "score": 5.005,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.062,
+    9.2362,
+    9.2362,
+    5.005
+   ],
+   "rankTrend": [
+    53,
+    39,
+    33,
+    48
+   ]
+  },
+  {
+   "id": "f94f5c24-f829-4b00-8a1c-4876cb750936",
+   "slug": "합동",
+   "name": "합동",
+   "rank": 49,
+   "previousRank": 80,
+   "score": 4.9919,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    2.4959,
+    4.9919
+   ],
+   "rankTrend": [
+    null,
+    null,
+    80,
+    49
+   ]
+  },
+  {
+   "id": "d9545fdf-69e8-42c2-8687-d2d9632c2dec",
+   "slug": "투삼로지스",
+   "name": "투삼로지스",
+   "rank": 50,
+   "previousRank": 54,
+   "score": 4.6647,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.6871,
+    3.4333,
+    4.6647,
+    4.6647
+   ],
+   "rankTrend": [
+    83,
+    59,
+    54,
+    50
+   ]
   }
  ],
  "responses": {

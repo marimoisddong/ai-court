@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "9ec795e1-96ab-4ef7-b922-b03555ff27de",
+   "slug": "너의-이름은-2016년-애니메이션-영화",
+   "name": "너의 이름은. (2016년 애니메이션 영화)",
+   "rank": 21,
+   "previousRank": 16,
+   "score": 34.9296,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.3582,
+    47.9778,
+    43.8363,
+    34.9296
+   ],
+   "rankTrend": [
+    11,
+    12,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "eab88be0-51fc-4657-a2ce-eb5d60a1d6c7",
+   "slug": "템빨-아이템의-힘",
+   "name": "템빨 ~아이템의 힘~",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 34.5191,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    34.0175,
+    34.9951,
+    32.953,
+    34.5191
+   ],
+   "rankTrend": [
+    25,
+    24,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "256b24e3-e434-4df3-b985-38bc40705984",
+   "slug": "주술회전",
+   "name": "주술회전",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 34.46,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.2083,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    27.8488,
+    37.1812,
+    34.7508,
+    34.46
+   ],
+   "rankTrend": [
+    27,
+    22,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "8b08c020-b103-4df5-b42c-c00a4d6b2181",
+   "slug": "one-piece-anime-series",
+   "name": "원피스 (애니메이션)",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 33.6281,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    36.8429,
+    33.7991,
+    40.948,
+    33.6281
+   ],
+   "rankTrend": [
+    23,
+    25,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "4b156a03-ec49-4cb0-9fc9-a7cd5c22b8d8",
+   "slug": "pororo-the-little-penguin-animated-series",
+   "name": "뽀로로 (애니메이션)",
+   "rank": 25,
+   "previousRank": 19,
+   "score": 31.1454,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    50.7485,
+    54.1566,
+    41.9529,
+    31.1454
+   ],
+   "rankTrend": [
+    10,
+    10,
+    19,
+    25
+   ]
+  },
+  {
+   "id": "93c65c4d-d988-490e-96f8-f555651134ed",
+   "slug": "aria-the-animation",
+   "name": "ARIA The ANIMATION",
+   "rank": 26,
+   "previousRank": 29,
+   "score": 30.9811,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.6407,
+    32.2795,
+    28.5632,
+    30.9811
+   ],
+   "rankTrend": [
+    24,
+    27,
+    29,
+    26
+   ]
+  },
+  {
+   "id": "b24240d1-4612-4a54-bcbb-c9803451f5f9",
+   "slug": "나츠메-우인장",
+   "name": "나츠메 우인장",
+   "rank": 27,
+   "previousRank": 23,
+   "score": 30.6228,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    40.1851,
+    41.1452,
+    37.5886,
+    30.6228
+   ],
+   "rankTrend": [
+    19,
+    17,
+    23,
+    27
+   ]
+  },
+  {
+   "id": "20e3a17c-cff3-4244-864e-95a7ecff34a3",
+   "slug": "바이올렛-에버가든",
+   "name": "바이올렛 에버가든",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 29.8313,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.1783,
+    30.09,
+    24.9941,
+    29.8313
+   ],
+   "rankTrend": [
+    26,
+    30,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "278f8d3a-a901-40cd-930e-de3a4301c13f",
+   "slug": "steins-gate-2",
+   "name": "Steins;Gate",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 27.0558,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.5232,
+    38.0506,
+    33.2267,
+    27.0558
+   ],
+   "rankTrend": [
+    14,
+    20,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "ac0c95bc-8e79-4878-b30a-29e3084815ab",
+   "slug": "도쿄-리벤저스-삼천전쟁편",
+   "name": "도쿄 리벤저스 삼천전쟁편",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 22.4413,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    26.7673,
+    24.888,
+    24.8379,
+    22.4413
+   ],
+   "rankTrend": [
+    30,
+    31,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "9929eaa0-ed94-4e12-a4c3-90d86fd234ab",
+   "slug": "페파-피그",
+   "name": "페파 피그",
+   "rank": 31,
+   "previousRank": 42,
+   "score": 22.0853,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8807,
+    13.6531,
+    19.1582,
+    22.0853
+   ],
+   "rankTrend": [
+    61,
+    55,
+    42,
+    31
+   ]
+  },
+  {
+   "id": "1bf59e34-3551-41f9-be46-b265f86aa615",
+   "slug": "jojo-s-bizarre-adventure-steel-ball-run-anime",
+   "name": "스틸 볼 런: 죠죠의 기묘한 모험",
+   "rank": 32,
+   "previousRank": 43,
+   "score": 22.0765,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    3.9215,
+    8.0604,
+    18.6366,
+    22.0765
+   ],
+   "rankTrend": [
+    136,
+    82,
+    43,
+    32
+   ]
+  },
+  {
+   "id": "8a809125-55be-422c-9891-3a821c08ba26",
+   "slug": "비와-너와-애니메이션-시리즈",
+   "name": "비와 너와 (애니메이션 시리즈)",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 21.2314,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    15.9579,
+    24.4432,
+    23.3922,
+    21.2314
+   ],
+   "rankTrend": [
+    47,
+    35,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "f0e641a7-47e5-4025-9280-fe0b513d8b35",
+   "slug": "블랙-클로버-2기",
+   "name": "블랙 클로버 2기",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 21.1635,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4549,
+    20.102,
+    24.852,
+    21.1635
+   ],
+   "rankTrend": [
+    46,
+    43,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "b9bb19d8-c3e7-43bc-b161-63ff6fd9af01",
+   "slug": "봇치-더-록",
+   "name": "봇치 더 록!",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 21.0481,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.482,
+    21.4689,
+    21.4689,
+    21.0481
+   ],
+   "rankTrend": [
+    41,
+    40,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "04426303-becb-45be-99bc-48918ddead43",
+   "slug": "라프텔",
+   "name": "라프텔",
+   "rank": 36,
+   "previousRank": 36,
+   "score": 20.7082,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.467,
+    21.5939,
+    22.7762,
+    20.7082
+   ],
+   "rankTrend": [
+    73,
+    39,
+    36,
+    36
+   ]
+  },
+  {
+   "id": "1655a412-c67f-4dd2-ab35-95a98b18af8c",
+   "slug": "플라잉-위치",
+   "name": "플라잉 위치",
+   "rank": 37,
+   "previousRank": 39,
+   "score": 18.7299,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8604,
+    15.7165,
+    20.7101,
+    18.7299
+   ],
+   "rankTrend": [
+    39,
+    48,
+    39,
+    37
+   ]
+  },
+  {
+   "id": "052e6590-76e2-4814-9ce2-7f5e75b7a1d8",
+   "slug": "사이버펑크-에지-러너-2",
+   "name": "사이버펑크: 에지 러너 2",
+   "rank": 38,
+   "previousRank": 49,
+   "score": 18.483,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.9841,
+    16.3152,
+    15.5156,
+    18.483
+   ],
+   "rankTrend": [
+    38,
+    46,
+    49,
+    38
+   ]
+  },
+  {
+   "id": "bef1efe9-7501-41ec-a2e4-cbf628dfae36",
+   "slug": "유즈키네-사형제",
+   "name": "유즈키네 사형제",
+   "rank": 39,
+   "previousRank": 48,
+   "score": 17.955,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1435,
+    15.4905,
+    15.7941,
+    17.955
+   ],
+   "rankTrend": [
+    52,
+    49,
+    48,
+    39
+   ]
+  },
+  {
+   "id": "e61f1c9f-10f6-42d8-bfa8-8878ee46fdb9",
+   "slug": "학원-베이비시터즈-anime-series",
+   "name": "학원 베이비시터즈",
+   "rank": 40,
+   "previousRank": 46,
+   "score": 17.8736,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    13.0464,
+    14.9889,
+    16.5704,
+    17.8736
+   ],
+   "rankTrend": [
+    54,
+    51,
+    46,
+    40
+   ]
+  },
+  {
+   "id": "2c22dcb5-fda2-4b69-b79d-e34c667e0640",
+   "slug": "코타로는-1인-가구",
+   "name": "코타로는 1인 가구",
+   "rank": 41,
+   "previousRank": 40,
+   "score": 17.2605,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.7072,
+    19.6097,
+    20.6449,
+    17.2605
+   ],
+   "rankTrend": [
+    51,
+    44,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "06f4308b-af81-4a27-bef4-dbe9fb2da604",
+   "slug": "tayo-the-little-bus-animated-series",
+   "name": "꼬마버스 타요",
+   "rank": 42,
+   "previousRank": 30,
+   "score": 17.177,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.6985,
+    30.7467,
+    26.6519,
+    17.177
+   ],
+   "rankTrend": [
+    31,
+    28,
+    30,
+    42
+   ]
+  },
+  {
+   "id": "0ebf015b-1da5-448f-94d8-03f5c2991be0",
+   "slug": "학생회에도-구멍은-있다",
+   "name": "학생회에도 구멍은 있다!",
+   "rank": 43,
+   "previousRank": 28,
+   "score": 17.0872,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    26.7747,
+    24.6036,
+    29.4408,
+    17.0872
+   ],
+   "rankTrend": [
+    29,
+    33,
+    28,
+    43
+   ]
+  },
+  {
+   "id": "bf65aa42-d1ee-4227-96c0-49f4c85bb68c",
+   "slug": "아바타-라스트-에어벤더",
+   "name": "아바타: 라스트 에어벤더",
+   "rank": 44,
+   "previousRank": 45,
+   "score": 16.8422,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    27.0351,
+    20.8953,
+    17.3285,
+    16.8422
+   ],
+   "rankTrend": [
+    28,
+    41,
+    45,
+    44
+   ]
+  },
+  {
+   "id": "ed19261f-bdbb-4897-8c2f-2fe48ba3e1c1",
+   "slug": "헌터-헌터-2011",
+   "name": "헌터×헌터(2011)",
+   "rank": 45,
+   "previousRank": 37,
+   "score": 16.6801,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    22.4743,
+    24.4614,
+    21.8543,
+    16.6801
+   ],
+   "rankTrend": [
+    35,
+    34,
+    37,
+    45
+   ]
+  },
+  {
+   "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+   "slug": "디즈니",
+   "name": "디즈니+",
+   "rank": 46,
+   "previousRank": 58,
+   "score": 16.5514,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    6.3157,
+    8.5172,
+    12.3744,
+    16.5514
+   ],
+   "rankTrend": [
+    106,
+    77,
+    58,
+    46
+   ]
+  },
+  {
+   "id": "aff81824-076f-4f4b-a99d-d5f13b640515",
+   "slug": "code-geass-2",
+   "name": "Code Geass",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 16.2707,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.2807,
+    24.8703,
+    17.5723,
+    16.2707
+   ],
+   "rankTrend": [
+    43,
+    32,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "0505862e-805f-4028-83a6-7c2545c662bd",
+   "slug": "working",
+   "name": "WORKING!!",
+   "rank": 48,
+   "previousRank": 59,
+   "score": 15.5111,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    4.0448,
+    7.7158,
+    12.2774,
+    15.5111
+   ],
+   "rankTrend": [
+    133,
+    89,
+    59,
+    48
+   ]
+  },
+  {
+   "id": "e84b82e5-739a-4883-bcf8-dd6bbbe22e4b",
+   "slug": "firefly-wedding",
+   "name": "Firefly Wedding",
+   "rank": 49,
+   "previousRank": 56,
+   "score": 14.8241,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    20.5481,
+    24.1923,
+    13.2926,
+    14.8241
+   ],
+   "rankTrend": [
+    37,
+    36,
+    56,
+    49
+   ]
+  },
+  {
+   "id": "32468bae-bd1f-4acc-b313-11289117a3df",
+   "slug": "fool-night",
+   "name": "Fool Night",
+   "rank": 50,
+   "previousRank": 81,
+   "score": 14.6013,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1811,
+    7.6562,
+    7.9861,
+    14.6013
+   ],
+   "rankTrend": [
+    65,
+    90,
+    81,
+    50
+   ]
   }
  ],
  "responses": {

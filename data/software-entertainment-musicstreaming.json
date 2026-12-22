@@ -599,6 +599,876 @@
     15,
     20
    ]
+  },
+  {
+   "id": "74c3592c-fde1-4ae6-84e1-58a197d3a2ba",
+   "slug": "soundcloud-2",
+   "name": "SoundCloud",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 11.0888,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9442,
+    28.9529,
+    11.0888,
+    11.0888
+   ],
+   "rankTrend": [
+    15,
+    14,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "bc590477-fb69-4915-9abb-58479ce831bb",
+   "slug": "amazon-music",
+   "name": "Amazon Music",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 10.5883,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.9986,
+    8.1384,
+    7.917,
+    10.5883
+   ],
+   "rankTrend": [
+    22,
+    28,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "ff82dc34-4bfe-4414-bcbb-65b1bd2d3b23",
+   "slug": "pandora-music-streaming-service",
+   "name": "Pandora (서비스)",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 10.4914,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5208,
+    13.2596,
+    10.5883,
+    10.4914
+   ],
+   "rankTrend": [
+    26,
+    22,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "77de7f04-b21a-4100-ba97-08eb11e33fc2",
+   "slug": "sk텔레콤",
+   "name": "SK텔레콤",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 10.2185,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6368,
+    10.0374,
+    10.0374,
+    10.2185
+   ],
+   "rankTrend": [
+    25,
+    25,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "95c2bd82-82bb-4ada-95c3-fc407068b64c",
+   "slug": "spotify-premium-2",
+   "name": "Spotify Premium",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 9.6078,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6737,
+    9.0351,
+    9.6078,
+    9.6078
+   ],
+   "rankTrend": [
+    27,
+    27,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "999af6c9-6d1c-4183-be17-673e6387d520",
+   "slug": "apple-music-classical-2",
+   "name": "Apple Music Classical",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 8.5397,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7315,
+    9.7169,
+    9.7169,
+    8.5397
+   ],
+   "rankTrend": [
+    24,
+    26,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "d3f3afc3-72c8-4f7f-a3bd-1fd0fce3f9c0",
+   "slug": "kbs-콩",
+   "name": "KBS 콩",
+   "rank": 27,
+   "previousRank": 20,
+   "score": 8.4624,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.339,
+    12.0515,
+    12.0515,
+    8.4624
+   ],
+   "rankTrend": [
+    28,
+    23,
+    20,
+    27
+   ]
+  },
+  {
+   "id": "24fc9beb-adcb-480e-ae6d-7c407a47038d",
+   "slug": "sbs-고릴라",
+   "name": "SBS 고릴라",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 7.5799,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5316,
+    7.5799,
+    7.5799,
+    7.5799
+   ],
+   "rankTrend": [
+    36,
+    29,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "5700d277-4727-49f4-9e84-c60ce7506ca0",
+   "slug": "루미뮤직",
+   "name": "루미뮤직",
+   "rank": 29,
+   "previousRank": 36,
+   "score": 6.7856,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    1.75,
+    3.5372,
+    5.5372,
+    6.7856
+   ],
+   "rankTrend": [
+    48,
+    37,
+    36,
+    29
+   ]
+  },
+  {
+   "id": "c5f45dfc-674c-475c-a195-c8bc76ce0c08",
+   "slug": "iheartradio-2",
+   "name": "iHeartRadio",
+   "rank": 30,
+   "previousRank": 34,
+   "score": 6.7471,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8433,
+    3.9788,
+    6.6501,
+    6.7471
+   ],
+   "rankTrend": [
+    34,
+    33,
+    34,
+    30
+   ]
+  },
+  {
+   "id": "28a8f1de-e9b8-476f-9ff3-cc2e806e7bd2",
+   "slug": "쟁고",
+   "name": "쟁고",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 6.7055,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    3.5891,
+    6.7055,
+    6.7055
+   ],
+   "rankTrend": [
+    37,
+    36,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "81f16caf-b572-4dca-bd8b-f3999ae19b01",
+   "slug": "삼성-뮤직",
+   "name": "삼성 뮤직",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 5.5555,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.9878,
+    1.2484,
+    6.8039,
+    5.5555
+   ],
+   "rankTrend": [
+    46,
+    52,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "a426862f-688c-4fb1-9b91-2b354c7ab0f6",
+   "slug": "카카오",
+   "name": "카카오",
+   "rank": 33,
+   "previousRank": 52,
+   "score": 5.0814,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.9525,
+    1.9238,
+    1.9238,
+    5.0814
+   ],
+   "rankTrend": [
+    38,
+    48,
+    52,
+    33
+   ]
+  },
+  {
+   "id": "c470a482-d3aa-47c7-9bae-83a5ba242033",
+   "slug": "demus",
+   "name": "Demus",
+   "rank": 34,
+   "previousRank": 28,
+   "score": 5.0703,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4575,
+    5.3702,
+    7.8661,
+    5.0703
+   ],
+   "rankTrend": [
+    30,
+    30,
+    28,
+    34
+   ]
+  },
+  {
+   "id": "b6c7605d-9dd0-4f62-84a9-82dedebf11cb",
+   "slug": "tunein-radio",
+   "name": "TuneIn Radio",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 4.8809,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    4.7957,
+    3.8225,
+    5.227,
+    4.8809
+   ],
+   "rankTrend": [
+    31,
+    35,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "f015f611-352f-466d-8fd8-6e4b8d3bacad",
+   "slug": "musi",
+   "name": "Musi",
+   "rank": 36,
+   "previousRank": 31,
+   "score": 4.7087,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7637,
+    4.6039,
+    6.9583,
+    4.7087
+   ],
+   "rankTrend": [
+    32,
+    31,
+    31,
+    36
+   ]
+  },
+  {
+   "id": "ae64b665-63e5-4ca2-92cd-2188b3c7e8d9",
+   "slug": "파란소리",
+   "name": "파란소리",
+   "rank": 37,
+   "previousRank": 39,
+   "score": 4.4285,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    1.3451,
+    2.8912,
+    4.4285,
+    4.4285
+   ],
+   "rankTrend": [
+    52,
+    40,
+    39,
+    37
+   ]
+  },
+  {
+   "id": "31c3252d-8be5-48f8-a3fb-6f21d054c602",
+   "slug": "t우주",
+   "name": "T우주",
+   "rank": 38,
+   "previousRank": null,
+   "score": 4.2312,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    4.2312
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    38
+   ]
+  },
+  {
+   "id": "b1a8ce5f-d53c-40a5-85c0-f53eb4b94b45",
+   "slug": "멜론-hi-fi",
+   "name": "멜론 Hi-Fi",
+   "rank": 39,
+   "previousRank": 40,
+   "score": 4.2312,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.2312,
+    4.2312,
+    4.2312
+   ],
+   "rankTrend": [
+    null,
+    32,
+    40,
+    39
+   ]
+  },
+  {
+   "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+   "slug": "tving",
+   "name": "TVING",
+   "rank": 40,
+   "previousRank": null,
+   "score": 3.9012,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    3.9012
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    40
+   ]
+  },
+  {
+   "id": "a34c543a-c643-4538-95d3-063ef0c205c9",
+   "slug": "mbc-mini",
+   "name": "MBC mini",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 3.9012,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7452,
+    3.9012,
+    3.9012,
+    3.9012
+   ],
+   "rankTrend": [
+    35,
+    34,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "bb2b472e-7a68-4fc3-984a-3b73295d6532",
+   "slug": "vlc-media-player-2",
+   "name": "VLC Media Player",
+   "rank": 42,
+   "previousRank": 38,
+   "score": 3.9012,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.905,
+    1.1772,
+    5.0784,
+    3.9012
+   ],
+   "rankTrend": [
+    47,
+    53,
+    38,
+    42
+   ]
+  },
+  {
+   "id": "b2b8e3e5-e0a5-4ef4-81a0-a870b86e0e59",
+   "slug": "trebel",
+   "name": "TREBEL",
+   "rank": 43,
+   "previousRank": 35,
+   "score": 3.3844,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.905,
+    3.2337,
+    6.6181,
+    3.3844
+   ],
+   "rankTrend": [
+    29,
+    38,
+    35,
+    43
+   ]
+  },
+  {
+   "id": "5958961c-e9d6-4838-b32a-1d3a48f66be1",
+   "slug": "공유마당",
+   "name": "공유마당",
+   "rank": 44,
+   "previousRank": null,
+   "score": 3.2337,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    3.2337
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    44
+   ]
+  },
+  {
+   "id": "803fe3a2-e278-4011-9b1d-12ea407a6f12",
+   "slug": "카카오멤버십",
+   "name": "카카오멤버십",
+   "rank": 45,
+   "previousRank": 30,
+   "score": 3.2337,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7915,
+    11.9114,
+    7.4293,
+    3.2337
+   ],
+   "rankTrend": [
+    23,
+    24,
+    30,
+    45
+   ]
+  },
+  {
+   "id": "04867720-3f29-4910-870e-18fba9918b41",
+   "slug": "유튜브-오디오-보관함",
+   "name": "유튜브 오디오 보관함",
+   "rank": 46,
+   "previousRank": null,
+   "score": 3.1164,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    3.1164
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    46
+   ]
+  },
+  {
+   "id": "18fe8edf-22b1-444f-91e9-cf8e35128423",
+   "slug": "아큐라디오",
+   "name": "아큐라디오",
+   "rank": 47,
+   "previousRank": 42,
+   "score": 3.1164,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.1164,
+    3.1164,
+    3.1164
+   ],
+   "rankTrend": [
+    null,
+    39,
+    42,
+    47
+   ]
+  },
+  {
+   "id": "3efaf0e2-6b71-4ec8-b76c-afd8b59825a6",
+   "slug": "네이버-vibe",
+   "name": "네이버 VIBE",
+   "rank": 48,
+   "previousRank": null,
+   "score": 2.9649,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    2.9649
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    48
+   ]
+  },
+  {
+   "id": "0ac06dc4-9cf2-4e70-81c5-5a0f848b56cc",
+   "slug": "아마존-프라임",
+   "name": "아마존 프라임",
+   "rank": 49,
+   "previousRank": 43,
+   "score": 2.5744,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6889,
+    null,
+    2.5744,
+    2.5744
+   ],
+   "rankTrend": [
+    33,
+    null,
+    43,
+    49
+   ]
+  },
+  {
+   "id": "2dd5da89-9dbe-4ae6-9a8c-9bcfd2a7e408",
+   "slug": "뮤아",
+   "name": "뮤아",
+   "rank": 50,
+   "previousRank": 44,
+   "score": 2.4968,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4414,
+    2.4968,
+    2.4968,
+    2.4968
+   ],
+   "rankTrend": [
+    65,
+    42,
+    44,
+    50
+   ]
   }
  ],
  "responses": {

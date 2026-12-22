@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "0b46874c-b430-482f-a806-79d5def7af38",
+   "slug": "스텔라",
+   "name": "스텔라",
+   "rank": 21,
+   "previousRank": 27,
+   "score": 50.8369,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.1563,
+    "claude": 0.0313,
+    "gemini": 0.25,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    40.1342,
+    29.6942,
+    33.8372,
+    50.8369
+   ],
+   "rankTrend": [
+    23,
+    26,
+    27,
+    21
+   ]
+  },
+  {
+   "id": "f05bfbf1-887e-48bc-870c-48f6679294ec",
+   "slug": "기린-이치방",
+   "name": "기린 이치방",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 50.2708,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.25,
+    "gemini": 0.0313,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.645,
+    28.9903,
+    39.3179,
+    50.2708
+   ],
+   "rankTrend": [
+    29,
+    27,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "0963e1dc-a2a0-42e3-979a-2f26bdc07c79",
+   "slug": "켈리",
+   "name": "켈리",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 47.9605,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.2813,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.996,
+    56.0245,
+    46.221,
+    47.9605
+   ],
+   "rankTrend": [
+    16,
+    16,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "85253b66-0ce4-4745-a863-df6ff016bdb7",
+   "slug": "어메이징-브루잉-컴퍼니",
+   "name": "어메이징 브루잉 컴퍼니",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 42.2348,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.4843,
+    33.3189,
+    38.4275,
+    42.2348
+   ],
+   "rankTrend": [
+    25,
+    25,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "17a09adc-909b-4755-8b8e-f649ddb67409",
+   "slug": "칭따오",
+   "name": "칭따오",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 37.1861,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.094,
+    28.1564,
+    34.1479,
+    37.1861
+   ],
+   "rankTrend": [
+    26,
+    28,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "5f254241-1e57-4a5b-b3d9-b17d76a42f7b",
+   "slug": "맥파이-브루잉-컴퍼니",
+   "name": "맥파이 브루잉 컴퍼니",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 33.5764,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.7503,
+    40.6095,
+    41.7848,
+    33.5764
+   ],
+   "rankTrend": [
+    28,
+    21,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "3d588225-5fad-472a-90e9-227490237aac",
+   "slug": "기네스",
+   "name": "기네스",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 32.1553,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    45.6021,
+    38.3519,
+    33.6184,
+    32.1553
+   ],
+   "rankTrend": [
+    20,
+    24,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "1d05a929-09cf-480e-bc02-1ff4bea81094",
+   "slug": "서울-브루어리-seoul-brewery",
+   "name": "서울 브루어리 (Seoul Brewery)",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 28.1424,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8534,
+    14.9157,
+    24.4405,
+    28.1424
+   ],
+   "rankTrend": [
+    84,
+    50,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "1a0823ce-71e3-4191-850a-387020eb4c23",
+   "slug": "에르딩거-바이스비어",
+   "name": "에르딩거 바이스비어",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 25.9307,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7574,
+    24.5362,
+    21.6308,
+    25.9307
+   ],
+   "rankTrend": [
+    44,
+    31,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "75be6ac0-01af-4540-ac9c-e9a4f29e248a",
+   "slug": "filite",
+   "name": "FiLite",
+   "rank": 30,
+   "previousRank": 25,
+   "score": 23.0539,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.4906,
+    39.0517,
+    35.6583,
+    23.0539
+   ],
+   "rankTrend": [
+    22,
+    23,
+    25,
+    30
+   ]
+  },
+  {
+   "id": "98ac17b9-4a7d-4f4a-8959-cd3f67a58849",
+   "slug": "구스-아일랜드-ipa",
+   "name": "구스 아일랜드 IPA",
+   "rank": 31,
+   "previousRank": 40,
+   "score": 22.7601,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.092,
+    20.0961,
+    18.5625,
+    22.7601
+   ],
+   "rankTrend": [
+    32,
+    36,
+    40,
+    31
+   ]
+  },
+  {
+   "id": "d7e58b14-b4f2-49f2-ad64-8d2e5a44caf4",
+   "slug": "카스-레몬-스퀴즈-제로",
+   "name": "카스 레몬 스퀴즈 제로",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 21.0623,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    25.6746,
+    19.4003,
+    20.7089,
+    21.0623
+   ],
+   "rankTrend": [
+    31,
+    38,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "a977b88f-b0b7-4e24-9d83-d15154aac65a",
+   "slug": "핸드-앤-몰트",
+   "name": "핸드 앤 몰트",
+   "rank": 33,
+   "previousRank": 45,
+   "score": 20.0556,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.6273,
+    14.7798,
+    14.7375,
+    20.0556
+   ],
+   "rankTrend": [
+    63,
+    51,
+    45,
+    33
+   ]
+  },
+  {
+   "id": "891d57fc-d81e-45a7-9816-51cd7688c937",
+   "slug": "하이트",
+   "name": "하이트",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 19.4717,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0051,
+    17.8517,
+    20.4872,
+    19.4717
+   ],
+   "rankTrend": [
+    38,
+    41,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "81ae865e-b738-46a3-b0cb-a0cec9f138cd",
+   "slug": "파울라너",
+   "name": "파울라너",
+   "rank": 35,
+   "previousRank": 30,
+   "score": 18.3875,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6086,
+    25.9488,
+    24.1375,
+    18.3875
+   ],
+   "rankTrend": [
+    37,
+    30,
+    30,
+    35
+   ]
+  },
+  {
+   "id": "d743ec92-1552-4209-a26a-16b8f001f2fe",
+   "slug": "앤더슨-밸리-오트밀-스타우트",
+   "name": "앤더슨 밸리 오트밀 스타우트",
+   "rank": 36,
+   "previousRank": 38,
+   "score": 17.1245,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5353,
+    15.0891,
+    18.9818,
+    17.1245
+   ],
+   "rankTrend": [
+    53,
+    49,
+    38,
+    36
+   ]
+  },
+  {
+   "id": "99850ec0-f627-4182-b007-d4c024356f01",
+   "slug": "타이거-자몽",
+   "name": "타이거 자몽",
+   "rank": 37,
+   "previousRank": 53,
+   "score": 17.0045,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0111,
+    12.8424,
+    13.9033,
+    17.0045
+   ],
+   "rankTrend": [
+    56,
+    62,
+    53,
+    37
+   ]
+  },
+  {
+   "id": "98eb7501-9415-4132-affa-6385296a0b9e",
+   "slug": "아트몬스터",
+   "name": "아트몬스터",
+   "rank": 38,
+   "previousRank": 42,
+   "score": 16.8825,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8358,
+    19.4558,
+    15.8167,
+    16.8825
+   ],
+   "rankTrend": [
+    35,
+    37,
+    42,
+    38
+   ]
+  },
+  {
+   "id": "6376f6a7-89c2-49af-b2a3-b7df811fe61c",
+   "slug": "올드-라스-푸틴",
+   "name": "올드 라스 푸틴",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 16.8169,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.5687,
+    27.7563,
+    19.2475,
+    16.8169
+   ],
+   "rankTrend": [
+    30,
+    29,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "31fd9551-6404-4bff-af6b-47e940ed6c50",
+   "slug": "kloud-clear-zero",
+   "name": "Kloud Clear Zero",
+   "rank": 40,
+   "previousRank": 47,
+   "score": 16.5405,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    17.8391,
+    14.2522,
+    14.5136,
+    16.5405
+   ],
+   "rankTrend": [
+    45,
+    53,
+    47,
+    40
+   ]
+  },
+  {
+   "id": "915b7a93-4574-4f3d-a9c8-46612fefda4d",
+   "slug": "한맥",
+   "name": "한맥",
+   "rank": 41,
+   "previousRank": 33,
+   "score": 16.0664,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4764,
+    21.1719,
+    20.6642,
+    16.0664
+   ],
+   "rankTrend": [
+    43,
+    34,
+    33,
+    41
+   ]
+  },
+  {
+   "id": "72c321af-d0c3-45cb-8546-72be9573c1aa",
+   "slug": "제주-위트비어",
+   "name": "제주 위트비어",
+   "rank": 42,
+   "previousRank": 59,
+   "score": 15.784,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2557,
+    13.4612,
+    12.375,
+    15.784
+   ],
+   "rankTrend": [
+    64,
+    57,
+    59,
+    42
+   ]
+  },
+  {
+   "id": "1af16df3-01bf-4e91-a2da-4c62c74f2300",
+   "slug": "브루잉컴퍼니-맥파이",
+   "name": "브루잉컴퍼니 '맥파이",
+   "rank": 43,
+   "previousRank": 115,
+   "score": 15.7293,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5668,
+    14.3483,
+    5.7065,
+    15.7293
+   ],
+   "rankTrend": [
+    59,
+    52,
+    115,
+    43
+   ]
+  },
+  {
+   "id": "64519f28-0c07-4cee-8b43-c01d9b7de26f",
+   "slug": "타이거",
+   "name": "타이거",
+   "rank": 44,
+   "previousRank": 36,
+   "score": 15.7113,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.3597,
+    23.3198,
+    19.3623,
+    15.7113
+   ],
+   "rankTrend": [
+    40,
+    32,
+    36,
+    44
+   ]
+  },
+  {
+   "id": "ceb3f359-ef29-4051-97c5-b0333c010c71",
+   "slug": "에델바이스",
+   "name": "에델바이스",
+   "rank": 45,
+   "previousRank": 39,
+   "score": 15.6593,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2045,
+    18.0465,
+    18.875,
+    15.6593
+   ],
+   "rankTrend": [
+    67,
+    40,
+    39,
+    45
+   ]
+  },
+  {
+   "id": "518fd327-1444-4c7c-a830-5c1e110d4583",
+   "slug": "풀러스-런던-포터",
+   "name": "풀러스 런던 포터",
+   "rank": 46,
+   "previousRank": 43,
+   "score": 14.9822,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5895,
+    11.6967,
+    15.2858,
+    14.9822
+   ],
+   "rankTrend": [
+    99,
+    66,
+    43,
+    46
+   ]
+  },
+  {
+   "id": "cd8a232a-e1a6-4312-aa03-3d8cc84c00bf",
+   "slug": "guinness-0-0",
+   "name": "Guinness 0.0",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 14.8236,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2813,
+    13.4845,
+    14.4615,
+    14.8236
+   ],
+   "rankTrend": [
+    41,
+    56,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "69cb5ebe-b939-4407-870e-27e773faa67a",
+   "slug": "브루독-펑크-ipa",
+   "name": "브루독 펑크 IPA",
+   "rank": 48,
+   "previousRank": 70,
+   "score": 14.2496,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9792,
+    7.1978,
+    9.6284,
+    14.2496
+   ],
+   "rankTrend": [
+    106,
+    89,
+    70,
+    48
+   ]
+  },
+  {
+   "id": "343786dc-6190-424f-ba83-85ad58f9749a",
+   "slug": "서울-메이트-체코-다크라거",
+   "name": "서울 메이트 체코 다크라거",
+   "rank": 49,
+   "previousRank": 41,
+   "score": 14.0923,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5065,
+    17.326,
+    17.326,
+    14.0923
+   ],
+   "rankTrend": [
+    78,
+    43,
+    41,
+    49
+   ]
+  },
+  {
+   "id": "f0f0db50-6232-4091-938c-9c5f624c094a",
+   "slug": "카스-제로-0-0",
+   "name": "카스 제로 0.0",
+   "rank": 50,
+   "previousRank": 46,
+   "score": 14.0744,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    32.4905,
+    16.883,
+    14.698,
+    14.0744
+   ],
+   "rankTrend": [
+    27,
+    45,
+    46,
+    50
+   ]
   }
  ],
  "responses": {

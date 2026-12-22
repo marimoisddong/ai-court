@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "35ac4b8a-0604-4ada-93e8-b123ae8a8b0b",
+   "slug": "kayak-2",
+   "name": "KAYAK",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 41.2697,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0357,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    41.5129,
+    47.6026,
+    47.9579,
+    41.2697
+   ],
+   "rankTrend": [
+    22,
+    19,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "f317a0ea-c3d2-4df8-8ad1-7b16cfbd9e0a",
+   "slug": "참좋은여행",
+   "name": "참좋은여행",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 40.3006,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    56.2688,
+    53.5128,
+    51.0773,
+    40.3006
+   ],
+   "rankTrend": [
+    15,
+    17,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "6591aed7-e6bd-4ee3-90f6-4f2775981f22",
+   "slug": "호텔스컴바인",
+   "name": "호텔스컴바인",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 37.2472,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0.2857,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    50.2324,
+    39.2876,
+    28.7929,
+    37.2472
+   ],
+   "rankTrend": [
+    17,
+    22,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "adab1596-3416-4053-8c21-c42eb30c17e6",
+   "slug": "expedia-2",
+   "name": "Expedia",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 35.0259,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.2143,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.2087,
+    24.155,
+    27.3044,
+    35.0259
+   ],
+   "rankTrend": [
+    25,
+    24,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "c4d268ef-1887-4b3a-95f4-f22b01148d53",
+   "slug": "와그-waug",
+   "name": "와그 (Waug)",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 24.884,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    19.4501,
+    15.5468,
+    28.9965,
+    24.884
+   ],
+   "rankTrend": [
+    28,
+    36,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "37a2a61e-6f23-4be3-b7da-1d255c5c255c",
+   "slug": "베스트허니문",
+   "name": "베스트허니문",
+   "rank": 26,
+   "previousRank": 29,
+   "score": 24.1332,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1061,
+    20.19,
+    21.289,
+    24.1332
+   ],
+   "rankTrend": [
+    32,
+    28,
+    29,
+    26
+   ]
+  },
+  {
+   "id": "0e85f3ed-8509-48ba-ae26-738ec1ff8b31",
+   "slug": "천생연분닷컴",
+   "name": "천생연분닷컴",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 22.0375,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.6105,
+    17.7505,
+    22.404,
+    22.0375
+   ],
+   "rankTrend": [
+    33,
+    30,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "4be479d9-13f8-42d6-bf32-6894b7f656a4",
+   "slug": "땡처리닷컴",
+   "name": "땡처리닷컴",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 20.3199,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    19.3917,
+    17.0314,
+    18.9977,
+    20.3199
+   ],
+   "rankTrend": [
+    29,
+    31,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "4fa0ecc8-807d-42a0-be4c-072424bbb04f",
+   "slug": "롯데관광",
+   "name": "롯데관광",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 19.9731,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    22.3901,
+    21.8715,
+    26.1534,
+    19.9731
+   ],
+   "rankTrend": [
+    26,
+    27,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "32da42fa-68c0-4c15-adbd-2e06bfd271f7",
+   "slug": "호텔스닷컴",
+   "name": "호텔스닷컴",
+   "rank": 30,
+   "previousRank": 30,
+   "score": 19.5099,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    17.3618,
+    22.8146,
+    20.225,
+    19.5099
+   ],
+   "rankTrend": [
+    30,
+    26,
+    30,
+    30
+   ]
+  },
+  {
+   "id": "1c45ac4d-e5ad-4de0-bdfa-988e861f97bc",
+   "slug": "투어민",
+   "name": "투어민",
+   "rank": 31,
+   "previousRank": 28,
+   "score": 19.4205,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    26.3814,
+    23.7929,
+    21.9668,
+    19.4205
+   ],
+   "rankTrend": [
+    24,
+    25,
+    28,
+    31
+   ]
+  },
+  {
+   "id": "e0d051df-8cb0-484b-be86-82319a9f4c0c",
+   "slug": "구글-호텔",
+   "name": "구글 호텔",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 18.2116,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.8308,
+    14.4334,
+    16.617,
+    18.2116
+   ],
+   "rankTrend": [
+    31,
+    38,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "ca7e5d1c-e57c-4292-89dc-5e3dbd54c389",
+   "slug": "하이허니문",
+   "name": "하이허니문",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 17.7648,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.066,
+    11.6479,
+    16.0991,
+    17.7648
+   ],
+   "rankTrend": [
+    35,
+    42,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "09de0ef2-e082-41cb-a71f-4cd75a1bf0f3",
+   "slug": "인터파크투어",
+   "name": "인터파크투어",
+   "rank": 34,
+   "previousRank": 38,
+   "score": 17.3748,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1359,
+    11.5369,
+    14.579,
+    17.3748
+   ],
+   "rankTrend": [
+    53,
+    43,
+    38,
+    34
+   ]
+  },
+  {
+   "id": "bb641a1d-f801-4375-a02c-267f53a68661",
+   "slug": "투어스테이-허니문-여행사",
+   "name": "투어스테이 (허니문 여행사)",
+   "rank": 35,
+   "previousRank": 39,
+   "score": 16.6264,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    4.1251,
+    8.9272,
+    13.5,
+    16.6264
+   ],
+   "rankTrend": [
+    67,
+    52,
+    39,
+    35
+   ]
+  },
+  {
+   "id": "7ad47cf5-961f-4a07-b122-08f436cf5f7d",
+   "slug": "코리아투어",
+   "name": "코리아투어",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 14.9372,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9641,
+    18.5882,
+    15.3724,
+    14.9372
+   ],
+   "rankTrend": [
+    44,
+    29,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "3c81b689-d9ec-45ef-b5f2-7c111fe5773e",
+   "slug": "트리바고",
+   "name": "트리바고",
+   "rank": 37,
+   "previousRank": 41,
+   "score": 14.08,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.7076,
+    16.8329,
+    13.2971,
+    14.08
+   ],
+   "rankTrend": [
+    27,
+    33,
+    41,
+    37
+   ]
+  },
+  {
+   "id": "96404259-f6fc-4405-bdfc-41fea7611e5c",
+   "slug": "캐치프로그",
+   "name": "캐치프로그",
+   "rank": 38,
+   "previousRank": 46,
+   "score": 13.7806,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    5.8587,
+    9.8879,
+    9.8879,
+    13.7806
+   ],
+   "rankTrend": [
+    59,
+    47,
+    46,
+    38
+   ]
+  },
+  {
+   "id": "5a11da79-dbae-4337-8c23-306651e15402",
+   "slug": "google-travel-2",
+   "name": "Google Travel",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 13.1364,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1947,
+    15.9322,
+    12.9673,
+    13.1364
+   ],
+   "rankTrend": [
+    34,
+    34,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "ec9d55fb-4980-48c5-9770-3cd996d7b53d",
+   "slug": "momondo",
+   "name": "Momondo",
+   "rank": 40,
+   "previousRank": 50,
+   "score": 12.2369,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.4135,
+    11.8423,
+    9.0212,
+    12.2369
+   ],
+   "rankTrend": [
+    47,
+    40,
+    50,
+    40
+   ]
+  },
+  {
+   "id": "c09c34d3-66e0-4891-9f22-29ffd179ebe5",
+   "slug": "네이버-호텔",
+   "name": "네이버 호텔",
+   "rank": 41,
+   "previousRank": 34,
+   "score": 12.0875,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    9.7005,
+    12.0195,
+    15.4884,
+    12.0875
+   ],
+   "rankTrend": [
+    46,
+    39,
+    34,
+    41
+   ]
+  },
+  {
+   "id": "ee4ae636-449c-4cf3-9ee4-5c28dfb9254d",
+   "slug": "스카이허니문",
+   "name": "스카이허니문",
+   "rank": 42,
+   "previousRank": 45,
+   "score": 11.3524,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1527,
+    11.7723,
+    11.7723,
+    11.3524
+   ],
+   "rankTrend": [
+    41,
+    41,
+    45,
+    42
+   ]
+  },
+  {
+   "id": "b25b0b46-5a5e-445a-b475-53887fc564ab",
+   "slug": "한진관광",
+   "name": "한진관광",
+   "rank": 43,
+   "previousRank": 36,
+   "score": 11.1022,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.335,
+    15.7877,
+    15.2843,
+    11.1022
+   ],
+   "rankTrend": [
+    38,
+    35,
+    36,
+    43
+   ]
+  },
+  {
+   "id": "d0ffc395-4d12-4659-92df-93000383e633",
+   "slug": "신부야여행가자",
+   "name": "신부야여행가자",
+   "rank": 44,
+   "previousRank": 53,
+   "score": 10.9341,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9552,
+    11.2134,
+    7.4255,
+    10.9341
+   ],
+   "rankTrend": [
+    45,
+    44,
+    53,
+    44
+   ]
+  },
+  {
+   "id": "dff8de8f-8336-435a-9755-087befcf4946",
+   "slug": "줌줌투어",
+   "name": "줌줌투어",
+   "rank": 45,
+   "previousRank": 42,
+   "score": 10.5754,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3004,
+    10.3945,
+    13.2936,
+    10.5754
+   ],
+   "rankTrend": [
+    50,
+    46,
+    42,
+    45
+   ]
+  },
+  {
+   "id": "c3a64607-058d-4d02-b03a-d97a92640b4e",
+   "slug": "교원투어",
+   "name": "교원투어",
+   "rank": 46,
+   "previousRank": 44,
+   "score": 9.8781,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9772,
+    9.8781,
+    12.4525,
+    9.8781
+   ],
+   "rankTrend": [
+    42,
+    48,
+    44,
+    46
+   ]
+  },
+  {
+   "id": "cd04a9af-6841-44cd-97d9-06a98497007e",
+   "slug": "꿀스테이-숙박-예약-플랫폼",
+   "name": "꿀스테이 (숙박 예약 플랫폼)",
+   "rank": 47,
+   "previousRank": 47,
+   "score": 9.6471,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1859,
+    9.6471,
+    9.6471,
+    9.6471
+   ],
+   "rankTrend": [
+    39,
+    49,
+    47,
+    47
+   ]
+  },
+  {
+   "id": "30781b15-020a-4787-b174-deedd8c56004",
+   "slug": "피크투어",
+   "name": "피크투어",
+   "rank": 48,
+   "previousRank": 48,
+   "score": 9.3964,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2664,
+    8.9765,
+    9.2272,
+    9.3964
+   ],
+   "rankTrend": [
+    51,
+    51,
+    48,
+    48
+   ]
+  },
+  {
+   "id": "07b01d9e-2664-4c90-8d5b-271ee4115dd4",
+   "slug": "네이버",
+   "name": "네이버",
+   "rank": 49,
+   "previousRank": 55,
+   "score": 9.3849,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0426,
+    6.6181,
+    7.1349,
+    9.3849
+   ],
+   "rankTrend": [
+    58,
+    54,
+    55,
+    49
+   ]
+  },
+  {
+   "id": "c6fb8701-136d-4f2e-b709-d5530e3b6125",
+   "slug": "인터파크",
+   "name": "인터파크",
+   "rank": 50,
+   "previousRank": 40,
+   "score": 8.5626,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5515,
+    16.9406,
+    13.4344,
+    8.5626
+   ],
+   "rankTrend": [
+    36,
+    32,
+    40,
+    50
+   ]
   }
  ],
  "responses": {

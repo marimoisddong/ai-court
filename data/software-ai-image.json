@@ -599,6 +599,876 @@
     21,
     20
    ]
+  },
+  {
+   "id": "467aac6f-7d92-4680-b258-2320b6c030ce",
+   "slug": "메이투",
+   "name": "메이투",
+   "rank": 21,
+   "previousRank": 25,
+   "score": 20.4878,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    12.6719,
+    15.7638,
+    19.3529,
+    20.4878
+   ],
+   "rankTrend": [
+    34,
+    29,
+    25,
+    21
+   ]
+  },
+  {
+   "id": "f82e5fd7-b669-4590-97ac-beb2abcf0f06",
+   "slug": "aragon-ai-2",
+   "name": "Aragon AI",
+   "rank": 22,
+   "previousRank": 28,
+   "score": 19.9222,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7724,
+    19.0714,
+    17.4262,
+    19.9222
+   ],
+   "rankTrend": [
+    25,
+    24,
+    28,
+    22
+   ]
+  },
+  {
+   "id": "7525c25b-08bf-48a1-bc31-81eeafd864c8",
+   "slug": "chatgpt-이미지",
+   "name": "ChatGPT 이미지",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 19.0527,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    10.0841,
+    9.1885,
+    17.8646,
+    19.0527
+   ],
+   "rankTrend": [
+    36,
+    45,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "5dd65de4-d1c9-4f26-916b-42bf22e0486f",
+   "slug": "photodirector",
+   "name": "PhotoDirector",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 19.003,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    24.5951,
+    27.8245,
+    22.0745,
+    19.003
+   ],
+   "rankTrend": [
+    19,
+    18,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "78c5072b-7784-4059-b211-1816256a81f1",
+   "slug": "pixelcut",
+   "name": "Pixelcut",
+   "rank": 25,
+   "previousRank": 19,
+   "score": 18.4874,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1368,
+    25.37,
+    24.2709,
+    18.4874
+   ],
+   "rankTrend": [
+    22,
+    19,
+    19,
+    25
+   ]
+  },
+  {
+   "id": "5c11e9b2-3c2a-4ef3-9c48-d3ac3f866596",
+   "slug": "드랩아트",
+   "name": "드랩아트",
+   "rank": 26,
+   "previousRank": 35,
+   "score": 17.7778,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    4.4108,
+    8.9078,
+    11.6009,
+    17.7778
+   ],
+   "rankTrend": [
+    81,
+    47,
+    35,
+    26
+   ]
+  },
+  {
+   "id": "53aa4957-6321-4f68-9812-304e6c2f379d",
+   "slug": "헤드샷프로",
+   "name": "헤드샷프로",
+   "rank": 27,
+   "previousRank": 24,
+   "score": 16.8082,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.2,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.4978,
+    19.461,
+    19.3826,
+    16.8082
+   ],
+   "rankTrend": [
+    27,
+    23,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "41478f8b-270f-4eb7-a707-f37a29ade24b",
+   "slug": "chatgpt-images",
+   "name": "ChatGPT Images",
+   "rank": 28,
+   "previousRank": 22,
+   "score": 16.2312,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.4908,
+    38.0745,
+    22.4952,
+    16.2312
+   ],
+   "rankTrend": [
+    15,
+    15,
+    22,
+    28
+   ]
+  },
+  {
+   "id": "7b09640c-6baa-4f84-bb11-cfda14bd9b6b",
+   "slug": "레미니",
+   "name": "레미니",
+   "rank": 29,
+   "previousRank": 37,
+   "score": 16.1538,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0945,
+    12.579,
+    11.2561,
+    16.1538
+   ],
+   "rankTrend": [
+    26,
+    33,
+    37,
+    29
+   ]
+  },
+  {
+   "id": "f7c6f305-7f59-4ca5-bc1e-706bda78631f",
+   "slug": "beautyplus-selfie-app",
+   "name": "BeautyPlus",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 16.0013,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.8309,
+    10.4147,
+    14.9355,
+    16.0013
+   ],
+   "rankTrend": [
+    66,
+    39,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "786bfa79-558b-4bd6-9ba0-55ce1c6af178",
+   "slug": "figma-ai-2",
+   "name": "Figma AI",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 15.8546,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.2,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1406,
+    17.1528,
+    17.4067,
+    15.8546
+   ],
+   "rankTrend": [
+    30,
+    27,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "473bb083-fbde-4bca-a623-06f39263f289",
+   "slug": "gemini-ai-서비스",
+   "name": "Gemini (AI 서비스)",
+   "rank": 32,
+   "previousRank": 30,
+   "score": 15.154,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    null,
+    2.4959,
+    15.154,
+    15.154
+   ],
+   "rankTrend": [
+    null,
+    111,
+    30,
+    32
+   ]
+  },
+  {
+   "id": "468b6050-0ffe-4f9f-9e45-abf7f6dcfc16",
+   "slug": "flux-black-forest-labs",
+   "name": "FLUX (Black Forest Labs)",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 14.2524,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.2,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    16.8814,
+    15.5927,
+    12.606,
+    14.2524
+   ],
+   "rankTrend": [
+    29,
+    30,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "c6a1989f-f8db-43bd-9a2d-1f2cd44378d8",
+   "slug": "gpt-image-3",
+   "name": "GPT Image",
+   "rank": 34,
+   "previousRank": 39,
+   "score": 14.2117,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8531,
+    9.8123,
+    10.2117,
+    14.2117
+   ],
+   "rankTrend": [
+    91,
+    43,
+    39,
+    34
+   ]
+  },
+  {
+   "id": "8b292391-a543-40f3-897b-8d4914376642",
+   "slug": "라인",
+   "name": "라인",
+   "rank": 35,
+   "previousRank": 32,
+   "score": 13.8399,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6642,
+    12.1105,
+    14.0907,
+    13.8399
+   ],
+   "rankTrend": [
+    41,
+    35,
+    32,
+    35
+   ]
+  },
+  {
+   "id": "cd6b97e4-0790-45f3-97bc-b041bfa0d303",
+   "slug": "피그마-figma",
+   "name": "피그마 (Figma)",
+   "rank": 36,
+   "previousRank": 50,
+   "score": 13.5032,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.1,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    11.1247,
+    13.238,
+    7.7987,
+    13.5032
+   ],
+   "rankTrend": [
+    35,
+    32,
+    50,
+    36
+   ]
+  },
+  {
+   "id": "68fbf54e-59a8-410c-a353-c038b86903fe",
+   "slug": "myedit",
+   "name": "MyEdit",
+   "rank": 37,
+   "previousRank": 42,
+   "score": 12.0994,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    14.4848,
+    18.1422,
+    9.0338,
+    12.0994
+   ],
+   "rankTrend": [
+    31,
+    26,
+    42,
+    37
+   ]
+  },
+  {
+   "id": "a608cef0-0cfe-4fb5-bb16-f04e2b2b72ea",
+   "slug": "미브",
+   "name": "미브",
+   "rank": 38,
+   "previousRank": 70,
+   "score": 11.0539,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9568,
+    11.145,
+    4.8039,
+    11.0539
+   ],
+   "rankTrend": [
+    63,
+    37,
+    70,
+    38
+   ]
+  },
+  {
+   "id": "96a9d8a1-9f09-4a1b-b241-7fa3dac017ad",
+   "slug": "bing-image-creator-2",
+   "name": "Bing Image Creator",
+   "rank": 39,
+   "previousRank": 33,
+   "score": 10.5449,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    13.1606,
+    14.3034,
+    12.9494,
+    10.5449
+   ],
+   "rankTrend": [
+    32,
+    31,
+    33,
+    39
+   ]
+  },
+  {
+   "id": "d601cda9-f381-4868-8196-c1da9a2e4349",
+   "slug": "pixai-2",
+   "name": "PixAI",
+   "rank": 40,
+   "previousRank": 36,
+   "score": 10.4242,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8312,
+    7.4818,
+    11.3745,
+    10.4242
+   ],
+   "rankTrend": [
+    57,
+    55,
+    36,
+    40
+   ]
+  },
+  {
+   "id": "f92f1a19-2596-4a5e-86c4-ffcc556e675a",
+   "slug": "gemini의-nano-banana-3",
+   "name": "Gemini의 Nano Banana 3",
+   "rank": 41,
+   "previousRank": 58,
+   "score": 9.9535,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    null,
+    null,
+    6.0523,
+    9.9535
+   ],
+   "rankTrend": [
+    null,
+    null,
+    58,
+    41
+   ]
+  },
+  {
+   "id": "3f7c8409-dd0f-4861-ae7d-441a85ef6449",
+   "slug": "nano-banana-google-gemini-image-model",
+   "name": "Nano Banana",
+   "rank": 42,
+   "previousRank": 26,
+   "score": 9.8216,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.6752,
+    22.1785,
+    18.6806,
+    9.8216
+   ],
+   "rankTrend": [
+    18,
+    22,
+    26,
+    42
+   ]
+  },
+  {
+   "id": "187b927f-5af7-4958-9afd-acaf1bcc6295",
+   "slug": "kimi-design",
+   "name": "Kimi Design",
+   "rank": 43,
+   "previousRank": 59,
+   "score": 9.6427,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    9.6427
+   ],
+   "rankTrend": [
+    null,
+    null,
+    59,
+    43
+   ]
+  },
+  {
+   "id": "b6c5c111-5747-4a08-a6f9-5a0193045fa1",
+   "slug": "miricanvas",
+   "name": "Miricanvas",
+   "rank": 44,
+   "previousRank": 54,
+   "score": 9.4557,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.7308,
+    2.7287,
+    6.5007,
+    9.4557
+   ],
+   "rankTrend": [
+    137,
+    104,
+    54,
+    44
+   ]
+  },
+  {
+   "id": "ab8fb142-4611-4ef5-9d53-3eec40af62e1",
+   "slug": "렌사",
+   "name": "렌사",
+   "rank": 45,
+   "previousRank": 43,
+   "score": 9.1987,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.164,
+    8.9731,
+    8.9731,
+    9.1987
+   ],
+   "rankTrend": [
+    60,
+    46,
+    43,
+    45
+   ]
+  },
+  {
+   "id": "c67cb03d-9f73-4f52-92dd-0f9b377b7351",
+   "slug": "aiarty-image-enhancer",
+   "name": "Aiarty Image Enhancer",
+   "rank": 46,
+   "previousRank": 92,
+   "score": 9.1344,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.3844,
+    9.1344
+   ],
+   "rankTrend": [
+    null,
+    null,
+    92,
+    46
+   ]
+  },
+  {
+   "id": "404fe1db-b164-4c15-9056-6532dad88f95",
+   "slug": "midjourney-v9",
+   "name": "Midjourney V9",
+   "rank": 47,
+   "previousRank": 78,
+   "score": 9.0351,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.2312,
+    9.0351
+   ],
+   "rankTrend": [
+    null,
+    null,
+    78,
+    47
+   ]
+  },
+  {
+   "id": "43507831-8375-4118-8992-4681f52333dd",
+   "slug": "나노바나나",
+   "name": "나노바나나",
+   "rank": 48,
+   "previousRank": 45,
+   "score": 8.5038,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.2
+   },
+   "trend": [
+    9.4305,
+    10.2683,
+    8.5038,
+    8.5038
+   ],
+   "rankTrend": [
+    38,
+    40,
+    45,
+    48
+   ]
+  },
+  {
+   "id": "4aa57c9e-9cd1-48fc-9eb5-145a7de892bb",
+   "slug": "dall-e-2",
+   "name": "DALL·E",
+   "rank": 49,
+   "previousRank": 153,
+   "score": 8.2852,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.121,
+    3.8211,
+    1.1513,
+    8.2852
+   ],
+   "rankTrend": [
+    102,
+    83,
+    153,
+    49
+   ]
+  },
+  {
+   "id": "5522b816-67ba-45b9-b3e9-329663e68595",
+   "slug": "headshot-pro-photoshoot-delu",
+   "name": "Headshot Pro Photoshoot: Delu",
+   "rank": 50,
+   "previousRank": 75,
+   "score": 8.0087,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.4196,
+    8.0087
+   ],
+   "rankTrend": [
+    null,
+    null,
+    75,
+    50
+   ]
   }
  ],
  "responses": {

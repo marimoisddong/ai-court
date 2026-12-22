@@ -599,6 +599,876 @@
     14,
     20
    ]
+  },
+  {
+   "id": "1555e643-f254-4acd-80c6-d561ab22081a",
+   "slug": "리터스포트",
+   "name": "리터스포트",
+   "rank": 21,
+   "previousRank": 39,
+   "score": 27.9331,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.25,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7312,
+    14.9263,
+    16.0889,
+    27.9331
+   ],
+   "rankTrend": [
+    45,
+    46,
+    39,
+    21
+   ]
+  },
+  {
+   "id": "49a79118-aa78-4cc8-be56-9c9a73a34205",
+   "slug": "레더라",
+   "name": "레더라",
+   "rank": 22,
+   "previousRank": 15,
+   "score": 27.8018,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.9404,
+    37.551,
+    33.0751,
+    27.8018
+   ],
+   "rankTrend": [
+    12,
+    12,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "51283623-5458-4e12-ae3b-a8459fccc4de",
+   "slug": "마이구미",
+   "name": "마이구미",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 27.5744,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.8665,
+    34.2576,
+    23.0453,
+    27.5744
+   ],
+   "rankTrend": [
+    15,
+    15,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "21708791-fa7e-4183-862e-dc948b51681c",
+   "slug": "밀카",
+   "name": "밀카",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 27.5036,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.3725,
+    21.3281,
+    25.2775,
+    27.5036
+   ],
+   "rankTrend": [
+    21,
+    32,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "a88c90df-f2c8-4a35-ae43-5f48e457091a",
+   "slug": "lindt-excellence-85",
+   "name": "Lindt Excellence 85%",
+   "rank": 25,
+   "previousRank": 36,
+   "score": 27.149,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.9908,
+    11.5745,
+    17.8245,
+    27.149
+   ],
+   "rankTrend": [
+    25,
+    66,
+    36,
+    25
+   ]
+  },
+  {
+   "id": "b0a8efe0-d773-4aff-be4d-cd8e724d35d0",
+   "slug": "키토케토-다크-mct-초콜릿",
+   "name": "키토케토 다크 MCT 초콜릿",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 23.9104,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    18.9699,
+    20.5763,
+    24.1373,
+    23.9104
+   ],
+   "rankTrend": [
+    35,
+    33,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "8be70eba-ab60-411f-9efa-8f02ebb3f9b2",
+   "slug": "스틱윗미",
+   "name": "스틱윗미",
+   "rank": 27,
+   "previousRank": 21,
+   "score": 23.7858,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.985,
+    24.9716,
+    28.2053,
+    23.7858
+   ],
+   "rankTrend": [
+    43,
+    24,
+    21,
+    27
+   ]
+  },
+  {
+   "id": "35a953a9-5efa-4bec-92a5-2560277b88d9",
+   "slug": "노브랜드-다크초콜릿",
+   "name": "노브랜드 다크초콜릿",
+   "rank": 28,
+   "previousRank": 62,
+   "score": 23.5053,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.2959,
+    13.1162,
+    11.051,
+    23.5053
+   ],
+   "rankTrend": [
+    41,
+    57,
+    62,
+    28
+   ]
+  },
+  {
+   "id": "a691751c-558d-4183-87bd-d3bf10916e60",
+   "slug": "롯데-abc-초콜릿",
+   "name": "롯데 ABC 초콜릿",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 22.6594,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.8956,
+    23.2342,
+    21.6969,
+    22.6594
+   ],
+   "rankTrend": [
+    28,
+    28,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "13c48840-f196-40a1-802c-871542f9cee0",
+   "slug": "씨즈캔디",
+   "name": "씨즈캔디",
+   "rank": 30,
+   "previousRank": 24,
+   "score": 22.5762,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.7337,
+    26.7606,
+    25.5412,
+    22.5762
+   ],
+   "rankTrend": [
+    29,
+    21,
+    24,
+    30
+   ]
+  },
+  {
+   "id": "18d7f7e6-656c-4b46-8568-f5dd84f1d869",
+   "slug": "노브랜드-밀크초콜릿",
+   "name": "노브랜드 밀크초콜릿",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 20.9223,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.043,
+    25.7587,
+    20.0087,
+    20.9223
+   ],
+   "rankTrend": [
+    17,
+    23,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "822030f5-563e-40c5-8402-5bdb9e70cbee",
+   "slug": "고디바-골드-컬렉션",
+   "name": "고디바 골드 컬렉션",
+   "rank": 32,
+   "previousRank": 17,
+   "score": 20.899,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.0334,
+    28.589,
+    31.9529,
+    20.899
+   ],
+   "rankTrend": [
+    18,
+    19,
+    17,
+    32
+   ]
+  },
+  {
+   "id": "6a58f436-8960-42c8-997c-1f761c3f753e",
+   "slug": "아도르",
+   "name": "아도르",
+   "rank": 33,
+   "previousRank": 27,
+   "score": 20.838,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5085,
+    16.0921,
+    23.9125,
+    20.838
+   ],
+   "rankTrend": [
+    38,
+    43,
+    27,
+    33
+   ]
+  },
+  {
+   "id": "363e77ff-d4d0-41e4-b521-795ecd6e5ba7",
+   "slug": "마이구미-포도",
+   "name": "마이구미 포도",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 18.75,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5316,
+    16.1787,
+    18.75,
+    18.75
+   ],
+   "rankTrend": [
+    75,
+    42,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "650afd6b-d1e8-412d-a125-a904c1bceba5",
+   "slug": "하리보-피치",
+   "name": "하리보 피치",
+   "rank": 35,
+   "previousRank": 43,
+   "score": 18.0537,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9888,
+    15.6089,
+    15.0995,
+    18.0537
+   ],
+   "rankTrend": [
+    62,
+    44,
+    43,
+    35
+   ]
+  },
+  {
+   "id": "ad71ea10-93cd-4faf-9621-c8bb54e196f1",
+   "slug": "비바니-85",
+   "name": "비바니 85%",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 17.7385,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5583,
+    18.1756,
+    16.0738,
+    17.7385
+   ],
+   "rankTrend": [
+    37,
+    37,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "e35b8531-3107-4ede-9e42-2e84089a7e01",
+   "slug": "노브랜드-다크초콜릿-72-카카오",
+   "name": "노브랜드 다크초콜릿 72% 카카오",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 16.9119,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.3626,
+    22.0528,
+    20.1277,
+    16.9119
+   ],
+   "rankTrend": [
+    40,
+    30,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "8facc7a0-5a1f-4553-9eb1-38ba7946a1de",
+   "slug": "휘태커스-뉴질랜드-초콜릿-브랜드",
+   "name": "휘태커스 (뉴질랜드 초콜릿 브랜드)",
+   "rank": 38,
+   "previousRank": 44,
+   "score": 16.5128,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.4403,
+    10.1815,
+    14.6011,
+    16.5128
+   ],
+   "rankTrend": [
+    50,
+    71,
+    44,
+    38
+   ]
+  },
+  {
+   "id": "e3a3fd67-fd3b-422f-abd2-d9c03950dca6",
+   "slug": "tony-s-chocolonely",
+   "name": "Tony’s Chocolonely",
+   "rank": 39,
+   "previousRank": 46,
+   "score": 15.9077,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.0969,
+    11.9599,
+    14.3313,
+    15.9077
+   ],
+   "rankTrend": [
+    71,
+    63,
+    46,
+    39
+   ]
+  },
+  {
+   "id": "2c943487-dda1-4565-9b4c-aca0d7945636",
+   "slug": "카카오봄",
+   "name": "카카오봄",
+   "rank": 40,
+   "previousRank": 58,
+   "score": 15.7936,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7554,
+    11.1928,
+    11.8923,
+    15.7936
+   ],
+   "rankTrend": [
+    65,
+    68,
+    58,
+    40
+   ]
+  },
+  {
+   "id": "ee2a4679-1837-4ae5-b279-741f8d2fbd2d",
+   "slug": "dandelion-chocolate-2",
+   "name": "Dandelion Chocolate",
+   "rank": 41,
+   "previousRank": 50,
+   "score": 15.4628,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2662,
+    13.3924,
+    13.6331,
+    15.4628
+   ],
+   "rankTrend": [
+    59,
+    54,
+    50,
+    41
+   ]
+  },
+  {
+   "id": "d7b44b1f-fa84-4219-a1cb-ef9f0b30988a",
+   "slug": "기라델리-인텐스-다크-86",
+   "name": "기라델리 인텐스 다크 86%",
+   "rank": 42,
+   "previousRank": 37,
+   "score": 15.3286,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2799,
+    21.3294,
+    17.7555,
+    15.3286
+   ],
+   "rankTrend": [
+    30,
+    31,
+    37,
+    42
+   ]
+  },
+  {
+   "id": "1f1ed811-ce97-488f-8df0-40d2d246a56e",
+   "slug": "몰티져스-밀크초콜릿-버켓",
+   "name": "몰티져스 밀크초콜릿 버켓",
+   "rank": 43,
+   "previousRank": 34,
+   "score": 15.3072,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.7308,
+    16.9582,
+    18.9582,
+    15.3072
+   ],
+   "rankTrend": [
+    58,
+    38,
+    34,
+    43
+   ]
+  },
+  {
+   "id": "b3755f49-feb7-4daf-be49-75f3417a0d90",
+   "slug": "린도르-lindor-볼",
+   "name": "린도르(Lindor) 볼",
+   "rank": 44,
+   "previousRank": 38,
+   "score": 14.9777,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    23.5912,
+    18.6675,
+    17.0166,
+    14.9777
+   ],
+   "rankTrend": [
+    27,
+    35,
+    38,
+    44
+   ]
+  },
+  {
+   "id": "a26e957a-bce0-48fd-a30a-645c744c4ad9",
+   "slug": "피코크-무설탕-초코볼",
+   "name": "피코크 무설탕 초코볼",
+   "rank": 45,
+   "previousRank": 55,
+   "score": 14.9306,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4312,
+    14.7048,
+    12.3316,
+    14.9306
+   ],
+   "rankTrend": [
+    51,
+    48,
+    55,
+    45
+   ]
+  },
+  {
+   "id": "8d012123-2217-4799-97eb-e91920b360e9",
+   "slug": "밀카-버블리-알파인-밀크",
+   "name": "밀카 버블리 알파인 밀크",
+   "rank": 46,
+   "previousRank": 79,
+   "score": 14.8844,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.3844,
+    9.1344,
+    14.8844
+   ],
+   "rankTrend": [
+    null,
+    231,
+    79,
+    46
+   ]
+  },
+  {
+   "id": "7349e277-7abb-4cfd-9d29-b541c8c78bfe",
+   "slug": "니블스-수제-초콜릿",
+   "name": "니블스 수제 초콜릿",
+   "rank": 47,
+   "previousRank": 49,
+   "score": 13.7911,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    9.0025,
+    13.6855,
+    13.6855,
+    13.7911
+   ],
+   "rankTrend": [
+    76,
+    53,
+    49,
+    47
+   ]
+  },
+  {
+   "id": "b07bca74-1b6d-4640-9efe-291f298254ce",
+   "slug": "마이쮸",
+   "name": "마이쮸",
+   "rank": 48,
+   "previousRank": 59,
+   "score": 13.4307,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4199,
+    5.2482,
+    11.7054,
+    13.4307
+   ],
+   "rankTrend": [
+    140,
+    148,
+    59,
+    48
+   ]
+  },
+  {
+   "id": "28bc4741-060e-4ea8-bdf7-33cc1168fb9e",
+   "slug": "오리온-알맹이-시리즈",
+   "name": "오리온 알맹이 시리즈",
+   "rank": 49,
+   "previousRank": 57,
+   "score": 13.2313,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2613,
+    13.7675,
+    12.0381,
+    13.2313
+   ],
+   "rankTrend": [
+    48,
+    50,
+    57,
+    49
+   ]
+  },
+  {
+   "id": "1601ad16-e722-4fcc-a167-5883424509fe",
+   "slug": "비바니-유기농-다크-초콜릿",
+   "name": "비바니 유기농 다크 초콜릿",
+   "rank": 50,
+   "previousRank": 90,
+   "score": 12.9516,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9196,
+    null,
+    8.532,
+    12.9516
+   ],
+   "rankTrend": [
+    481,
+    null,
+    90,
+    50
+   ]
   }
  ],
  "responses": {

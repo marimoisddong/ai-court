@@ -599,6 +599,876 @@
     24,
     20
    ]
+  },
+  {
+   "id": "c3a009a5-444a-4c65-9b96-77d287bac00b",
+   "slug": "해커스-토익-기출보카",
+   "name": "해커스 토익 기출보카",
+   "rank": 21,
+   "previousRank": 17,
+   "score": 44.2426,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    52.8223,
+    51.3293,
+    51.8424,
+    44.2426
+   ],
+   "rankTrend": [
+    16,
+    16,
+    17,
+    21
+   ]
+  },
+  {
+   "id": "28d798bf-ce8a-4f78-9645-305c27d79542",
+   "slug": "bunpo",
+   "name": "Bunpo",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 44.1833,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0552,
+    25.1987,
+    33.5932,
+    44.1833
+   ],
+   "rankTrend": [
+    31,
+    29,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "eeb8df33-8d57-45d8-b53f-970b52160ef4",
+   "slug": "pimsleur",
+   "name": "Pimsleur",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 38.5459,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.3571,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.8224,
+    32.2624,
+    38.3018,
+    38.5459
+   ],
+   "rankTrend": [
+    26,
+    24,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "aa0d4ca7-4f84-46c5-8413-798e392ae637",
+   "slug": "praktika-2",
+   "name": "Praktika",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 37.6915,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.1786,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    42.332,
+    35.1878,
+    31.0414,
+    37.6915
+   ],
+   "rankTrend": [
+    19,
+    22,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "abf3b3d2-95b4-4505-807f-c53b5693320f",
+   "slug": "cake",
+   "name": "Cake",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 35.7082,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    34.0188,
+    33.337,
+    31.6324,
+    35.7082
+   ],
+   "rankTrend": [
+    24,
+    23,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "1251941f-193d-49d3-9f42-21d7fe05ac07",
+   "slug": "리틀팍스",
+   "name": "리틀팍스",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 28.3131,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.1549,
+    37.6506,
+    35.5931,
+    28.3131
+   ],
+   "rankTrend": [
+    25,
+    20,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "0613429a-a281-4059-9c94-33dceba23b28",
+   "slug": "talkpal",
+   "name": "TalkPal",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 26.5798,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    34.5034,
+    32.0435,
+    28.4746,
+    26.5798
+   ],
+   "rankTrend": [
+    23,
+    25,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "88cebd3c-abd8-4948-9262-c8a6946ed275",
+   "slug": "말해보카",
+   "name": "말해보카",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 24.9793,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.3214,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    25.9931,
+    26.1174,
+    28.5742,
+    24.9793
+   ],
+   "rankTrend": [
+    27,
+    28,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "910ffc51-3fef-44db-8947-31dc3812ea2f",
+   "slug": "엔구",
+   "name": "엔구",
+   "rank": 29,
+   "previousRank": 27,
+   "score": 21.903,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.9229,
+    31.2359,
+    29.298,
+    21.903
+   ],
+   "rankTrend": [
+    22,
+    26,
+    27,
+    29
+   ]
+  },
+  {
+   "id": "92ee7a1a-f2fe-4067-ae8c-82d9ef434285",
+   "slug": "산타토익",
+   "name": "산타토익",
+   "rank": 30,
+   "previousRank": 35,
+   "score": 21.6766,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    15.2901,
+    20.7887,
+    19.1378,
+    21.6766
+   ],
+   "rankTrend": [
+    42,
+    32,
+    35,
+    30
+   ]
+  },
+  {
+   "id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+   "slug": "chatgpt-2",
+   "name": "ChatGPT",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 21.4763,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1786,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2227,
+    20.1166,
+    24.7304,
+    21.4763
+   ],
+   "rankTrend": [
+    43,
+    35,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "5b39567e-d51b-48ff-8f7a-ab6980852316",
+   "slug": "ets-토익기출-수험서-앱",
+   "name": "ETS 토익기출 수험서 앱",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 21.4189,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6236,
+    20.1232,
+    21.8526,
+    21.4189
+   ],
+   "rankTrend": [
+    33,
+    34,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "82f83cd7-84f3-4c42-b6c4-3be8e1c11545",
+   "slug": "language-transfer-2",
+   "name": "Language Transfer",
+   "rank": 33,
+   "previousRank": 36,
+   "score": 21.3389,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3658,
+    18.7725,
+    18.7725,
+    21.3389
+   ],
+   "rankTrend": [
+    38,
+    37,
+    36,
+    33
+   ]
+  },
+  {
+   "id": "29b7e9e5-d550-44ba-bf0a-dc146b5de70c",
+   "slug": "듀오카드-duocards",
+   "name": "듀오카드 (DuoCards)",
+   "rank": 34,
+   "previousRank": 47,
+   "score": 20.3935,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1786,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    null,
+    7.4818,
+    12.7155,
+    20.3935
+   ],
+   "rankTrend": [
+    null,
+    61,
+    47,
+    34
+   ]
+  },
+  {
+   "id": "c19b527b-85be-4d1f-bb12-a1408ac1ef19",
+   "slug": "buddy-ai-english-learning-app",
+   "name": "Buddy.ai English learning app",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 19.7827,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.047,
+    15.8013,
+    17.5839,
+    19.7827
+   ],
+   "rankTrend": [
+    51,
+    41,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "537c4ae9-f243-4579-9bf8-398e966e4cdc",
+   "slug": "wanikani",
+   "name": "WaniKani",
+   "rank": 36,
+   "previousRank": 38,
+   "score": 19.3631,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6778,
+    14.191,
+    17.5532,
+    19.3631
+   ],
+   "rankTrend": [
+    34,
+    44,
+    38,
+    36
+   ]
+  },
+  {
+   "id": "99bd57e8-da24-483d-a790-a1585e8f1f18",
+   "slug": "heyjapan-japanese-learning-app",
+   "name": "HeyJapan",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 18.4447,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    22.9885,
+    24.6935,
+    22.6482,
+    18.4447
+   ],
+   "rankTrend": [
+    29,
+    31,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "3cc6c80d-46ee-4ad2-b217-02bbb2e88a98",
+   "slug": "ybm-픽토-pickto",
+   "name": "YBM 픽토 (Pickto)",
+   "rank": 38,
+   "previousRank": 33,
+   "score": 17.9272,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    20.3938,
+    18.6822,
+    22.4092,
+    17.9272
+   ],
+   "rankTrend": [
+    32,
+    38,
+    33,
+    38
+   ]
+  },
+  {
+   "id": "7112f94a-541c-4565-bd0a-093fd4e58995",
+   "slug": "ets-토익기출보카",
+   "name": "ETS 토익기출보카",
+   "rank": 39,
+   "previousRank": 41,
+   "score": 17.8942,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7311,
+    15.2331,
+    16.7563,
+    17.8942
+   ],
+   "rankTrend": [
+    54,
+    43,
+    41,
+    39
+   ]
+  },
+  {
+   "id": "b60023ad-e512-4b3b-8bf5-1acce61fbcdc",
+   "slug": "스파르타보카",
+   "name": "스파르타보카",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 16.9759,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    8.9346,
+    13.0832,
+    16.9759,
+    16.9759
+   ],
+   "rankTrend": [
+    63,
+    46,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "3f303cbe-19ad-434d-bf7e-66dc9278d841",
+   "slug": "bunpro",
+   "name": "Bunpro",
+   "rank": 41,
+   "previousRank": 42,
+   "score": 16.6715,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9571,
+    16.5024,
+    16.2516,
+    16.6715
+   ],
+   "rankTrend": [
+    40,
+    40,
+    42,
+    41
+   ]
+  },
+  {
+   "id": "75a0b42d-e3a2-4a87-9e42-b61a7a96ae4a",
+   "slug": "langua",
+   "name": "Langua",
+   "rank": 42,
+   "previousRank": 32,
+   "score": 15.8621,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    24.1213,
+    20.6184,
+    22.6356,
+    15.8621
+   ],
+   "rankTrend": [
+    28,
+    33,
+    32,
+    42
+   ]
+  },
+  {
+   "id": "8c9b464c-20c8-4391-b58a-30f186959b0a",
+   "slug": "epic-어린이-디지털-도서관",
+   "name": "Epic! 어린이 디지털 도서관",
+   "rank": 43,
+   "previousRank": 48,
+   "score": 13.777,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7473,
+    10.4889,
+    10.2535,
+    13.777
+   ],
+   "rankTrend": [
+    53,
+    52,
+    48,
+    43
+   ]
+  },
+  {
+   "id": "53e2c81b-d4b9-426a-9cb2-d634746ebca6",
+   "slug": "ai-펭톡",
+   "name": "AI 펭톡",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 12.4234,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    9.7549,
+    15.7908,
+    15.7908,
+    12.4234
+   ],
+   "rankTrend": [
+    57,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "3cd10a08-a3f1-49e3-95f0-9dedc0125f75",
+   "slug": "언어의숲",
+   "name": "언어의숲",
+   "rank": 45,
+   "previousRank": 39,
+   "score": 12.4196,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    17.363,
+    24.7243,
+    17.4371,
+    12.4196
+   ],
+   "rankTrend": [
+    37,
+    30,
+    39,
+    45
+   ]
+  },
+  {
+   "id": "3d826ab3-6abe-439b-bc7c-1b77e1994e50",
+   "slug": "민트영어",
+   "name": "민트영어",
+   "rank": 46,
+   "previousRank": 44,
+   "score": 12.2102,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.6931,
+    18.5614,
+    15.3071,
+    12.2102
+   ],
+   "rankTrend": [
+    36,
+    39,
+    44,
+    46
+   ]
+  },
+  {
+   "id": "c64557c2-c6b5-42da-8d96-4ee1116019d6",
+   "slug": "민병철유폰",
+   "name": "민병철유폰",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 11.7864,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0792,
+    20.106,
+    12.8787,
+    11.7864
+   ],
+   "rankTrend": [
+    35,
+    36,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "cc42e485-0bec-40b0-94d4-271b6a631c2a",
+   "slug": "youtube-2",
+   "name": "YouTube",
+   "rank": 48,
+   "previousRank": 59,
+   "score": 11.7864,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9485,
+    3.1164,
+    8.3082,
+    11.7864
+   ],
+   "rankTrend": [
+    203,
+    122,
+    59,
+    48
+   ]
+  },
+  {
+   "id": "ea5c0fb1-8c6f-40fc-a432-8c5c4849f328",
+   "slug": "dw-learn-german",
+   "name": "DW Learn German",
+   "rank": 49,
+   "previousRank": 61,
+   "score": 11.4263,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    5.5393,
+    8.2106,
+    11.4263
+   ],
+   "rankTrend": [
+    128,
+    72,
+    61,
+    49
+   ]
+  },
+  {
+   "id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+   "slug": "google-gemini",
+   "name": "Google Gemini",
+   "rank": 50,
+   "previousRank": 53,
+   "score": 11.3064,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7587,
+    3.0214,
+    8.8758,
+    11.3064
+   ],
+   "rankTrend": [
+    131,
+    124,
+    53,
+    50
+   ]
   }
  ],
  "responses": {

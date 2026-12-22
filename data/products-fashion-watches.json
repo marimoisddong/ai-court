@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "c3185725-3ab7-43b6-a130-189620cd8bc6",
+   "slug": "브라이틀링",
+   "name": "브라이틀링",
+   "rank": 21,
+   "previousRank": 23,
+   "score": 44.3644,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.665,
+    36.5687,
+    38.6755,
+    44.3644
+   ],
+   "rankTrend": [
+    29,
+    26,
+    23,
+    21
+   ]
+  },
+  {
+   "id": "f03ac877-649d-44d6-bc9b-d4a5980e57b3",
+   "slug": "grand-seiko",
+   "name": "Grand Seiko",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 41.8576,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.2188,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.837,
+    47.9206,
+    37.8893,
+    41.8576
+   ],
+   "rankTrend": [
+    22,
+    20,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "7c1248bb-0a76-4a0f-9606-3b7f3b899eda",
+   "slug": "a-lange-söhne",
+   "name": "A. Lange & Söhne",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 41.8141,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.1785,
+    43.454,
+    41.659,
+    41.8141
+   ],
+   "rankTrend": [
+    19,
+    23,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "b09a4ecd-2f61-41a6-8f1c-e5cd8abc9875",
+   "slug": "f-91w",
+   "name": "F-91W",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 40.9692,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.708,
+    35.3918,
+    36.2402,
+    40.9692
+   ],
+   "rankTrend": [
+    27,
+    27,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "f75653e9-5ab0-4c80-be27-401e402ba4fa",
+   "slug": "iwc-schaffhausen",
+   "name": "IWC Schaffhausen",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 39.4404,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.25,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.148,
+    42.2199,
+    36.6519,
+    39.4404
+   ],
+   "rankTrend": [
+    25,
+    24,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "0a826197-e957-4f55-8d48-0a04d81b2ea1",
+   "slug": "브레게",
+   "name": "브레게",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 38.8534,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    38.7492,
+    36.9862,
+    37.1678,
+    38.8534
+   ],
+   "rankTrend": [
+    26,
+    25,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "6638bbb5-d117-4710-933d-990072a649b7",
+   "slug": "세이코-5-스포츠",
+   "name": "세이코 5 스포츠",
+   "rank": 27,
+   "previousRank": 20,
+   "score": 36.49,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.9978,
+    45.0843,
+    44.455,
+    36.49
+   ],
+   "rankTrend": [
+    24,
+    22,
+    20,
+    27
+   ]
+  },
+  {
+   "id": "e69d0220-914c-4042-9353-e8c186bf2883",
+   "slug": "swatch",
+   "name": "Swatch",
+   "rank": 28,
+   "previousRank": 30,
+   "score": 34.0398,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1322,
+    11.7588,
+    28.8015,
+    34.0398
+   ],
+   "rankTrend": [
+    77,
+    51,
+    30,
+    28
+   ]
+  },
+  {
+   "id": "e6c474d7-18f6-4f68-8723-31fdb30e2dee",
+   "slug": "daniel-wellington",
+   "name": "Daniel Wellington",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 33.0306,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.174,
+    24.7242,
+    29.2029,
+    33.0306
+   ],
+   "rankTrend": [
+    36,
+    34,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "2f683f19-f4a0-49e1-8cbc-44bf432f9d64",
+   "slug": "richard-mille",
+   "name": "Richard Mille",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 31.6365,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.4745,
+    29.2725,
+    28.661,
+    31.6365
+   ],
+   "rankTrend": [
+    28,
+    31,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "b22d2750-937b-4555-a4f3-f4d50503dbd3",
+   "slug": "citizen-eco-drive-2",
+   "name": "Citizen Eco-Drive",
+   "rank": 31,
+   "previousRank": 28,
+   "score": 31.2525,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.8716,
+    32.1478,
+    31.9152,
+    31.2525
+   ],
+   "rankTrend": [
+    30,
+    28,
+    28,
+    31
+   ]
+  },
+  {
+   "id": "d7424fa6-f83a-41e3-91ed-59d53a0a9557",
+   "slug": "티쏘-prx-쿼츠",
+   "name": "티쏘 PRX 쿼츠",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 27.5916,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.7196,
+    30.4586,
+    23.1501,
+    27.5916
+   ],
+   "rankTrend": [
+    21,
+    30,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "2bf4315a-8555-4773-8eb4-6c0510dbf547",
+   "slug": "지샥",
+   "name": "지샥",
+   "rank": 33,
+   "previousRank": 32,
+   "score": 27.5768,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    24.5752,
+    31.2489,
+    26.6882,
+    27.5768
+   ],
+   "rankTrend": [
+    35,
+    29,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "fca86c67-921b-47e0-9325-c52c3932fdbc",
+   "slug": "파네라이",
+   "name": "파네라이",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 26.9756,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7889,
+    27.4115,
+    21.78,
+    26.9756
+   ],
+   "rankTrend": [
+    34,
+    33,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "6aa5afb7-e205-42ee-84c4-42bd467a899e",
+   "slug": "rosemont",
+   "name": "Rosemont",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 26.8368,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.615,
+    13.2841,
+    21.1191,
+    26.8368
+   ],
+   "rankTrend": [
+    74,
+    45,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "ebf471c5-e432-42e7-9a28-0cb1af194479",
+   "slug": "timex-2",
+   "name": "Timex",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 25.7685,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    26.3001,
+    27.8425,
+    25.0959,
+    25.7685
+   ],
+   "rankTrend": [
+    32,
+    32,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "bd85aecb-ade4-482e-b70c-b83e64a85fe2",
+   "slug": "불가리",
+   "name": "불가리",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 20.7203,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0015,
+    12.1477,
+    19.2208,
+    20.7203
+   ],
+   "rankTrend": [
+    47,
+    50,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "3351cbf3-20f5-46f8-b49d-1df0e79e36b6",
+   "slug": "노모스-글라슈테",
+   "name": "노모스 글라슈테",
+   "rank": 38,
+   "previousRank": 35,
+   "score": 18.9541,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.1013,
+    21.1019,
+    22.2288,
+    18.9541
+   ],
+   "rankTrend": [
+    33,
+    36,
+    35,
+    38
+   ]
+  },
+  {
+   "id": "54013c1e-f976-4bc5-8e78-dbe6334cc0bf",
+   "slug": "타이맥스-timex-위켄더",
+   "name": "타이맥스 (Timex) 위켄더",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 16.5673,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.6691,
+    18.5439,
+    14.8929,
+    16.5673
+   ],
+   "rankTrend": [
+    40,
+    37,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "f61bd680-68d3-4b66-a356-66ff330ba079",
+   "slug": "hermès",
+   "name": "Hermès",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 16.0694,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3141,
+    16.3077,
+    15.951,
+    16.0694
+   ],
+   "rankTrend": [
+    38,
+    40,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "e069cf0d-2d33-4529-af99-d8326e9720d9",
+   "slug": "chanel-2",
+   "name": "Chanel",
+   "rank": 41,
+   "previousRank": 39,
+   "score": 15.2774,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.5213,
+    23.8203,
+    19.17,
+    15.2774
+   ],
+   "rankTrend": [
+    31,
+    35,
+    39,
+    41
+   ]
+  },
+  {
+   "id": "2dead7f0-9429-41cb-b7a9-e2e9ff2ee945",
+   "slug": "bambino",
+   "name": "Bambino",
+   "rank": 42,
+   "previousRank": 61,
+   "score": 15.0363,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3154,
+    10.5636,
+    8.4832,
+    15.0363
+   ],
+   "rankTrend": [
+    41,
+    59,
+    61,
+    42
+   ]
+  },
+  {
+   "id": "ca406206-4e16-4f77-b545-e9634b38886d",
+   "slug": "casio-g-shock-ga-2100-2",
+   "name": "Casio G-Shock GA-2100",
+   "rank": 43,
+   "previousRank": 70,
+   "score": 14.7027,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    7.3783,
+    14.7027
+   ],
+   "rankTrend": [
+    104,
+    102,
+    70,
+    43
+   ]
+  },
+  {
+   "id": "9c7049a4-1a07-4ddc-bc35-c89aaf14ce3f",
+   "slug": "hamilton-khaki-field-2",
+   "name": "Hamilton Khaki Field",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 13.446,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0246,
+    13.1068,
+    12.5483,
+    13.446
+   ],
+   "rankTrend": [
+    37,
+    46,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "71c10dfc-5396-4a50-b82b-0c57f630af28",
+   "slug": "제니스",
+   "name": "제니스",
+   "rank": 45,
+   "previousRank": 67,
+   "score": 13.1598,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5609,
+    11.4177,
+    7.5222,
+    13.1598
+   ],
+   "rankTrend": [
+    55,
+    54,
+    67,
+    45
+   ]
+  },
+  {
+   "id": "27e25851-796e-4ef0-905e-f69f9b5120a9",
+   "slug": "카시오-a158",
+   "name": "카시오 A158",
+   "rank": 46,
+   "previousRank": 80,
+   "score": 13.0503,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9025,
+    11.1335,
+    6.3867,
+    13.0503
+   ],
+   "rankTrend": [
+    70,
+    55,
+    80,
+    46
+   ]
+  },
+  {
+   "id": "cd74bd55-19f9-4478-a3fa-f61332486c32",
+   "slug": "다니엘-웰링턴-미니멀-스퀘어시계",
+   "name": "다니엘 웰링턴 미니멀 스퀘어시계",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    11.5,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    98,
+    53,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "1b28dcb7-4b04-493f-a4a5-22e02e9a2687",
+   "slug": "세이코-5-스포츠-srpe55",
+   "name": "세이코 5 스포츠 SRPE55",
+   "rank": 48,
+   "previousRank": 45,
+   "score": 11.0539,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.062,
+    10.4812,
+    12.5,
+    11.0539
+   ],
+   "rankTrend": [
+    57,
+    60,
+    45,
+    48
+   ]
+  },
+  {
+   "id": "dc618bc3-dda4-4100-9c5a-53a024fe0891",
+   "slug": "발롱블루",
+   "name": "발롱블루",
+   "rank": 49,
+   "previousRank": 64,
+   "score": 11.0377,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6171,
+    9.1344,
+    7.804,
+    11.0377
+   ],
+   "rankTrend": [
+    54,
+    66,
+    64,
+    49
+   ]
+  },
+  {
+   "id": "cc7a4d0e-084e-4f75-b754-dd8a996c25a9",
+   "slug": "위블로",
+   "name": "위블로",
+   "rank": 50,
+   "previousRank": 63,
+   "score": 10.6081,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0927,
+    5.4618,
+    7.8368,
+    10.6081
+   ],
+   "rankTrend": [
+    99,
+    97,
+    63,
+    50
+   ]
   }
  ],
  "responses": {

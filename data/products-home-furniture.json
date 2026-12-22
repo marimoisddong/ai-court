@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "1a818df5-5160-4ed2-a074-ec94811769a2",
+   "slug": "sidiz-t50",
+   "name": "Sidiz T50",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 20.4408,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.6117,
+    21.1557,
+    23.4057,
+    20.4408
+   ],
+   "rankTrend": [
+    17,
+    23,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "16b4ffdb-9150-45cd-84d5-2b688dcf253b",
+   "slug": "b-b-italia-2",
+   "name": "B&B Italia",
+   "rank": 22,
+   "previousRank": 40,
+   "score": 20.3754,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6345,
+    9.5723,
+    14.0253,
+    20.3754
+   ],
+   "rankTrend": [
+    59,
+    65,
+    40,
+    22
+   ]
+  },
+  {
+   "id": "1485d8c9-e714-499d-8496-66c35732c906",
+   "slug": "sidiz-t80",
+   "name": "Sidiz T80",
+   "rank": 23,
+   "previousRank": 18,
+   "score": 20.369,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.1877,
+    27.7369,
+    24.37,
+    20.369
+   ],
+   "rankTrend": [
+    19,
+    17,
+    18,
+    23
+   ]
+  },
+  {
+   "id": "b1f7e468-c438-4426-b577-0c469c8fdad3",
+   "slug": "스피드랙",
+   "name": "스피드랙",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 20.2002,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3119,
+    21.9834,
+    19.7999,
+    20.2002
+   ],
+   "rankTrend": [
+    25,
+    22,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "8f544269-3225-4ede-b1f3-04795f250730",
+   "slug": "플랫포인트",
+   "name": "플랫포인트",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 19.7071,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4648,
+    18.1431,
+    22.0615,
+    19.7071
+   ],
+   "rankTrend": [
+    39,
+    26,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "b0819650-cc90-481f-818e-0e37cc979d90",
+   "slug": "데스커",
+   "name": "데스커",
+   "rank": 26,
+   "previousRank": 35,
+   "score": 19.4541,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.2334,
+    18.5892,
+    14.9105,
+    19.4541
+   ],
+   "rankTrend": [
+    26,
+    25,
+    35,
+    26
+   ]
+  },
+  {
+   "id": "e3204b2e-607f-4cf6-882a-310602d1752f",
+   "slug": "동서가구",
+   "name": "동서가구",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 18.4307,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    39.7115,
+    33.7973,
+    17.8503,
+    18.4307
+   ],
+   "rankTrend": [
+    13,
+    14,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "4cc464ee-027d-4422-9619-61db44d4e75f",
+   "slug": "허먼밀러",
+   "name": "허먼밀러",
+   "rank": 28,
+   "previousRank": 48,
+   "score": 17.9441,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1412,
+    6.9341,
+    12.4326,
+    17.9441
+   ],
+   "rankTrend": [
+    45,
+    89,
+    48,
+    28
+   ]
+  },
+  {
+   "id": "00331451-b3c6-4b7b-92ad-e7a2ad3426bf",
+   "slug": "시디즈-t20-탭플러스",
+   "name": "시디즈 T20 탭플러스",
+   "rank": 29,
+   "previousRank": 27,
+   "score": 17.7561,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.605,
+    17.9974,
+    19.7026,
+    17.7561
+   ],
+   "rankTrend": [
+    27,
+    27,
+    27,
+    29
+   ]
+  },
+  {
+   "id": "fed61b4f-55cd-40ac-a7ba-a833d9764680",
+   "slug": "무인양품",
+   "name": "무인양품",
+   "rank": 30,
+   "previousRank": 22,
+   "score": 17.413,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.7042,
+    33.0013,
+    22.4112,
+    17.413
+   ],
+   "rankTrend": [
+    16,
+    15,
+    22,
+    30
+   ]
+  },
+  {
+   "id": "022a0ea2-a0a0-47ae-99c7-3280e7efa211",
+   "slug": "알로소",
+   "name": "알로소",
+   "rank": 31,
+   "previousRank": 53,
+   "score": 16.6944,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.4489,
+    9.9135,
+    11.2072,
+    16.6944
+   ],
+   "rankTrend": [
+    65,
+    61,
+    53,
+    31
+   ]
+  },
+  {
+   "id": "f6fc4508-a169-4e73-8e6a-51bbd08ce4d6",
+   "slug": "일룸-쿠시노-코지-저상형-q-ss",
+   "name": "일룸 쿠시노 코지 저상형 Q+SS",
+   "rank": 32,
+   "previousRank": 50,
+   "score": 16.151,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.7088,
+    12.151,
+    12.151,
+    16.151
+   ],
+   "rankTrend": [
+    114,
+    50,
+    50,
+    32
+   ]
+  },
+  {
+   "id": "7035d5b5-6994-4b81-aaac-deee5e14f56e",
+   "slug": "리샘",
+   "name": "리샘",
+   "rank": 33,
+   "previousRank": 32,
+   "score": 15.6244,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.553,
+    13.7414,
+    15.9909,
+    15.6244
+   ],
+   "rankTrend": [
+    50,
+    42,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "95eed017-4a56-417f-aca6-2917b89e06e4",
+   "slug": "블루밍홈",
+   "name": "블루밍홈",
+   "rank": 34,
+   "previousRank": 25,
+   "score": 15.5326,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5822,
+    23.3852,
+    20.7387,
+    15.5326
+   ],
+   "rankTrend": [
+    21,
+    21,
+    25,
+    34
+   ]
+  },
+  {
+   "id": "3c86e9e3-078c-4a05-a242-3ed106e9ca2a",
+   "slug": "듀오백-d2500",
+   "name": "듀오백 D2500",
+   "rank": 35,
+   "previousRank": 34,
+   "score": 15.2676,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0493,
+    14.288,
+    15.2676,
+    15.2676
+   ],
+   "rankTrend": [
+    40,
+    37,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "2bfa4308-bfc0-48e3-989d-84ee86641164",
+   "slug": "채움가구",
+   "name": "채움가구",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 14.6845,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9611,
+    14.0204,
+    15.5728,
+    14.6845
+   ],
+   "rankTrend": [
+    55,
+    40,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "ff67f0fc-60e6-4dc0-938d-ec658e906c2c",
+   "slug": "쏠앤까사-루나-고무나무-원목-평상형",
+   "name": "쏠앤까사 루나 고무나무 원목 평상형",
+   "rank": 37,
+   "previousRank": 64,
+   "score": 14.3039,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1117,
+    4.8039,
+    9.5539,
+    14.3039
+   ],
+   "rankTrend": [
+    70,
+    131,
+    64,
+    37
+   ]
+  },
+  {
+   "id": "bb346e0b-620c-4172-8f03-4c66e3a2d62a",
+   "slug": "에몬스",
+   "name": "에몬스",
+   "rank": 38,
+   "previousRank": 47,
+   "score": 13.7059,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9366,
+    12.4865,
+    12.4865,
+    13.7059
+   ],
+   "rankTrend": [
+    41,
+    47,
+    47,
+    38
+   ]
+  },
+  {
+   "id": "4c15ceb0-8c2b-43b5-8267-598cbabe6d22",
+   "slug": "스테디2-패밀리-데이베드",
+   "name": "스테디2 패밀리/데이베드",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 13.5539,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4794,
+    13.38,
+    13.5539,
+    13.5539
+   ],
+   "rankTrend": [
+    35,
+    43,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "47480ee2-2202-4ef7-be6e-b317acdcd7de",
+   "slug": "에넥스",
+   "name": "에넥스",
+   "rank": 40,
+   "previousRank": 43,
+   "score": 13.5045,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.4872,
+    16.3003,
+    13.5045,
+    13.5045
+   ],
+   "rankTrend": [
+    51,
+    29,
+    43,
+    40
+   ]
+  },
+  {
+   "id": "c050017d-22c0-4f1d-9b4f-9ecfb9b7526a",
+   "slug": "룸앤홈",
+   "name": "룸앤홈",
+   "rank": 41,
+   "previousRank": 31,
+   "score": 13.3657,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.8406,
+    15.1062,
+    16.1606,
+    13.3657
+   ],
+   "rankTrend": [
+    75,
+    34,
+    31,
+    41
+   ]
+  },
+  {
+   "id": "eb0b6c0e-af5a-4e20-9ef9-6fad5915c3c0",
+   "slug": "시디즈",
+   "name": "시디즈",
+   "rank": 42,
+   "previousRank": 30,
+   "score": 13.3352,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    14.0284,
+    14.0912,
+    16.313,
+    13.3352
+   ],
+   "rankTrend": [
+    36,
+    39,
+    30,
+    42
+   ]
+  },
+  {
+   "id": "7ac77dfd-9f8e-4d2c-85d7-7aa84c7507c6",
+   "slug": "poltrona-frau-2",
+   "name": "Poltrona Frau",
+   "rank": 43,
+   "previousRank": 72,
+   "score": 12.9417,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2548,
+    3.3213,
+    8.1917,
+    12.9417
+   ],
+   "rankTrend": [
+    88,
+    179,
+    72,
+    43
+   ]
+  },
+  {
+   "id": "238a58b5-02b2-4214-8f93-692f7fa751f7",
+   "slug": "장인가구",
+   "name": "장인가구",
+   "rank": 44,
+   "previousRank": 52,
+   "score": 12.7063,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    9.2586,
+    7.8632,
+    11.6029,
+    12.7063
+   ],
+   "rankTrend": [
+    66,
+    79,
+    52,
+    44
+   ]
+  },
+  {
+   "id": "899c2ac7-9d56-4ed5-b19e-e2e852bcb512",
+   "slug": "퍼시스",
+   "name": "퍼시스",
+   "rank": 45,
+   "previousRank": 56,
+   "score": 12.617,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7553,
+    12.2191,
+    10.5152,
+    12.617
+   ],
+   "rankTrend": [
+    76,
+    49,
+    56,
+    45
+   ]
+  },
+  {
+   "id": "579f8b07-96c4-41cb-9ead-2e3ad42eaf0d",
+   "slug": "miglio-5792",
+   "name": "Miglio 5792",
+   "rank": 46,
+   "previousRank": 36,
+   "score": 12.3681,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    14.7337,
+    14.7337,
+    12.3681
+   ],
+   "rankTrend": [
+    33,
+    35,
+    36,
+    46
+   ]
+  },
+  {
+   "id": "19739465-ac66-4ee1-ba2d-309b2020ba90",
+   "slug": "bentree",
+   "name": "BENTREE",
+   "rank": 47,
+   "previousRank": 37,
+   "score": 12.3223,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1302,
+    15.42,
+    14.5612,
+    12.3223
+   ],
+   "rankTrend": [
+    29,
+    32,
+    37,
+    47
+   ]
+  },
+  {
+   "id": "29bee756-1fb2-4862-be0e-efafd922a555",
+   "slug": "밀로티",
+   "name": "밀로티",
+   "rank": 48,
+   "previousRank": 141,
+   "score": 11.991,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.4196,
+    11.991
+   ],
+   "rankTrend": [
+    null,
+    null,
+    141,
+    48
+   ]
+  },
+  {
+   "id": "6e173a6e-c2ec-4e6b-861e-32105de8778c",
+   "slug": "la-z-boy-2",
+   "name": "La-Z-Boy",
+   "rank": 49,
+   "previousRank": 45,
+   "score": 11.8183,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.397,
+    10.0421,
+    12.538,
+    11.8183
+   ],
+   "rankTrend": [
+    60,
+    60,
+    45,
+    49
+   ]
+  },
+  {
+   "id": "1752480f-4324-448c-9138-d369f219ced2",
+   "slug": "코네소파",
+   "name": "코네소파",
+   "rank": 50,
+   "previousRank": 29,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    17.25,
+    17.25,
+    11.5
+   ],
+   "rankTrend": [
+    32,
+    28,
+    29,
+    50
+   ]
   }
  ],
  "responses": {

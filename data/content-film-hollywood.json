@@ -599,6 +599,876 @@
     18,
     20
    ]
+  },
+  {
+   "id": "231831d7-7203-4912-bbe6-d8baa635a9d3",
+   "slug": "듄-파트-3",
+   "name": "듄: 파트 3",
+   "rank": 21,
+   "previousRank": 33,
+   "score": 44.6051,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    13.9274,
+    21.7667,
+    34.7789,
+    44.6051
+   ],
+   "rankTrend": [
+    66,
+    44,
+    33,
+    21
+   ]
+  },
+  {
+   "id": "5bd8d988-0952-474a-9c63-fb85369acd8d",
+   "slug": "유주얼-서스펙트",
+   "name": "유주얼 서스펙트",
+   "rank": 22,
+   "previousRank": 16,
+   "score": 44.0881,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    59.2933,
+    59.5139,
+    54.2725,
+    44.0881
+   ],
+   "rankTrend": [
+    14,
+    15,
+    16,
+    22
+   ]
+  },
+  {
+   "id": "f6b7650c-378e-4c51-ac8f-75a7406f5932",
+   "slug": "데어-윌-비-블러드",
+   "name": "데어 윌 비 블러드",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 43.6237,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    36.6327,
+    43.863,
+    44.6965,
+    43.6237
+   ],
+   "rankTrend": [
+    32,
+    23,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "da3f80d7-b27d-44a3-9961-741d64ad1fd2",
+   "slug": "타이타닉",
+   "name": "타이타닉",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 43.2937,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    44.1349,
+    43.7319,
+    47.2881,
+    43.2937
+   ],
+   "rankTrend": [
+    22,
+    25,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "7254883c-6a28-42f5-a6e3-fc2ba64f3741",
+   "slug": "다크-나이트",
+   "name": "다크 나이트",
+   "rank": 25,
+   "previousRank": 19,
+   "score": 42.7463,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.3214,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    51.8402,
+    48.4789,
+    49.4915,
+    42.7463
+   ],
+   "rankTrend": [
+    16,
+    18,
+    19,
+    25
+   ]
+  },
+  {
+   "id": "adeeb188-2047-41ad-8ded-17d783608da2",
+   "slug": "블레이드-러너-2049",
+   "name": "블레이드 러너 2049",
+   "rank": 26,
+   "previousRank": 23,
+   "score": 42.5564,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    43.0531,
+    46.6807,
+    44.3181,
+    42.5564
+   ],
+   "rankTrend": [
+    23,
+    21,
+    23,
+    26
+   ]
+  },
+  {
+   "id": "ad290735-7b7c-4edc-813f-324cc46add27",
+   "slug": "어벤져스-둠스데이",
+   "name": "어벤져스: 둠스데이",
+   "rank": 27,
+   "previousRank": 37,
+   "score": 40.7772,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    13.8042,
+    18.4434,
+    31.6341,
+    40.7772
+   ],
+   "rankTrend": [
+    68,
+    50,
+    37,
+    27
+   ]
+  },
+  {
+   "id": "a58fd9fa-66f7-46d9-999d-13934f1e0d6d",
+   "slug": "프라이멀-페어",
+   "name": "프라이멀 페어",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 40.7059,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    40.4304,
+    37.2127,
+    43.8422,
+    40.7059
+   ],
+   "rankTrend": [
+    28,
+    30,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "ab0a042f-2ca4-4bd3-bda4-905e4d6e7df6",
+   "slug": "레이더스",
+   "name": "레이더스",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 40.3209,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    42.5865,
+    42.6212,
+    42.3578,
+    40.3209
+   ],
+   "rankTrend": [
+    24,
+    27,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "80277510-ef23-42a9-9b05-6c0c4dcd277b",
+   "slug": "the-further-mis-adventures-of-cliff-booth",
+   "name": "The Further Mis-Adventures of Cliff Booth",
+   "rank": 30,
+   "previousRank": 39,
+   "score": 39.7817,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    3.4995,
+    6.8344,
+    25.3296,
+    39.7817
+   ],
+   "rankTrend": [
+    172,
+    115,
+    39,
+    30
+   ]
+  },
+  {
+   "id": "43079fbc-76ad-4b9e-b05f-f8bd9e60807e",
+   "slug": "바람과-함께-사라지다-1939년-영화",
+   "name": "바람과 함께 사라지다 (1939년 영화)",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 39.4598,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.2143,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.781,
+    31.7916,
+    35.8908,
+    39.4598
+   ],
+   "rankTrend": [
+    37,
+    35,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 32,
+   "previousRank": 50,
+   "score": 36.7801,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    14.3035,
+    15.5923,
+    20.0119,
+    36.7801
+   ],
+   "rankTrend": [
+    64,
+    60,
+    50,
+    32
+   ]
+  },
+  {
+   "id": "437d6450-5bcc-44ae-8fdc-d9adcf77fb03",
+   "slug": "inception-2",
+   "name": "Inception",
+   "rank": 33,
+   "previousRank": 27,
+   "score": 34.8583,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.2143,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    34.6465,
+    42.5083,
+    42.0433,
+    34.8583
+   ],
+   "rankTrend": [
+    33,
+    28,
+    27,
+    33
+   ]
+  },
+  {
+   "id": "c3407a13-7393-422d-95af-47273c0317ab",
+   "slug": "기생충",
+   "name": "기생충",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 34.7776,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    40.7784,
+    43.1429,
+    34.7567,
+    34.7776
+   ],
+   "rankTrend": [
+    27,
+    26,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "859beac3-7102-4d3d-acbc-26616978f905",
+   "slug": "현기증",
+   "name": "현기증",
+   "rank": 35,
+   "previousRank": 30,
+   "score": 34.1489,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    34.2128,
+    33.0954,
+    36.3472,
+    34.1489
+   ],
+   "rankTrend": [
+    34,
+    34,
+    30,
+    35
+   ]
+  },
+  {
+   "id": "676b71d4-47bb-4e25-ac1f-1cbec6df71be",
+   "slug": "에이리언",
+   "name": "에이리언",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 33.7376,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.9479,
+    36.6207,
+    34.5426,
+    33.7376
+   ],
+   "rankTrend": [
+    30,
+    32,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "ead59c2a-d2df-4260-9855-0bd024e991e1",
+   "slug": "더-프로포절",
+   "name": "더 프로포절",
+   "rank": 37,
+   "previousRank": 28,
+   "score": 32.6656,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    38.7577,
+    36.8886,
+    41.4457,
+    32.6656
+   ],
+   "rankTrend": [
+    29,
+    31,
+    28,
+    37
+   ]
+  },
+  {
+   "id": "ab657a98-6944-467a-acdc-4fb4e8bb165c",
+   "slug": "the-prestige-2006-film",
+   "name": "프레스티지 (영화)",
+   "rank": 38,
+   "previousRank": 40,
+   "score": 31.7351,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    29.441,
+    25.48,
+    24.5513,
+    31.7351
+   ],
+   "rankTrend": [
+    35,
+    38,
+    40,
+    38
+   ]
+  },
+  {
+   "id": "c64279ce-0ffb-41e0-8adb-885a756c99fc",
+   "slug": "노인을-위한-나라는-없다",
+   "name": "노인을 위한 나라는 없다",
+   "rank": 39,
+   "previousRank": 32,
+   "score": 30.1685,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.6755,
+    33.8741,
+    35.3427,
+    30.1685
+   ],
+   "rankTrend": [
+    31,
+    33,
+    32,
+    39
+   ]
+  },
+  {
+   "id": "00390ea4-60f8-4fcf-99d1-6c5cd6c70560",
+   "slug": "스타의-보디가드",
+   "name": "스타의 보디가드",
+   "rank": 40,
+   "previousRank": 45,
+   "score": 28.519,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    8.9024,
+    17.3126,
+    21.9462,
+    28.519
+   ],
+   "rankTrend": [
+    91,
+    53,
+    45,
+    40
+   ]
+  },
+  {
+   "id": "916c4312-faa0-4ab6-812a-f7d3388ea3f5",
+   "slug": "귀여운-여인",
+   "name": "귀여운 여인",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 27.7905,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    18.5673,
+    24.2923,
+    23.7165,
+    27.7905
+   ],
+   "rankTrend": [
+    50,
+    40,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "0f3ba58e-625a-432b-aa3b-4f5b59af2b44",
+   "slug": "the-odyssey-2026년-영화",
+   "name": "The Odyssey (2026년 영화)",
+   "rank": 42,
+   "previousRank": 59,
+   "score": 27.5663,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    14.7854,
+    16.9428,
+    17.495,
+    27.5663
+   ],
+   "rankTrend": [
+    57,
+    54,
+    59,
+    42
+   ]
+  },
+  {
+   "id": "c5029e01-8186-408b-b2e7-b0f3e8940c7d",
+   "slug": "헝거게임-50번째-추첨의-날",
+   "name": "헝거게임: 50번째 추첨의 날",
+   "rank": 43,
+   "previousRank": 36,
+   "score": 24.9245,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.9999,
+    29.2302,
+    33.9245,
+    24.9245
+   ],
+   "rankTrend": [
+    39,
+    36,
+    36,
+    43
+   ]
+  },
+  {
+   "id": "a5ca8ede-08d3-4be8-b85d-65ddb816dd0c",
+   "slug": "매드맥스-분노의-도로",
+   "name": "매드맥스: 분노의 도로",
+   "rank": 44,
+   "previousRank": 38,
+   "score": 24.707,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.2143,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.4233,
+    37.9577,
+    29.3096,
+    24.707
+   ],
+   "rankTrend": [
+    25,
+    29,
+    38,
+    44
+   ]
+  },
+  {
+   "id": "b0e6f09e-b12c-40e8-9e8f-ecbeb3a8fd34",
+   "slug": "아바타",
+   "name": "아바타",
+   "rank": 45,
+   "previousRank": 43,
+   "score": 23.5444,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    17.9835,
+    19.6616,
+    22.9024,
+    23.5444
+   ],
+   "rankTrend": [
+    52,
+    48,
+    43,
+    45
+   ]
+  },
+  {
+   "id": "99acdc34-6d39-4c04-9101-18f4c8194396",
+   "slug": "내가-널-사랑할-수-없는-10가지-이유",
+   "name": "내가 널 사랑할 수 없는 10가지 이유",
+   "rank": 46,
+   "previousRank": 57,
+   "score": 22.56,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6178,
+    9.9339,
+    17.7364,
+    22.56
+   ],
+   "rankTrend": [
+    86,
+    89,
+    57,
+    46
+   ]
+  },
+  {
+   "id": "4a2799b1-93e4-44f4-88ae-f4d9284942fa",
+   "slug": "크레이지-리치-아시안",
+   "name": "크레이지 리치 아시안",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 22.5211,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6003,
+    23.0198,
+    22.5876,
+    22.5211
+   ],
+   "rankTrend": [
+    44,
+    41,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "b95e4334-e712-4f97-ba87-c3d52655ba09",
+   "slug": "크레이지-스투피드-러브",
+   "name": "크레이지, 스투피드, 러브",
+   "rank": 48,
+   "previousRank": 62,
+   "score": 22.4531,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.72,
+    10.6442,
+    16.5274,
+    22.4531
+   ],
+   "rankTrend": [
+    158,
+    83,
+    62,
+    48
+   ]
+  },
+  {
+   "id": "82838ffe-d418-4098-ae6a-153019e216d0",
+   "slug": "벤허",
+   "name": "벤허",
+   "rank": 49,
+   "previousRank": 53,
+   "score": 22.3711,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3737,
+    16.4035,
+    18.8269,
+    22.3711
+   ],
+   "rankTrend": [
+    71,
+    58,
+    53,
+    49
+   ]
+  },
+  {
+   "id": "e317b596-a1ac-44fc-bc3c-961af74af5b2",
+   "slug": "identity-2003-film",
+   "name": "아이덴티티 (영화)",
+   "rank": 50,
+   "previousRank": 55,
+   "score": 21.9215,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1295,
+    10.3163,
+    18.44,
+    21.9215
+   ],
+   "rankTrend": [
+    83,
+    85,
+    55,
+    50
+   ]
   }
  ],
  "responses": {

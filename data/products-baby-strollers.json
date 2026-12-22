@@ -599,6 +599,876 @@
     30,
     20
    ]
+  },
+  {
+   "id": "79f8c56d-dc5b-4d28-b0dc-b00cbf05a29a",
+   "slug": "줄즈-데이5",
+   "name": "줄즈 데이5",
+   "rank": 21,
+   "previousRank": 16,
+   "score": 28.8318,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    27.6749,
+    32.5757,
+    36.2267,
+    28.8318
+   ],
+   "rankTrend": [
+    27,
+    18,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "c13d4e51-400e-47f0-a474-e61769d4970f",
+   "slug": "폴레드-올에이지-360",
+   "name": "폴레드 올에이지 360",
+   "rank": 22,
+   "previousRank": 37,
+   "score": 28.2029,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    18.8244,
+    14.5994,
+    20.101,
+    28.2029
+   ],
+   "rankTrend": [
+    47,
+    56,
+    37,
+    22
+   ]
+  },
+  {
+   "id": "a7766453-31e9-4208-a73c-a4dbec0ba893",
+   "slug": "쿨키즈-t3-쌍둥이-유모차",
+   "name": "쿨키즈 T3 쌍둥이 유모차",
+   "rank": 23,
+   "previousRank": 41,
+   "score": 28.0244,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1322,
+    11.9306,
+    19.1663,
+    28.0244
+   ],
+   "rankTrend": [
+    80,
+    72,
+    41,
+    23
+   ]
+  },
+  {
+   "id": "e57ae020-7e38-452b-8a39-e5d37871ff2d",
+   "slug": "joie-duallo-isofix",
+   "name": "Joie Duallo ISOFIX",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 27.955,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    21.3801,
+    23.3719,
+    25.3463,
+    27.955
+   ],
+   "rankTrend": [
+    36,
+    30,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "a2cd92f0-041b-46db-a81e-3bf230fd9cfe",
+   "slug": "와이업-지니에스3",
+   "name": "와이업 지니에스3",
+   "rank": 25,
+   "previousRank": 17,
+   "score": 27.7575,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    33.2359,
+    39.7185,
+    35.7821,
+    27.7575
+   ],
+   "rankTrend": [
+    18,
+    13,
+    17,
+    25
+   ]
+  },
+  {
+   "id": "e5ea1a17-0cbd-44b4-8709-7978e763c250",
+   "slug": "어파베이비-비스타-v3",
+   "name": "어파베이비 비스타 V3",
+   "rank": 26,
+   "previousRank": 18,
+   "score": 27.6964,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.5278,
+    39.2054,
+    33.6236,
+    27.6964
+   ],
+   "rankTrend": [
+    11,
+    14,
+    18,
+    26
+   ]
+  },
+  {
+   "id": "63e84d54-b8ab-4fbd-9b89-3d2b01ba96b6",
+   "slug": "nuna",
+   "name": "Nuna",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 26.4507,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    17.6603,
+    23.7689,
+    23.9163,
+    26.4507
+   ],
+   "rankTrend": [
+    50,
+    29,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "d3c932ad-7818-4073-9517-ac6edb4ec8f1",
+   "slug": "bugaboo-butterfly-2-2",
+   "name": "Bugaboo Butterfly 2",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 25.2228,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    36.9961,
+    33.1771,
+    27.0489,
+    25.2228
+   ],
+   "rankTrend": [
+    13,
+    17,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "f15f970c-8d7b-488e-9483-e620cd7b59f1",
+   "slug": "뉴나-토들넥스트-아이사이즈-회전형",
+   "name": "뉴나 토들넥스트 아이사이즈 회전형",
+   "rank": 29,
+   "previousRank": 40,
+   "score": 24.7768,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    12.6062,
+    17.446,
+    19.2199,
+    24.7768
+   ],
+   "rankTrend": [
+    68,
+    43,
+    40,
+    29
+   ]
+  },
+  {
+   "id": "8552302a-de5c-422c-ac14-5cc5eb4a8421",
+   "slug": "미마-미로-플러스",
+   "name": "미마 미로 플러스",
+   "rank": 30,
+   "previousRank": 46,
+   "score": 24.2064,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    3.1103,
+    10.3524,
+    17.1024,
+    24.2064
+   ],
+   "rankTrend": [
+    228,
+    83,
+    46,
+    30
+   ]
+  },
+  {
+   "id": "35fcf883-f799-4a76-806b-8353f9ca88a4",
+   "slug": "nuna-mixx-next-2",
+   "name": "Nuna Mixx Next",
+   "rank": 31,
+   "previousRank": 51,
+   "score": 23.7009,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    23.78,
+    16.0477,
+    16.4602,
+    23.7009
+   ],
+   "rankTrend": [
+    32,
+    48,
+    51,
+    31
+   ]
+  },
+  {
+   "id": "536f30bc-7262-4e3c-8ee0-5cdc2b487f15",
+   "slug": "브라이텍스-키드픽스-프로",
+   "name": "브라이텍스 키드픽스 프로",
+   "rank": 32,
+   "previousRank": 20,
+   "score": 23.5456,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    31.7393,
+    27.1141,
+    31.2227,
+    23.5456
+   ],
+   "rankTrend": [
+    20,
+    23,
+    20,
+    32
+   ]
+  },
+  {
+   "id": "c8dabc2c-c477-42f1-96c6-6137c654dd70",
+   "slug": "joie",
+   "name": "Joie",
+   "rank": 33,
+   "previousRank": 23,
+   "score": 23.5363,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5683,
+    28.5312,
+    28.3591,
+    23.5363
+   ],
+   "rankTrend": [
+    40,
+    22,
+    23,
+    33
+   ]
+  },
+  {
+   "id": "68026d46-badd-4beb-a17b-53238d096b7e",
+   "slug": "부가부-버터플라이",
+   "name": "부가부 버터플라이",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 22.9175,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.6798,
+    22.759,
+    21.7658,
+    22.9175
+   ],
+   "rankTrend": [
+    23,
+    31,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "740d6354-bed6-4265-ad7d-1720d1113883",
+   "slug": "에어보스-스위벨-회전형",
+   "name": "에어보스 스위벨 회전형",
+   "rank": 35,
+   "previousRank": 42,
+   "score": 22.8437,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5772,
+    15.387,
+    19.038,
+    22.8437
+   ],
+   "rankTrend": [
+    56,
+    52,
+    42,
+    35
+   ]
+  },
+  {
+   "id": "abb1dcac-a82f-416f-ad0f-3f8f65f11114",
+   "slug": "stokke-yoyo³",
+   "name": "Stokke Yoyo³",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 21.9252,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.3494,
+    24.8424,
+    21.547,
+    21.9252
+   ],
+   "rankTrend": [
+    17,
+    26,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "2c0485ea-3cf5-4869-aa40-20018e1a343c",
+   "slug": "조이로-jr5",
+   "name": "조이로 JR5",
+   "rank": 37,
+   "previousRank": 36,
+   "score": 21.8868,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    16.1143,
+    21.2854,
+    20.5495,
+    21.8868
+   ],
+   "rankTrend": [
+    52,
+    33,
+    36,
+    37
+   ]
+  },
+  {
+   "id": "c9b3d80c-12f7-47a3-b0f6-e7cd4e879a80",
+   "slug": "브라이텍스-듀얼픽스-플러스-i-size",
+   "name": "브라이텍스 듀얼픽스 플러스 i-Size",
+   "rank": 38,
+   "previousRank": 28,
+   "score": 20.112,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    30.5682,
+    26.5429,
+    24.2461,
+    20.112
+   ],
+   "rankTrend": [
+    24,
+    24,
+    28,
+    38
+   ]
+  },
+  {
+   "id": "3665ad0c-4211-453e-9346-738a9e8e2e98",
+   "slug": "리안-트윈-쌍둥이-유모차",
+   "name": "리안 트윈 쌍둥이 유모차",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 20.0096,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.4617,
+    22.0003,
+    19.031,
+    20.0096
+   ],
+   "rankTrend": [
+    22,
+    32,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "310c169c-c90c-4f6d-99e1-70dd835a8bb2",
+   "slug": "cybex-solution-t",
+   "name": "Cybex Solution T",
+   "rank": 40,
+   "previousRank": 38,
+   "score": 19.3204,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9229,
+    15.0892,
+    19.3204,
+    19.3204
+   ],
+   "rankTrend": [
+    61,
+    54,
+    38,
+    40
+   ]
+  },
+  {
+   "id": "f8ce51ba-0b4c-4d69-8455-9719c9e37b04",
+   "slug": "스토케-xplory",
+   "name": "스토케 Xplory",
+   "rank": 41,
+   "previousRank": 39,
+   "score": 19.2927,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8553,
+    17.5633,
+    19.2927,
+    19.2927
+   ],
+   "rankTrend": [
+    55,
+    41,
+    39,
+    41
+   ]
+  },
+  {
+   "id": "7d13408a-5759-44b7-8667-6229ab50451c",
+   "slug": "uppababy-cruz-v3",
+   "name": "UPPAbaby Cruz V3",
+   "rank": 42,
+   "previousRank": 34,
+   "score": 19,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.1643,
+    21.2846,
+    21.2846,
+    19
+   ],
+   "rankTrend": [
+    43,
+    34,
+    34,
+    42
+   ]
+  },
+  {
+   "id": "961d1051-c0a1-4822-9467-8990fff8f6d3",
+   "slug": "에이블-트래블캠퍼",
+   "name": "에이블 트래블캠퍼",
+   "rank": 43,
+   "previousRank": 64,
+   "score": 18.8998,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    5.2555,
+    10.2699,
+    13.1498,
+    18.8998
+   ],
+   "rankTrend": [
+    146,
+    85,
+    64,
+    43
+   ]
+  },
+  {
+   "id": "a745b9bf-d942-4930-9bff-82161d5bbd0d",
+   "slug": "조이-아이트래버-메쉬-시그니처",
+   "name": "조이 아이트래버 메쉬 시그니처",
+   "rank": 44,
+   "previousRank": 70,
+   "score": 18.4286,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    0.9842,
+    7.3748,
+    12.1786,
+    18.4286
+   ],
+   "rankTrend": [
+    353,
+    119,
+    70,
+    44
+   ]
+  },
+  {
+   "id": "596e5510-8b9f-4f84-9602-ff581c6df776",
+   "slug": "baby-jogger-city-tour-double",
+   "name": "Baby Jogger City Tour Double",
+   "rank": 45,
+   "previousRank": 47,
+   "score": 18.3891,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.4462,
+    16.1791,
+    16.814,
+    18.3891
+   ],
+   "rankTrend": [
+    41,
+    47,
+    47,
+    45
+   ]
+  },
+  {
+   "id": "423a3bdc-98dd-415a-b41e-486e1974c288",
+   "slug": "부가부-드래곤플라이",
+   "name": "부가부 드래곤플라이",
+   "rank": 46,
+   "previousRank": 58,
+   "score": 17.7076,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7529,
+    13.4484,
+    14.6331,
+    17.7076
+   ],
+   "rankTrend": [
+    48,
+    61,
+    58,
+    46
+   ]
+  },
+  {
+   "id": "74acaf59-bc9b-4665-a362-3de35e30a5eb",
+   "slug": "aer",
+   "name": "Aer+",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 17.5819,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7394,
+    19.7292,
+    16.7368,
+    17.5819
+   ],
+   "rankTrend": [
+    34,
+    37,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "6dbe584f-94cc-4485-bec0-8b5fd7c7c762",
+   "slug": "stokke",
+   "name": "Stokke",
+   "rank": 48,
+   "previousRank": 56,
+   "score": 16.2998,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1917,
+    11.48,
+    14.9412,
+    16.2998
+   ],
+   "rankTrend": [
+    58,
+    73,
+    56,
+    48
+   ]
+  },
+  {
+   "id": "1fdf8a7f-0fca-4c93-8cfc-40f5ef775037",
+   "slug": "미마",
+   "name": "미마",
+   "rank": 49,
+   "previousRank": 31,
+   "score": 16.2786,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.8335,
+    15.109,
+    21.9129,
+    16.2786
+   ],
+   "rankTrend": [
+    91,
+    53,
+    31,
+    49
+   ]
+  },
+  {
+   "id": "ff51f92a-ef35-4ee2-b064-7e932a6ac9af",
+   "slug": "graco-modes-pramette",
+   "name": "Graco Modes Pramette",
+   "rank": 50,
+   "previousRank": 52,
+   "score": 15.5923,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0517,
+    13.2981,
+    15.8431,
+    15.5923
+   ],
+   "rankTrend": [
+    59,
+    63,
+    52,
+    50
+   ]
   }
  ],
  "responses": {

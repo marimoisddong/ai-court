@@ -1,0 +1,1612 @@
+{
+ "key": "digital-crypto",
+ "name": "암호화폐",
+ "group": "디지털 및 가상 자산",
+ "root": "디지털 및 가상 자산",
+ "question": "장기 보유에 가장 좋은 암호화폐는?",
+ "questionSlug": "cryptocurrencies-long-term-holding-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "4a60bf3a-89b8-464c-b241-1d285fa5429b",
+   "slug": "이더리움",
+   "name": "이더리움",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 372.1401,
+   "mentionRate": 0.5781,
+   "byModel": {
+    "chatgpt": 0.5938,
+    "naver_briefing": 0.5625,
+    "claude": 0.5313,
+    "gemini": 0.6563,
+    "google_aio": 0.625,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    373.6046,
+    376.0618,
+    371.292,
+    372.1401
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "23d8b6f5-3046-4b2d-9434-0b6470f54037",
+   "slug": "비트코인",
+   "name": "비트코인",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 287.9856,
+   "mentionRate": 0.3698,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.3438,
+    "claude": 0.375,
+    "gemini": 0.375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    279.3903,
+    290.1627,
+    290.1159,
+    287.9856
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "25b6945b-c2d5-4359-998d-724902294232",
+   "slug": "solana-2",
+   "name": "Solana",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 232.2899,
+   "mentionRate": 0.4583,
+   "byModel": {
+    "chatgpt": 0.2813,
+    "naver_briefing": 0.4063,
+    "claude": 0.4688,
+    "gemini": 0.5313,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    215.0085,
+    226.9284,
+    224.2662,
+    232.2899
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "63b213a0-2db2-4ba5-9e3d-ac8beae7d946",
+   "slug": "usdt-2",
+   "name": "USDT",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 211.1558,
+   "mentionRate": 0.3438,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.3438,
+    "claude": 0.375,
+    "gemini": 0.2813,
+    "google_aio": 0.3438,
+    "naver_aitab": 0.3438
+   },
+   "trend": [
+    203.5295,
+    212.7911,
+    209.4136,
+    211.1558
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "524569cc-3aa9-4904-bbeb-3265c5ab1938",
+   "slug": "usdc",
+   "name": "USDC",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 157.1918,
+   "mentionRate": 0.2604,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.2813,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    146.8659,
+    148.7948,
+    149.719,
+    157.1918
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "877476ce-4f89-4e82-97b5-fb2c07f6e097",
+   "slug": "xrp-2",
+   "name": "XRP",
+   "rank": 6,
+   "previousRank": 5,
+   "score": 155.1888,
+   "mentionRate": 0.3177,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.25,
+    "claude": 0.3438,
+    "gemini": 0.375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    148.376,
+    154.6701,
+    154.9863,
+    155.1888
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "46f0aea2-94df-4f71-8daf-c70b5c7a4497",
+   "slug": "dogecoin-2",
+   "name": "Dogecoin",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 107.5642,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.2188,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    109.4448,
+    111.4558,
+    112.0204,
+    107.5642
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "f041c1c0-29e6-4026-a10f-d829d756d5c8",
+   "slug": "chainlink-2",
+   "name": "Chainlink",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 93.4853,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.2188,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    106.2767,
+    103.8975,
+    91.2442,
+    93.4853
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "09a61f04-5142-4632-af2c-5da7db77e130",
+   "slug": "시바이누",
+   "name": "시바이누",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 82.6473,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    76.5296,
+    78.9912,
+    82.4411,
+    82.6473
+   ],
+   "rankTrend": [
+    10,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "a0785cde-0ca0-4410-bc53-d842f050d10b",
+   "slug": "bnb-2",
+   "name": "BNB",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 73.0258,
+   "mentionRate": 0.1563,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1563,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    68.7283,
+    70.3989,
+    75.2676,
+    73.0258
+   ],
+   "rankTrend": [
+    12,
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "1203c4d2-76ff-4c93-982f-5cf31dd19681",
+   "slug": "페페",
+   "name": "페페",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 69.4267,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    56.8094,
+    61.0649,
+    65.4017,
+    69.4267
+   ],
+   "rankTrend": [
+    13,
+    14,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "72a310fe-3693-4ac9-82c5-8087fa73b874",
+   "slug": "hype",
+   "name": "HYPE",
+   "rank": 12,
+   "previousRank": 15,
+   "score": 60.274,
+   "mentionRate": 0.1615,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.1563,
+    "google_aio": 0.2813,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    55.7636,
+    61.2067,
+    52.9676,
+    60.274
+   ],
+   "rankTrend": [
+    14,
+    13,
+    15,
+    12
+   ]
+  },
+  {
+   "id": "ebdf912d-22f3-4703-872b-7d0115f21bd9",
+   "slug": "카르다노",
+   "name": "카르다노",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 57.1225,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    50.5493,
+    49.9704,
+    55.2992,
+    57.1225
+   ],
+   "rankTrend": [
+    15,
+    15,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "e173e0ff-a4be-45c2-a302-10c10b7a9f6c",
+   "slug": "유니스왑-uni",
+   "name": "유니스왑(UNI)",
+   "rank": 14,
+   "previousRank": 22,
+   "score": 50.4657,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    null,
+    14,
+    37.4657,
+    50.4657
+   ],
+   "rankTrend": [
+    null,
+    39,
+    22,
+    14
+   ]
+  },
+  {
+   "id": "8cde6e1e-dc23-4cc7-a450-c0352b831c59",
+   "slug": "curve-dao-token-crv",
+   "name": "Curve DAO Token (CRV)",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 48.6285,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    41.9171,
+    49.7717,
+    53.2599,
+    48.6285
+   ],
+   "rankTrend": [
+    20,
+    16,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "352db6e0-35e1-4d59-9f85-d832dc074497",
+   "slug": "다이",
+   "name": "다이",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 48.4185,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    47.0429,
+    40.6358,
+    42.727,
+    48.4185
+   ],
+   "rankTrend": [
+    16,
+    18,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "626b3a58-5b26-4951-8bf5-6db42813abe1",
+   "slug": "유니스왑",
+   "name": "유니스왑",
+   "rank": 17,
+   "previousRank": 12,
+   "score": 46.1427,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    98.2379,
+    86,
+    61,
+    46.1427
+   ],
+   "rankTrend": [
+    9,
+    9,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "a07a26cc-1bb4-4e67-a2ab-f8e6795ea15b",
+   "slug": "aave-2",
+   "name": "Aave",
+   "rank": 18,
+   "previousRank": 16,
+   "score": 44.9255,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    70.9496,
+    70.4939,
+    50.0399,
+    44.9255
+   ],
+   "rankTrend": [
+    11,
+    11,
+    16,
+    18
+   ]
+  },
+  {
+   "id": "55700a8f-7c2b-4910-970c-dc0c84e2f82e",
+   "slug": "trx",
+   "name": "TRX",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 42.4683,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    44.0644,
+    42.9689,
+    39.3546,
+    42.4683
+   ],
+   "rankTrend": [
+    17,
+    17,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "caa3c8e5-6ffc-40fe-8ceb-ee59f07d3b38",
+   "slug": "bittensor-2",
+   "name": "Bittensor",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 41.6243,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    33.2824,
+    35.3431,
+    38.1809,
+    41.6243
+   ],
+   "rankTrend": [
+    23,
+    22,
+    21,
+    20
+   ]
+  },
+  {
+   "id": "69bd56af-1fe3-41df-9bb1-81d5b12f000a",
+   "slug": "dot",
+   "name": "DOT",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 40.2636,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    32.6162,
+    37.2566,
+    39.2652,
+    40.2636
+   ],
+   "rankTrend": [
+    24,
+    20,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "47cb4b7c-241c-4e03-9a1e-b99b49de9b99",
+   "slug": "compound-comp-token",
+   "name": "Compound (가상자산)",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 38.8141,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    42.1572,
+    39.379,
+    39.5647,
+    38.8141
+   ],
+   "rankTrend": [
+    19,
+    19,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "987d8513-1d1f-47c8-b8d6-49ee8f3ec4b4",
+   "slug": "코스모스",
+   "name": "코스모스",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 37.8278,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    30.2361,
+    33.381,
+    36.0614,
+    37.8278
+   ],
+   "rankTrend": [
+    25,
+    23,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "40c56cdb-a251-4c89-8858-8a7e3b3e6fa3",
+   "slug": "sky-dollar-usds",
+   "name": "Sky Dollar (USDS)",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 33.5032,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    24.6215,
+    20.6501,
+    28.1213,
+    33.5032
+   ],
+   "rankTrend": [
+    27,
+    32,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "94d74509-bd2c-47dd-86cb-96f779d66e73",
+   "slug": "bonk-2",
+   "name": "BONK",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 32.9293,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    39.1299,
+    35.5701,
+    34.2843,
+    32.9293
+   ],
+   "rankTrend": [
+    21,
+    21,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "b40c8669-7192-4342-ab3c-bfede853b349",
+   "slug": "mkr",
+   "name": "MKR",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 31.026,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    37.826,
+    33.098,
+    23.8639,
+    31.026
+   ],
+   "rankTrend": [
+    22,
+    24,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "543eb5df-5652-4860-b71c-6cef71b67be1",
+   "slug": "업비트",
+   "name": "업비트",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 27.8613,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    43.1488,
+    28.6287,
+    32.362,
+    27.8613
+   ],
+   "rankTrend": [
+    18,
+    25,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "19235a4e-b176-4753-9299-2b292e4763ae",
+   "slug": "체인링크-link",
+   "name": "체인링크(LINK)",
+   "rank": 28,
+   "previousRank": 36,
+   "score": 27.6906,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    null,
+    7.1592,
+    21.9899,
+    27.6906
+   ],
+   "rankTrend": [
+    null,
+    59,
+    36,
+    28
+   ]
+  },
+  {
+   "id": "b086e7ad-c9b7-46e3-adbe-da323b642ad8",
+   "slug": "에이브-aave",
+   "name": "에이브(AAVE)",
+   "rank": 29,
+   "previousRank": 42,
+   "score": 23.9243,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    null,
+    15.7702,
+    23.9243
+   ],
+   "rankTrend": [
+    null,
+    null,
+    42,
+    29
+   ]
+  },
+  {
+   "id": "eadbe5cb-a17e-4689-9bf0-ae5559465684",
+   "slug": "pancakeswap-cake-token",
+   "name": "PancakeSwap (가상자산)",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 23.8414,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.7969,
+    23.6168,
+    22.7599,
+    23.8414
+   ],
+   "rankTrend": [
+    30,
+    28,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "ece9c663-4a1a-436c-a773-10e7814d862b",
+   "slug": "pyusd",
+   "name": "PYUSD",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 22.6949,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7636,
+    22.9824,
+    25.6116,
+    22.6949
+   ],
+   "rankTrend": [
+    31,
+    29,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "e3d30176-7b55-45a9-b05e-86f4d6d5da8c",
+   "slug": "오피셜-트럼프-trump",
+   "name": "오피셜 트럼프 (TRUMP)",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 22.2233,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    17.5936,
+    18.7703,
+    22.3034,
+    22.2233
+   ],
+   "rankTrend": [
+    37,
+    35,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "e17b82ed-8308-4dd5-8071-62d1270426ff",
+   "slug": "avalanche-2",
+   "name": "Avalanche",
+   "rank": 33,
+   "previousRank": 30,
+   "score": 22.1409,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    18.7752,
+    19.2729,
+    25.2317,
+    22.1409
+   ],
+   "rankTrend": [
+    33,
+    34,
+    30,
+    33
+   ]
+  },
+  {
+   "id": "52b1f446-de1a-4beb-b9e3-f65477532259",
+   "slug": "rlusd-ripple-usd",
+   "name": "RLUSD (Ripple USD)",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 22.0945,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    18.4022,
+    20.3186,
+    23.0341,
+    22.0945
+   ],
+   "rankTrend": [
+    34,
+    33,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "8cee855d-e00b-473f-9cf3-ccd119e85257",
+   "slug": "zec",
+   "name": "ZEC",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 21.3718,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    19.3648,
+    23.7936,
+    21.3718,
+    21.3718
+   ],
+   "rankTrend": [
+    32,
+    27,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "4bfe0ca1-84a2-4704-852b-28142d42d1e1",
+   "slug": "ldo-lido",
+   "name": "LDO (Lido)",
+   "rank": 36,
+   "previousRank": 34,
+   "score": 20.3711,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    23.1534,
+    23.8218,
+    22.6568,
+    20.3711
+   ],
+   "rankTrend": [
+    29,
+    26,
+    34,
+    36
+   ]
+  },
+  {
+   "id": "d343b403-71f4-4d44-b354-8f306166f8b5",
+   "slug": "메이커다오-mkr",
+   "name": "메이커다오 (MKR)",
+   "rank": 37,
+   "previousRank": 28,
+   "score": 19.3017,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    7.5846,
+    16.4758,
+    27.5712,
+    19.3017
+   ],
+   "rankTrend": [
+    58,
+    38,
+    28,
+    37
+   ]
+  },
+  {
+   "id": "d9f1f835-f8aa-4a66-a717-ddf92f362187",
+   "slug": "sol-솔라나-토큰",
+   "name": "SOL (솔라나 토큰)",
+   "rank": 38,
+   "previousRank": 27,
+   "score": 19.2155,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.7355,
+    22.8665,
+    27.6704,
+    19.2155
+   ],
+   "rankTrend": [
+    36,
+    30,
+    27,
+    38
+   ]
+  },
+  {
+   "id": "f258da34-4895-4416-bc0b-ccc800a62bb3",
+   "slug": "steth",
+   "name": "stETH",
+   "rank": 39,
+   "previousRank": 40,
+   "score": 18.1798,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.666,
+    10.0474,
+    17.1154,
+    18.1798
+   ],
+   "rankTrend": [
+    39,
+    48,
+    40,
+    39
+   ]
+  },
+  {
+   "id": "7b69cecd-1c06-43ad-b3ee-b01be58d736f",
+   "slug": "lido-2",
+   "name": "Lido",
+   "rank": 40,
+   "previousRank": 39,
+   "score": 17.9735,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.4279,
+    22.5812,
+    20.5479,
+    17.9735
+   ],
+   "rankTrend": [
+    28,
+    31,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "2fa6c30a-24ee-4f5a-b133-762357f20c56",
+   "slug": "빗썸",
+   "name": "빗썸",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 17.8376,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    26.1462,
+    12.759,
+    16.5723,
+    17.8376
+   ],
+   "rankTrend": [
+    26,
+    40,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "7dd820e2-6575-4ad1-98cc-8ee537952181",
+   "slug": "온도파이낸스",
+   "name": "온도파이낸스",
+   "rank": 42,
+   "previousRank": 38,
+   "score": 17.4954,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.1594,
+    18.4214,
+    21.0748,
+    17.4954
+   ],
+   "rankTrend": [
+    38,
+    36,
+    38,
+    42
+   ]
+  },
+  {
+   "id": "4714814b-177e-4998-8557-cfb2e30a37cf",
+   "slug": "팔라네트워크",
+   "name": "팔라네트워크",
+   "rank": 43,
+   "previousRank": 46,
+   "score": 15.5953,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.1995,
+    12.0225,
+    12.0225,
+    15.5953
+   ],
+   "rankTrend": [
+    55,
+    43,
+    46,
+    43
+   ]
+  },
+  {
+   "id": "00ba52bc-78a8-4c25-80fd-5d9892c0ff88",
+   "slug": "sky-2",
+   "name": "Sky",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 15.3649,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1713,
+    11.1337,
+    11.1337,
+    15.3649
+   ],
+   "rankTrend": [
+    45,
+    44,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "d5d80075-c53f-462e-9370-8ebede551be9",
+   "slug": "lido-dao-ldo-token",
+   "name": "Lido DAO (가상자산)",
+   "rank": 45,
+   "previousRank": 52,
+   "score": 12.7202,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4877,
+    9.2053,
+    9.2053,
+    12.7202
+   ],
+   "rankTrend": [
+    49,
+    49,
+    52,
+    45
+   ]
+  },
+  {
+   "id": "d8ab5044-7dc5-440b-a739-c08737ff1d1f",
+   "slug": "알고랜드",
+   "name": "알고랜드",
+   "rank": 46,
+   "previousRank": 44,
+   "score": 12.7176,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.945,
+    6.1635,
+    12.7176,
+    12.7176
+   ],
+   "rankTrend": [
+    142,
+    71,
+    44,
+    46
+   ]
+  },
+  {
+   "id": "00aa0bab-cd95-448e-943b-aaffcf486bd3",
+   "slug": "렌더",
+   "name": "렌더",
+   "rank": 47,
+   "previousRank": 43,
+   "score": 12.6622,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8229,
+    16.5157,
+    13.8393,
+    12.6622
+   ],
+   "rankTrend": [
+    43,
+    37,
+    43,
+    47
+   ]
+  },
+  {
+   "id": "96250e20-6d73-4712-b00f-7f57f27d1590",
+   "slug": "rocket-pool",
+   "name": "Rocket Pool",
+   "rank": 48,
+   "previousRank": 45,
+   "score": 12.1239,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0707,
+    12.2136,
+    12.1239,
+    12.1239
+   ],
+   "rankTrend": [
+    48,
+    42,
+    45,
+    48
+   ]
+  },
+  {
+   "id": "a6077ddc-a68f-4d16-905b-15a2a8db33f7",
+   "slug": "도그위햇",
+   "name": "도그위햇",
+   "rank": 49,
+   "previousRank": 63,
+   "score": 10.6533,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1135,
+    10.8189,
+    7.1476,
+    10.6533
+   ],
+   "rankTrend": [
+    46,
+    45,
+    63,
+    49
+   ]
+  },
+  {
+   "id": "1766e23e-bb64-494e-a243-61be2a76d6e1",
+   "slug": "sui-2",
+   "name": "Sui",
+   "rank": 50,
+   "previousRank": 48,
+   "score": 10.588,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.3344,
+    7.9167,
+    10.588,
+    10.588
+   ],
+   "rankTrend": [
+    109,
+    53,
+    48,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "**결론:** 여러 분석에서 장기 보유의 기본 축으로 **비트코인(BTC)과 이더리움(ETH)**을 꼽습니다. 다만 2026년 하락장이라 가격 확인과 분산 투자가 중요합니다. 투자 판단은 본인의 책임이며, 이 내용은 투자 권유가 아닙니다.\n\n**1. 비트코인 (BTC): 가장 보수적인 핵심 자산**\n- 한 분석은 대부분의 사람에게 BTC와 ETH가 여전히 가장 낮은 장기 리스크를 가진다고 봅니다. 근거로는 고정된 2,100만 개 공급량과 ETF 수요가 제시됩니다(고정된 2,100만 개 공급량과 ETF 수요).\n- 대형 자산으로서 깊은 유동성과 기관 접근성도 강점입니다. BTC와 ETH는 심한 폭락에서 회복한 기록이 가장 길고, 시장 유동성이 가장 크며, 기관 접근성이 가장 넓습니다.\n- ARK Invest의 CEO는 최근 5년 투자 기간을 유지한다고 밝혔습니다. 다만 양자컴퓨팅 위협에 대한 우려도 있어, 개발자들은 2027년 1월 말까지 포스트 양자 제안서를 준비하겠다고 밝혔습니다.\n\n**2. 이더리움 (ETH): 생태계 기반의 성장 자산**\n- 스테이블코인, 토큰화된 실물자산, DeFi에서의 지배력이 장기 성장 동력으로 평가됩니다(스테이블코인, 토큰화된 실물자산, 탈중앙화 금융에서의 이더리움 지배력).\n- 비트코인보다 변동성과 상승 여력이 큰 편입니다. 한 분석은 BTC와 ETH를 60:40으로 나누는 방식을 제시합니다(보수적 투자자에게 BTC 60%와 ETH 40%처럼 배분하는 방식).\n\n**3. 위성 자산 (고위험·고성장 후보)**\n- 솔라나(SOL), 리플(XRP), 체인링크(LINK) 등이 자주 언급됩니다. 예를 들어 솔라나와 XRP는 BTC나 ETH보다 위험 프로필이 상당히 높은 것으로 평가됩니다.\n- 전체 시가총액의 대부분은 상위 자산에 몰려 있습니다. BTC와 ETH가 전체 시가총액의 약 71%를 차지하고, 상위 5개 자산이 82%를 차지합니다.\n\n**4. 현재 시장 상황 (반드시 확인 필요)**\n- 최근 자료에 따르면 Binance Research 기준 12월 13일까지 비트코인은 2026년에 45.7% 하락했고, 이더리움은 50.5% 하락했습니다.\n- 다만 가격 자료끼리 차이가 큽니다. 어떤 자료는 비트코인이 약 55,000달러의 2년 저점을 기록했다고 하고, 다른 자료는 4월 기준 BTC를 약 7만 4천 달러대로 제시합니다. 따라서 매수 전 거래소의 실시간 가격과 최신 뉴스를 직접 확인하세요.\n\n**5. 장기 보유를 위한 실천 방법**\n- 한 번에 몰아서 사기보다 정기적으로 일정 금액을 나눠 사는 분할 매수(DCA) 방식이 개별 종목 선택보다 낫다는 의견이 많습니다.\n- 스테이블코인은 가격이 안정적이지만 가격이 오르지 않으므로 장기 수익보다는 현금 보관용에 적합합니다.\n- 잃어도 생활에 지장이 없는 여유 자금으로만 투자하고, 자산 배분은 BTC·ETH를 중심으로 하되 위성 자산 비중은 낮게 두는 것이 일반적인 접근입니다.\n- 국내 세금 제도와 거래소 선택, 보관 방법(개인 지갑 또는 거래소)도 미리 확인하세요.\n\n원하",
+  "gemini": "암호화폐 시장은 변동성이 매우 크기 때문에 장기 보유(HODL)를 목적으로 한다면 **프로젝트의 생존 가능성, 네트워크 보안, 실사용 사례(Utility), 그리고 기관 투자자의 채택 여부**가 가장 중요합니다. \n\n일반적으로 장기 포트폴리오의 핵심(블루칩)으로 꼽히는 대표적인 암호화폐들은 다음과 같습니다.\n\n---\n\n### 1. 비트코인 (Bitcoin, BTC) — \"디지털 금과 안전 자산\"\n* **특징:** 암호화폐 시장의 기축 통화이자 가장 강력한 브랜드와 역사(15년 이상 무중단 가동)를 가진 자산입니다.\n* **장기 보유 이유:** \n  * **철저한 희소성:** 총발행량이 2,100만 개로 한정되어 있어 반감기마다 공급량이 줄어드는 구조를 가집니다.\n  * **기관 채택:** 현물 ETF 승인 및 대형 금융 기관들의 자산 편입으로 인해 금과 유사한 거시 경제적 헤지(인플레이션 방어) 수단으로 자리 잡았습니다.\n* **포지션:** 장기 투자 포트폴리오에서 가장 비중을 높게 가져가는 **핵심 앵커 자산**입니다.\n\n### 2. 이더리움 (Ethereum, ETH) — \"스마트 컨트랙트와 Web3의 뼈대\"\n* **특징:** 블록체인 생태계에서 탈중앙화 금융(DeFi), 대체불가능토큰(NFT), 실물자산 토큰화(RWA) 등 수많은 애플리케이션이 구동되는 플랫폼입니다.\n* **장기 보유 이유:**\n  * **압도적인 개발자 생태계:** 가장 많은 개발자와 프로젝트가 이더리움 및 레이어 2(Layer 2) 네트워크 위에서 구축되고 있습니다.\n  * **디플레이션 토큰 모델:** 네트워크 사용량에 따라 수수료(Gas)의 일정 부분이 소각(Burn)되는 구조를 가지고 있어 장기적으로 공급량이 조절될 수 있습니다.\n* **포지션:** 블록체인 기술의 성장 자체에 투자하는 **가장 확실한 유틸리티 자산**입니다.\n\n### 3. 솔라나 (Solana, SOL) — \"고성능 스마트 컨트랙트 레이어\"\n* **특징:** 빠른 전송 속도와 저렴한 수수료를 강점으로 내세우는 고성능 레이어 1 블록체인입니다.\n* **장기 보유 이유:** \n  * 활발한 디앱(dApp) 사용량과 밈코인, 결제 등 다양한 영역에서 높은 실사용자 트래픽을 증명해 왔습니다.\n  * 빠른 처리 속도를 바탕으로 대중화(Mass Adoption)에 유리한 구조를 갖추고 있습니다.\n* **포지션:** 비트코인·이더리움 중심의 포트폴리오에 **성장성과 확장성을 더해주는 위성 자산**으로 주로 평가받습니다.\n\n---\n\n### 💡 장기 보유 시 유의해야 할 투자 원칙\n1. **분산 투자 (Core-Satellite Strategy):** 전체 자산의 상당 부분을 비트코인과 이더리움 같은 대형 블루칩(Core)에 배치하고, 성장성이 높은 알트코인(Satellite)은 비중을 조절하는 것이 안전합니다.\n2. **보안 관리:** 장기 보유 시에는 거래소에 코인을 방치하기보다, 하드웨어 지갑(콜드월렛) 등을 활용해 스스로 안전하게 보관하는 것이 중요합니다.\n3. **변동성 감내:** 암호화폐 시",
+  "chatgpt": "**하나만 고르라면, 암호화폐 중에서는 비트코인(BTC)을 장기 보유 후보로 먼저 검토하겠습니다.** 공급량이 2,100만 개로 제한되도록 설계되어 있고, 암호화폐 중 비교적 오래된 자산이기 때문입니다. 다만 공급 제한이 가격 상승을 보장하지는 않습니다. ([bitcoin.org](https://bitcoin.org/en/halving?utm_source=openai))\n\n**이더리움(ETH)**은 스마트 계약과 네트워크 활용에 투자하는 성격이 더 강한 대안입니다. 지분증명으로 운영되고 스테이킹도 가능하지만, 스테이킹에는 별도 위험이 따를 수 있습니다. ([ethereum.org](https://ethereum.org/developers/docs/consensus-mechanisms/pos/?utm_source=openai))\n\n중요한 건 **“장기 보유에 가장 좋은 코인”이 정해져 있지는 않다**는 점입니다. BTC와 ETH도 투기성이 높고 큰 폭으로 하락할 수 있으니, 생활비·비상금이나 빚내서 투자한 돈은 피하고 잃어도 감당할 수 있는 범위만 고려하세요. 미국 SEC 투자자 안내도 비트코인과 이더리움을 투기적이고 변동성이 큰 자산으로 설명합니다. ([investor.gov](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024?utm_source=openai))\n\n**요약:** 단일 코인만 검토한다면 BTC, 생태계 성장 가능성에도 더 노출되고 싶다면 ETH를 함께 살펴볼 수 있습니다. 다만 암호화폐만으로 장기 자산을 구성하는 건 위험합니다. 수익률을 보장하는 추천은 아니며, 구체적인 비중은 투자 기간과 손실 감내 수준에 따라 달라집니다.",
+  "google_aio": "장기 보유 관점에서는 비트코인\n\n## 장기 보유 후보와 역할\n\n- 비트코인(BTC): 가치 저장 및 기관·인덱스 편입 측면에서 가장 보수적인 기준점으로 평가됩니다.\n\n  - 장점: 네트워크 수명과 유동성이 가장 크고, 포트폴리오 중심 자산으로 쓰기 쉽습니다.\n\n  - 단점: 이미 성숙한 자산이라 초기 알트코인 같은 폭발적 배수를 기대하기는 어렵습니다.\n\n- 이더리움(ETH): 개발자 생태계와 업그레이드 기반을 갖춘 대표 스마트계약 네트워크입니다.\n\n  - 장점: 온체인 인프라·토큰화 논의에서 중심축 역할을 해왔습니다.\n\n  - 단점: 경쟁 체인과의 점유율 싸움, 수수료·확장성 이슈에 따라 상대 성과가 흔들릴 수 있습니다.\n\n- 솔라나(SOL): 처리 속도와 낮은 수수료를 앞세운 고성능 체인으로, 중장기 알트코인 후보로 자주 거론됩니다.\n\n  - 장점: 거래 처리량과 사용자·앱 유입 탄력이 강합니다.\n\n  - 단점: 변동성이 크고 네트워크 안정성·생태계 쏠림 리스크를 함께 봐야 합니다.\n\n- 인프라·테마형 알트코인(예: 체인링크 LINK, 니어프로토콜 NEAR 등): 오라클·AI·특화 레이어 등 섹터 성장에 베팅할 때 검토되는 선택지입니다.\n\n  - 장점: 사이클이 맞을 때 상위 코인 대비 초과 수익을 노릴 수 있습니다.\n\n  - 단점: 생존율 편차가 크고 다음 사이클까지 주도권을 유지한다는 보장이 약합니다.\n\n## 실전 점검 포인트\n\n- 비중 설계: 보수적으로는 BTC 중심, 공격적이더라도 핵심(BTC·ETH)과 위성(알트코인)을 분리해 감당 가능한 낙폭 안에 두는 방식이 자주 언급됩니다.\n\n- 매수·보관 방식: 한 번에 목돈을 넣기보다 분할 매수를 검토하고, 장기 보유분은 거래소 잔고보다 하드웨어 지갑 등 보관 보안과 승인·피싱 리스크 관리를 우선순위에 두는 것이 안전합니다.\n\n- 세금·규제 변수: 거주 국가(한국 기준)의 과세 체계와 거래소 상장·입출금 규정은 수익률에 직접 영향을 주므로 매수 전 최신 기준을 확인해야 합니다.\n\n구체적인 후보를 좁히려면 아래 정보를 알려주세요. 리스크 성향과 투자 기간에 맞춰 비중·점검 기준을 정리해 드릴 수 있습니다.\n\n- 투자 기간 (예: 3년, 5년 이상)\n\n- 변동성 감내 수준 (보수적·중립·공격적)\n\n- 관심 섹터 (가치 저장, 스마트계약, AI·인프라 등)",
+  "naver_aitab": "장기 보유 후보로는 **비트코인과 이더리움**을 살펴볼 만합니다. 비트코인은 높은 인지도와 거래량을 갖췄고, 이더리움은 블록체인 위에서 프로그램을 실행할 수 있는 플랫폼이라는 점이 강점이에요. 다만 암호화폐는 가격 변동성이 크고 원금 손실 위험이 있으므로, 투자 전 본인의 위험 감내 수준과 보유 기간을 고려하는 것이 중요합니다. [1, 2, 3]\n\n### 장기 보유 추천 암호화폐별 핵심 특징과 근거\n\n#### 비트코인 (BTC): 디지털 금과 가치 저장\n\n비트코인은 **총 발행량이 2,100만 개로 제한**되어 있어, 장기 보유 관점에서는 공급이 점진적으로 줄어드는 구조가 주목받습니다. 다만 공급 제한이 곧바로 가격 상승을 뜻하지는 않아요. [4]\n\n#### 이더리움 (ETH): 스마트 계약과 생태계 확장\n\n이더리움은 거래 기록뿐 아니라 **개발 코드도 블록체인에 기록하고 실행**할 수 있습니다. 이 기능은 금융 거래를 자동화하는 스마트 계약과 탈중앙화 금융 서비스의 기반이 돼요. [2, 5]\n\n#### 솔라나 (SOL): 고속 처리와 낮은 수수료\n\n솔라나는 **빠른 결제 속도와 낮은 수수료**가 강점입니다. 장기 보유 관점에서는 네트워크가 얼마나 많은 사용자와 서비스를 계속 끌어들이는지 살펴보는 게 좋아요. [6, 5]\n\n#### 체인링크 (LINK): 오라클 네트워크와 데이터 연결\n\n체인링크는 **블록체인 외부 데이터를 블록체인 안으로 연결하는 오라클 네트워크**입니다. 장기적으로 블록체인 기반 서비스가 외부 데이터를 얼마나 필요로 하는지가 체인링크의 활용성을 판단하는 기준이에요. [7, 5]\n\n#### 하이퍼리퀴드 (HYPE): 유동성 제공과 탈중앙화 금융 인프라\n\n하이퍼리퀴드는 **탈중앙화 금융 인프라**로 소개되며, 장기 보유 후보로 거론됩니다. 다만 제공된 자료에서는 HYPE의 구체적인 사업 구조와 수익 모델을 확인하기 어려워요. [7, 5]\n\n### 장기 투자 시 고려해야 할 리스크와 주의사항\n\n**한 종목에 몰아넣기보다 비트코인과 이더리움 같은 대형 자산을 중심으로 알트코인 비중을 제한하는 방식**이 일반적인 위험 관리 전략입니다. 이더리움을 스테이킹한다면 거래소에 맡길 때 보관 위험과 해지 조건을 확인하고, 현물 상장지수펀드(ETF)는 보관이 편리한 대신 운용보수가 있다는 점을 고려하세요. [3, 8]\n\n안정적인 자산 보존을 원하시나요, 아니면 위험이 있더라도 높은 수익을 추구하시나요? 투자 성향에 따라 추천해 드릴 수 있는 자산이 달라질 수 있어요.\n\n[1] [2026년 매수 추천 암호화폐 목록 | 라이트파이낸스](https://www.litefinance.org/ko/blog/for-beginners/amhohwapye-geolae-bangbeob/gumaehal-su-issneun-choegoui-amhohwapye/)\n[2] [[이더리움 전망 2026] 최신 이더리움 전망 — 이더리움 ETF, 시세, 가격 전망은?](https://icobench.com/kr/cryptocurrency/ethereum-price-p",
+  "naver_briefing": "장기 보유에 가장 좋은 암호화폐는 투자 목표와 위험 감수 성향에 따라 달라지지만, 검색 결과에 따르면 비트코인과 이더리움이 꾸준히 언급되며 안정성과 잠재력을 인정받고 있습니다.\n\n### 장기 투자에 적합한 암호화폐 유형 및 특징\n*   비트코인(BTC)은 '디지털 금'으로 불리며 가장 강력하고 유동성이 높은 장기 자산으로 간주됩니다.[2] [3]\n*   이더리움(ETH)은 탈중앙화 금융(DeFi) 시장에서 큰 비중을 차지하며 탄탄한 자본 기반과 지속적인 업그레이드 계획을 갖추고 있습니다.[5]\n*   솔라나(Solana), 체인링크(Chainlink), XRP 등도 검증된 대안 옵션으로 기관 채택과 인프라를 통해 안정성을 제공합니다.[4]\n*   장기 투자를 위해서는 기술 및 기본 가치, 시가총액, 유동성 수준 등을 고려하는 것이 중요합니다.[2]\n\n### 투자 전략 및 고려 사항\n*   일부 전문가들은 잦은 매매나 시장 타이밍을 맞추기보다 수년간 보유하는 장기 보유(HODL) 전략이 지속적인 수익을 기대할 수 있다고 조언합니다.[7]\n*   고위험·고수익형 투자자라면 리퀴드체인($LIQUID)이나 맥시 도지($MAXI)와 같은 성장 잠재력이 높은 코인도 고려해볼 수 있습니다.[4] [9]\n*   암호화폐를 안전하게 보관하기 위해서는 인터넷에 연결되지 않는 콜드 월렛 사용이 권장됩니다.[10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "coinspeaker.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "cryptomus.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "bitcoin.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "coinreaders.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "coingecko.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "coinmarketcap.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "bitcoin.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "litefinance.org",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "tokenpost.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "coinreaders.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "coinspeaker.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "coingecko.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "ethereum.org",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "tangem.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "kr.beincrypto.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "coingecko.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "coinmarketcap.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "coinreaders.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "coinspeaker.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

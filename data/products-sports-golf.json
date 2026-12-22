@@ -599,6 +599,876 @@
     15,
     20
    ]
+  },
+  {
+   "id": "40eed467-71b4-429e-a801-d909f3be99e7",
+   "slug": "스릭슨",
+   "name": "스릭슨",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 27.6966,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    18.5189,
+    21.9018,
+    25.8161,
+    27.6966
+   ],
+   "rankTrend": [
+    26,
+    24,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "57f425e8-e9a1-46f0-b1e7-f3b89d8a8cb3",
+   "slug": "니콘-coolshot-proiii-stabilized",
+   "name": "니콘 COOLSHOT PROIII STABILIZED",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 27.5542,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    23.0311,
+    32.0165,
+    24.6382,
+    27.5542
+   ],
+   "rankTrend": [
+    19,
+    15,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "abaed9ef-0f37-40b6-b8dc-3c63d6ffad69",
+   "slug": "부쉬넬-tour-v6-shift",
+   "name": "부쉬넬 Tour V6 Shift",
+   "rank": 23,
+   "previousRank": 18,
+   "score": 26.389,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1737,
+    23.1821,
+    28.3971,
+    26.389
+   ],
+   "rankTrend": [
+    24,
+    22,
+    18,
+    23
+   ]
+  },
+  {
+   "id": "a8b88d29-47f8-4d35-a240-c02d90947a25",
+   "slug": "타이틀리스트-trufeel",
+   "name": "타이틀리스트 TruFeel",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 23.9569,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.8055,
+    26.4624,
+    18.5476,
+    23.9569
+   ],
+   "rankTrend": [
+    20,
+    21,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "745f6e3a-7a07-43ef-af3c-755effc983a9",
+   "slug": "r2g-메이트-미니",
+   "name": "R2G 메이트 미니",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 23.2692,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    26.3825,
+    30.9206,
+    26.0985,
+    23.2692
+   ],
+   "rankTrend": [
+    18,
+    17,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "2413e218-3840-4f02-9d88-d3e5020f7aac",
+   "slug": "titleist-vokey-sm11-2",
+   "name": "Titleist Vokey SM11",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 23,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    23,
+    23,
+    23
+   ],
+   "rankTrend": [
+    32,
+    23,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "394b9661-f4ac-41a6-9510-2e5e70c8a3d9",
+   "slug": "브리지스톤",
+   "name": "브리지스톤",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 21.4316,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9782,
+    15.2273,
+    20.7797,
+    21.4316
+   ],
+   "rankTrend": [
+    51,
+    35,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "b29175b2-7bcb-4019-bd2e-42bed9f6873a",
+   "slug": "코브라-optm",
+   "name": "코브라 OPTM",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 20.1589,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8622,
+    21.5594,
+    24.0516,
+    20.1589
+   ],
+   "rankTrend": [
+    35,
+    26,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "0a5d27a8-9409-4210-afa1-c42e011b6fbf",
+   "slug": "taylormade-qi35-2",
+   "name": "TaylorMade Qi35",
+   "rank": 29,
+   "previousRank": 43,
+   "score": 19.1151,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    8.902,
+    10.2894,
+    14.0693,
+    19.1151
+   ],
+   "rankTrend": [
+    71,
+    60,
+    43,
+    29
+   ]
+  },
+  {
+   "id": "c36f67b0-e8a1-4174-ac08-20d7c1f9d8a1",
+   "slug": "taylormade-tp5-golf-balls",
+   "name": "TaylorMade TP5 golf balls",
+   "rank": 30,
+   "previousRank": 36,
+   "score": 18.1248,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    14.8395,
+    15.5612,
+    15.6108,
+    18.1248
+   ],
+   "rankTrend": [
+    36,
+    33,
+    36,
+    30
+   ]
+  },
+  {
+   "id": "092a4886-26fc-4093-a1e7-fdddbc000f0b",
+   "slug": "핑-ping-g430-max",
+   "name": "핑 (PING) G430 MAX",
+   "rank": 31,
+   "previousRank": 39,
+   "score": 17.6806,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3152,
+    14.5573,
+    14.7265,
+    17.6806
+   ],
+   "rankTrend": [
+    110,
+    38,
+    39,
+    31
+   ]
+  },
+  {
+   "id": "27631d15-2fd3-4323-815f-50b34643f25b",
+   "slug": "클리브랜드-rtz2",
+   "name": "클리브랜드 RTZ2",
+   "rank": 32,
+   "previousRank": 33,
+   "score": 17.6783,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1058,
+    17.6783,
+    17.6783,
+    17.6783
+   ],
+   "rankTrend": [
+    47,
+    31,
+    33,
+    32
+   ]
+  },
+  {
+   "id": "0ee91bac-590b-434b-902b-f261c3d1ae93",
+   "slug": "캘러웨이-워버드",
+   "name": "캘러웨이 워버드",
+   "rank": 33,
+   "previousRank": 165,
+   "score": 17.4126,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    10.4136,
+    6.25,
+    4.2452,
+    17.4126
+   ],
+   "rankTrend": [
+    54,
+    99,
+    165,
+    33
+   ]
+  },
+  {
+   "id": "2d9bb370-bbfd-4c60-a714-e0d473a3f519",
+   "slug": "taylormade-rbz-speedlite-2",
+   "name": "TaylorMade RBZ SpeedLite",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 17.295,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.243,
+    21.6982,
+    17.6982,
+    17.295
+   ],
+   "rankTrend": [
+    23,
+    25,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "6261226d-68a8-4bdd-9d80-686c23c3c5c6",
+   "slug": "테일러메이드-sim2-max",
+   "name": "테일러메이드 SIM2 MAX",
+   "rank": 35,
+   "previousRank": 61,
+   "score": 16.7365,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    9.909,
+    10.4499,
+    10.1435,
+    16.7365
+   ],
+   "rankTrend": [
+    62,
+    59,
+    61,
+    35
+   ]
+  },
+  {
+   "id": "4b2a5f7b-7164-4c6c-9730-b0917f7a9489",
+   "slug": "srixon-soft-feel",
+   "name": "Srixon Soft Feel",
+   "rank": 36,
+   "previousRank": 19,
+   "score": 16.1642,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    35.6368,
+    29.4755,
+    26.2469,
+    16.1642
+   ],
+   "rankTrend": [
+    12,
+    18,
+    19,
+    36
+   ]
+  },
+  {
+   "id": "d5e75af8-38c9-4298-9778-7095d71039ba",
+   "slug": "파인캐디-upl9-mini",
+   "name": "파인캐디 UPL9 mini",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 15.5223,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6077,
+    18.1719,
+    15.9807,
+    15.5223
+   ],
+   "rankTrend": [
+    25,
+    30,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "a4db1389-7b2e-444b-85d8-dc4f189fc16a",
+   "slug": "보이스캐디-laser-fit",
+   "name": "보이스캐디 Laser FIT",
+   "rank": 38,
+   "previousRank": 47,
+   "score": 15.2436,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.121,
+    12.7468,
+    12.7468,
+    15.2436
+   ],
+   "rankTrend": [
+    68,
+    47,
+    47,
+    38
+   ]
+  },
+  {
+   "id": "f40546a4-7d1a-4ad3-b512-b90ea8945802",
+   "slug": "야마하-페미나",
+   "name": "야마하 페미나",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 15.1507,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    13.2742,
+    10.7662,
+    14.2347,
+    15.1507
+   ],
+   "rankTrend": [
+    43,
+    54,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "47eb03e8-7de8-41b9-9519-8533437b56a3",
+   "slug": "파인캐디-upl2000",
+   "name": "파인캐디 UPL2000",
+   "rank": 40,
+   "previousRank": 51,
+   "score": 14.2043,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    10.1035,
+    5.9156,
+    11.6656,
+    14.2043
+   ],
+   "rankTrend": [
+    59,
+    105,
+    51,
+    40
+   ]
+  },
+  {
+   "id": "014f58e1-64a9-4caa-b5cb-8e6890d69247",
+   "slug": "테일러메이드-kalea-gold",
+   "name": "테일러메이드 Kalea Gold",
+   "rank": 41,
+   "previousRank": 29,
+   "score": 14.0072,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5112,
+    13.5855,
+    20.6764,
+    14.0072
+   ],
+   "rankTrend": [
+    40,
+    41,
+    29,
+    41
+   ]
+  },
+  {
+   "id": "f54bd03d-5370-4e3e-b008-556ff277a9a5",
+   "slug": "보이스캐디-t13-프로",
+   "name": "보이스캐디 T13 프로",
+   "rank": 42,
+   "previousRank": 75,
+   "score": 13.8214,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0283,
+    5.9035,
+    8.153,
+    13.8214
+   ],
+   "rankTrend": [
+    94,
+    106,
+    75,
+    42
+   ]
+  },
+  {
+   "id": "ab1929a1-5bc7-4156-bbd0-35c288f4faec",
+   "slug": "부쉬넬-a1-slope",
+   "name": "부쉬넬 A1-SLOPE",
+   "rank": 43,
+   "previousRank": 31,
+   "score": 13.7683,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    14.6565,
+    18.2036,
+    18.2036,
+    13.7683
+   ],
+   "rankTrend": [
+    39,
+    29,
+    31,
+    43
+   ]
+  },
+  {
+   "id": "d2b966a5-3c8d-4a66-8093-02831ff6e756",
+   "slug": "혼마",
+   "name": "혼마",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 13.048,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    15.1416,
+    14.2717,
+    14.3881,
+    13.048
+   ],
+   "rankTrend": [
+    33,
+    40,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "ac664739-a406-4d4e-8add-b17826ca1b2a",
+   "slug": "스릭슨-z-star",
+   "name": "스릭슨 Z-STAR",
+   "rank": 45,
+   "previousRank": 59,
+   "score": 12.991,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2342,
+    7.9287,
+    10.283,
+    12.991
+   ],
+   "rankTrend": [
+    77,
+    79,
+    59,
+    45
+   ]
+  },
+  {
+   "id": "da318e8b-3330-4635-b80e-708c026a379c",
+   "slug": "g430",
+   "name": "G430",
+   "rank": 46,
+   "previousRank": 55,
+   "score": 12.7667,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5701,
+    10.6649,
+    10.6649,
+    12.7667
+   ],
+   "rankTrend": [
+    288,
+    56,
+    55,
+    46
+   ]
+  },
+  {
+   "id": "edcc6967-c602-4b4a-86c1-e6d8b8b7e09b",
+   "slug": "캘러웨이-reva-26",
+   "name": "캘러웨이 REVA 26",
+   "rank": 47,
+   "previousRank": 45,
+   "score": 12.5,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8617,
+    13.3039,
+    13.3039,
+    12.5
+   ],
+   "rankTrend": [
+    46,
+    43,
+    45,
+    47
+   ]
+  },
+  {
+   "id": "d82e977f-c6e7-43c8-9023-68471e0c5739",
+   "slug": "젝시오-레이디스",
+   "name": "젝시오 레이디스",
+   "rank": 48,
+   "previousRank": 40,
+   "score": 12,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6221,
+    12.4374,
+    14.708,
+    12
+   ],
+   "rankTrend": [
+    52,
+    48,
+    40,
+    48
+   ]
+  },
+  {
+   "id": "34124f65-12a7-4751-b010-976b44431a71",
+   "slug": "브리지스톤-v300-시리즈",
+   "name": "브리지스톤 V300 시리즈",
+   "rank": 49,
+   "previousRank": 53,
+   "score": 11.7833,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3633,
+    11.9922,
+    10.9583,
+    11.7833
+   ],
+   "rankTrend": [
+    41,
+    49,
+    53,
+    49
+   ]
+  },
+  {
+   "id": "66b14a91-0191-4cef-bb30-5a11d3a63433",
+   "slug": "캘러웨이-퀀텀-드라이버",
+   "name": "캘러웨이 퀀텀 드라이버",
+   "rank": 50,
+   "previousRank": 52,
+   "score": 11.5,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    129,
+    112,
+    52,
+    50
+   ]
   }
  ],
  "responses": {

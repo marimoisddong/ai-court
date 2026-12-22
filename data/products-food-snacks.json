@@ -599,6 +599,876 @@
     21,
     20
    ]
+  },
+  {
+   "id": "88e5e5f1-c691-4504-80ab-a8e03a2d3084",
+   "slug": "몽쉘",
+   "name": "몽쉘",
+   "rank": 21,
+   "previousRank": 27,
+   "score": 24.9377,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5964,
+    23.9522,
+    20.9477,
+    24.9377
+   ],
+   "rankTrend": [
+    25,
+    26,
+    27,
+    21
+   ]
+  },
+  {
+   "id": "4174e31b-cff8-4f45-ab91-4ebd0db7e161",
+   "slug": "포카칩-어니언",
+   "name": "포카칩 (어니언)",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 24.6995,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.9784,
+    24.5899,
+    30.8399,
+    24.6995
+   ],
+   "rankTrend": [
+    14,
+    25,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "cd266f24-4d71-48a3-a1f0-d07d81606455",
+   "slug": "노브랜드-감자칩",
+   "name": "노브랜드 감자칩",
+   "rank": 23,
+   "previousRank": 43,
+   "score": 24.2849,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.4278,
+    22.3083,
+    16.836,
+    24.2849
+   ],
+   "rankTrend": [
+    28,
+    27,
+    43,
+    23
+   ]
+  },
+  {
+   "id": "3777b73e-8f20-430e-9cec-cc524acd803c",
+   "slug": "꼬깔콘-쌈장-삼겹살-맛",
+   "name": "꼬깔콘 쌈장 삼겹살 맛",
+   "rank": 24,
+   "previousRank": 28,
+   "score": 23.3426,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1058,
+    20.912,
+    20.912,
+    23.3426
+   ],
+   "rankTrend": [
+    68,
+    28,
+    28,
+    24
+   ]
+  },
+  {
+   "id": "76d3987b-22bc-4008-9d1b-e81702dc75e3",
+   "slug": "포카칩-황치즈맛",
+   "name": "포카칩 황치즈맛",
+   "rank": 25,
+   "previousRank": 17,
+   "score": 23.2464,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6092,
+    28.6294,
+    30.862,
+    23.2464
+   ],
+   "rankTrend": [
+    27,
+    16,
+    17,
+    25
+   ]
+  },
+  {
+   "id": "e7b65581-5704-4a7f-bfc4-54db186a63da",
+   "slug": "포테토칩-교촌간장치킨맛",
+   "name": "포테토칩 교촌간장치킨맛",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 23.2283,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9521,
+    16.8533,
+    20.8533,
+    23.2283
+   ],
+   "rankTrend": [
+    59,
+    40,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "9b647a44-0682-4504-8b60-a62bac6da7d4",
+   "slug": "로아커-loacker",
+   "name": "로아커 (Loacker)",
+   "rank": 27,
+   "previousRank": 34,
+   "score": 23.1051,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.047,
+    12.8844,
+    19.9888,
+    23.1051
+   ],
+   "rankTrend": [
+    157,
+    61,
+    34,
+    27
+   ]
+  },
+  {
+   "id": "ef94cbd9-ef1e-43d8-8abd-748fd725c208",
+   "slug": "오예스-미니",
+   "name": "오예스 미니",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 22.9067,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.2826,
+    19.0013,
+    22.0811,
+    22.9067
+   ],
+   "rankTrend": [
+    43,
+    33,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "a2813eec-d12d-4dc1-b7eb-c488a3b57650",
+   "slug": "로아커-웨하스",
+   "name": "로아커 웨하스",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 22.6967,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.1069,
+    26.0376,
+    20.9033,
+    22.6967
+   ],
+   "rankTrend": [
+    16,
+    23,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "e65e4f4f-a741-4824-8c8b-c9f48f0de5a1",
+   "slug": "올가홀푸드",
+   "name": "올가홀푸드",
+   "rank": 30,
+   "previousRank": 37,
+   "score": 22.3874,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3771,
+    11.9705,
+    19.4028,
+    22.3874
+   ],
+   "rankTrend": [
+    108,
+    74,
+    37,
+    30
+   ]
+  },
+  {
+   "id": "c003dcc5-cd87-420e-b854-08fbd221e61c",
+   "slug": "로투스-비스코프",
+   "name": "로투스 비스코프",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 22.1226,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1898,
+    20.3761,
+    20.8247,
+    22.1226
+   ],
+   "rankTrend": [
+    26,
+    29,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "ec560dad-0550-4d4d-aebf-55123acf7bb8",
+   "slug": "칙촉",
+   "name": "칙촉",
+   "rank": 32,
+   "previousRank": 38,
+   "score": 21.0785,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    13.9573,
+    14.8009,
+    19.0119,
+    21.0785
+   ],
+   "rankTrend": [
+    56,
+    51,
+    38,
+    32
+   ]
+  },
+  {
+   "id": "36c1d930-35a2-4788-910f-40628422628b",
+   "slug": "나폴리-맛피아-트러플하몽-포테이토-스틱",
+   "name": "나폴리 맛피아 트러플하몽 포테이토 스틱",
+   "rank": 33,
+   "previousRank": 56,
+   "score": 18.941,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8042,
+    9.6427,
+    14.5214,
+    18.941
+   ],
+   "rankTrend": [
+    105,
+    104,
+    56,
+    33
+   ]
+  },
+  {
+   "id": "5155563f-2bcf-414d-8563-5257d6694488",
+   "slug": "sumichip-original",
+   "name": "Sumichip Original",
+   "rank": 34,
+   "previousRank": 95,
+   "score": 18.8747,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.69,
+    8.3208,
+    9.6512,
+    18.8747
+   ],
+   "rankTrend": [
+    106,
+    123,
+    95,
+    34
+   ]
+  },
+  {
+   "id": "9b72b98c-0726-4a73-8863-b75aa13275a9",
+   "slug": "자가리코-사라다맛",
+   "name": "자가리코 사라다맛",
+   "rank": 35,
+   "previousRank": 39,
+   "score": 18.75,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    18.75,
+    18.75,
+    18.75
+   ],
+   "rankTrend": [
+    72,
+    35,
+    39,
+    35
+   ]
+  },
+  {
+   "id": "41f6afaa-cc6c-4272-917a-1409a87e68df",
+   "slug": "카스타드",
+   "name": "카스타드",
+   "rank": 36,
+   "previousRank": 41,
+   "score": 18.6121,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9101,
+    17.6432,
+    17.4955,
+    18.6121
+   ],
+   "rankTrend": [
+    60,
+    38,
+    41,
+    36
+   ]
+  },
+  {
+   "id": "cec86fd3-2be0-4e78-802a-87aee25e716b",
+   "slug": "프링글스",
+   "name": "프링글스",
+   "rank": 37,
+   "previousRank": 22,
+   "score": 18.5395,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.8564,
+    32.5782,
+    23.4028,
+    18.5395
+   ],
+   "rankTrend": [
+    13,
+    13,
+    22,
+    37
+   ]
+  },
+  {
+   "id": "2977bfd2-7c2c-4a89-9654-2911d519adaf",
+   "slug": "해태-허니버터칩",
+   "name": "해태 허니버터칩",
+   "rank": 38,
+   "previousRank": 33,
+   "score": 18.2303,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.238,
+    20.1595,
+    20.1595,
+    18.2303
+   ],
+   "rankTrend": [
+    32,
+    31,
+    33,
+    38
+   ]
+  },
+  {
+   "id": "fd254472-1174-4f30-89be-5dc68e68e0cb",
+   "slug": "nongshim-potato-chips-original",
+   "name": "Nongshim Potato Chips Original",
+   "rank": 39,
+   "previousRank": 36,
+   "score": 17.812,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4953,
+    15.0237,
+    19.4433,
+    17.812
+   ],
+   "rankTrend": [
+    31,
+    49,
+    36,
+    39
+   ]
+  },
+  {
+   "id": "6a1c700e-8226-40fb-b157-29528e315105",
+   "slug": "레디블룸-프로틴팝",
+   "name": "레디블룸 프로틴팝",
+   "rank": 40,
+   "previousRank": 55,
+   "score": 17.6741,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    9.385,
+    5.4608,
+    14.5996,
+    17.6741
+   ],
+   "rankTrend": [
+    100,
+    194,
+    55,
+    40
+   ]
+  },
+  {
+   "id": "227c3774-c17e-4c59-b748-0a73d3a40b12",
+   "slug": "라아부엘라-니에베스",
+   "name": "라아부엘라 니에베스",
+   "rank": 41,
+   "previousRank": 46,
+   "score": 17.1114,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    13.4255,
+    16.8361,
+    15.8306,
+    17.1114
+   ],
+   "rankTrend": [
+    58,
+    41,
+    46,
+    41
+   ]
+  },
+  {
+   "id": "27e71175-22ca-49d9-b171-04134440762c",
+   "slug": "해태-에이스",
+   "name": "해태 에이스",
+   "rank": 42,
+   "previousRank": 25,
+   "score": 16.7925,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    24.9944,
+    28.6142,
+    22.1384,
+    16.7925
+   ],
+   "rankTrend": [
+    24,
+    17,
+    25,
+    42
+   ]
+  },
+  {
+   "id": "4c0c8399-81e5-425b-8788-4ed11cc02072",
+   "slug": "버터와플",
+   "name": "버터와플",
+   "rank": 43,
+   "previousRank": 53,
+   "score": 16.6618,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.5034,
+    14.8784,
+    15.2453,
+    16.6618
+   ],
+   "rankTrend": [
+    40,
+    50,
+    53,
+    43
+   ]
+  },
+  {
+   "id": "bb08464f-8bbc-4ae7-b260-b6ea8edeca94",
+   "slug": "화이트하임",
+   "name": "화이트하임",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 16.2529,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2111,
+    16.1481,
+    15.7945,
+    16.2529
+   ],
+   "rankTrend": [
+    37,
+    44,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "0993b24c-c896-4be1-9322-eb56273cf571",
+   "slug": "도리토스",
+   "name": "도리토스",
+   "rank": 45,
+   "previousRank": 63,
+   "score": 16.2523,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0088,
+    12.6823,
+    12.6823,
+    16.2523
+   ],
+   "rankTrend": [
+    130,
+    65,
+    63,
+    45
+   ]
+  },
+  {
+   "id": "53eaae14-0e28-4073-ad8a-6b14696210cd",
+   "slug": "스윙칩",
+   "name": "스윙칩",
+   "rank": 46,
+   "previousRank": 84,
+   "score": 16.168,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.9369,
+    9.4427,
+    10.1287,
+    16.168
+   ],
+   "rankTrend": [
+    73,
+    109,
+    84,
+    46
+   ]
+  },
+  {
+   "id": "eeb639b1-a6a3-4f5a-a54a-b2f01de6e371",
+   "slug": "메가칩스",
+   "name": "메가칩스",
+   "rank": 47,
+   "previousRank": 73,
+   "score": 15.9196,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3946,
+    12.8316,
+    11.2944,
+    15.9196
+   ],
+   "rankTrend": [
+    125,
+    62,
+    73,
+    47
+   ]
+  },
+  {
+   "id": "f1967679-f805-437c-b37d-5fe31463adca",
+   "slug": "빠새",
+   "name": "빠새",
+   "rank": 48,
+   "previousRank": 50,
+   "score": 15.5708,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.2168,
+    15.5708,
+    15.5708,
+    15.5708
+   ],
+   "rankTrend": [
+    55,
+    46,
+    50,
+    48
+   ]
+  },
+  {
+   "id": "92059143-86c7-4e5f-8e18-1417d39b909e",
+   "slug": "농심-빵부장-말차빵",
+   "name": "농심 빵부장 말차빵",
+   "rank": 49,
+   "previousRank": 51,
+   "score": 15.568,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6218,
+    12.6637,
+    15.568,
+    15.568
+   ],
+   "rankTrend": [
+    52,
+    66,
+    51,
+    49
+   ]
+  },
+  {
+   "id": "0be506a8-6ade-4bb2-b2c1-d7bf5339cc67",
+   "slug": "롯데-찰떡파이-솔티드카라멜",
+   "name": "롯데 찰떡파이 솔티드카라멜",
+   "rank": 50,
+   "previousRank": 67,
+   "score": 15.4905,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.0087,
+    11.9014,
+    15.4905
+   ],
+   "rankTrend": [
+    255,
+    130,
+    67,
+    50
+   ]
   }
  ],
  "responses": {

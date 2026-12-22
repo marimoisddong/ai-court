@@ -1,0 +1,1637 @@
+{
+ "key": "content-tv-reality",
+ "name": "리얼리티 TV",
+ "group": "TV 및 스트리밍",
+ "root": "콘텐츠 및 미디어",
+ "question": "연애 리얼리티 프로그램 추천해 줘",
+ "questionSlug": "tv-reality-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "d6f08e02-66b7-4f25-b224-566a57c76126",
+   "slug": "나는-solo",
+   "name": "나는 SOLO",
+   "rank": 1,
+   "previousRank": 3,
+   "score": 127.7331,
+   "mentionRate": 0.2857,
+   "byModel": {
+    "chatgpt": 0.2857,
+    "naver_briefing": 0.2857,
+    "claude": 0.1786,
+    "gemini": 0.3214,
+    "google_aio": 0.3214,
+    "naver_aitab": 0.3214
+   },
+   "trend": [
+    109.0225,
+    113.8877,
+    120.3644,
+    127.7331
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    1
+   ]
+  },
+  {
+   "id": "2785db44-a493-42d2-a707-adf4412a059c",
+   "slug": "흑백요리사-요리-계급-전쟁",
+   "name": "흑백요리사: 요리 계급 전쟁",
+   "rank": 2,
+   "previousRank": 1,
+   "score": 121.1476,
+   "mentionRate": 0.1845,
+   "byModel": {
+    "chatgpt": 0.3929,
+    "naver_briefing": 0.1786,
+    "claude": 0.0714,
+    "gemini": 0.1786,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    115.2633,
+    122.214,
+    127.6277,
+    121.1476
+   ],
+   "rankTrend": [
+    1,
+    2,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "77c175da-f462-4559-b737-89c06d2a2417",
+   "slug": "환승연애",
+   "name": "환승연애",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 117.6825,
+   "mentionRate": 0.1905,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.25,
+    "claude": 0.1429,
+    "gemini": 0.3214,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    112.9921,
+    123.4019,
+    122.5991,
+    117.6825
+   ],
+   "rankTrend": [
+    2,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "20b6be64-907d-4008-8b20-f08f0f876828",
+   "slug": "나-혼자-산다",
+   "name": "나 혼자 산다",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 101.1423,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    94.8795,
+    97.1103,
+    97.3639,
+    101.1423
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+   "slug": "넷플릭스",
+   "name": "넷플릭스",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 77.0207,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.25,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    100.4011,
+    84.3711,
+    86.9593,
+    77.0207
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "15cbe0c4-7f0d-4abd-ae18-d103b950f646",
+   "slug": "더-지니어스-시리즈",
+   "name": "더 지니어스 시리즈",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 70.9683,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    84.8297,
+    78.1827,
+    79.0263,
+    70.9683
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "0498f2cd-39eb-45dc-9980-0585bf45cf7f",
+   "slug": "지구마불-세계여행",
+   "name": "지구마불 세계여행",
+   "rank": 7,
+   "previousRank": 10,
+   "score": 64.1225,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    58.6697,
+    60.8279,
+    63.2709,
+    64.1225
+   ],
+   "rankTrend": [
+    10,
+    9,
+    10,
+    7
+   ]
+  },
+  {
+   "id": "841f5fe0-f05c-4965-ad2a-685af6c06c2b",
+   "slug": "태어난-김에-세계일주",
+   "name": "태어난 김에 세계일주",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 63.1089,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.2857,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    67.4021,
+    69.8439,
+    71.6663,
+    63.1089
+   ],
+   "rankTrend": [
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "197fa790-7dfa-4e75-9a3d-0cee612edf16",
+   "slug": "the-traitors-2",
+   "name": "The Traitors",
+   "rank": 9,
+   "previousRank": 13,
+   "score": 62.4143,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.0883,
+    50.1432,
+    53.6166,
+    62.4143
+   ],
+   "rankTrend": [
+    17,
+    14,
+    13,
+    9
+   ]
+  },
+  {
+   "id": "05c1d161-84d1-4ee4-98f1-a7da3517b492",
+   "slug": "솔로지옥",
+   "name": "솔로지옥",
+   "rank": 10,
+   "previousRank": 9,
+   "score": 62.399,
+   "mentionRate": 0.1429,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    70.5714,
+    69.9309,
+    67.7325,
+    62.399
+   ],
+   "rankTrend": [
+    7,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "0d69986a-99e0-4894-80f5-caba90ba88bd",
+   "slug": "bloody-game",
+   "name": "Bloody Game",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 59.7416,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    58.0584,
+    55.0078,
+    59.0747,
+    59.7416
+   ],
+   "rankTrend": [
+    12,
+    12,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "90d9fff5-9661-438d-be7c-709b8566c7bf",
+   "slug": "데블스-플랜",
+   "name": "데블스 플랜",
+   "rank": 12,
+   "previousRank": 7,
+   "score": 56.5463,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    64.8638,
+    60.5439,
+    72.8037,
+    56.5463
+   ],
+   "rankTrend": [
+    9,
+    10,
+    7,
+    12
+   ]
+  },
+  {
+   "id": "0910000e-ea1a-48b2-8395-a3eccf296970",
+   "slug": "슈퍼스타k",
+   "name": "슈퍼스타K",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 55.8993,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    56.9459,
+    58.3993,
+    53.6493,
+    55.8993
+   ],
+   "rankTrend": [
+    13,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "0a3f4439-c505-4155-951f-ce76c581108c",
+   "slug": "전지적-참견-시점",
+   "name": "전지적 참견 시점",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 51.614,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    51.3398,
+    54.0616,
+    52.2711,
+    51.614
+   ],
+   "rankTrend": [
+    14,
+    13,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "9c424c15-55a3-4eda-8c4b-face3ce7f0eb",
+   "slug": "냉장고를-부탁해",
+   "name": "냉장고를 부탁해",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 48.3943,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    49.8344,
+    47.7395,
+    46.2402,
+    48.3943
+   ],
+   "rankTrend": [
+    15,
+    15,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "b078ac4b-de2d-4850-8c06-38f639a8a93a",
+   "slug": "하트시그널",
+   "name": "하트시그널",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 48.0132,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1786,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    49.6558,
+    47.1852,
+    45.6157,
+    48.0132
+   ],
+   "rankTrend": [
+    16,
+    16,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "dce0c167-d35f-4676-81c1-e981e05295a4",
+   "slug": "서바이버",
+   "name": "서바이버",
+   "rank": 17,
+   "previousRank": 15,
+   "score": 42.0468,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.9604,
+    47.1435,
+    49.2757,
+    42.0468
+   ],
+   "rankTrend": [
+    18,
+    17,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "f9e12e9e-6687-4f61-889f-867e92e79dcf",
+   "slug": "미스터트롯",
+   "name": "미스터트롯",
+   "rank": 18,
+   "previousRank": 19,
+   "score": 40.3007,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    35.9815,
+    37.036,
+    40.9844,
+    40.3007
+   ],
+   "rankTrend": [
+    22,
+    22,
+    19,
+    18
+   ]
+  },
+  {
+   "id": "ed0e9e80-e653-40c8-8f99-b615bd0e8cdb",
+   "slug": "피지컬-100",
+   "name": "피지컬: 100",
+   "rank": 19,
+   "previousRank": 20,
+   "score": 38.8027,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1786,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    41.6225,
+    44.4325,
+    39.7716,
+    38.8027
+   ],
+   "rankTrend": [
+    19,
+    18,
+    20,
+    19
+   ]
+  },
+  {
+   "id": "45a96667-085e-448c-be4d-b99fe8a14d93",
+   "slug": "k팝스타",
+   "name": "K팝스타",
+   "rank": 20,
+   "previousRank": 22,
+   "score": 38.0744,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.3568,
+    35.4868,
+    35.5145,
+    38.0744
+   ],
+   "rankTrend": [
+    27,
+    24,
+    22,
+    20
+   ]
+  },
+  {
+   "id": "e6227cd8-f34f-40cd-974a-f2cb45ac085d",
+   "slug": "텐트-밖은-유럽",
+   "name": "텐트 밖은 유럽",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 38.0518,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.7448,
+    40.3881,
+    38.3103,
+    38.0518
+   ],
+   "rankTrend": [
+    25,
+    21,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "09749a5e-b90f-4012-a44e-b257d1c10e04",
+   "slug": "뿅뿅-지구오락실",
+   "name": "뿅뿅 지구오락실",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 36.5509,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.7137,
+    44.4126,
+    41.7011,
+    36.5509
+   ],
+   "rankTrend": [
+    23,
+    19,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "e366ed73-91da-414a-af55-5bac947ead22",
+   "slug": "미스트롯",
+   "name": "미스트롯",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 34.3856,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    22.3729,
+    28.282,
+    33.7395,
+    34.3856
+   ],
+   "rankTrend": [
+    34,
+    29,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "4e41ca8a-8e81-4e92-bd3e-fd7d0b163baf",
+   "slug": "jtbc",
+   "name": "JTBC",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 33.2045,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.079,
+    25.9231,
+    32.7516,
+    33.2045
+   ],
+   "rankTrend": [
+    37,
+    33,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "678490d7-8b9e-420f-bd26-c58d0d049b9b",
+   "slug": "쇼미더머니",
+   "name": "쇼미더머니",
+   "rank": 25,
+   "previousRank": 31,
+   "score": 30.0747,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.8386,
+    26.3516,
+    26.1077,
+    30.0747
+   ],
+   "rankTrend": [
+    32,
+    32,
+    31,
+    25
+   ]
+  },
+  {
+   "id": "396685e9-c99f-4b74-900e-e38aafb2f028",
+   "slug": "데블스-플랜-데드-어게인",
+   "name": "데블스 플랜: 데드 어게인",
+   "rank": 26,
+   "previousRank": 35,
+   "score": 29.7308,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    14.5727,
+    23.5972,
+    21.2728,
+    29.7308
+   ],
+   "rankTrend": [
+    48,
+    35,
+    35,
+    26
+   ]
+  },
+  {
+   "id": "488ba291-8522-45e4-bbc6-600c6f7244ec",
+   "slug": "love-is-blind-2",
+   "name": "Love Is Blind",
+   "rank": 27,
+   "previousRank": 33,
+   "score": 28.1905,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    25.0266,
+    25.9017,
+    25.3562,
+    28.1905
+   ],
+   "rankTrend": [
+    31,
+    34,
+    33,
+    27
+   ]
+  },
+  {
+   "id": "14af6d4e-521f-4f7c-90c9-2f7732e6dfb7",
+   "slug": "러브-온-더-스펙트럼",
+   "name": "러브 온 더 스펙트럼",
+   "rank": 28,
+   "previousRank": 30,
+   "score": 28.0883,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.2857,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.4804,
+    27.2553,
+    27.4726,
+    28.0883
+   ],
+   "rankTrend": [
+    33,
+    31,
+    30,
+    28
+   ]
+  },
+  {
+   "id": "69d4358f-6d61-431a-af0b-139637af3fcb",
+   "slug": "신상출시-편스토랑",
+   "name": "신상출시 편스토랑",
+   "rank": 29,
+   "previousRank": 27,
+   "score": 27.8739,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    28.836,
+    29.8219,
+    30.1187,
+    27.8739
+   ],
+   "rankTrend": [
+    26,
+    27,
+    27,
+    29
+   ]
+  },
+  {
+   "id": "6ea146dd-96e8-41f4-b424-e8376afb575d",
+   "slug": "싱어게인",
+   "name": "싱어게인",
+   "rank": 30,
+   "previousRank": 32,
+   "score": 27.089,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    21.9801,
+    29.0658,
+    25.9883,
+    27.089
+   ],
+   "rankTrend": [
+    35,
+    28,
+    32,
+    30
+   ]
+  },
+  {
+   "id": "b8790493-8378-4153-97a4-989a06a6c025",
+   "slug": "삼시세끼",
+   "name": "삼시세끼",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 26.8,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.2499,
+    36.8607,
+    31.9943,
+    26.8
+   ],
+   "rankTrend": [
+    20,
+    23,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "c6517b49-e0cb-4b39-96d6-46958fe00b92",
+   "slug": "사이렌-불의-섬",
+   "name": "사이렌: 불의 섬",
+   "rank": 32,
+   "previousRank": 29,
+   "score": 25.7576,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0919,
+    32.1423,
+    27.5081,
+    25.7576
+   ],
+   "rankTrend": [
+    30,
+    25,
+    29,
+    32
+   ]
+  },
+  {
+   "id": "c7cecb82-314b-4244-bc57-e3ddd1928187",
+   "slug": "연애남매",
+   "name": "연애남매",
+   "rank": 33,
+   "previousRank": 28,
+   "score": 25.4095,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    26.4292,
+    28.0263,
+    29.1249,
+    25.4095
+   ],
+   "rankTrend": [
+    29,
+    30,
+    28,
+    33
+   ]
+  },
+  {
+   "id": "92a852ff-b4c0-4037-a93d-8ba7852b3061",
+   "slug": "니돈내산-독박투어",
+   "name": "니돈내산 독박투어",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 24.5885,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    31.7519,
+    22.9964,
+    22.4172,
+    24.5885
+   ],
+   "rankTrend": [
+    24,
+    36,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "5c0a97b2-4675-4fa1-bb7b-2e816af9767b",
+   "slug": "프로듀스-101",
+   "name": "프로듀스 101",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 24.5429,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    11.8556,
+    20.4902,
+    19.327,
+    24.5429
+   ],
+   "rankTrend": [
+    67,
+    37,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+   "slug": "tving",
+   "name": "TVING",
+   "rank": 36,
+   "previousRank": 25,
+   "score": 23.9958,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    58.6482,
+    42.0445,
+    31.9997,
+    23.9958
+   ],
+   "rankTrend": [
+    11,
+    20,
+    25,
+    36
+   ]
+  },
+  {
+   "id": "797ba3fc-6463-4f1d-a99d-d7677ae5ba75",
+   "slug": "윤식당",
+   "name": "윤식당",
+   "rank": 37,
+   "previousRank": 52,
+   "score": 22.2493,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9318,
+    11.2899,
+    13.5274,
+    22.2493
+   ],
+   "rankTrend": [
+    50,
+    65,
+    52,
+    37
+   ]
+  },
+  {
+   "id": "e76730f0-a7e0-4b15-8cb5-4221e145e2d6",
+   "slug": "미운-우리-새끼",
+   "name": "미운 우리 새끼",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 21.8225,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    17.9139,
+    16.9765,
+    15.6225,
+    21.8225
+   ],
+   "rankTrend": [
+    38,
+    42,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "dee5e11a-2913-48ba-a1d3-4da2016d506e",
+   "slug": "전현무계획",
+   "name": "전현무계획",
+   "rank": 39,
+   "previousRank": 39,
+   "score": 20.4103,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.5158,
+    19.9519,
+    18.7324,
+    20.4103
+   ],
+   "rankTrend": [
+    28,
+    38,
+    39,
+    39
+   ]
+  },
+  {
+   "id": "3fa7aad7-7c0b-4408-aa5e-bb93c732ca62",
+   "slug": "tvn",
+   "name": "tvN",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 20.181,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.4057,
+    13.8592,
+    17.075,
+    20.181
+   ],
+   "rankTrend": [
+    41,
+    50,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "1358b5aa-c450-457a-93c0-75cbabfc2372",
+   "slug": "더-디저트-tving-예능",
+   "name": "더 디저트 (TVING 예능)",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 19.0997,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5317,
+    17.3939,
+    19.0997,
+    19.0997
+   ],
+   "rankTrend": [
+    73,
+    40,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "3e4ac46f-cbe3-49bd-8361-86e8387c47f8",
+   "slug": "풍향고-여행-예능",
+   "name": "풍향고 (여행 예능)",
+   "rank": 42,
+   "previousRank": 53,
+   "score": 17.8203,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4897,
+    13.79,
+    13.0743,
+    17.8203
+   ],
+   "rankTrend": [
+    56,
+    51,
+    53,
+    42
+   ]
+  },
+  {
+   "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+   "slug": "wavve",
+   "name": "Wavve",
+   "rank": 43,
+   "previousRank": 36,
+   "score": 17.5953,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    40.0143,
+    31.1296,
+    20.3783,
+    17.5953
+   ],
+   "rankTrend": [
+    21,
+    26,
+    36,
+    43
+   ]
+  },
+  {
+   "id": "89c4b467-a464-4dc0-ac8e-f0f53716220e",
+   "slug": "k팝-스타-시리즈",
+   "name": "K팝 스타 시리즈",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 16.2823,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    19.5226,
+    13.0666,
+    16.2823,
+    16.2823
+   ],
+   "rankTrend": [
+    36,
+    56,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "0412f58a-e43d-4a4b-a967-25a24290e15c",
+   "slug": "입주쟁탈전-펜트하우스",
+   "name": "입주쟁탈전: 펜트하우스",
+   "rank": 45,
+   "previousRank": 56,
+   "score": 16.0365,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    6.5314,
+    12.4474,
+    16.0365
+   ],
+   "rankTrend": [
+    168,
+    114,
+    56,
+    45
+   ]
+  },
+  {
+   "id": "d0e66b11-71f5-4ee7-af55-ab804cb73fbb",
+   "slug": "크라임씬-시리즈",
+   "name": "크라임씬 시리즈",
+   "rank": 46,
+   "previousRank": 73,
+   "score": 15.7583,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    10.2072,
+    4.1398,
+    10.0201,
+    15.7583
+   ],
+   "rankTrend": [
+    79,
+    156,
+    73,
+    46
+   ]
+  },
+  {
+   "id": "47e7cca5-612c-47ee-8144-32258b4a4278",
+   "slug": "아빠하고-나하고",
+   "name": "아빠하고 나하고",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 15.5708,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.685,
+    15.5708,
+    15.5708,
+    15.5708
+   ],
+   "rankTrend": [
+    47,
+    44,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "f4fce54c-d191-46e5-b945-127fa11acba1",
+   "slug": "대학전쟁",
+   "name": "대학전쟁",
+   "rank": 48,
+   "previousRank": 84,
+   "score": 15.0755,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9398,
+    7.5412,
+    9.3189,
+    15.0755
+   ],
+   "rankTrend": [
+    93,
+    99,
+    84,
+    48
+   ]
+  },
+  {
+   "id": "b09b79bf-b1fe-4865-aa16-30a936a2a9df",
+   "slug": "꼬꼬무",
+   "name": "꼬꼬무",
+   "rank": 49,
+   "previousRank": 45,
+   "score": 14.9822,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.8123,
+    17.3478,
+    15.187,
+    14.9822
+   ],
+   "rankTrend": [
+    39,
+    41,
+    45,
+    49
+   ]
+  },
+  {
+   "id": "82448070-faf4-4511-bb91-0098e6053a15",
+   "slug": "짠내투어",
+   "name": "짠내투어",
+   "rank": 50,
+   "previousRank": 55,
+   "score": 14.8466,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2544,
+    6.8884,
+    12.5997,
+    14.8466
+   ],
+   "rankTrend": [
+    136,
+    111,
+    55,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "한국 연애 리얼리티 중에서는 취향에 따라 이렇게 고르시면 됩니다.\n\n**1. 연애의 복잡한 감정이 궁금하다면: 환승연애**\n헤어진 연인들이 한 공간에서 지내며 옛 연인과 새로운 인연 사이에서 흔들리는 과정을 따라가는 구성입니다. (모종의 이유로 이별한 커플들이 함께 생활하면서 지난 연인과 내 삶에 비집고 들어온 새로운 인연 사이에서 고민하는 과정을 담은 프로그램입니다.) 티빙에서 볼 수 있습니다.\n\n**2. 솔직하고 날것의 연애가 보고 싶다면: 나는 솔로**\n이런 모습을 가감 없이 보여주는 프로그램을 원하시면 추천드립니다. 시즌이 길게 이어지고 있어 이야기가 많습니다. 후속작인 나는 솔로 사계도 있습니다.\n\n**3. 생존과 연애를 함께 보고 싶다면: 솔로지옥**\n무인도에 갇힌 싱글들이 짝을 이루면 호화로운 곳으로 옮겨가고, 짝을 못 찾으면 남아서 생존해야 하는 구조입니다. 넷플릭스에서 볼 수 있습니다.\n\n**4. 처음 보는 분께 가장 무난한 시리즈: 하트시그널**\n8명의 낯선 사람들이 한 달간 한 집에서 생활하며 감정을 키우고, 매일 밤 마음이 가는 상대에게 익명으로 신호를 보냅니다. 시즌 중간에 '메기'라고 부르는 새 출연자가 투입되어 긴장감을 더하기도 했습니다. 최근에는 3년의 공백 끝에 돌아왔다는 소식이 있었고, 입문용으로는 시즌 3이나 5가 권해집니다.\n\n**5. 다른 연령대·설정이 궁금하다면**\n- **연애남매** (웨이브): 연애 리얼리티 중 인기작으로 꼽힙니다.\n- **누난 내게 여자야**: 나이 차이라는 벽을 넘어 사랑 앞에 솔직한 연상연하 남녀들의 이야기를 다룹니다.\n- **연애는 직진**: 취미와 사랑을 동시에 잡는 직진 연애 리얼리티로 소개되어 있습니다. 다만 2022년 방송분이라 최신작은 아닙니다.\n\n**해외작도 보고 싶다면**\n넷플릭스의 Love on the Spectrum은 자폐 스펙트럼에 있는 성인들의 연애를 다루는 다큐 시리즈입니다. 독특한 결이 궁금하시면 참고해 보세요.\n\n원하시는 분위기(설레는 로맨스, 자극적인 긴장감, 현실적인 다큐 등)를 알려주시면 더 좁혀서 추천해 드릴게요.",
+  "gemini": "취향과 원하시는 ‘도파민’ 수치에 따라 골라보실 수 있도록, 가장 큰 사랑을 받고 있는 대표적인 연애 리얼리티 프로그램을 성향별로 추천해 드립니다.\n\n---\n\n### 1. 절절한 감정과 과몰입을 원한다면 🔥\n* **환승연애 (티빙)**\n  * **콘셉트:** 다양한 이유로 이별한 커플들이 한 집에 모여 지나간 연애를 되짚고, 새로운 인연 마주하기 혹은 재회 사이에서 갈등하는 프로그램.\n  * **추천 이유:** 출연자들의 서사가 깊고 복잡해서 시청자들의 과몰입을 유발하는 최고 명작 중 하나입니다. 전 연인과의 미련, 질투, 새로운 설렘이 뒤섞여 엄청난 몰입감을 줍니다.\n\n### 2. 설렘 폭발, 비주얼과 핫한 매력을 원한다면 ✨\n* **솔로지옥 (넷플릭스)**\n  * **콘셉트:** 커플이 되어야만 나갈 수 있는 외딴섬 ‘지옥도’와 초호화 데이트 공간 ‘천연도’를 오가며 벌어지는 솔로들의 화끈한 솔로 탈출기.\n  * **추천 이유:** 속도감이 매우 빠르고 출연자들의 비주얼과 매력이 압도적입니다. 복잡한 서사보다 직관적이고 짜릿한 로맨스 예능을 원할 때 제격입니다.\n\n### 3. 현실적인 결혼과 날것 그대로의 연애를 원한다면 🔍\n* **나는 SOLO (ENA, SBS Plus)**\n  * **콘셉트:** 결혼을 간절히 원하는 솔로 남녀들이 모여 사랑을 찾기 위해 고군분투하는 극사실주의 데이팅 프로그램.\n  * **추천 이유:** 연예인 못지않은 개성 강한 일반인 출연자들이 등장해 날것 그대로의 인간 군상과 현실적인 연애관을 보여줍니다. 회차가 쌓여도 식지 않는 엄청난 인기를 자랑합니다.\n\n### 4. 몽글몽글한 썸과 심리 추리의 재미를 원한다면 ☕\n* **하트시그널 (채널A)**\n  * **콘셉트:** 청춘남녀들이 ‘시그널 하우스’에 같이 머물며 서로 마음을 주고받고, 연예인 예측단이 이들의 심리를 추리하는 프로그램.\n  * **추천 이유:** 한국 연애 예능의 부흥기를 이끈 원조 맛집입니다. 자극적인 갈등보다는 풋풋하고 설레는 감정선, 그리고 OST와 연출의 미감이 뛰어나 감성적으로 즐기기 좋습니다.\n\n### 5. 따뜻함과 가족애, 신선한 조합을 원한다면 👨‍👩‍👧‍👦\n* **연애남매 (웨이브, JTBC)**\n  * **콘셉트:** 남매들이 남의 눈을 피해 서로의 연애를 돕기도 하고, 가족이 다른 이성과 썸 타는 모습을 지켜보며 벌어지는 리얼리티.\n  * **추천 이유:** '환승연애' 제작진의 작품으로, 남매 사이에서 나오는 현실적인 티격태격 케미와 가족애가 더해져 기존 연애 예능과는 또 다른 감동과 재미를 줍니다.\n\n---\n\n* **가슴 절절한 로맨스 & 눈물:** 《환승연애》\n* **화려함 & 빠른 전개:** 《솔로지옥》\n* **도파민 폭발 & 날것의 현실:** 《나는 SOLO》\n* **설렘 & 심리 추리:** 《하트시그널》\n* **훈훈함 & 신선한 설정:** 《연애남매》\n\n마음에 끌리는 키워드로 정주행을 시작해 보세요!",
+  "chatgpt": "취향별로 고르면 이 정도 추천해요!\n\n- **감정선에 푹 빠지고 싶다면 — 《환승연애》**  \n  헤어진 연인과 새로운 인연 사이에서 마음이 흔들리는 이야기가 중심이라 과몰입하기 좋아요. **감정 롤러코스터**가 필요하면 이걸 먼저 추천! ([tvn.tving.com](https://tvn.tving.com/ko/featured-contents/%ED%99%98%EC%8A%B9%EC%97%B0%EC%95%A04/?utm_source=openai))\n\n- **잔잔한 설렘과 썸의 기류가 좋다면 — 《하트시그널》**  \n  출연자들 사이의 미묘한 눈빛과 대화를 지켜보고, 누가 누구에게 마음이 있는지 추리하는 재미가 있어요.\n\n- **날것의 현실 연애와 사람 구경이 좋다면 — 《나는 SOLO》**  \n  결혼을 생각하는 솔로들의 만남이라 감정보다도 성격과 관계의 전개가 생생한 편이에요. ([gallup.co.kr](https://www.gallup.co.kr/dir/GallupReport/GallupReport%2820251125%29_%EC%A2%8B%EC%95%84%ED%95%98%EB%8A%94%EB%B0%A9%EC%86%A1%EC%98%81%EC%83%81%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%282025%EB%85%8411%EC%9B%94%29.pdf?utm_source=openai#page=3))\n\n- **화려한 출연진과 직진하는 로맨스가 좋다면 — 《솔로지옥》**  \n  외딴섬에서 커플이 되어야 ‘낙원도’에 갈 수 있는 설정이라, 데이트와 경쟁 구도를 가볍게 즐기기 좋아요. ([about.netflix.com](https://about.netflix.com/ko/news/singles-inferno-season-2-the-hottest-inferno-returns?utm_source=openai))\n\n- **풋풋하고 서툰 첫 연애가 보고 싶다면 — 《모태솔로지만 연애는 하고 싶어》**  \n  연애 경험이 없는 출연자들의 첫 도전이라 귀엽고 응원하는 맛이 있어요. 넷플릭스 작품이에요. ([netflix.com](https://www.netflix.com/kr/title/81788026?utm_source=openai))\n\n**하나만 고르라면:** 감정 과몰입은 《환승연애》, 가볍고 화끈한 재미는 《솔로지옥》, 현실적인 인간관계 구경은 《나는 SOLO》 추천해요.",
+  "google_aio": "취향에 따라 [강조 표시 시작] 환승연애\n\n## 취향별 추천\n\n- 과몰입·서사 중심: 환승연애 — 전 연인과 함께 입주해 재회와 새 출발 사이의 감정선을 따라가는 구성이라 몰입도가 높아요.\n\n- 화제성·도파민: — 외딴섬에서 미션과 데이트로 관계가 빠르게 요동치는 스타일이에요.\n\n- 설렘·추리 감성: — 동거 공간에서 오가는 미묘한 시그널을 패널과 함께 맞춰보는 재미가 있어요.\n\n- 현실·결혼 지향: — 기수마다 캐릭터와 현실적인 연애·결혼관이 뚜렷하게 드러나요.\n\n- 해외·색다른 콘셉트: 테라스 하우스, 러브 이즈 블라인드, 체인지 데이즈 등 국가·규칙에 따라 분위기가 확 달라져요. (넷플릭스 연애 리얼리티 비교는 씨네플레이 넷플릭스 연애 리얼리티쇼 모음 _tZ8ma6L_PKm4mtkPksiH0AI_36 에서도 훑어볼 수 있어요.)\n\n연애 리얼리티 외에 넷플릭스 리얼리티 전반의 분위기를 가볍게 훑어보려면 아래 영상을 참고해 보세요:\n\n원하는 시청 플랫폼 (넷플릭스, 티빙, 웨이브 등)이나 선호 분위기 (현실 공감, 도파민, 풋풋함)를 알려주시면 시즌이나 회차까지 좁혀서 추천해 드릴게요.",
+  "naver_aitab": "**나는 SOLO**는 결혼을 꿈꾸는 솔로 남녀가 인연을 찾는 이야기이고, **환승연애4**는 전 연인과의 감정과 새로운 인연 사이의 선택을 다뤄요. **연애남매2**는 가족과 연애 이야기를 함께 담은 프로그램으로, 웨이브에서 볼 수 있습니다. [1, 2, 3]\n\n### 나는 SOLO와 그 후속편 특징\n\n#### 나는 SOLO <나는 솔로>\n\n결혼을 전제로 만나는 출연자들이 나이와 직업, 결혼관을 나누고 데이트를 하며 서로를 알아가요. 첫인상 선택과 실제 데이트 상대가 달라지는 순간, 그리고 최종 선택을 앞두고 망설이는 모습이 관전 포인트입니다. [1]\n\n#### 나는 SOLO, 그 후 사랑은 계속된다 (나솔사계)\n\n**나솔사계**는 <나는 솔로>의 후속편으로, 기존 출연자들이 다시 만나 사랑을 이어가는 이야기를 담아요. <나는 솔로>의 기수별 이야기가 궁금하다면 본편을 먼저 보고, 출연자들이 다시 만났을 때 어떤 선택을 하는지 궁금하다면 나솔사계를 골라보세요. [1, 3]\n\n### 환승연애4와 연애남매2 특징\n\n#### 환승연애4\n\n**전 연인과 함께 출연한다**는 설정이 다른 연애 예능과 달라요. 익숙한 사람과 새로운 사람 사이에서 마음이 어떻게 흔들리는지, 그리고 결국 어떤 선택을 하는지가 이야기의 중심입니다. [2, 3]\n\n#### 연애남매2\n\n**가족과 연애 이야기를 함께** 보고 싶다면 연애남매2가 잘 맞아요. 웨이브에서 볼 수 있으며, 가족 관계 속에서 연애 이야기가 어떻게 펼쳐지는지가 관전 포인트입니다. [3]\n\n### 청춘 로맨스와 현실 부부 이야기\n\n#### 19/20\n\n**열아홉 살의 마지막과 스무 살의 시작**을 함께 보내는 청춘들의 이야기예요. 넷플릭스에서 볼 수 있으며, 자극적인 갈등보다 좋아하는 마음을 어떻게 표현할지 고민하는 풋풋한 설렘에 초점이 맞춰져 있습니다. [2]\n\n#### 결혼과 이혼 사이\n\n**이혼을 고민하는 실제 부부**의 이야기를 담은 티빙 오리지널이에요. 설레는 연애보다 부부가 쌓아온 갈등을 어떻게 마주하고, 관계를 이어갈지 고민하는 과정에 관심이 있다면 잘 맞습니다. [4]\n\n자극적인 갈등이 드러나는 매운맛 프로그램을 좋아하시나요, 아니면 설레고 달달한 분위기의 프로그램을 선호하시나요? 취향을 알려주시면 더 딱 맞는 프로그램으로 추천해 드릴게요.\n\n[1] [연애 프로그램 예능 순위에서 화제가 된 인기 리얼리티 추천 알아보자!](https://blog.naver.com/budaso/224488731126)\n[2] [환승연애부터 나는 솔로까지, 과몰입하게 되는 연애 예능 추천 7편](https://blog.naver.com/celeb-note/224492466225)\n[3] [연애 프로그램](https://search.naver.com/search.naver?query=%EC%97%B0%EC%95%A0+%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8&pkid=702&mra=bkdJ)\n[4] [연애 리얼리티 예능 추천 OTT별 넷플릭스 티빙 정주행 리스트](https://blog",
+  "naver_briefing": "연애 리얼리티 프로그램은 출연자들이 일반인으로 구성되어 시청자들이 공감하고 몰입하기 쉬우며, 로맨스, 갈등, 감정 기복 등 드라마틱한 요소가 많아 인기가 높습니다.[7]\n\n### 취향별 연애 리얼리티 프로그램 추천[1] [2]\n\n| 프로그램명 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 환승연애 | 헤어진 커플이 모여 새로운 인연을 알아가는 프로그램 | 전 애인에 대한 미련과 새로운 사랑 사이에서 고민하는 분 |\n| 나는 SOLO | 결혼을 전제로 현실적인 배우자 선택 과정을 그리는 프로그램 | 현실적인 연애 과정과 출연자들의 가치관 비교를 선호하는 분 |\n| 돌싱N모솔 | 돌싱 여성과 모태솔로 남성의 만남을 다루는 독특한 조합의 프로그램 | 독특한 조합과 출연자의 두 번째 기회가 궁금한 분 |\n| 하트시그널 | 감정선과 썸의 긴장감을 중심으로 관찰하는 원조 연애 리얼리티 | 설렘과 감정의 긴장감을 중요하게 생각하는 분 |\n| 연애 실험: 블라인드 러브 | 얼굴을 보지 않고 오직 대화로만 상대를 찾고 동거 후 결혼을 결정하는 프로그램 | 외모 조건 없이 오직 마음으로 사랑을 확인하고 싶은 분 |\n\n### 기타 추천 프로그램 정보\n\n*   소년 소녀 연애하다는 고등학생이 주인공인 풋풋하고 순수한 감정을 포착한 프로그램입니다.[1]\n*   남의연애는 국내 최초로 남성만 출연하여 성소수자의 사랑과 편견에 맞서는 이야기를 다룹니다.[1]\n*   시니어 연애 리얼리티로는 AI가 데이트 상대를 추천해주는 '홀로탈출' 시즌4가 있습니다.[5]\n*   해외 프로그램 중에서는 얼굴 없이 대화로만 교감하는 '연애 실험: 블라인드 러브'나, 어른들이 동반자를 찾는 'Love Village' 등이 있습니다.[9] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "lguplus.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "cosmopolitan.co.kr",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "search.naver.com",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "artinsight.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "lguplus.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "artinsight.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 3
+   },
+   {
+    "domain": "thetvdb.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "lguplus.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "netflix.com",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "about.netflix.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "imbc.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "tv.jtbc.co.kr",
+    "type": "news",
+    "count": 2
+   }
+  ]
+ }
+}

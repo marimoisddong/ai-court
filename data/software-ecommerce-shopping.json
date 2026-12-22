@@ -599,6 +599,876 @@
     16,
     20
    ]
+  },
+  {
+   "id": "0929f5fb-d878-4ca4-8a55-fef2dfb13e59",
+   "slug": "kream",
+   "name": "KREAM",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 46.945,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.1786,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    42.7903,
+    41.1297,
+    47.5877,
+    46.945
+   ],
+   "rankTrend": [
+    23,
+    22,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "19183c7d-6ad6-4429-8d5f-ffd227b496bb",
+   "slug": "이케아",
+   "name": "이케아",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 44.8524,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    53.3297,
+    51.8133,
+    48.4275,
+    44.8524
+   ],
+   "rankTrend": [
+    16,
+    19,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "ccaab053-f898-4516-994b-0662e8a36bf8",
+   "slug": "네이버-가격비교",
+   "name": "네이버 가격비교",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 43.3041,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.3987,
+    37.4649,
+    42.2149,
+    43.3041
+   ],
+   "rankTrend": [
+    27,
+    25,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "14f5c3e5-5933-4405-a23d-7d4d4c6bb292",
+   "slug": "폴센트",
+   "name": "폴센트",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 39.8461,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    43.0195,
+    40.5546,
+    46.1557,
+    39.8461
+   ],
+   "rankTrend": [
+    21,
+    23,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "5a6b3740-1afd-484a-a313-7f1dd026c848",
+   "slug": "몰테일",
+   "name": "몰테일",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 38.4706,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.943,
+    41.1887,
+    43.4156,
+    38.4706
+   ],
+   "rankTrend": [
+    24,
+    21,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "c6fb8701-136d-4f2e-b709-d5530e3b6125",
+   "slug": "인터파크",
+   "name": "인터파크",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 36.7209,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    30.1749,
+    33.6933,
+    40.4615,
+    36.7209
+   ],
+   "rankTrend": [
+    28,
+    26,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "b91d8f53-4cdd-430f-8727-311d032c1a78",
+   "slug": "리바트",
+   "name": "리바트",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 31.4379,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.5537,
+    25.394,
+    30.2546,
+    31.4379
+   ],
+   "rankTrend": [
+    33,
+    31,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "8931e2a1-3c76-47c5-b041-ed576a863da8",
+   "slug": "아마존-쇼핑몰-플랫폼",
+   "name": "아마존 (쇼핑몰 플랫폼)",
+   "rank": 28,
+   "previousRank": 30,
+   "score": 30.3969,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    22.6043,
+    20.6106,
+    28.293,
+    30.3969
+   ],
+   "rankTrend": [
+    36,
+    36,
+    30,
+    28
+   ]
+  },
+  {
+   "id": "414e6a7e-fc0d-47e0-bc1f-68cdefb52146",
+   "slug": "아이허브",
+   "name": "아이허브",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 28.8806,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1193,
+    20.8483,
+    24.8483,
+    28.8806
+   ],
+   "rankTrend": [
+    34,
+    35,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "19ddd747-4695-47e1-8390-51b45b6d5a9e",
+   "slug": "쉬인",
+   "name": "쉬인",
+   "rank": 30,
+   "previousRank": 29,
+   "score": 28.4872,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2143,
+    26.0269,
+    28.8227,
+    28.4872
+   ],
+   "rankTrend": [
+    39,
+    30,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "1e39371d-d1e9-43df-81c7-a1c4c4cb5fb4",
+   "slug": "발란-balan",
+   "name": "발란 (BALAN)",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 27.0212,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    35.4678,
+    33.6056,
+    25.8347,
+    27.0212
+   ],
+   "rankTrend": [
+    25,
+    27,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "4ad05903-27e2-4805-8ed8-2203db5125d0",
+   "slug": "컬리-kurly",
+   "name": "컬리 (Kurly)",
+   "rank": 32,
+   "previousRank": 27,
+   "score": 26.8738,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.2143,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    20.8151,
+    27.9619,
+    32.6837,
+    26.8738
+   ],
+   "rankTrend": [
+    38,
+    29,
+    27,
+    32
+   ]
+  },
+  {
+   "id": "c8d2116b-7edc-4b44-a155-3da7f5f1adce",
+   "slug": "temu-2",
+   "name": "Temu",
+   "rank": 33,
+   "previousRank": 36,
+   "score": 22.4885,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.884,
+    32.0245,
+    19.5465,
+    22.4885
+   ],
+   "rankTrend": [
+    22,
+    28,
+    36,
+    33
+   ]
+  },
+  {
+   "id": "db2d43be-87e9-4177-895e-234e5ea3d1c9",
+   "slug": "쉬겟",
+   "name": "쉬겟",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 21.4277,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.3483,
+    21.8637,
+    24.6099,
+    21.4277
+   ],
+   "rankTrend": [
+    30,
+    33,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "a465e4b8-b341-4aba-8f45-adff82a0e1a9",
+   "slug": "오케이몰",
+   "name": "오케이몰",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 21.2034,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3053,
+    15.3788,
+    17.0245,
+    21.2034
+   ],
+   "rankTrend": [
+    40,
+    44,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "8e40f489-3607-4b87-b920-95f2b74a7bb8",
+   "slug": "크로켓",
+   "name": "크로켓",
+   "rank": 36,
+   "previousRank": 39,
+   "score": 20.7585,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    14.8581,
+    15.1478,
+    16.7623,
+    20.7585
+   ],
+   "rankTrend": [
+    47,
+    45,
+    39,
+    36
+   ]
+  },
+  {
+   "id": "0461f5e5-51ed-4ed3-b805-d827929a6e65",
+   "slug": "쇼핑365",
+   "name": "쇼핑365",
+   "rank": 37,
+   "previousRank": 35,
+   "score": 18.943,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    26.3466,
+    19.6908,
+    19.8844,
+    18.943
+   ],
+   "rankTrend": [
+    31,
+    39,
+    35,
+    37
+   ]
+  },
+  {
+   "id": "f015fa75-77e0-4b22-aab9-95063cf84b9d",
+   "slug": "파페치",
+   "name": "파페치",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 16.9907,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    16.6573,
+    19.1623,
+    18.16,
+    16.9907
+   ],
+   "rankTrend": [
+    43,
+    40,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "0f2acb40-aaff-437e-b390-0446e5994b97",
+   "slug": "바로사",
+   "name": "바로사",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 16.1419,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    27.8012,
+    22.8249,
+    20.3678,
+    16.1419
+   ],
+   "rankTrend": [
+    29,
+    32,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "fd8820cc-d016-44e8-bde0-93969d657793",
+   "slug": "올리브영-앱",
+   "name": "올리브영 앱",
+   "rank": 40,
+   "previousRank": 70,
+   "score": 15.1443,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.0499,
+    9.1517,
+    15.1443
+   ],
+   "rankTrend": [
+    null,
+    83,
+    70,
+    40
+   ]
+  },
+  {
+   "id": "c6caf872-1956-4213-86b2-b32979e40b23",
+   "slug": "chic",
+   "name": "CHIC",
+   "rank": 41,
+   "previousRank": 55,
+   "score": 14.825,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.057,
+    12.0027,
+    11.2829,
+    14.825
+   ],
+   "rankTrend": [
+    50,
+    56,
+    55,
+    41
+   ]
+  },
+  {
+   "id": "43b13745-f22f-45bb-b6b4-f0e8401dff8a",
+   "slug": "bestprice-com",
+   "name": "bestprice.com",
+   "rank": 42,
+   "previousRank": 40,
+   "score": 14.6601,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0811,
+    16.5174,
+    16.5174,
+    14.6601
+   ],
+   "rankTrend": [
+    46,
+    42,
+    40,
+    42
+   ]
+  },
+  {
+   "id": "4ab7c765-dc88-47e1-896f-23adc2606825",
+   "slug": "르위켄",
+   "name": "르위켄",
+   "rank": 43,
+   "previousRank": 56,
+   "score": 14.5728,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.0464,
+    12.2236,
+    11.1884,
+    14.5728
+   ],
+   "rankTrend": [
+    67,
+    55,
+    56,
+    43
+   ]
+  },
+  {
+   "id": "fb7af790-0eb3-4997-8921-fd2cb3c41ab2",
+   "slug": "문고리닷컴",
+   "name": "문고리닷컴",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 14.5635,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1859,
+    14.1282,
+    14.5635,
+    14.5635
+   ],
+   "rankTrend": [
+    52,
+    50,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "41260c5c-31ae-42c0-96eb-bad7bf9f0a33",
+   "slug": "바이티드",
+   "name": "바이티드",
+   "rank": 45,
+   "previousRank": 45,
+   "score": 14.2093,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9614,
+    14.2093,
+    14.1537,
+    14.2093
+   ],
+   "rankTrend": [
+    68,
+    49,
+    45,
+    45
+   ]
+  },
+  {
+   "id": "37d89639-f9e2-4530-9142-7e186868c0a1",
+   "slug": "집꾸미기",
+   "name": "집꾸미기",
+   "rank": 46,
+   "previousRank": 67,
+   "score": 13.9926,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    15.9845,
+    11.3302,
+    9.3809,
+    13.9926
+   ],
+   "rankTrend": [
+    44,
+    62,
+    67,
+    46
+   ]
+  },
+  {
+   "id": "939365ba-12b8-42d9-a6f4-fad19ca853c8",
+   "slug": "와우커머스",
+   "name": "와우커머스",
+   "rank": 47,
+   "previousRank": 47,
+   "score": 13.2387,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    10.4273,
+    14.9131,
+    13.4679,
+    13.2387
+   ],
+   "rankTrend": [
+    61,
+    47,
+    47,
+    47
+   ]
+  },
+  {
+   "id": "470fc8d9-47f8-4ae4-a1ac-bfe80eb7a1b4",
+   "slug": "카카오쇼핑",
+   "name": "카카오쇼핑",
+   "rank": 48,
+   "previousRank": 64,
+   "score": 12.9682,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0426,
+    9.7345,
+    9.7345,
+    12.9682
+   ],
+   "rankTrend": [
+    95,
+    69,
+    64,
+    48
+   ]
+  },
+  {
+   "id": "69d70c4c-41af-4c6b-8b31-489e4590b95c",
+   "slug": "ebay-2",
+   "name": "eBay",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 12.7287,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    17.6224,
+    15.0472,
+    12.0936,
+    12.7287
+   ],
+   "rankTrend": [
+    42,
+    46,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "28dbc76a-2dd5-4167-9b78-701d99a7e000",
+   "slug": "번개장터",
+   "name": "번개장터",
+   "rank": 50,
+   "previousRank": 79,
+   "score": 12.5209,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    8.2999,
+    10.0483,
+    7.7638,
+    12.5209
+   ],
+   "rankTrend": [
+    73,
+    66,
+    79,
+    50
+   ]
   }
  ],
  "responses": {

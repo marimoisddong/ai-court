@@ -1,0 +1,1617 @@
+{
+ "key": "products-home-lighting",
+ "name": "조명",
+ "group": "홈 및 리빙",
+ "root": "제품",
+ "question": "식탁 펜던트 조명 추천해 줘",
+ "questionSlug": "home-lighting-best-dining-light",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "31ee62c9-1a64-456c-8753-0bcc098347d9",
+   "slug": "필립스-휴",
+   "name": "필립스 휴",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 76.7491,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    85.2106,
+    81.2495,
+    74.4991,
+    76.7491
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "19183c7d-6ad6-4429-8d5f-ffd227b496bb",
+   "slug": "이케아",
+   "name": "이케아",
+   "rank": 2,
+   "previousRank": 4,
+   "score": 69.5248,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    36.9559,
+    42.5797,
+    46.342,
+    69.5248
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    2
+   ]
+  },
+  {
+   "id": "31f7b72f-2f71-4aaa-8e5f-93f82e04f6f2",
+   "slug": "루이스폴센",
+   "name": "루이스폴센",
+   "rank": 3,
+   "previousRank": 2,
+   "score": 59.5673,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    41.6192,
+    47.2533,
+    63.0036,
+    59.5673
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "28552fa6-e6c1-4a3c-91ab-364891d4b64e",
+   "slug": "아르테미데",
+   "name": "아르테미데",
+   "rank": 4,
+   "previousRank": 3,
+   "score": 53.2814,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    37.1279,
+    40.8795,
+    46.4951,
+    53.2814
+   ],
+   "rankTrend": [
+    3,
+    5,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "0dd62e8e-461a-476a-b264-8d2827c2ce11",
+   "slug": "스피아노",
+   "name": "스피아노",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 36.5814,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    35.8944,
+    46.4137,
+    36.9663,
+    36.5814
+   ],
+   "rankTrend": [
+    5,
+    3,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "7b8e1be9-54ab-4722-b45d-e286249538ac",
+   "slug": "더쎈-led-t5-간접조명",
+   "name": "더쎈 LED T5 간접조명",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 33.6785,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.6178,
+    35.7536,
+    33.6785,
+    33.6785
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "1b59deff-0f0b-4efb-b689-61bb023f5ee2",
+   "slug": "마켓비",
+   "name": "마켓비",
+   "rank": 7,
+   "previousRank": 14,
+   "score": 30.7569,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    13.2398,
+    17.6232,
+    21.4364,
+    30.7569
+   ],
+   "rankTrend": [
+    24,
+    14,
+    14,
+    7
+   ]
+  },
+  {
+   "id": "196a0c50-590e-4bb1-8dad-86a8be5abd46",
+   "slug": "루메나-무드등-space-s",
+   "name": "루메나 무드등 SPACE S",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 30.6386,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    7.3126,
+    14.4096,
+    28.1036,
+    30.6386
+   ],
+   "rankTrend": [
+    70,
+    22,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "36495773-4a3f-4b70-b4e3-45f4c6d5b102",
+   "slug": "flos-lighting-brand-2",
+   "name": "Flos",
+   "rank": 9,
+   "previousRank": 7,
+   "score": 30.2094,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    30.1089,
+    30.6154,
+    31.945,
+    30.2094
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "d18b2aba-e613-407d-86dc-0c622f985290",
+   "slug": "장수램프-led-t5-간접조명",
+   "name": "장수램프 LED T5 간접조명",
+   "rank": 10,
+   "previousRank": 15,
+   "score": 25.3566,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.2281,
+    15.2254,
+    20.9371,
+    25.3566
+   ],
+   "rankTrend": [
+    27,
+    20,
+    15,
+    10
+   ]
+  },
+  {
+   "id": "3fd41285-2402-4b29-b768-75a41fde5493",
+   "slug": "louis-poulsen-ph-5-펜던트-조명",
+   "name": "Louis Poulsen PH 5 펜던트 조명",
+   "rank": 11,
+   "previousRank": 8,
+   "score": 25.0259,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9252,
+    21.6247,
+    30.3504,
+    25.0259
+   ],
+   "rankTrend": [
+    9,
+    10,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "def176c8-6eb4-415f-aafa-14938f74dabd",
+   "slug": "govee",
+   "name": "Govee",
+   "rank": 12,
+   "previousRank": 10,
+   "score": 23.5457,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.9906,
+    21.6351,
+    26.7171,
+    23.5457
+   ],
+   "rankTrend": [
+    10,
+    9,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "b8099b5c-a741-4635-a0a4-866cadd0a261",
+   "slug": "홈플래닛-led-안티-블루라이트-스탠드",
+   "name": "홈플래닛 LED 안티 블루라이트 스탠드",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 23.1702,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.2986,
+    19.3458,
+    23.1391,
+    23.1702
+   ],
+   "rankTrend": [
+    13,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "b35a7adb-2c39-4df1-8b72-eacfab0c381d",
+   "slug": "오스람-led-거실등-180w",
+   "name": "오스람 LED 거실등 180W",
+   "rank": 14,
+   "previousRank": 11,
+   "score": 22.5744,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2677,
+    23.651,
+    23.651,
+    22.5744
+   ],
+   "rankTrend": [
+    17,
+    8,
+    11,
+    14
+   ]
+  },
+  {
+   "id": "e1029597-311e-448f-8d07-a635a831f748",
+   "slug": "yopence-물결-무선-무드등",
+   "name": "YOPENCE 물결 무선 무드등",
+   "rank": 15,
+   "previousRank": 18,
+   "score": 20.2363,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4681,
+    17.2149,
+    17.2149,
+    20.2363
+   ],
+   "rankTrend": [
+    12,
+    16,
+    18,
+    15
+   ]
+  },
+  {
+   "id": "2316cabf-3e7f-4d1b-9246-7ad20e63d34b",
+   "slug": "진성전자-하이큐-hi-q-led-t5",
+   "name": "진성전자 (하이큐 Hi-Q LED T5)",
+   "rank": 16,
+   "previousRank": 20,
+   "score": 18.9909,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3625,
+    11.7832,
+    15.8183,
+    18.9909
+   ],
+   "rankTrend": [
+    26,
+    28,
+    20,
+    16
+   ]
+  },
+  {
+   "id": "27dd56a2-ab02-44ef-9687-bdd80efe9052",
+   "slug": "wiz",
+   "name": "WiZ",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 18.761,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.641,
+    15.5837,
+    21.6232,
+    18.761
+   ],
+   "rankTrend": [
+    21,
+    18,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "6efa46bf-15cd-4626-bebf-cfddb5ab99e4",
+   "slug": "hejhome-smart-mood-light",
+   "name": "Hejhome Smart Mood Light",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 17.3336,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    7.3724,
+    12.8084,
+    17.228,
+    17.3336
+   ],
+   "rankTrend": [
+    69,
+    23,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "c0d053ea-e595-4d9f-9a2a-83824b7ef918",
+   "slug": "레토-블루라이트-차단-led-스탠드",
+   "name": "레토 블루라이트 차단 LED 스탠드",
+   "rank": 19,
+   "previousRank": 23,
+   "score": 16.7462,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    5.7851,
+    5.9656,
+    14.3776,
+    16.7462
+   ],
+   "rankTrend": [
+    109,
+    106,
+    23,
+    19
+   ]
+  },
+  {
+   "id": "619fa485-ec86-458a-9d66-561c70ef71a2",
+   "slug": "멜리빙-led-삼성칩-에어-거실4등-조명-120w",
+   "name": "멜리빙 LED 삼성칩 에어 거실4등 조명 120W",
+   "rank": 20,
+   "previousRank": 16,
+   "score": 14.9372,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2004,
+    17.733,
+    17.733,
+    14.9372
+   ],
+   "rankTrend": [
+    28,
+    13,
+    16,
+    20
+   ]
+  },
+  {
+   "id": "95700a0d-7c07-4b79-adc1-51838578e7ab",
+   "slug": "필립스-위즈-wiz-스마트-조명",
+   "name": "필립스 위즈(WiZ) 스마트 조명",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 14.2659,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    16.8382,
+    17.9427,
+    15.8031,
+    14.2659
+   ],
+   "rankTrend": [
+    14,
+    12,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "710b5dd1-ce44-4726-a0f7-1d157c2ec7ef",
+   "slug": "솜솜스퀘어-3색-led-원형-스탠드",
+   "name": "솜솜스퀘어 3색 LED 원형 스탠드",
+   "rank": 22,
+   "previousRank": 31,
+   "score": 14.0293,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8028,
+    11.2706,
+    11.5333,
+    14.0293
+   ],
+   "rankTrend": [
+    49,
+    30,
+    31,
+    22
+   ]
+  },
+  {
+   "id": "23ae0f38-3b92-4e16-9526-a46afef8c40c",
+   "slug": "반디-큐브-t500",
+   "name": "반디 큐브 T500",
+   "rank": 23,
+   "previousRank": 19,
+   "score": 13.839,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.6117,
+    17.3039,
+    15.8578,
+    13.839
+   ],
+   "rankTrend": [
+    8,
+    15,
+    19,
+    23
+   ]
+  },
+  {
+   "id": "8288d92e-b396-4ecb-b5d2-87c0dd8702a4",
+   "slug": "필립스-sword",
+   "name": "필립스 Sword",
+   "rank": 24,
+   "previousRank": 22,
+   "score": 13.6333,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    4.2413,
+    5.6533,
+    14.9873,
+    13.6333
+   ],
+   "rankTrend": [
+    163,
+    117,
+    22,
+    24
+   ]
+  },
+  {
+   "id": "38f64fe0-82f7-44c9-b50c-577814b2cb1b",
+   "slug": "헤이",
+   "name": "헤이",
+   "rank": 25,
+   "previousRank": 37,
+   "score": 12.8696,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8318,
+    7.7173,
+    11.0058,
+    12.8696
+   ],
+   "rankTrend": [
+    29,
+    66,
+    37,
+    25
+   ]
+  },
+  {
+   "id": "1cb66e98-0f2c-491a-9b8e-64e2f145e75b",
+   "slug": "the-mood-시력보호-스탠드",
+   "name": "THE MOOD 시력보호 스탠드",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 12.6274,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6073,
+    12.083,
+    12.3338,
+    12.6274
+   ],
+   "rankTrend": [
+    31,
+    26,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "b25967c0-ba49-49ff-b90c-f24e7d5c35fd",
+   "slug": "동양조명-led-t5-간접조명-20w",
+   "name": "동양조명 LED T5 간접조명 20W",
+   "rank": 27,
+   "previousRank": 24,
+   "score": 12.6121,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3141,
+    10.0824,
+    13.0473,
+    12.6121
+   ],
+   "rankTrend": [
+    42,
+    37,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "1e17d286-7966-4396-bd44-85cecaa1259a",
+   "slug": "ilkwang-lighting",
+   "name": "Ilkwang Lighting",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 12.3207,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6607,
+    16.9395,
+    12.3207,
+    12.3207
+   ],
+   "rankTrend": [
+    18,
+    17,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "07426728-c684-43b9-abb0-ccc7ef58bb74",
+   "slug": "장수램프-t5-led-간접조명",
+   "name": "장수램프 T5 LED 간접조명",
+   "rank": 29,
+   "previousRank": 118,
+   "score": 11.8784,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    4,
+    5.5372,
+    11.8784
+   ],
+   "rankTrend": [
+    null,
+    187,
+    118,
+    29
+   ]
+  },
+  {
+   "id": "d598aa21-b760-4ac8-a055-49b2b660880b",
+   "slug": "tp-link-tapo",
+   "name": "TP-Link Tapo",
+   "rank": 30,
+   "previousRank": 55,
+   "score": 11.4518,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8719,
+    2.708,
+    9.0975,
+    11.4518
+   ],
+   "rankTrend": [
+    76,
+    294,
+    55,
+    30
+   ]
+  },
+  {
+   "id": "6a90a7af-d7e8-4634-b2d6-afcc730f6712",
+   "slug": "브렐로-미니",
+   "name": "브렐로 미니",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 11.3764,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    0.9196,
+    7.7872,
+    11.3764,
+    11.3764
+   ],
+   "rankTrend": [
+    562,
+    64,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "c5f56940-f5c3-4e9f-888b-f7dda95dd16b",
+   "slug": "인비오-light-duo",
+   "name": "인비오 LIGHT DUO",
+   "rank": 32,
+   "previousRank": 69,
+   "score": 11.0668,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    7.8366,
+    8.0844,
+    7.9011,
+    11.0668
+   ],
+   "rankTrend": [
+    64,
+    58,
+    69,
+    32
+   ]
+  },
+  {
+   "id": "361ea8a2-066a-4279-a3d5-538c14529e1b",
+   "slug": "ikea-빈드카스트-vindkast",
+   "name": "IKEA 빈드카스트(VINDKAST)",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 11.0539,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.8039,
+    11.0539,
+    11.0539
+   ],
+   "rankTrend": [
+    null,
+    142,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "7269168c-785f-48fb-9806-9c515e8a2840",
+   "slug": "ikea-dejsa-데이사",
+   "name": "IKEA DEJSA 데이사",
+   "rank": 34,
+   "previousRank": 138,
+   "score": 11.0539,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    4.8039,
+    4.8039,
+    11.0539
+   ],
+   "rankTrend": [
+    144,
+    143,
+    138,
+    34
+   ]
+  },
+  {
+   "id": "78ea63d1-959f-405b-868e-031929b0d6c5",
+   "slug": "렉슨-미나-lexon-mina",
+   "name": "렉슨 미나 (LEXON MINA)",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 10.9392,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5,
+    6.708,
+    10.9392,
+    10.9392
+   ],
+   "rankTrend": [
+    132,
+    84,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "5363bfbc-3e21-416d-9b57-336d618dbd70",
+   "slug": "파페피",
+   "name": "파페피",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 10.7615,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.9657,
+    10.7615,
+    10.7615
+   ],
+   "rankTrend": [
+    155,
+    61,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "cb853be9-bce4-4912-aed8-78a2f8ea2fec",
+   "slug": "이케아-fado-테이블램프",
+   "name": "이케아 FADO 테이블램프",
+   "rank": 37,
+   "previousRank": 41,
+   "score": 10.7491,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4236,
+    7.0534,
+    10.7491,
+    10.7491
+   ],
+   "rankTrend": [
+    23,
+    79,
+    41,
+    37
+   ]
+  },
+  {
+   "id": "3071af26-f211-4aa1-85a0-7a73d5004318",
+   "slug": "필립스-모헤어-펜던트-조명",
+   "name": "필립스 모헤어 펜던트 조명",
+   "rank": 38,
+   "previousRank": 42,
+   "score": 10.637,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9895,
+    7.4213,
+    10.637,
+    10.637
+   ],
+   "rankTrend": [
+    104,
+    71,
+    42,
+    38
+   ]
+  },
+  {
+   "id": "1ba8bf1e-b965-4482-9d0e-284da9f46be1",
+   "slug": "lifx-color-a19-2",
+   "name": "LIFX Color A19",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 10.5176,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6632,
+    6.8667,
+    10.5176,
+    10.5176
+   ],
+   "rankTrend": [
+    112,
+    81,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "62103861-b6eb-4999-8d36-fc8674204401",
+   "slug": "진성전자-led-t5-조명-간접조명",
+   "name": "진성전자 LED T5 조명 간접조명",
+   "rank": 40,
+   "previousRank": 25,
+   "score": 10.5176,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8795,
+    10.5401,
+    12.5786,
+    10.5176
+   ],
+   "rankTrend": [
+    75,
+    34,
+    25,
+    40
+   ]
+  },
+  {
+   "id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+   "slug": "필립스",
+   "name": "필립스",
+   "rank": 41,
+   "previousRank": 44,
+   "score": 10.4184,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.4547,
+    5.6684,
+    10.4184,
+    10.4184
+   ],
+   "rankTrend": [
+    160,
+    116,
+    44,
+    41
+   ]
+  },
+  {
+   "id": "7701fe90-55ae-49b3-98d7-e883fdab6e77",
+   "slug": "브렐로-플로어-장스탠드",
+   "name": "브렐로 플로어 장스탠드",
+   "rank": 42,
+   "previousRank": 73,
+   "score": 10.3843,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.8417,
+    5.217,
+    7.713,
+    10.3843
+   ],
+   "rankTrend": [
+    583,
+    127,
+    73,
+    42
+   ]
+  },
+  {
+   "id": "bc71d7e2-5cee-45f8-b7b9-d1c656b3d81a",
+   "slug": "장수램프",
+   "name": "장수램프",
+   "rank": 43,
+   "previousRank": 33,
+   "score": 10.2545,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0094,
+    10.086,
+    11.3055,
+    10.2545
+   ],
+   "rankTrend": [
+    57,
+    36,
+    33,
+    43
+   ]
+  },
+  {
+   "id": "d24f4065-f1b1-4891-a1ed-57a74f4e5312",
+   "slug": "디앤케이-국내생산-led-일자등-30w",
+   "name": "디앤케이 국내생산 LED 일자등 30W",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 10.0824,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    6.8667,
+    10.0824,
+    10.0824
+   ],
+   "rankTrend": [
+    257,
+    82,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "2c5cefda-1282-4673-b613-570fcf1baac2",
+   "slug": "코콤-새빛-리모컨-led-거실등-110w",
+   "name": "코콤 새빛 리모컨 LED 거실등 110W",
+   "rank": 45,
+   "previousRank": 26,
+   "score": 10.0734,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9204,
+    15.4689,
+    12.504,
+    10.0734
+   ],
+   "rankTrend": [
+    62,
+    19,
+    26,
+    45
+   ]
+  },
+  {
+   "id": "8991919a-cade-4642-9252-0232e38bd81d",
+   "slug": "지아띠",
+   "name": "지아띠",
+   "rank": 46,
+   "previousRank": 36,
+   "score": 10.0025,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6247,
+    12.0728,
+    11.0377,
+    10.0025
+   ],
+   "rankTrend": [
+    30,
+    27,
+    36,
+    46
+   ]
+  },
+  {
+   "id": "511dc94b-2663-4344-a634-d2e3402d8849",
+   "slug": "benq-wit-e-리딩-램프",
+   "name": "BenQ WiT e-리딩 램프",
+   "rank": 47,
+   "previousRank": 49,
+   "score": 9.8391,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1882,
+    11.0539,
+    9.8391,
+    9.8391
+   ],
+   "rankTrend": [
+    125,
+    31,
+    49,
+    47
+   ]
+  },
+  {
+   "id": "05ee90d8-6f23-4dd0-a700-85dab6243978",
+   "slug": "lutron-caséta-2",
+   "name": "Lutron Caséta",
+   "rank": 48,
+   "previousRank": 74,
+   "score": 9.7505,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.21,
+    7.6447,
+    7.6447,
+    9.7505
+   ],
+   "rankTrend": [
+    123,
+    69,
+    74,
+    48
+   ]
+  },
+  {
+   "id": "8d2171d1-0945-477d-8069-a3905ab69a70",
+   "slug": "동성조명-더쎈-thessen-t5-간접조명",
+   "name": "동성조명 '더쎈(TheSSen)' T5 간접조명",
+   "rank": 49,
+   "previousRank": 58,
+   "score": 9.4224,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    3.385,
+    5.7825,
+    9.0559,
+    9.4224
+   ],
+   "rankTrend": [
+    220,
+    110,
+    58,
+    49
+   ]
+  },
+  {
+   "id": "3ef93451-90fb-4dd9-80c7-9bd8f1f5fa30",
+   "slug": "오아-이지탭",
+   "name": "오아 이지탭",
+   "rank": 50,
+   "previousRank": 52,
+   "score": 9.3613,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    7.9571,
+    8.4196,
+    9.3613,
+    9.3613
+   ],
+   "rankTrend": [
+    61,
+    52,
+    52,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "식탁 펜던트 조명은 **소재와 분위기**, 그리고 **식탁 크기와 높이**를 함께 보고 고르시면 실패가 적습니다.\n\n**스타일별 추천**\n\n- **유리 펜던트**: 빛을 부드럽게 퍼뜨려 우아한 느낌을 주고, 거실이나 다이닝룸 어디에나 무난하게 어울립니다. 유리 팬던트 조명은 공간이 좁게 느껴지지 않도록 해 주며, 안정감 있는 분위기를 만들어 줍니다.\n- **메탈·금속 펜던트**: 미니멀하고 모던한 집에 잘 맞습니다. 깔끔한 라인으로 현대적인 공간과 조화를 이루어 모던한 분위기를 연출합니다.\n- **라탄·나무 펜던트**: 따뜻하고 내추럴한 분위기를 원하면 좋습니다. 2026년 가이드에서는 6만원대 내추럴 감성 라탄 포인트 조명이 소개되었습니다.\n- **페이퍼·쉬폰 등 확산형 갓**: 부드러운 빛을 원하면 적합합니다. 필립스 쉬폰 펜던트는 식탁 위에 핀 하나의 꽃처럼 보이는 곡선형 디자인이라고 소개됩니다. 다만 이 글은 오래된 글이라 현재 판매 여부는 확인이 필요합니다.\n- **포인트형(디자인 조명)**: 피아노 건반처럼 개성 있는 실루엣이나 선형 펜던트는 식탁을 확실히 바꿔 줍니다. 필립스 피아노 펜던트는 각 관의 위치를 원하는대로 커스텀할 수 있다는 점이 특징입니다.\n\n가격은 판매처와 시점에 따라 크게 달라서, 2026년 쇼핑 가이드에서는 KS인증 국내생산 40W 식탁등처럼 수만 원대부터 수십만 원대 제품이 함께 나옵니다. 검색 결과의 가격이 서로 맞지 않는 경우도 있으니 구매 전 직접 확인하세요.\n\n**크기와 높이 고르기**\n\n- **높이**: 식탁 상판에서 갓 아랫면까지 보통 60~80cm를 띄웁니다. 천장이 낮으면 더 좁혀 잡는 편이 안전하다는 의견도 있습니다. 천장고가 2.3m 이하로 낮은 원룸이라면 65cm 안쪽으로 좁혀 잡는 게 안전하다고 합니다.\n- **지름**: 식탁 짧은 변을 기준으로 잡으면 편합니다. 식탁 짧은 변의 3분의 1에서 절반 정도가 일반적인 기준입니다.\n- **개수**: 식탁이 좁으면 1개로 충분하고, 길면 여러 개를 나란히 다는 편이 균형이 좋습니다. 6인용 이상 긴 테이블은 작은 조명 2~3개를 나란히 배치하면 균형이 좋습니다.\n- **형태 맞추기**: 원형 테이블은 둥근 갓, 직사각 테이블은 선형 또는 다등 펜던트가 잘 맞습니다.\n\n**구매 전 체크 포인트**\n\n1. 천장에서 식탁까지의 높이를 재고, 코드 길이가 조절 가능한지 확인하세요.\n2. 직광형 조명은 낮게 달면 눈부심이 생길 수 있어서, 확산형보다 조금 높게 다는 것이 권장됩니다.\n3. 전구 색온도는 보통 따뜻한 색(2700~3000K)이 식사 공간에 편안하다고 알려져 있으니, 제품의 색온도 옵션을 확인해 보세요. (일반적인 참고 정보입니다.)\n\n원하시면 식탁 크기(가로·세로), 천장 높이, 원하는 인테리어 스타일(모던, 내추럴, 클래식 등)과 예산을 알려주세요. 그에 맞춰 더 좁혀서 추천해 드릴게요.",
+  "gemini": "식탁 펜던트 조명은 단순히 빛을 밝히는 것을 넘어 다이닝 공간의 전체적인 분위기를 결정짓는 핵심 인테리어 요소입니다. 집안의 인테리어 스타일과 식탁 크기에 맞춰 선택할 수 있도록 **요즘 가장 인기 있는 디자인 스타일별 추천 제품**을 소개해 드립니다.\n\n---\n\n### 1. 미니멀 & 모던 스타일 (어떤 공간에나 잘 어울리는 베스트셀러)\n* **구비(GUBI) - 세미 펜던트 (Semi Pendant):**\n  * **특징:** 곡선형의 깔끔한 금속 갓 디자인으로, 북유럽 감성과 모던함을 동시에 줍니다. 빛을 아래로 집중시켜주어 식탁 위의 음식과 테이블이 더욱 돋보입니다.\n  * **추천 공간:** 미니멀리즘 인테리어, 2~4인용 모던한 식탁.\n* **아고(Ago) - 보이저 리니어 펜던트 (Voyage Linear Pendant):**\n  * **특징:** 길쭉한 일자(Linear) 형태의 디자인으로, 최근 6인용 이상 직사각형 식탁이나 대면형 아일랜드 식탁에 가장 많이 쓰이는 트렌디한 형태입니다. \n  * **추천 공간:** 6인용 이상 긴 식탁, 세련된 아일랜드 식탁.\n\n### 2. 따뜻하고 내추럴한 감성 스타일 (우드 & 패브릭 & 유니크)\n* **허먼밀러(Herman Miller) - 버블 램프 (Saucer Bubble Pendant):**\n  * **특징:** 은은한 실크 같은 패브릭 질감 사이로 퍼져 나오는 빛이 공간을 매우 아늑하고 부드럽게 만들어 줍니다. 공간에 예술적인 오브제 효과를 더할 수 있습니다.\n  * **추천 공간:** 우드톤 인테리어, 내추럴·미드센추리 모던 스타일 다이닝룸.\n* **세라믹 / 유리 글로브 펜던트 (국내외 제작 브랜드):**\n  * **특징:** 투명하거나 은은한 불투명 유리(문스톤 형태 등), 혹은 핸드메이드 도자기(세라믹) 갓을 활용한 제품들입니다. 불을 켰을 때 잔잔한 전구색 빛이 퍼져 카페 같은 홈카페 분위기를 연출하기 좋습니다.\n\n### 3. 유니크 & 포인트 스타일 (공간의 확실한 인테리어 소품)\n* **플로스(Flos) - 프리스비 (Frisbi):**\n  * **특징:** UFO를 연상시키는 독특한 원판 형태의 펜던트입니다. 공간을 답답하게 가리지 않으면서도 감각적인 디자인으로 디자이너스 가구들과 찰떡궁합을 자랑합니다.\n* **마르셋(Marset) - 진저(Ginger) 펜던트:**\n  * **특징:** 우드 프레스 소재를 사용하여 따뜻한 질감과 슬림한 실루엣이 매력적인 제품입니다. 고급스러운 레스토랑이나 호텔 식탁 같은 분위기를 낼 수 있습니다.\n\n---\n\n### 💡 식탁 조명 선택 및 설치 꿀팁\n\n1. **식탁과의 간격 (높이):** \n   * 일반적으로 **식탁 상판 위에서 조명 하단까지 약 60cm ~ 70cm 정도**의 거리를 두는 것이 음식이 가장 맛있어 보이고, 앉았을 때 시야를 방해하지 않는 최적의 높이입니다.\n2. **전구 색상 (색온도):**\n   * 음식과 사람이 가장 예뻐 보이고 아늑한 분위기를 원하신다면 **‘전구색(2700K~3000K, 노란빛)’*",
+  "chatgpt": "식탁 크기나 인테리어를 아직 몰라서, **무난한 디자인·가격·분위기별로** 골라봤어요.\n\n- **가성비 깔끔한 스타일 — IKEA TRETTIOEN, 38cm / 39,900원**  \n  심플한 금속 갓이라 모던한 집에 잘 어울려요. 현재 검색되는 색상은 블루라, 색이 포인트가 되어도 괜찮을 때 추천해요. 전구는 별도예요. ([ikea.com](https://www.ikea.com/kr/ko/p/trettioen-pendant-lamp-blue-70564369/?utm_source=openai))\n\n- **따뜻하고 차분한 분위기 — IKEA 나르콜브, 라탄 56cm / 79,900원**  \n  라탄 갓의 그림자와 질감이 살아나서 우드·내추럴 인테리어에 잘 맞아요. ([ikea.com](https://www.ikea.com/kr/ko/p/narrkolv-pendant-lamp-rattan-50595866/?utm_source=openai))\n\n- **유리 소재로 깔끔한 포인트 — IKEA 무데르베르크 / 99,900원**  \n  오팔 화이트 유리와 황동색 디테일 조합이라 클래식하거나 부드러운 분위기에 좋아요. 전구는 별도예요. ([ikea.com](https://www.ikea.com/kr/ko/p/mudderverk-pendant-lamp-brass-opal-white-glass-70577705/?utm_source=openai))\n\n- **긴 식탁에 여러 빛이 필요할 때 — IKEA 회그빈드 3등 / 149,000원**  \n  스모크 유리 3개가 이어진 형태라 직사각형 식탁에 잘 어울리고, 분위기 조명과 식탁 비춤을 함께 고려하기 좋아요. ([ikea.com](https://www.ikea.com/kr/ko/p/hoegvind-pendant-lamp-with-3-lamps-nickel-plated-grey-glass-70499265/?utm_source=openai))\n\n**하나만 고르라면:** 우드·베이지톤 공간엔 **나르콜브**, 깔끔하고 오래 쓸 디자인을 원하면 **무데르베르크**를 먼저 볼 것 같아요. 식탁등은 보통 식탁 중앙에 맞추고, 갓 아래가 상판에서 약 **70~90cm** 정도 떨어지게 설치하는 방식이 자주 안내돼요. ([total-mac.com](https://www.total-mac.com/blog/dining-pendant-light-size-height-count/?utm_source=openai))\n\n식탁 **가로 길이**, 원하는 **예산**, 집 분위기(모던·우드·미니멀 등)를 알려주시면 크기까지 맞춰서 2~3개로 좁혀드릴게요.",
+  "google_aio": "식탁 펜던트 조명은 식탁 길이와 인테리어 톤에 따라 고르는 게 가장 무난한데, 처음 고르신다면 [강조 표시 시작] 라인형 LED 펜던트나 갓(쉐이드) 1~2등 타입부터 보시는 걸 추천 [강조 표시 끝] 해요. 직사각형 4~6인용 식탁이라면 빛이 고르게 퍼지는 일자·라인형이 실용적이고, 원형이나 카페 무드를 원하시면 갓 형태나 다등 구성이 잘 어울립니다.\n\n## 추천 모델 유형별 픽\n\n- 파파 코르셋 2등 팬던트조명: 가성비 중심으로 2등 구성을 찾는 분께 무난한 선택으로, 리뷰·순위 콘텐츠에서 19,860원대 화이트 옵션이 자주 언급됩니다.\n\n- 라인펜던트 LED 팬던트조명: 군더더기 없는 직선 디자인으로 식탁 위를 넓게 비추기 좋고, 소개 영상 기준 72,810원 대 화이트 제품이 거론됩니다.\n\n- 런던라이팅 오스람칩 LED 뫼비우스 600 인테리어 펜던트 조명: 곡선형 포인트 조명을 원할 때 후보가 되며, 리뷰 기준 69,000원 대 국내 제작 옵션으로 소개됩니다.\n\n- 루이스 PH4/3 펜던트 식탁등: 클래식한 갓 실루엣을 선호할 때 많이 비교되는 스타일로, 소개 영상에서는 38,000원대 LED 램프 포함 구성이 언급됩니다.\n\n## 고르기 전 체크할 점\n\n- 색온도: 음식 색감이 자연스럽게 보이려면 주백색(약 4000K)이나 3색 변환 램프 구성을 확인하는 편이 좋습니다.\n\n- 소켓·교체성 : 벌브 교체형(예: E26 계열)은 추후 전구만 바꿔 분위기를 조절하기 쉽고, 일체형 LED는 슬림한 대신 수명·AS 조건을 먼저 봐야 합니다.\n\n- 설치 방식: 기존 천장 직부/인출 자리인지, 레일형인지에 따라 호환 부속이 달라집니다. (가격과 재고는 판매처·프로모션에 따라 변동될 수 있습니다.)\n\n식탁에 딱 맞는 조명을 좁히려면 식탁 크기·모양 (원형, 4인용·6인용 등), 원하는 예산대, 천장 배선 형태 (기존 직부 또는 레일)를 알려주세요.",
+  "naver_aitab": "따뜻한 분위기에는 **누노즈 스탠다드 페이퍼 한지 조명**, 둥근 디자인에는 **소서 버블램프**, 긴 식탁에는 **뭉클 리니어 원목 조명**을 추천해요. 설치 높이는 식탁과 조명 크기에 맞춰 조절하고, 눈부심이 적은 제품을 고르면 식사할 때 편안합니다. [1, 2, 3]\n\n### 한지 및 원목 소재 감성 조명\n\n#### 누노즈 스탠다드 페이퍼 한지 조명\n- [누노즈 스탠다드 페이퍼 한지 조명 식탁등 펜던트조명 아카리 카페 거실등 전등갓 빈티지 원형 30cm nunoz](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=10674370655&tr=aitab)\n\n지름 30cm의 원형 한지 조명으로, **밝기 조절과 리모컨**을 지원해요. 식탁뿐 아니라 거실이나 카페 분위기를 내고 싶을 때도 어울립니다. [1]\n\n#### 소서 버블램프 한지 조명\n- [소서 1등 식탁 펜던트 조명 버블램프 한지 한옥 인테리어 조지넬슨](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7569120571&tr=aitab)\n\n**눈부심 방지** 기능이 있는 한지 조명이에요. 높이 조절이 가능해 식탁 높이에 맞춰 달고 싶을 때 살펴볼 만합니다. [2]\n\n### 원목 및 모던 디자인 조명\n\n#### 뭉클 리니어 원목 펜던트 조명\n- [식탁조명 리니어 원목 펜던트 조명 우드 LED 식탁등 뭉클](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4721021535&tr=aitab)\n\n**긴 원목 형태**라 직사각형 식탁에 잘 어울려요. 높이 조절이 가능하고, 빛이 깜빡이는 현상을 줄이는 플리커 프리 기능도 지원합니다. [3]\n\n#### 뫼비우스 LED 펜던트 조명\n- [식탁조명 펜던트 조명 LED 뫼비우스 주방 식탁등 골드](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=4930769005&tr=aitab)\n\n**골드 색상**으로 포인트를 주고 싶을 때 어울려요. 높이뿐 아니라 조명 각도도 조절할 수 있어, 식탁 위를 비추는 방향을 맞추기 좋습니다. [4]\n\n#### 클라우스 LED 펜던트 조명\n- [식탁조명 식탁등 조명 주방 교체 클라우스 LED 펜던트 36W 화이트](https://product.shopping.naver.com/inflow/outlink/ai-tab?p=7654037110&tr=aitab)\n\n**흰색 원형 디자인**으로 깔끔한 주방에 잘 어울려요. 높이 조절과 무드 조명 기능이 있어, 식사할 때와 휴식할 때 분위기를 바꿔보고 싶을 때 살펴볼 만합니다. [5]\n\n### 식탁 조명 설치 높이 및 선택 팁\n\n식탁 위에 달 때는 **앉았을 때 시야를 가리지 않는 높이**가 중요해요. 소서 버블램프처럼 높이 조절이 가능한 제품은 식탁 높이에 맞춰 달아보고, 뭉클 리니어처럼 긴 제품은 식탁의 긴 방향을 따라 배치하면 균형이 잘 맞습니",
+  "naver_briefing": "식탁 펜던트 조명은 공간의 분위기를 바꾸는 인테리어 요소로, 디자인, 소재, 빛의 연출 방식에 따라 다양한 추천 제품들이 있습니다.\n\n### 식탁 펜던트 조명 추천 유형 비교[1] [2]\n\n| 조명 유형 | 주요 특징 | 추천 스타일 |\n|---|---|---|\n| 플랫포인트 카토 펜던트 | 과하지 않은 형태, 견고한 스틸 소재, 은은한 포인트 색감 | 모던하고 차분한 인테리어 |\n| 일광전구 밸리30 | 부드러운 곡선과 유광 마감, 따뜻한 베이지 색감 | 화이트/우드 중심의 아늑한 주방 |\n| PAPERSTAR 펜던트등 | 흰색 종이 별 모양 갓, 빛이 구멍을 통해 퍼지는 장식적 특징 | 가볍고 포인트를 주는 공간 |\n| HARONA 펜던트등 | 라탄 엮음 소재의 종 모양 갓, 자연스러운 질감과 따뜻한 빛 | 내추럴하고 편안한 분위기 연출 |\n\n### 조명 선택 시 고려 사항\n\n*   설치 높이는 식탁 상판에서 등갓 맨 아랫부분까지 60 \\~ 75cm 사이가 안정적이며, 조명 크기는 식탁 짧은 폭의 절반 크기(지름 35 \\~ 45cm 내외)부터 고려하는 것이 좋습니다.[6]\n*   빛의 색온도는 저녁 식사나 다과 중심이라면 3000K의 따뜻한 전구색을 추천하며, 눈부심을 막기 위해 확산 커버가 있는 제품이 편안합니다.[6]\n*   조명은 식사 시 필요한 빛 제공 외에도 공간의 중심을 잡아주는 포인트 역할을 하므로, 식탁의 길이, 천장 높이, 전체적인 분위기를 종합적으로 고려해야 합니다.[8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "mucher81.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "vittz.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "shopping.google.com",
+    "type": "commerce",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "blog.stayformspace.store",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 7
+   },
+   {
+    "domain": "dpg.danawa.com",
+    "type": "commerce",
+    "count": 2
+   },
+   {
+    "domain": "ikea.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "product.shopping.naver.com",
+    "type": "commerce",
+    "count": 8
+   }
+  ],
+  "claude": [
+   {
+    "domain": "news.jkn.co.kr",
+    "type": "news",
+    "count": 6
+   },
+   {
+    "domain": "hometex.co.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "tilnote.io",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.stayformspace.store",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "mucher81.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "ikea.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "store.ohou.se",
+    "type": "commerce",
+    "count": 4
+   },
+   {
+    "domain": "vittz.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

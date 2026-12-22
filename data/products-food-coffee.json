@@ -599,6 +599,876 @@
     26,
     20
    ]
+  },
+  {
+   "id": "8b78409c-2fa6-4741-b568-8e335b99948b",
+   "slug": "콜롬비아",
+   "name": "콜롬비아",
+   "rank": 21,
+   "previousRank": 15,
+   "score": 25.1124,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.2421,
+    32.8903,
+    33.5673,
+    25.1124
+   ],
+   "rankTrend": [
+    18,
+    14,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "d27bd428-334c-4d40-87cb-c22df97a8647",
+   "slug": "빽다방",
+   "name": "빽다방",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 24.9882,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1064,
+    19.6848,
+    25.7927,
+    24.9882
+   ],
+   "rankTrend": [
+    24,
+    31,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "9aacf5b5-3deb-4a51-8500-67fd7cf81198",
+   "slug": "멜로치오",
+   "name": "멜로치오",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 23.9642,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0236,
+    23.8723,
+    21.735,
+    23.9642
+   ],
+   "rankTrend": [
+    25,
+    21,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "b85d203b-ebcd-4a70-8b71-5ea560fbe4b3",
+   "slug": "빈브라더스",
+   "name": "빈브라더스",
+   "rank": 24,
+   "previousRank": 40,
+   "score": 23.0325,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.18,
+    20.0823,
+    16.6979,
+    23.0325
+   ],
+   "rankTrend": [
+    42,
+    29,
+    40,
+    24
+   ]
+  },
+  {
+   "id": "c68e3b6c-bcb5-4497-b075-42d83e93ce94",
+   "slug": "브라질-산토스",
+   "name": "브라질 산토스",
+   "rank": 25,
+   "previousRank": 45,
+   "score": 22.3425,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.4435,
+    17.429,
+    15.8409,
+    22.3425
+   ],
+   "rankTrend": [
+    43,
+    38,
+    45,
+    25
+   ]
+  },
+  {
+   "id": "025a2ae6-b65b-43ae-bad3-6392c27ff91f",
+   "slug": "바리스타룰스-에스프레소라떼",
+   "name": "바리스타룰스 에스프레소라떼",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 22.0554,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.6418,
+    14.4811,
+    20.7311,
+    22.0554
+   ],
+   "rankTrend": [
+    38,
+    49,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "3df1ef5c-1ed0-4b81-a902-40be486db65d",
+   "slug": "카누-마일드-로스트-아메리카노",
+   "name": "카누 마일드 로스트 아메리카노",
+   "rank": 27,
+   "previousRank": 16,
+   "score": 21.6283,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.9772,
+    25.6361,
+    33.5272,
+    21.6283
+   ],
+   "rankTrend": [
+    14,
+    18,
+    16,
+    27
+   ]
+  },
+  {
+   "id": "4068f796-e42e-40c2-9688-e3ab1029a4ac",
+   "slug": "스타벅스-카페라떼-컵커피",
+   "name": "스타벅스 카페라떼 컵커피",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 21.6055,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2415,
+    14.9823,
+    25.144,
+    21.6055
+   ],
+   "rankTrend": [
+    35,
+    46,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "6fe1675e-c97a-484c-a855-d18c9e92451a",
+   "slug": "프릳츠-올드독",
+   "name": "프릳츠 올드독",
+   "rank": 29,
+   "previousRank": 21,
+   "score": 21.476,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4332,
+    20.5505,
+    26.2799,
+    21.476
+   ],
+   "rankTrend": [
+    17,
+    27,
+    21,
+    29
+   ]
+  },
+  {
+   "id": "aea990cc-925e-4487-9432-e417d3f30929",
+   "slug": "스타벅스-더블샷-돌체",
+   "name": "스타벅스 더블샷 돌체",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 21.1363,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7648,
+    23.4524,
+    19.0171,
+    21.1363
+   ],
+   "rankTrend": [
+    19,
+    22,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "2684fe74-0fa3-44ff-bd3c-f6df45414087",
+   "slug": "바리스타룰스-플란넬드립-라떼",
+   "name": "바리스타룰스 플란넬드립 라떼",
+   "rank": 31,
+   "previousRank": 28,
+   "score": 21.0351,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8401,
+    15.3844,
+    21.1138,
+    21.0351
+   ],
+   "rankTrend": [
+    52,
+    45,
+    28,
+    31
+   ]
+  },
+  {
+   "id": "a2a0d0de-929a-47fd-ab28-6d0215455322",
+   "slug": "맥심-화이트골드",
+   "name": "맥심 화이트골드",
+   "rank": 32,
+   "previousRank": 24,
+   "score": 20.9587,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.2262,
+    12.5002,
+    22.4372,
+    20.9587
+   ],
+   "rankTrend": [
+    49,
+    54,
+    24,
+    32
+   ]
+  },
+  {
+   "id": "12704da8-8b52-4595-9d10-1432681f8ff2",
+   "slug": "미스티브루",
+   "name": "미스티브루",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 20.3392,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.3558,
+    19.0087,
+    19.0087,
+    20.3392
+   ],
+   "rankTrend": [
+    39,
+    35,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "c4f07754-fd72-47b7-aa59-a4ba91395d1c",
+   "slug": "gs25-카페25",
+   "name": "GS25(카페25)",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 19.7055,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2459,
+    21.5977,
+    18.3751,
+    19.7055
+   ],
+   "rankTrend": [
+    22,
+    25,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "3a72f349-e2a4-4208-bb39-d7998a98eebf",
+   "slug": "로카에스프레소",
+   "name": "로카에스프레소",
+   "rank": 35,
+   "previousRank": 27,
+   "score": 19.2854,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3042,
+    21.1427,
+    21.1427,
+    19.2854
+   ],
+   "rankTrend": [
+    32,
+    26,
+    27,
+    35
+   ]
+  },
+  {
+   "id": "137d399b-fc4d-404c-88b2-98efb8e4e464",
+   "slug": "cu-get커피",
+   "name": "CU get커피",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 19.2554,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3563,
+    19.262,
+    18.7286,
+    19.2554
+   ],
+   "rankTrend": [
+    31,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "07d10e55-3ed2-47cc-b2c5-be838e50d2db",
+   "slug": "onyx-coffee-lab-2",
+   "name": "Onyx Coffee Lab",
+   "rank": 37,
+   "previousRank": 30,
+   "score": 18.5615,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.3012,
+    22.2714,
+    20.7371,
+    18.5615
+   ],
+   "rankTrend": [
+    40,
+    24,
+    30,
+    37
+   ]
+  },
+  {
+   "id": "f6c66715-2702-48cc-9692-4f69d9a7ba9a",
+   "slug": "프렌치카페-로스터리-돌체-연유-라떼",
+   "name": "프렌치카페 로스터리 돌체 연유 라떼",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 17.7575,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2777,
+    15.7818,
+    18.1774,
+    17.7575
+   ],
+   "rankTrend": [
+    62,
+    44,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "9ff63e78-3b2f-482a-bb27-38d8311f530a",
+   "slug": "커피리브레",
+   "name": "커피리브레",
+   "rank": 39,
+   "previousRank": 54,
+   "score": 17.6449,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8326,
+    17.4604,
+    12.2161,
+    17.6449
+   ],
+   "rankTrend": [
+    29,
+    36,
+    54,
+    39
+   ]
+  },
+  {
+   "id": "26a89909-1582-4815-8dad-ad175fc33eae",
+   "slug": "스타벅스-스틱커피-다크-로스트",
+   "name": "스타벅스 스틱커피 (다크 로스트)",
+   "rank": 40,
+   "previousRank": 39,
+   "score": 16.7123,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7399,
+    10.7027,
+    16.7673,
+    16.7123
+   ],
+   "rankTrend": [
+    59,
+    67,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "92474fca-8d0c-474b-beef-73e018069ea3",
+   "slug": "테루파",
+   "name": "테루파",
+   "rank": 41,
+   "previousRank": 44,
+   "score": 16.6246,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6979,
+    16.0977,
+    16.0977,
+    16.6246
+   ],
+   "rankTrend": [
+    47,
+    42,
+    44,
+    41
+   ]
+  },
+  {
+   "id": "8f01d443-d2de-448b-b12b-18eca90c1140",
+   "slug": "콜롬비아-수프리모",
+   "name": "콜롬비아 수프리모",
+   "rank": 42,
+   "previousRank": 61,
+   "score": 16.5437,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7398,
+    17.0363,
+    11.657,
+    16.5437
+   ],
+   "rankTrend": [
+    34,
+    39,
+    61,
+    42
+   ]
+  },
+  {
+   "id": "6fa62ffb-6c71-4c50-8fd2-5e8067ef3445",
+   "slug": "커피타운-딥브라운-모카",
+   "name": "커피타운 딥브라운 모카",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 16.3556,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.937,
+    17.4547,
+    16.3556,
+    16.3556
+   ],
+   "rankTrend": [
+    37,
+    37,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "4aebf2a7-5f31-4a9d-926c-59d3284bf226",
+   "slug": "인도네시아-만델링",
+   "name": "인도네시아 만델링",
+   "rank": 44,
+   "previousRank": 60,
+   "score": 15.0408,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5228,
+    14.7268,
+    11.7216,
+    15.0408
+   ],
+   "rankTrend": [
+    84,
+    47,
+    60,
+    44
+   ]
+  },
+  {
+   "id": "131f811a-6b14-4bf1-aba6-d70e72bf3e11",
+   "slug": "빙그레-광화문라떼",
+   "name": "빙그레 광화문라떼",
+   "rank": 45,
+   "previousRank": 46,
+   "score": 14.3047,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4581,
+    13.9127,
+    14.4221,
+    14.3047
+   ],
+   "rankTrend": [
+    56,
+    51,
+    46,
+    45
+   ]
+  },
+  {
+   "id": "96f4c534-4eb9-4c82-b5ec-257d71d6e4c9",
+   "slug": "la-colombe",
+   "name": "La Colombe",
+   "rank": 46,
+   "previousRank": 72,
+   "score": 14.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7161,
+    9.5,
+    9.5,
+    14.25
+   ],
+   "rankTrend": [
+    65,
+    75,
+    72,
+    46
+   ]
+  },
+  {
+   "id": "598ecb79-401a-49c1-b36f-7db202280a23",
+   "slug": "모모스커피-스페셜티-아메리카노-스틱",
+   "name": "모모스커피 스페셜티 아메리카노 스틱",
+   "rank": 47,
+   "previousRank": 58,
+   "score": 14.0692,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    5.7292,
+    10.5944,
+    11.7423,
+    14.0692
+   ],
+   "rankTrend": [
+    125,
+    70,
+    58,
+    47
+   ]
+  },
+  {
+   "id": "d2b09e78-7d9d-4fff-8d64-d0c1809a5e29",
+   "slug": "서울우유-강릉커피-아인슈페너",
+   "name": "서울우유 강릉커피 아인슈페너",
+   "rank": 48,
+   "previousRank": 48,
+   "score": 14.0419,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.1509,
+    14.0179,
+    13.8425,
+    14.0419
+   ],
+   "rankTrend": [
+    36,
+    50,
+    48,
+    48
+   ]
+  },
+  {
+   "id": "773e4da1-a9ca-44ff-8d41-8abd9d144f69",
+   "slug": "이디야-비니스트-오리지널-아메리카노",
+   "name": "이디야 비니스트 오리지널 아메리카노",
+   "rank": 49,
+   "previousRank": 32,
+   "score": 13.7253,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7459,
+    23.2277,
+    19.0539,
+    13.7253
+   ],
+   "rankTrend": [
+    26,
+    23,
+    32,
+    49
+   ]
+  },
+  {
+   "id": "7db2b014-e307-43f7-8f9c-326871a7ef06",
+   "slug": "맥심-모카골드",
+   "name": "맥심 모카골드",
+   "rank": 50,
+   "previousRank": 47,
+   "score": 13.5153,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    20.4493,
+    16.3034,
+    14.3304,
+    13.5153
+   ],
+   "rankTrend": [
+    28,
+    41,
+    47,
+    50
+   ]
   }
  ],
  "responses": {

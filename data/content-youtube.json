@@ -599,6 +599,876 @@
     23,
     20
    ]
+  },
+  {
+   "id": "cb1d12db-cd51-4463-b468-ee96a3d16f9a",
+   "slug": "설기양-sulgi-youtube-channel",
+   "name": "설기양 (SULGI) YouTube channel",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 38.6038,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.2099,
+    50.0952,
+    40.4917,
+    38.6038
+   ],
+   "rankTrend": [
+    9,
+    11,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "349c4c53-15f2-4bdb-94b7-052b5da380bb",
+   "slug": "주연-zuyoni",
+   "name": "주연 ZUYONI",
+   "rank": 22,
+   "previousRank": 33,
+   "score": 37.7469,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    29.1081,
+    30.9101,
+    28.2809,
+    37.7469
+   ],
+   "rankTrend": [
+    31,
+    29,
+    33,
+    22
+   ]
+  },
+  {
+   "id": "c0efac60-1791-405f-8a4a-bb8979c01028",
+   "slug": "강형욱의-보듬tv",
+   "name": "강형욱의 보듬TV",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 37.2776,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    32.6566,
+    36.5376,
+    38.5928,
+    37.2776
+   ],
+   "rankTrend": [
+    25,
+    25,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "c1eb8e39-def0-467a-a3ef-b9d7f7da4207",
+   "slug": "안녕하세요원이입니다잘부탁드립니다",
+   "name": "안녕하세요원이입니다잘부탁드립니다",
+   "rank": 24,
+   "previousRank": 43,
+   "score": 36.75,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7876,
+    10.6349,
+    20.584,
+    36.75
+   ],
+   "rankTrend": [
+    281,
+    84,
+    43,
+    24
+   ]
+  },
+  {
+   "id": "1781a9d4-0467-4834-b4a5-07d474310a60",
+   "slug": "hongyu-asmr",
+   "name": "Hongyu ASMR",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 36.7166,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.2945,
+    32.9542,
+    33.6434,
+    36.7166
+   ],
+   "rankTrend": [
+    32,
+    27,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "23b1f9d7-aed7-48b2-8c34-4e5c7855b3b3",
+   "slug": "pororo",
+   "name": "Pororo",
+   "rank": 26,
+   "previousRank": 8,
+   "score": 36.327,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    55.663,
+    55.1484,
+    53.173,
+    36.327
+   ],
+   "rankTrend": [
+    6,
+    6,
+    8,
+    26
+   ]
+  },
+  {
+   "id": "880dec81-ff61-44f1-b393-d8c29219d01f",
+   "slug": "sbs-tv동물농장x애니멀봐",
+   "name": "SBS TV동물농장x애니멀봐",
+   "rank": 27,
+   "previousRank": 22,
+   "score": 34.6781,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    30.905,
+    32.8366,
+    37.921,
+    34.6781
+   ],
+   "rankTrend": [
+    28,
+    28,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "ec6ad6cc-1348-4e54-8478-55a27edbd832",
+   "slug": "달빛뮤즈",
+   "name": "달빛뮤즈",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 34.1751,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.9718,
+    36.7026,
+    30.9038,
+    34.1751
+   ],
+   "rankTrend": [
+    24,
+    23,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "f2e64d9a-d2f7-460e-a729-81215731ae93",
+   "slug": "너덜트",
+   "name": "너덜트",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 34.086,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.523,
+    34.2641,
+    30.4522,
+    34.086
+   ],
+   "rankTrend": [
+    22,
+    26,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "decbe2d0-b60d-438c-b789-b6ba9f3e9245",
+   "slug": "드림텔러",
+   "name": "드림텔러",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 32.5971,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.0722,
+    30.1687,
+    33.2966,
+    32.5971
+   ],
+   "rankTrend": [
+    38,
+    30,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "bf39a1da-46ed-4a68-9b61-42aef764371d",
+   "slug": "milkybokitan",
+   "name": "MilkyBokiTan",
+   "rank": 31,
+   "previousRank": 28,
+   "score": 30.5649,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.6069,
+    27.407,
+    31.0107,
+    30.5649
+   ],
+   "rankTrend": [
+    29,
+    31,
+    28,
+    31
+   ]
+  },
+  {
+   "id": "aa249a03-634c-4ea4-97c0-d9cd360b9082",
+   "slug": "잇섭",
+   "name": "잇섭",
+   "rank": 32,
+   "previousRank": 25,
+   "score": 30.1252,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0837,
+    26.0448,
+    34.5448,
+    30.1252
+   ],
+   "rankTrend": [
+    155,
+    35,
+    25,
+    32
+   ]
+  },
+  {
+   "id": "ec358ea4-7415-4111-b56b-d408bd126be1",
+   "slug": "cocomelon-2",
+   "name": "Cocomelon",
+   "rank": 33,
+   "previousRank": 38,
+   "score": 29.2547,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    26.1369,
+    24.9187,
+    22.5362,
+    29.2547
+   ],
+   "rankTrend": [
+    35,
+    36,
+    38,
+    33
+   ]
+  },
+  {
+   "id": "9f0ad37c-5fdf-47e2-9f87-9b5287a9f8cd",
+   "slug": "수리노을-surinoel",
+   "name": "수리노을 SuriNoel",
+   "rank": 34,
+   "previousRank": 31,
+   "score": 28.6915,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.9387,
+    37.3784,
+    29.8833,
+    28.6915
+   ],
+   "rankTrend": [
+    21,
+    21,
+    31,
+    34
+   ]
+  },
+  {
+   "id": "0e4dc644-f580-44a4-b724-b0951c5b5d9b",
+   "slug": "김메주와-고양이들",
+   "name": "김메주와 고양이들",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 28.3719,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5669,
+    23.7676,
+    23.4632,
+    28.3719
+   ],
+   "rankTrend": [
+    44,
+    38,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "da35bc9e-a36b-43b2-93fc-df0bbca57da3",
+   "slug": "김선태-유튜브-채널",
+   "name": "김선태 (유튜브 채널)",
+   "rank": 36,
+   "previousRank": 62,
+   "score": 28.2469,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.5333,
+    14.9881,
+    28.2469
+   ],
+   "rankTrend": [
+    null,
+    136,
+    62,
+    36
+   ]
+  },
+  {
+   "id": "ffdcee73-d2de-47cd-bec0-1df5663ccc86",
+   "slug": "크림히어로즈",
+   "name": "크림히어로즈",
+   "rank": 37,
+   "previousRank": 32,
+   "score": 26.7162,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.5514,
+    26.2376,
+    28.7344,
+    26.7162
+   ],
+   "rankTrend": [
+    34,
+    33,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "1427b1aa-5929-4e65-8b9a-e8653b895108",
+   "slug": "이동진의-파이아키아-유튜브-채널",
+   "name": "이동진의 파이아키아 (유튜브 채널)",
+   "rank": 38,
+   "previousRank": 34,
+   "score": 26.3628,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9794,
+    20.4377,
+    26.3628,
+    26.3628
+   ],
+   "rankTrend": [
+    54,
+    45,
+    34,
+    38
+   ]
+  },
+  {
+   "id": "e0194e35-751b-4021-a4c8-3f60895afc1f",
+   "slug": "백수골방",
+   "name": "백수골방",
+   "rank": 39,
+   "previousRank": 36,
+   "score": 24.0018,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.993,
+    21.4163,
+    24.0018,
+    24.0018
+   ],
+   "rankTrend": [
+    39,
+    44,
+    36,
+    39
+   ]
+  },
+  {
+   "id": "b44c7f45-7c15-40d1-915f-a279b7ca26f1",
+   "slug": "히밥",
+   "name": "히밥",
+   "rank": 40,
+   "previousRank": 35,
+   "score": 23.755,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    15.3305,
+    22.3685,
+    25.6167,
+    23.755
+   ],
+   "rankTrend": [
+    58,
+    41,
+    35,
+    40
+   ]
+  },
+  {
+   "id": "00389513-2223-4b79-9632-ad97c9e6f4d0",
+   "slug": "소녀의행성",
+   "name": "소녀의행성",
+   "rank": 41,
+   "previousRank": 42,
+   "score": 23.2334,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.9676,
+    27.2816,
+    21.504,
+    23.2334
+   ],
+   "rankTrend": [
+    26,
+    32,
+    42,
+    41
+   ]
+  },
+  {
+   "id": "b28286f4-a235-4b3e-b95f-fc72bf16536e",
+   "slug": "빨강도깨비",
+   "name": "빨강도깨비",
+   "rank": 42,
+   "previousRank": 57,
+   "score": 23.1367,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.2555,
+    18.6907,
+    16.598,
+    23.1367
+   ],
+   "rankTrend": [
+    36,
+    52,
+    57,
+    42
+   ]
+  },
+  {
+   "id": "5ab005e9-0e82-4fdf-b429-fe206d02ab05",
+   "slug": "당비-dangbee-eating",
+   "name": "당비 Dangbee EATING",
+   "rank": 43,
+   "previousRank": 40,
+   "score": 22.8489,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0542,
+    21.5876,
+    22.2183,
+    22.8489
+   ],
+   "rankTrend": [
+    43,
+    43,
+    40,
+    43
+   ]
+  },
+  {
+   "id": "e149c4c8-f075-48fb-b9e1-beee40f6d0bd",
+   "slug": "numberblocks-2",
+   "name": "Numberblocks",
+   "rank": 44,
+   "previousRank": 55,
+   "score": 21.6566,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7575,
+    11.9875,
+    16.9811,
+    21.6566
+   ],
+   "rankTrend": [
+    97,
+    76,
+    55,
+    44
+   ]
+  },
+  {
+   "id": "b6e57b37-b1ab-482c-afa7-b1e49c268aa0",
+   "slug": "신비한-건축사전",
+   "name": "신비한 건축사전",
+   "rank": 45,
+   "previousRank": 74,
+   "score": 21.3657,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.3057,
+    12.0027,
+    21.3657
+   ],
+   "rankTrend": [
+    null,
+    159,
+    74,
+    45
+   ]
+  },
+  {
+   "id": "eb2c4ab2-aa4e-4ffe-9369-498cf07ca852",
+   "slug": "슈카월드-유튜브-채널",
+   "name": "슈카월드 (유튜브 채널)",
+   "rank": 46,
+   "previousRank": 50,
+   "score": 21.0153,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.633,
+    19.0681,
+    18.8453,
+    21.0153
+   ],
+   "rankTrend": [
+    49,
+    50,
+    50,
+    46
+   ]
+  },
+  {
+   "id": "27c547f5-5b2c-4420-8b7e-3bd3f74705bf",
+   "slug": "삐맨",
+   "name": "삐맨",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 20.669,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7064,
+    19.4136,
+    19.2624,
+    20.669
+   ],
+   "rankTrend": [
+    48,
+    49,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "de6472a0-7fa1-494f-a5d8-710bbe610f82",
+   "slug": "개과천선-서인영",
+   "name": "개과천선 서인영",
+   "rank": 48,
+   "previousRank": 68,
+   "score": 20.6483,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.7544,
+    13.2014,
+    20.6483
+   ],
+   "rankTrend": [
+    null,
+    147,
+    68,
+    48
+   ]
+  },
+  {
+   "id": "8c2ee2b2-79fa-4a38-be0d-3ad0605d6e86",
+   "slug": "워크맨-웹-예능",
+   "name": "워크맨 (웹 예능)",
+   "rank": 49,
+   "previousRank": 59,
+   "score": 20.4102,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.732,
+    13.0667,
+    15.5626,
+    20.4102
+   ],
+   "rankTrend": [
+    57,
+    68,
+    59,
+    49
+   ]
+  },
+  {
+   "id": "b7e5e230-e8bc-4d56-8c84-cb75e60e964d",
+   "slug": "핑크퐁-pinkfong",
+   "name": "핑크퐁 (PinkFong!)",
+   "rank": 50,
+   "previousRank": 45,
+   "score": 20.0232,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7147,
+    16.0232,
+    20.0232,
+    20.0232
+   ],
+   "rankTrend": [
+    53,
+    56,
+    45,
+    50
+   ]
   }
  ],
  "responses": {

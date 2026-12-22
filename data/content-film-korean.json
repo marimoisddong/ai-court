@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "25ea6220-8b76-4e85-8e43-ed92170cc37c",
+   "slug": "건축학개론",
+   "name": "건축학개론",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 56.0253,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    57.6827,
+    54.4834,
+    55.7558,
+    56.0253
+   ],
+   "rankTrend": [
+    19,
+    23,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "58823541-49c5-46ad-89f7-2bec50b5dd78",
+   "slug": "밀양",
+   "name": "밀양",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 53.4725,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    40.9818,
+    48.2871,
+    52.0423,
+    53.4725
+   ],
+   "rankTrend": [
+    34,
+    30,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "2930bc5e-b6ec-4c96-a9d1-32344147edb1",
+   "slug": "클래식-2003년-한국-영화",
+   "name": "클래식 (2003년 한국 영화)",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 51.238,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    78.9523,
+    73.42,
+    52.8475,
+    51.238
+   ],
+   "rankTrend": [
+    10,
+    12,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "14d3f051-ad3d-4847-848c-08f76bb52b8e",
+   "slug": "봄날은-간다",
+   "name": "봄날은 간다",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 51.0385,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    50.7995,
+    46.9929,
+    46.5158,
+    51.0385
+   ],
+   "rankTrend": [
+    23,
+    31,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "4d5e3301-684c-4722-99b7-59319dc1dfc2",
+   "slug": "베테랑",
+   "name": "베테랑",
+   "rank": 25,
+   "previousRank": 29,
+   "score": 50.4543,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.5744,
+    51.603,
+    47.5072,
+    50.4543
+   ],
+   "rankTrend": [
+    30,
+    26,
+    29,
+    25
+   ]
+  },
+  {
+   "id": "b5173225-f7c4-49ec-a8a7-7d4854f82b85",
+   "slug": "괴물",
+   "name": "괴물",
+   "rank": 26,
+   "previousRank": 21,
+   "score": 47.821,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.2188,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    50.6916,
+    55.5874,
+    55.5844,
+    47.821
+   ],
+   "rankTrend": [
+    24,
+    22,
+    21,
+    26
+   ]
+  },
+  {
+   "id": "61306292-e398-426a-b3d6-fbb6e6276c7a",
+   "slug": "신세계-2013년-영화",
+   "name": "신세계 (2013년 영화)",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 45.6899,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    51.5906,
+    53.9744,
+    49.0259,
+    45.6899
+   ],
+   "rankTrend": [
+    22,
+    24,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "6637d44e-9b3c-41c3-8844-5a3d9f3ccbcc",
+   "slug": "버닝",
+   "name": "버닝",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 45.6314,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.2813,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    49.0066,
+    51.5031,
+    51.8796,
+    45.6314
+   ],
+   "rankTrend": [
+    26,
+    27,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "b9da8405-ba39-4415-82f6-23b2c4ab92d2",
+   "slug": "서울의-봄",
+   "name": "서울의 봄",
+   "rank": 29,
+   "previousRank": 28,
+   "score": 44.4151,
+   "mentionRate": 0.1094,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    43.9642,
+    49.3939,
+    48.7265,
+    44.4151
+   ],
+   "rankTrend": [
+    31,
+    29,
+    28,
+    29
+   ]
+  },
+  {
+   "id": "50fc243d-6460-4e31-b2a7-74ce170786e0",
+   "slug": "도둑들",
+   "name": "도둑들",
+   "rank": 30,
+   "previousRank": 26,
+   "score": 42.9412,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.6486,
+    53.2695,
+    49.6353,
+    42.9412
+   ],
+   "rankTrend": [
+    25,
+    25,
+    26,
+    30
+   ]
+  },
+  {
+   "id": "7135b7ec-1729-43e3-9a37-73c1b27723c6",
+   "slug": "슬픈-열대-박해수-주연-영화",
+   "name": "슬픈 열대 (박해수 주연 영화)",
+   "rank": 31,
+   "previousRank": 43,
+   "score": 41.8267,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    23.5785,
+    31.177,
+    32.7708,
+    41.8267
+   ],
+   "rankTrend": [
+    59,
+    50,
+    43,
+    31
+   ]
+  },
+  {
+   "id": "a9a21169-3b80-49d9-9608-5a4c0303f125",
+   "slug": "아가씨",
+   "name": "아가씨",
+   "rank": 32,
+   "previousRank": 37,
+   "score": 40.3856,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.1875,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    32.184,
+    33.9711,
+    37.8459,
+    40.3856
+   ],
+   "rankTrend": [
+    45,
+    46,
+    37,
+    32
+   ]
+  },
+  {
+   "id": "aaa306ef-23ad-44b5-9889-cd1dd71cc7a5",
+   "slug": "리틀-포레스트",
+   "name": "리틀 포레스트",
+   "rank": 33,
+   "previousRank": 31,
+   "score": 38.6508,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.6865,
+    45.3943,
+    43.9481,
+    38.6508
+   ],
+   "rankTrend": [
+    33,
+    33,
+    31,
+    33
+   ]
+  },
+  {
+   "id": "12902ac2-8fcb-4cf1-912e-e2bd42cc5be1",
+   "slug": "내-머리-속의-지우개",
+   "name": "내 머리 속의 지우개",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 38.1034,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.0591,
+    36.2531,
+    38.7606,
+    38.1034
+   ],
+   "rankTrend": [
+    39,
+    38,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "8eb92008-3076-40b2-9cf9-ee76a8b634f2",
+   "slug": "기담",
+   "name": "기담",
+   "rank": 35,
+   "previousRank": 34,
+   "score": 37.6677,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.0256,
+    35.8555,
+    40.339,
+    37.6677
+   ],
+   "rankTrend": [
+    62,
+    40,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "abba9897-870c-4af4-aad5-df3a95e892f7",
+   "slug": "왕의-남자",
+   "name": "왕의 남자",
+   "rank": 36,
+   "previousRank": 32,
+   "score": 36.9783,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.8349,
+    50.215,
+    43.5072,
+    36.9783
+   ],
+   "rankTrend": [
+    27,
+    28,
+    32,
+    36
+   ]
+  },
+  {
+   "id": "c569759a-06f3-40ef-8650-701149708796",
+   "slug": "알포인트",
+   "name": "알포인트",
+   "rank": 37,
+   "previousRank": 36,
+   "score": 36.2429,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.7844,
+    38.3899,
+    38.0778,
+    36.2429
+   ],
+   "rankTrend": [
+    40,
+    36,
+    36,
+    37
+   ]
+  },
+  {
+   "id": "e14dd3e8-5fb9-44ce-9687-c6cba0b5a686",
+   "slug": "끝까지-간다-2014년-영화",
+   "name": "끝까지 간다 (2014년 영화)",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 34.8842,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    29.0756,
+    35.4024,
+    36.0444,
+    34.8842
+   ],
+   "rankTrend": [
+    49,
+    41,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "2bd42eb0-08ef-4745-87c2-c274dd286798",
+   "slug": "가능한-사랑",
+   "name": "가능한 사랑",
+   "rank": 39,
+   "previousRank": 56,
+   "score": 34.5315,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    23.4526,
+    25.5227,
+    24.8305,
+    34.5315
+   ],
+   "rankTrend": [
+    60,
+    57,
+    56,
+    39
+   ]
+  },
+  {
+   "id": "cba04786-2dbb-41d9-b80f-6c0dc32411c5",
+   "slug": "신과함께-인과-연",
+   "name": "신과함께-인과 연",
+   "rank": 40,
+   "previousRank": 38,
+   "score": 34.2708,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    33.0405,
+    38.372,
+    36.4127,
+    34.2708
+   ],
+   "rankTrend": [
+    41,
+    37,
+    38,
+    40
+   ]
+  },
+  {
+   "id": "80ea30e2-0cec-4327-8cbb-4008f5ee7cc6",
+   "slug": "태극기-휘날리며",
+   "name": "태극기 휘날리며",
+   "rank": 41,
+   "previousRank": 33,
+   "score": 32.5807,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    43.583,
+    46.0677,
+    41.3088,
+    32.5807
+   ],
+   "rankTrend": [
+    32,
+    32,
+    33,
+    41
+   ]
+  },
+  {
+   "id": "5486f82c-8f75-42ed-b5c7-989372ee7431",
+   "slug": "시",
+   "name": "시",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 32.0551,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    39.9373,
+    35.9735,
+    34.5384,
+    32.0551
+   ],
+   "rankTrend": [
+    35,
+    39,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "da467ec3-f81b-4fc9-b335-75b72286de47",
+   "slug": "암살",
+   "name": "암살",
+   "rank": 43,
+   "previousRank": 40,
+   "score": 31.7057,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.3075,
+    40.5343,
+    34.8004,
+    31.7057
+   ],
+   "rankTrend": [
+    36,
+    35,
+    40,
+    43
+   ]
+  },
+  {
+   "id": "5c1d9a86-c7f8-4383-b6ec-bcf926b63752",
+   "slug": "범죄도시2",
+   "name": "범죄도시2",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 31.5315,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.1035,
+    34.765,
+    32.3837,
+    31.5315
+   ],
+   "rankTrend": [
+    46,
+    43,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "23ddb8d8-4299-4a23-9229-d2ff3216a445",
+   "slug": "악마를-보았다",
+   "name": "악마를 보았다",
+   "rank": 45,
+   "previousRank": 52,
+   "score": 30.4305,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.81,
+    27.9604,
+    27.0297,
+    30.4305
+   ],
+   "rankTrend": [
+    48,
+    52,
+    52,
+    45
+   ]
+  },
+  {
+   "id": "91afc064-34f5-433b-9276-8a69932cbdf4",
+   "slug": "광해-왕이-된-남자",
+   "name": "광해, 왕이 된 남자",
+   "rank": 46,
+   "previousRank": 42,
+   "score": 29.7522,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.947,
+    34.2951,
+    33.059,
+    29.7522
+   ],
+   "rankTrend": [
+    43,
+    45,
+    42,
+    46
+   ]
+  },
+  {
+   "id": "c365fafc-6109-4362-98cc-e431aacd0202",
+   "slug": "변호인",
+   "name": "변호인",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 29.6412,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.9124,
+    32.0163,
+    30.7254,
+    29.6412
+   ],
+   "rankTrend": [
+    47,
+    49,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "e6a70d54-8f8f-4b8f-aeb1-fb83f0abf96e",
+   "slug": "택시운전사",
+   "name": "택시운전사",
+   "rank": 48,
+   "previousRank": 46,
+   "score": 29.4312,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.346,
+    32.2794,
+    31.4502,
+    29.4312
+   ],
+   "rankTrend": [
+    44,
+    48,
+    46,
+    48
+   ]
+  },
+  {
+   "id": "fee2e0e1-02d7-4b3e-b0ab-3be2a91e3868",
+   "slug": "해운대-2009년-영화",
+   "name": "해운대 (2009년 영화)",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 28.9566,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.6187,
+    28.6939,
+    29.0897,
+    28.9566
+   ],
+   "rankTrend": [
+    51,
+    51,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "5d51eb02-b33d-441d-9d6c-2493bb1dd481",
+   "slug": "마당을-나온-암탉",
+   "name": "마당을 나온 암탉",
+   "rank": 50,
+   "previousRank": 58,
+   "score": 28.3653,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.4061,
+    21.7085,
+    23.1546,
+    28.3653
+   ],
+   "rankTrend": [
+    65,
+    59,
+    58,
+    50
+   ]
   }
  ],
  "responses": {

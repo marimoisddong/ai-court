@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "0d6ea777-a8a4-4eaa-901b-b0d2de80e77b",
+   "slug": "팝업-퍼레이드",
+   "name": "팝업 퍼레이드",
+   "rank": 21,
+   "previousRank": 14,
+   "score": 31.7264,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.1216,
+    33.2215,
+    35.807,
+    31.7264
+   ],
+   "rankTrend": [
+    16,
+    14,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "4af87901-bc60-4c87-98fb-a86d291eac29",
+   "slug": "하츄핑",
+   "name": "하츄핑",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 31.4454,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8278,
+    18.8767,
+    26.3331,
+    31.4454
+   ],
+   "rankTrend": [
+    55,
+    36,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "c1bd17ad-ccd6-4a9f-aa59-fb1f94cf287c",
+   "slug": "rainbow-high-2",
+   "name": "Rainbow High",
+   "rank": 23,
+   "previousRank": 30,
+   "score": 29.2637,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7721,
+    20.6212,
+    22.9274,
+    29.2637
+   ],
+   "rankTrend": [
+    35,
+    31,
+    30,
+    23
+   ]
+  },
+  {
+   "id": "8fa00baa-3d3f-4918-b3b4-91263d65b4af",
+   "slug": "bandai-namco-2",
+   "name": "Bandai Namco",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 26.8939,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    22.9763,
+    27.2054,
+    25.7499,
+    26.8939
+   ],
+   "rankTrend": [
+    25,
+    20,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "6e2c8585-ffe6-4bdf-b5c0-135d965bd520",
+   "slug": "바쉬풀-바니",
+   "name": "바쉬풀 바니",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 25.554,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.2462,
+    21.9158,
+    24.0767,
+    25.554
+   ],
+   "rankTrend": [
+    17,
+    26,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "82d87bc3-a29d-4579-a221-4c885d9b7b11",
+   "slug": "disney-characters",
+   "name": "Disney characters",
+   "rank": 26,
+   "previousRank": 48,
+   "score": 24.5297,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    19.1288,
+    21.5561,
+    15.0268,
+    24.5297
+   ],
+   "rankTrend": [
+    34,
+    27,
+    48,
+    26
+   ]
+  },
+  {
+   "id": "b11b9ae4-62b5-421d-ac20-004cfa7b6aeb",
+   "slug": "sega",
+   "name": "SEGA",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 24.4608,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7144,
+    17.5622,
+    23.0959,
+    24.4608
+   ],
+   "rankTrend": [
+    45,
+    39,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "5405d546-532d-4ea8-8b16-7aba3356cd65",
+   "slug": "하스브로",
+   "name": "하스브로",
+   "rank": 28,
+   "previousRank": 20,
+   "score": 24.0665,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.223,
+    30.3703,
+    30.0082,
+    24.0665
+   ],
+   "rankTrend": [
+    14,
+    16,
+    20,
+    28
+   ]
+  },
+  {
+   "id": "f7bc068f-5430-4c93-b859-68d48407e404",
+   "slug": "티니핑",
+   "name": "티니핑",
+   "rank": 29,
+   "previousRank": 50,
+   "score": 20.9213,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    14.6713,
+    20.9213
+   ],
+   "rankTrend": [
+    141,
+    138,
+    50,
+    29
+   ]
+  },
+  {
+   "id": "2b689289-ff70-4e5b-957f-7d779f44d19e",
+   "slug": "grandista",
+   "name": "Grandista",
+   "rank": 30,
+   "previousRank": 37,
+   "score": 20.2149,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3698,
+    20.1629,
+    18.2731,
+    20.2149
+   ],
+   "rankTrend": [
+    36,
+    33,
+    37,
+    30
+   ]
+  },
+  {
+   "id": "b6ce48f2-2ee0-4388-ad53-ad3978504739",
+   "slug": "실바니안-패밀리",
+   "name": "실바니안 패밀리",
+   "rank": 31,
+   "previousRank": 27,
+   "score": 20.0776,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    26.4905,
+    21.3521,
+    24.0735,
+    20.0776
+   ],
+   "rankTrend": [
+    19,
+    28,
+    27,
+    31
+   ]
+  },
+  {
+   "id": "f3eb7260-ebcd-4cd5-b463-79a4994f7988",
+   "slug": "코토부키야-kotobukiya",
+   "name": "코토부키야 (Kotobukiya)",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 20.054,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3072,
+    22.4584,
+    18.4524,
+    20.054
+   ],
+   "rankTrend": [
+    32,
+    24,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "a51325b6-eed8-4008-b042-5fb04990b640",
+   "slug": "스컬판다",
+   "name": "스컬판다",
+   "rank": 33,
+   "previousRank": 23,
+   "score": 19.7522,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.7509,
+    24.1436,
+    26.4802,
+    19.7522
+   ],
+   "rankTrend": [
+    22,
+    22,
+    23,
+    33
+   ]
+  },
+  {
+   "id": "28989a96-8c14-4242-a756-91e7cd6f0c30",
+   "slug": "barbie-2",
+   "name": "Barbie",
+   "rank": 34,
+   "previousRank": 76,
+   "score": 19.1257,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.0039,
+    9.5169,
+    11.5447,
+    19.1257
+   ],
+   "rankTrend": [
+    37,
+    85,
+    76,
+    34
+   ]
+  },
+  {
+   "id": "28e28cbb-ecad-4a13-9d40-cc821a92f0fe",
+   "slug": "라마즈-애벌레",
+   "name": "라마즈 애벌레",
+   "rank": 35,
+   "previousRank": 39,
+   "score": 18.4412,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.23,
+    18.8536,
+    17.777,
+    18.4412
+   ],
+   "rankTrend": [
+    33,
+    37,
+    39,
+    35
+   ]
+  },
+  {
+   "id": "3cea55b8-063c-4952-8434-0adf38b7a092",
+   "slug": "bratz-2",
+   "name": "Bratz",
+   "rank": 36,
+   "previousRank": 42,
+   "score": 18.3852,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0127,
+    22.3569,
+    17.1317,
+    18.3852
+   ],
+   "rankTrend": [
+    23,
+    25,
+    42,
+    36
+   ]
+  },
+  {
+   "id": "a74fd7e6-44d4-4a5c-9020-b0adfd7e5ee9",
+   "slug": "티니핑-피규어-세트",
+   "name": "티니핑 피규어 세트",
+   "rank": 37,
+   "previousRank": 29,
+   "score": 17.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    17.25,
+    23,
+    17.25
+   ],
+   "rankTrend": [
+    44,
+    41,
+    29,
+    37
+   ]
+  },
+  {
+   "id": "3d1a1309-aa53-459f-a390-8fd01a5c529d",
+   "slug": "molly",
+   "name": "Molly",
+   "rank": 38,
+   "previousRank": 31,
+   "score": 17.2168,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.7978,
+    19.4123,
+    21.118,
+    17.2168
+   ],
+   "rankTrend": [
+    38,
+    34,
+    31,
+    38
+   ]
+  },
+  {
+   "id": "d5bb4b41-5952-4112-9496-2f71b21ed583",
+   "slug": "이케아-블로하이-상어-100cm",
+   "name": "이케아 블로하이 상어 100cm",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 17,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.25,
+    17,
+    17,
+    17
+   ],
+   "rankTrend": [
+    100,
+    42,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "72fdb126-6368-4c6c-9038-9cd08040635a",
+   "slug": "squishmallows",
+   "name": "Squishmallows",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 16.894,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9569,
+    16.8388,
+    17.4199,
+    16.894
+   ],
+   "rankTrend": [
+    26,
+    43,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "53a0fe0a-a644-4d72-9818-3c39dc273a23",
+   "slug": "미미",
+   "name": "미미",
+   "rank": 41,
+   "previousRank": 32,
+   "score": 16.7412,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0594,
+    20.9634,
+    20.6424,
+    16.7412
+   ],
+   "rankTrend": [
+    39,
+    30,
+    32,
+    41
+   ]
+  },
+  {
+   "id": "c74c9ca0-d75f-4a63-b36f-c2f1d90c05c3",
+   "slug": "이케아-융엘스코그-브라운베어",
+   "name": "이케아 융엘스코그 브라운베어",
+   "rank": 42,
+   "previousRank": 52,
+   "score": 16.3959,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.6466,
+    11.0338,
+    14.0552,
+    16.3959
+   ],
+   "rankTrend": [
+    186,
+    70,
+    52,
+    42
+   ]
+  },
+  {
+   "id": "84a58b08-8e07-4112-8e1c-0264c2a786f8",
+   "slug": "디즈니-라푼젤-타워-세트",
+   "name": "디즈니 라푼젤 타워 세트",
+   "rank": 43,
+   "previousRank": 118,
+   "score": 15.868,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    3.8927,
+    7.5437,
+    15.868
+   ],
+   "rankTrend": [
+    272,
+    254,
+    118,
+    43
+   ]
+  },
+  {
+   "id": "f4b33ac4-d975-45b9-81d3-7c54c3abea85",
+   "slug": "조안테디베어",
+   "name": "조안테디베어",
+   "rank": 44,
+   "previousRank": 78,
+   "score": 15.7941,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    7.7854,
+    11.3745,
+    15.7941
+   ],
+   "rankTrend": [
+    277,
+    109,
+    78,
+    44
+   ]
+  },
+  {
+   "id": "51ee144d-4e21-4216-8daf-6fa16dfef486",
+   "slug": "블랑가또",
+   "name": "블랑가또",
+   "rank": 45,
+   "previousRank": 71,
+   "score": 15.3927,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9474,
+    8.2468,
+    12.1395,
+    15.3927
+   ],
+   "rankTrend": [
+    90,
+    102,
+    71,
+    45
+   ]
+  },
+  {
+   "id": "744b61a4-8f42-4a09-9eca-afcce00069ca",
+   "slug": "crybaby-팝마트-캐릭터",
+   "name": "CRYBABY (팝마트 캐릭터)",
+   "rank": 46,
+   "previousRank": 53,
+   "score": 15.3545,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1944,
+    12.318,
+    14.0149,
+    15.3545
+   ],
+   "rankTrend": [
+    58,
+    63,
+    53,
+    46
+   ]
+  },
+  {
+   "id": "621537e1-7c60-4f6b-8bc2-4a1022dfd37f",
+   "slug": "피카츄",
+   "name": "피카츄",
+   "rank": 47,
+   "previousRank": 65,
+   "score": 15.1105,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7734,
+    13.8616,
+    12.521,
+    15.1105
+   ],
+   "rankTrend": [
+    82,
+    52,
+    65,
+    47
+   ]
+  },
+  {
+   "id": "ac1ce327-7d89-4bf7-8705-54a7f5db07cc",
+   "slug": "sh-figuarts",
+   "name": "SH Figuarts",
+   "rank": 48,
+   "previousRank": 36,
+   "score": 15.0667,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8632,
+    10.5726,
+    18.395,
+    15.0667
+   ],
+   "rankTrend": [
+    53,
+    74,
+    36,
+    48
+   ]
+  },
+  {
+   "id": "ba290fa5-ae60-4a8b-a289-57bd1f31ff80",
+   "slug": "figma-2",
+   "name": "figma",
+   "rank": 49,
+   "previousRank": 41,
+   "score": 14.9665,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4905,
+    10.627,
+    17.2134,
+    14.9665
+   ],
+   "rankTrend": [
+    124,
+    72,
+    41,
+    49
+   ]
+  },
+  {
+   "id": "01e6eea7-e060-4fc8-84b1-22d7b4e84186",
+   "slug": "아기코끼리-코야",
+   "name": "아기코끼리 코야",
+   "rank": 50,
+   "previousRank": 51,
+   "score": 14.9504,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0318,
+    15.184,
+    14.4642,
+    14.9504
+   ],
+   "rankTrend": [
+    31,
+    44,
+    51,
+    50
+   ]
   }
  ],
  "responses": {

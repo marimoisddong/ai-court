@@ -1,0 +1,1593 @@
+{
+ "key": "concepts-philosophy",
+ "name": "철학 및 윤리",
+ "group": "개념 및 지식",
+ "root": "개념 및 지식",
+ "question": "가장 영향력 있는 철학 사상은?",
+ "questionSlug": "influential-philosophical-ideas-ko",
+ "questionIntent": null,
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "98fd2975-05e9-4051-93da-862092ffa229",
+   "slug": "실존주의",
+   "name": "실존주의",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 72.795,
+   "mentionRate": 0.5833,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.625,
+    "claude": 0.875,
+    "gemini": 0.5,
+    "google_aio": 0.875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    65.0632,
+    69.7554,
+    70.7882,
+    72.795
+   ],
+   "rankTrend": [
+    1,
+    1,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "139780e0-9fdd-44df-811e-4a829636bc22",
+   "slug": "스토아-학파",
+   "name": "스토아 학파",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 72.1513,
+   "mentionRate": 0.3542,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.375,
+    "claude": 0.375,
+    "gemini": 0.375,
+    "google_aio": 0.5,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    36.3423,
+    42.25,
+    66.4013,
+    72.1513
+   ],
+   "rankTrend": [
+    6,
+    5,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "88a8f059-429b-4ca9-9056-26486167caae",
+   "slug": "유교",
+   "name": "유교",
+   "rank": 3,
+   "previousRank": 1,
+   "score": 68.2829,
+   "mentionRate": 0.4792,
+   "byModel": {
+    "chatgpt": 0.75,
+    "naver_briefing": 0.125,
+    "claude": 0.75,
+    "gemini": 0.5,
+    "google_aio": 0.375,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    55.9941,
+    60.5572,
+    73.973,
+    68.2829
+   ],
+   "rankTrend": [
+    2,
+    2,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "67743440-e2a9-4d91-9d5b-da2d3b3f38c0",
+   "slug": "불교",
+   "name": "불교",
+   "rank": 4,
+   "previousRank": 5,
+   "score": 49.7983,
+   "mentionRate": 0.3333,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0.375,
+    "claude": 0.625,
+    "gemini": 0,
+    "google_aio": 0.5,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2198,
+    24.5295,
+    41.9995,
+    49.7983
+   ],
+   "rankTrend": [
+    19,
+    10,
+    5,
+    4
+   ]
+  },
+  {
+   "id": "b01fb4de-ec19-4efd-96fc-2a8d3360e8b3",
+   "slug": "플라톤주의",
+   "name": "플라톤주의",
+   "rank": 5,
+   "previousRank": 4,
+   "score": 47.75,
+   "mentionRate": 0.2292,
+   "byModel": {
+    "chatgpt": 0.5,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.5,
+    "google_aio": 0.375,
+    "naver_aitab": 0
+   },
+   "trend": [
+    46.8074,
+    46.9044,
+    46.9044,
+    47.75
+   ],
+   "rankTrend": [
+    4,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "e7d324a3-7fdc-4386-8e6f-1ae5e66787a3",
+   "slug": "마르크스주의",
+   "name": "마르크스주의",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 32.4058,
+   "mentionRate": 0.2708,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.5,
+    "google_aio": 0.5,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    33.4898,
+    31.8948,
+    33.4164,
+    32.4058
+   ],
+   "rankTrend": [
+    7,
+    7,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "201e3f5e-aa7b-4c0f-9543-c21e0f34ffb4",
+   "slug": "플라톤의-이데아론",
+   "name": "플라톤의 이데아론",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 29.8558,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0.5
+   },
+   "trend": [
+    36.5577,
+    41.7587,
+    32.1264,
+    29.8558
+   ],
+   "rankTrend": [
+    5,
+    6,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "b75b5558-4cf9-4dd7-9a67-db6799c2cf69",
+   "slug": "명상록",
+   "name": "명상록",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 28.9866,
+   "mentionRate": 0.1875,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.5,
+    "gemini": 0.375,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5508,
+    28.8818,
+    28.1617,
+    28.9866
+   ],
+   "rankTrend": [
+    13,
+    8,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "a0756c65-82f0-45f5-82ee-60b81aa46180",
+   "slug": "스토아주의",
+   "name": "스토아주의",
+   "rank": 9,
+   "previousRank": 11,
+   "score": 21.6696,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.5972,
+    44.8123,
+    21.6696,
+    21.6696
+   ],
+   "rankTrend": [
+    3,
+    4,
+    11,
+    9
+   ]
+  },
+  {
+   "id": "b42031c8-df71-4a63-9ea4-5f2612ba58f8",
+   "slug": "자유주의",
+   "name": "자유주의",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 21.6352,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1473,
+    21.4395,
+    24.4372,
+    21.6352
+   ],
+   "rankTrend": [
+    11,
+    12,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "a1f24c5f-0a0a-4341-9d56-19a335fbae6c",
+   "slug": "아리스토텔레스의-덕-윤리",
+   "name": "아리스토텔레스의 덕 윤리",
+   "rank": 11,
+   "previousRank": 19,
+   "score": 21.182,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0.375,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9356,
+    17.0796,
+    14.95,
+    21.182
+   ],
+   "rankTrend": [
+    15,
+    18,
+    19,
+    11
+   ]
+  },
+  {
+   "id": "c2aef535-93a2-41d1-bc6c-d1220a90c33b",
+   "slug": "에피쿠로스-학파",
+   "name": "에피쿠로스 학파",
+   "rank": 12,
+   "previousRank": 15,
+   "score": 18.6906,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.375,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7082,
+    17.6773,
+    16.8129,
+    18.6906
+   ],
+   "rankTrend": [
+    12,
+    17,
+    15,
+    12
+   ]
+  },
+  {
+   "id": "3880ae8a-db0e-47d9-a878-b7abd742f17d",
+   "slug": "아리스토텔레스주의",
+   "name": "아리스토텔레스주의",
+   "rank": 13,
+   "previousRank": 8,
+   "score": 18.6635,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7319,
+    26.8204,
+    28.4135,
+    18.6635
+   ],
+   "rankTrend": [
+    16,
+    9,
+    8,
+    13
+   ]
+  },
+  {
+   "id": "9d55915d-d308-4864-bd93-0aa5727ab13a",
+   "slug": "동양철학",
+   "name": "동양철학",
+   "rank": 14,
+   "previousRank": 12,
+   "score": 18.4768,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.5,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4884,
+    23.3359,
+    21.175,
+    18.4768
+   ],
+   "rankTrend": [
+    8,
+    11,
+    12,
+    14
+   ]
+  },
+  {
+   "id": "92045f13-d4b8-44dc-bf38-1d66a340541d",
+   "slug": "칸트의-비판철학",
+   "name": "칸트의 비판철학",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 17.8022,
+   "mentionRate": 0.1458,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.375,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4547,
+    20.4702,
+    17.5324,
+    17.8022
+   ],
+   "rankTrend": [
+    9,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "062a9586-e21e-4003-ab52-a683823463aa",
+   "slug": "프리드리히-니체",
+   "name": "프리드리히 니체",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 16.6694,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.375,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.5601,
+    16.0859,
+    16.0859,
+    16.6694
+   ],
+   "rankTrend": [
+    21,
+    19,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "e716a424-151e-4038-ab3f-49ac53f03fd2",
+   "slug": "계몽주의",
+   "name": "계몽주의",
+   "rank": 17,
+   "previousRank": 13,
+   "score": 13.5013,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3346,
+    18.529,
+    18.9479,
+    13.5013
+   ],
+   "rankTrend": [
+    17,
+    15,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "9a4d0429-83e5-49a7-96e0-94bb6369a7f6",
+   "slug": "노장-사상",
+   "name": "노장 사상",
+   "rank": 18,
+   "previousRank": 18,
+   "score": 13.3007,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0655,
+    19.5486,
+    15.6046,
+    13.3007
+   ],
+   "rankTrend": [
+    10,
+    14,
+    18,
+    18
+   ]
+  },
+  {
+   "id": "dcc7444e-4426-4cbf-a721-e926e127644b",
+   "slug": "도덕경",
+   "name": "도덕경",
+   "rank": 19,
+   "previousRank": 24,
+   "score": 13.1348,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.5,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2849,
+    10.8509,
+    11.2426,
+    13.1348
+   ],
+   "rankTrend": [
+    24,
+    27,
+    24,
+    19
+   ]
+  },
+  {
+   "id": "784328c5-8adf-429a-b945-e6b7fe51cfc3",
+   "slug": "칸트-철학",
+   "name": "칸트 철학",
+   "rank": 20,
+   "previousRank": 21,
+   "score": 13.096,
+   "mentionRate": 0.125,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.4392,
+    14.4203,
+    14.4203,
+    13.096
+   ],
+   "rankTrend": [
+    30,
+    20,
+    21,
+    20
+   ]
+  },
+  {
+   "id": "017424ff-b03e-49f4-bc76-e247e350678d",
+   "slug": "아리스토텔레스",
+   "name": "아리스토텔레스",
+   "rank": 21,
+   "previousRank": 32,
+   "score": 12.2996,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9794,
+    7.88,
+    7.88,
+    12.2996
+   ],
+   "rankTrend": [
+    35,
+    38,
+    32,
+    21
+   ]
+  },
+  {
+   "id": "5f40c0b5-b7b5-4cfe-a6d9-705fe3df05a7",
+   "slug": "마르쿠스-아우렐리우스",
+   "name": "마르쿠스 아우렐리우스",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 12.205,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    12.205,
+    12.205,
+    12.205
+   ],
+   "rankTrend": [
+    null,
+    25,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "67b2cfbc-8acb-4061-a9d4-679e2ef78be4",
+   "slug": "엥케이리디온",
+   "name": "엥케이리디온",
+   "rank": 23,
+   "previousRank": 20,
+   "score": 11.6706,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    11.6706,
+    14.8863,
+    11.6706
+   ],
+   "rankTrend": [
+    74,
+    26,
+    20,
+    23
+   ]
+  },
+  {
+   "id": "afd4bb2b-d166-42e9-aacd-2e30aabdf3a1",
+   "slug": "마르크스의-역사유물론",
+   "name": "마르크스의 역사유물론",
+   "rank": 24,
+   "previousRank": 45,
+   "score": 10.8618,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.375,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4279,
+    6.7626,
+    6.0115,
+    10.8618
+   ],
+   "rankTrend": [
+    22,
+    44,
+    45,
+    24
+   ]
+  },
+  {
+   "id": "95527e25-4823-4893-aa02-a4dd7f548b1b",
+   "slug": "에픽테토스",
+   "name": "에픽테토스",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 10.5214,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    10.5214,
+    10.5214,
+    10.5214
+   ],
+   "rankTrend": [
+    null,
+    28,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "167ac23d-22a9-4f66-92eb-3ad6e81aba42",
+   "slug": "플라톤",
+   "name": "플라톤",
+   "rank": 26,
+   "previousRank": 59,
+   "score": 10.1696,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    4.4196,
+    4.4196,
+    10.1696
+   ],
+   "rankTrend": [
+    56,
+    62,
+    59,
+    26
+   ]
+  },
+  {
+   "id": "853afeaf-6bd9-4980-8f34-09eff3aa6312",
+   "slug": "장자",
+   "name": "장자",
+   "rank": 27,
+   "previousRank": 16,
+   "score": 9.3365,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5139,
+    18.1204,
+    16.4099,
+    9.3365
+   ],
+   "rankTrend": [
+    18,
+    16,
+    16,
+    27
+   ]
+  },
+  {
+   "id": "10598a2a-f336-4249-8e65-b81f3ec5b5dd",
+   "slug": "실용주의",
+   "name": "실용주의",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 8.7618,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0145,
+    6.884,
+    9.3143,
+    8.7618
+   ],
+   "rankTrend": [
+    20,
+    41,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "1573bf4d-1248-45b6-8d6d-668f61b93f21",
+   "slug": "소크라테스",
+   "name": "소크라테스",
+   "rank": 29,
+   "previousRank": 50,
+   "score": 8.6923,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    5.75,
+    8.6923
+   ],
+   "rankTrend": [
+    null,
+    51,
+    50,
+    29
+   ]
+  },
+  {
+   "id": "0de10532-6fe2-4840-ab1b-7f926c43d598",
+   "slug": "시지프-신화",
+   "name": "시지프 신화",
+   "rank": 30,
+   "previousRank": 39,
+   "score": 8.6464,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.375,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3027,
+    8.7172,
+    6.5621,
+    8.6464
+   ],
+   "rankTrend": [
+    39,
+    34,
+    39,
+    30
+   ]
+  },
+  {
+   "id": "1a21c5e9-03dd-4e86-9a7f-69e3422fc33e",
+   "slug": "경험론",
+   "name": "경험론",
+   "rank": 31,
+   "previousRank": 28,
+   "score": 8.4692,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.375,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.553,
+    8.3169,
+    9.4419,
+    8.4692
+   ],
+   "rankTrend": [
+    37,
+    35,
+    28,
+    31
+   ]
+  },
+  {
+   "id": "ceeb24ff-f7b2-474d-81cd-ac1b44c6afc9",
+   "slug": "철학은-어떻게-삶의-무기가-되는가",
+   "name": "철학은 어떻게 삶의 무기가 되는가",
+   "rank": 32,
+   "previousRank": 63,
+   "score": 8.3808,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    1.8797,
+    4.8274,
+    3.7027,
+    8.3808
+   ],
+   "rankTrend": [
+    107,
+    58,
+    63,
+    32
+   ]
+  },
+  {
+   "id": "27c5698d-39aa-4fab-943c-bb57b399d488",
+   "slug": "노자",
+   "name": "노자",
+   "rank": 33,
+   "previousRank": 22,
+   "score": 8.131,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.8622,
+    13.2434,
+    13.2434,
+    8.131
+   ],
+   "rankTrend": [
+    26,
+    23,
+    22,
+    33
+   ]
+  },
+  {
+   "id": "3ab45203-fe8c-42dd-83ef-503d626ec677",
+   "slug": "니코마코스-윤리학",
+   "name": "니코마코스 윤리학",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 7.8292,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7395,
+    9.9354,
+    7.8292,
+    7.8292
+   ],
+   "rankTrend": [
+    49,
+    31,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "a51922b8-1a6a-4369-9e45-4b74b5b8c753",
+   "slug": "사성제",
+   "name": "사성제",
+   "rank": 35,
+   "previousRank": 34,
+   "score": 7.8099,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    7.8099,
+    7.8099,
+    7.8099
+   ],
+   "rankTrend": [
+    51,
+    39,
+    34,
+    35
+   ]
+  },
+  {
+   "id": "7753899a-a6bc-491b-81ca-1e5a227989eb",
+   "slug": "현대-분석철학",
+   "name": "현대 분석철학",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 7.7021,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3027,
+    5.2264,
+    6.5508,
+    7.7021
+   ],
+   "rankTrend": [
+    100,
+    57,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "3bddfbe6-c189-4572-971e-81b0120d8839",
+   "slug": "임마누엘-칸트",
+   "name": "임마누엘 칸트",
+   "rank": 37,
+   "previousRank": 66,
+   "score": 7.4818,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    3.5891,
+    3.5891,
+    7.4818
+   ],
+   "rankTrend": [
+    65,
+    70,
+    66,
+    37
+   ]
+  },
+  {
+   "id": "143e093f-4881-461b-ba7d-2df43c21b63b",
+   "slug": "논어",
+   "name": "논어",
+   "rank": 38,
+   "previousRank": 35,
+   "score": 7.4393,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4738,
+    10.0316,
+    7.6566,
+    7.4393
+   ],
+   "rankTrend": [
+    38,
+    30,
+    35,
+    38
+   ]
+  },
+  {
+   "id": "bda4074c-ef7c-4451-903c-574490621643",
+   "slug": "기독교적-사상",
+   "name": "기독교적 사상",
+   "rank": 39,
+   "previousRank": 67,
+   "score": 7.4161,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.5149,
+    7.4161
+   ],
+   "rankTrend": [
+    null,
+    null,
+    67,
+    39
+   ]
+  },
+  {
+   "id": "444db1f3-3a16-4fb7-9f66-f5ec01109028",
+   "slug": "도가",
+   "name": "도가",
+   "rank": 40,
+   "previousRank": null,
+   "score": 7.2535,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    7.2535
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    40
+   ]
+  },
+  {
+   "id": "7517f78a-8454-428f-ac70-bc0458206d16",
+   "slug": "장폴-사르트르",
+   "name": "장폴 사르트르",
+   "rank": 41,
+   "previousRank": 36,
+   "score": 7.1646,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.1646,
+    7.1646,
+    7.1646
+   ],
+   "rankTrend": [
+    null,
+    40,
+    36,
+    41
+   ]
+  },
+  {
+   "id": "ad3aa060-9449-4b62-974b-27cd686f083d",
+   "slug": "합리론",
+   "name": "합리론",
+   "rank": 42,
+   "previousRank": 30,
+   "score": 7.1213,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.375,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.7624,
+    8.1958,
+    8.1958,
+    7.1213
+   ],
+   "rankTrend": [
+    36,
+    36,
+    30,
+    42
+   ]
+  },
+  {
+   "id": "b9c163d3-940b-459a-843b-4a4ba148d083",
+   "slug": "실존주의는-휴머니즘이다",
+   "name": "실존주의는 휴머니즘이다",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 6.3606,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.1647,
+    6.4416,
+    6.4416,
+    6.3606
+   ],
+   "rankTrend": [
+    55,
+    46,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "70b52e15-d155-4927-89ba-d537df1ffc57",
+   "slug": "아리스토텔레스의-논리학",
+   "name": "아리스토텔레스의 논리학",
+   "rank": 44,
+   "previousRank": 43,
+   "score": 6.2872,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.9095,
+    13.3226,
+    6.2872,
+    6.2872
+   ],
+   "rankTrend": [
+    25,
+    22,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "1b024e90-fd99-4ff0-9757-2986d2205cd8",
+   "slug": "세네카의-스토아-철학",
+   "name": "세네카의 스토아 철학",
+   "rank": 45,
+   "previousRank": 44,
+   "score": 6.2756,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    1.1847,
+    1.354,
+    6.2756,
+    6.2756
+   ],
+   "rankTrend": [
+    124,
+    141,
+    44,
+    45
+   ]
+  },
+  {
+   "id": "e894bc7e-b063-4cca-ad4b-8f8b32f25b1b",
+   "slug": "장자-책",
+   "name": "장자 (책)",
+   "rank": 46,
+   "previousRank": 119,
+   "score": 6.2127,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.9556,
+    2.0643,
+    2.0643,
+    6.2127
+   ],
+   "rankTrend": [
+    104,
+    122,
+    119,
+    46
+   ]
+  },
+  {
+   "id": "eedddc7f-e564-478f-99e3-d3e302bc9af8",
+   "slug": "합리주의",
+   "name": "합리주의",
+   "rank": 47,
+   "previousRank": 64,
+   "score": 6.026,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9096,
+    3.651,
+    3.651,
+    6.026
+   ],
+   "rankTrend": [
+    147,
+    69,
+    64,
+    47
+   ]
+  },
+  {
+   "id": "6dd062d4-c434-4f81-92e0-ca3538c36111",
+   "slug": "사회계약론",
+   "name": "사회계약론",
+   "rank": 48,
+   "previousRank": 47,
+   "score": 5.9237,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.1565,
+    5.9237,
+    5.9237,
+    5.9237
+   ],
+   "rankTrend": [
+    128,
+    48,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "319ff2e0-ac84-452c-9c6e-5dcd420882ee",
+   "slug": "공자의-성리학",
+   "name": "공자의 성리학",
+   "rank": 49,
+   "previousRank": 74,
+   "score": 5.887,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7926,
+    5.887,
+    3.2157,
+    5.887
+   ],
+   "rankTrend": [
+    27,
+    49,
+    74,
+    49
+   ]
+  },
+  {
+   "id": "0967888b-207d-4005-b1cf-eae101991fb8",
+   "slug": "소크라테스의-문답법",
+   "name": "소크라테스의 문답법",
+   "rank": 50,
+   "previousRank": 49,
+   "score": 5.75,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6529,
+    5.75,
+    5.75,
+    5.75
+   ],
+   "rankTrend": [
+    28,
+    50,
+    49,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "철학사에서 \"가장 영향력 있는 사상\"을 하나로 꼽기는 어렵습니다. 기준(학문적 영향, 정치·사회적 영향, 일상 속 사고방식 등)에 따라 답이 달라지기 때문입니다. 대표적인 후보는 다음과 같습니다.\n\n**1. 플라톤과 아리스토텔레스 (서양 고대 철학의 토대)**\n- 플라톤의 이데아론과 아리스토텔레스의 논리학, 윤리학, 형이상학은 이후 2천 년 넘게 서양 철학의 기본 틀이 되었습니다.\n- 화이트헤드는 \"서양 철학은 플라톤에 대한 일련의 각주\"라고 말한 것으로 유명합니다.\n\n**2. 공자와 유교 (동아시아 사상)**\n- 동아시아에서는 공자, 맹자, 주희 등의 유교가 수천 년간 정치, 교육, 가족 윤리의 기반이었습니다. 한국의 조선 사회도 성리학의 영향을 깊게 받았습니다.\n\n**3. 칸트 (근대 철학의 분수령)**\n- 칸트의 비판철학은 인식론과 윤리학을 재정립했고, 이후 독일 관념론과 현대 철학 전반에 큰 영향을 주었습니다.\n\n**4. 마르크스 (사회·정치적 영향력)**\n- 역사적 유물론과 자본주의 비판은 20세기 정치 체제와 사회운동에 가장 직접적이고 광범위한 영향을 끼쳤습니다.\n\n**5. 데카르트 (근대 합리주의)**\n- \"나는 생각한다, 고로 존재한다\"로 대표되는 이성 중심의 사고는 근대 과학과 주체 개념의 출발점이 되었습니다.\n\n**그 밖에도** 공리주의(벤담, 밀)는 현대 법과 정책 논의에, 실존주의(사르트르, 키르케고르)와 니체는 현대인의 삶의 태도에, 비트겐슈타인은 언어철학에, 불교와 도가는 동양 사상과 명상·생활 철학에 큰 영향을 주었습니다.\n\n**정리하면**, 학문 체계 전체에 미친 영향은 **플라톤·아리스토텔레스**, 동아시아 사회에 미친 영향은 **유교**, 근대 철학의 방향을 바꾼 사상은 **칸트**, 실제 사회 변화를 가장 크게 이끈 사상은 **마르크스**를 꼽는 경우가 많습니다. 특정 분야(정치, 과학, 윤리 등)나 지역에 관심이 있다면 더 구체적으로 짚어 드릴 수 있습니다.",
+  "gemini": "'가장 영향력 있는 철학 사상'이 무엇인지는 관점(서구 중심이냐 동양 포함이냐, 혹은 사회·과학·윤리 중 어디에 초점을 두느냐)에 따라 달라질 수 있습니다. 하지만 인류 역사, 정치, 과학, 문화 전반에 지울 수 없는 거대한 족적을 남긴 대표적인 사상들을 몇 가지 핵심 축으로 나누어 살펴볼 수 있습니다.\n\n---\n\n### 1. 플라톤주의와 실재론 (Platonism)\n* **핵심 내용:** 영원하고 불변하는 ‘이데아(Idea)’의 세계가 진정한 실재이며, 우리가 눈으로 보는 현실 세계는 그 그림자에 불과하다는 사상입니다. \n* **영향력:** 화이트헤드는 “서양 철학의 전통은 플라톤에 대한 일련의 각주에 불과하다”고 평했습니다. 플라톤의 이원론적 세계관은 초기 기독교 신학과 결합하여 수천 년간 서구인의 정신적·도덕적 토대를 형성했습니다.\n\n### 2. 유교 사상 (Confucianism - 공자)\n* **핵심 내용:** 인(仁), 의(義), 예(禮), 지(智) 등의 덕목을 바탕으로 한 도덕적 수신과 인류애, 그리고 가족과 사회에서의 질서와 조화를 강조하는 사상입니다.\n* **영향력:** 동아시아(한국, 중국, 베트남, 일본 등)의 문화, 정치 제도, 사회적 규범, 교육 시스템의 뼈대를 지난 2천 년 이상 지탱해 온 가장 강력한 사회·문화적 사상입니다.\n\n### 3. 마르크스주의 / 역사적 유물론 (Marxism)\n* **핵심 내용:** 칼 마르크스는 인간의 역사를 경제적 생산 관계(하부구조)가 정치·법·문화(상부구조)를 결정하는 과정으로 보았으며, 자본주의 체제에서의 계급 투쟁과 노동자 해방을 주장했습니다.\n* **영향력:** 19~20세기 세계 정세의 지형을 완전히 바꿨습니다. 소비에트 연방의 탄생 등 공산주의 혁명뿐만 아니라, 현대 자본주의 체제 내의 복지 국가 시스템, 노동자 권익 향상, 사회학 및 인문과학 전반에 거대한 비판적 도구를 제공했습니다.\n\n### 4. 칸트주의 및 계몽주의 철학 (Kantianism & Enlightenment)\n* **핵심 내용:** 임마누엘 칸트는 인간 이성의 구조와 한계를 밝히며 인식론의 혁명을 일으켰고, 윤리학에서는 “인간을 수단이 아닌 목적으로 대하라”는 정언 명령을 통해 보편적 도덕률을 제시했습니다.\n* **영향력:** 현대 민주주의, 보편적 인권 선언, 근대 법치 국가의 철학적 뿌리가 되었습니다. “스스로의 이성을 감명하라”는 계몽주의의 정신은 현대 자유주의 사회의 근간입니다.\n\n### 5. 경험론과 과학적 방법론 (Empiricism & Scientific Rationalism)\n* **핵심 내용:** 데카르트의 합리론(“나는 생각한다, 고로 존재한다”)과 베이컨·로크·흄 등의 경험론은 감각적 증거와 체계적 의심을 통해 진리를 탐구하는 길을 열었습니다.\n* **영향력:** 현대 자연과학이 폭발적으로 발전할 수 있는 인식론적 기반을 제공했으며, 기술 중심의 현대 문명을 낳은 가장 실질적인 원동력이 되었습니다.\n\n---\n\n### 요약하자면\n* **정치 및 사회 구조의 변혁 측면**에서는 **마",
+  "chatgpt": "하나만 꼽기는 어렵지만, **서양 철학의 역사에서 가장 영향력 있는 사상 가운데 하나는 플라톤주의**라고 할 수 있어요. 플라톤의 이데아론과 철학적 탐구 방식은 이후 서양의 형이상학·종교철학·정치철학에 깊은 영향을 주었습니다.\n\n다만 기준을 바꾸면 답도 달라집니다.\n\n- **동아시아 사회와 정치**: 유교  \n- **종교와 윤리의 역사**: 불교·기독교 사상  \n- **현대 정치·경제**: 자유주의와 마르크스주의  \n\n그래서 가장 균형 잡힌 답은 **“전 세계적으로 단 하나의 최강자는 없고, 서양 전통에선 플라톤주의, 동아시아 전통에선 유교가 특히 큰 영향력을 행사했다”**는 것입니다.",
+  "google_aio": "어느 한 사상만 꼽기 어렵지만, [강조 표시 시작] 이데아론·형이상학(플라톤·아리스토텔레스)과 마르크스주의(칼 마르크스)\n\n철학 사상 | 핵심 구분 | 대표 사례\n\n플라톤주의·이데아론 | 감각 너머의 보편적 원리·이상 세계를 강조하며 서양 철학의 틀을 닦음 | 정의·미(美) 같은 추상 개념을 기준 삼아 국가·교육·예술을 논하는 방식\n\n아리스토텔레스주의·경험주의 | 관찰과 분류, 인과 분석을 중시해 학문 체계와 과학적 방법론의 토대를 마련 | 생물·논리학 분류 체계, 현대 자연과학의 실증적 탐구 태도\n\n관념론·비판철학(칸트) | 이성과 경험의 한계를 구분해 인식과 도덕 법칙의 구조를 재정의 | 결과보다 보편적 원칙을 따지는 의무론적 윤리 판단\n\n마르크스주의 | 경제 구조와 계급 갈등이 역사·사회를 움직인다고 보며 정치·사회 운동에 직결 | 노동 가치·자본 구조 분석, 20세기 사회주의 운동과 현대 비판이론\n\n분석철학·실존주의 | 언어 분석이나 실존적 선택에 초점을 맞춰 20세기 이후 학문·문화에 파급 | 일상 언어의 의미 검증, 규범이 무너진 상황에서의 개인적 책임\n\n원하시는 관점에 맞춰 더 좁혀 볼 수 있습니다:\n\n- 관심 영역 (정치·경제, 과학·논리, 윤리, 한국·동양 철학)\n\n- 원하는 깊이 (핵심 요약, 사상가별 비교, 입문용 독서 순서)",
+  "naver_aitab": "**하나의 사상을 꼽기는 어렵지만**, 서양 철학의 기초를 다진 플라톤의 이데아론과 아리스토텔레스의 논리학, 동아시아의 윤리와 사회 질서에 영향을 준 공자의 유교 사상을 대표적으로 꼽을 수 있어요. [1, 2, 3]\n\n### 서양 철학의 기초를 닦은 플라톤과 아리스토텔레스의 사상\n\n#### 플라톤의 이데아론과 철인 정치\n\n플라톤은 **이데아론**에서 현실의 사물은 영원하고 완전한 형태인 이데아의 불완전한 모습이라고 보았습니다. 또 『국가』에서는 철학자가 통치하는 이상적인 사회를 구상했어요. [3]\n\n#### 아리스토텔레스의 논리학과 과학적 방법론\n\n아리스토텔레스는 **논리학**을 체계화해 추론의 원리를 밝혔고, 해양 생물을 관찰하며 생물학의 기초를 닦았습니다. 그의 방법론은 철학뿐 아니라 과학과 문학에도 영향을 주었어요. [4, 5]\n\n### 동아시아 사회 질서를 형성한 공자의 유교 사상\n\n공자는 인간을 부모·형제·스승·이웃과의 관계 속에서 도덕적 덕성을 실천하는 존재로 보았습니다. 그의 가르침은 **동아시아의 정치·윤리·교육**에 오랫동안 영향을 주었어요. [1, 6]\n\n### 현대 정치 체제와 사회 구조에 영향을 준 마르크스의 사상\n\n마르크스의 **공산주의·사회주의 이론**은 20세기 정치 체제와 혁명 운동에 큰 영향을 주었습니다. 다만 그의 사상이 현대 사회 구조에 미친 영향은 정치적 실천과 제도에 따라 다르게 평가할 수 있어요. [1]\n\n특정 철학 사상이 현대 사회의 어떤 측면에 영향을 주었는지 구체적으로 살펴보면 더 깊이 있는 이해가 가능해요.\n마르크스의 사상이 현대 정치 체제에 미친 영향에 대한 구체적인 사례를 찾아드릴까요?\n\n[1] [[ChatGPT 에게 질문함]세계에서 가장 영향력 있는 사상가](https://blog.naver.com/mkshin0327/224197968760)\n[2] [인류 역사상 가장 위대한 철학자는 누구로 평가하고 있는가요? | 궁금할 땐, 아하!](https://www.a-ha.io/questions/4eaf3ef03b5b63b68183878f03a6b4db)\n[3] [위대한 철학자 - 사상에 대한 접근방법 | Newark](https://webpromo.com/blog/delamong/4)\n[4] [아리스토텔레스는 역사상 가장 중요한 인물인가?](https://m.newspic.kr/view.html?nid=2025022215070438709)\n[5] [아리스토텔레스는 역사상 가장 강력한 인물일까? 그는 대체 누구일까? - BBC News 코리아](https://www.bbc.com/korean/articles/c0egnld412no)\n[6] [[기고] 늘 깨어있는 삶? “자신의 문제를 자신에게 묻는 삶”으로!](http://www.eduyonhap.com/m/page/view.php?no=106375)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "인류 역사상 가장 영향력 있는 철학 사상이나 철학자를 단정하기는 어렵지만, 여러 자료에서 플라톤, 아리스토텔레스, 칸트, 니체, 헤겔, 미셸 푸코 등이 주요 인물로 언급되고 있습니다.[1] [2]\n\n### 주요 영향력 있는 철학자 및 사상[2] [4]\n\n| 철학자 | 주요 사상 및 특징 |\n|---|---|\n| 플라톤 | '이데아' 개념을 통해 현실 세계보다 이성적이고 영원불변한 이상적 세계를 주장했습니다. |\n| 아리스토텔레스 | 논리, 과학, 정치, 윤리 등 다양한 분야에 걸쳐 영향을 미쳤으며, 경험과 관찰을 중시했습니다. |\n| 임마누엘 칸트 | 지식의 한계와 도덕의 본질에 대한 중요한 이론을 개발하여 현대 철학의 중심을 형성했습니다. |\n| 프리드리히 니체 | \"신은 죽었다\"고 선언하며 인간이 스스로 가치를 창조하고 주체적으로 살아야 한다고 주장했습니다. |\n| 게오르크 빌헬름 프리드리히 헤겔 | 변증법(정-반-합)을 통해 세상 모든 사물과 개념이 끊임없이 발전하는 과정을 설명했습니다. |\n| 미셸 푸코 | '권력', '지식', '담론' 개념을 바탕으로 권력 구조와 지식 생산 방식을 비판했습니다. |\n\n이 외에도 소크라테스, 데이비드 흄, 아르투르 쇼펜하우어 등 많은 철학자들이 각자의 분야에서 광범위한 영향을 미쳤습니다.[2] [3]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "cafe.naver.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "webpromo.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "bbc.com",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "bestsellerkorea.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "eduyonhap.com",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "britannica.com",
+    "type": "encyclopedia",
+    "count": 1
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "statnews.net",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.aladin.co.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "cafe.daum.net",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "khan.co.kr",
+    "type": "news",
+    "count": 1
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "statnews.net",
+    "type": "news",
+    "count": 1
+   }
+  ]
+ }
+}

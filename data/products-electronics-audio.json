@@ -599,6 +599,876 @@
     28,
     20
    ]
+  },
+  {
+   "id": "3c13f6a0-1dca-41c7-8ed2-84dbe5d5b1b2",
+   "slug": "qcy-t13-anc",
+   "name": "QCY T13 ANC",
+   "rank": 21,
+   "previousRank": 14,
+   "score": 22.4523,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.8994,
+    33.8491,
+    33.3202,
+    22.4523
+   ],
+   "rankTrend": [
+    8,
+    10,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "91b61b56-9ef0-4b9f-8b08-2cb01518d5f9",
+   "slug": "bowers-wilkins-px8-s2-2",
+   "name": "Bowers & Wilkins Px8 S2",
+   "rank": 22,
+   "previousRank": 36,
+   "score": 22.0674,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    13.6979,
+    7.0181,
+    14.201,
+    22.0674
+   ],
+   "rankTrend": [
+    44,
+    75,
+    36,
+    22
+   ]
+  },
+  {
+   "id": "a8d7856a-9d71-419d-8913-fa4918076b2d",
+   "slug": "필립스-tat1300",
+   "name": "필립스 TAT1300",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 21.3268,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2044,
+    23.6537,
+    23.6537,
+    21.3268
+   ],
+   "rankTrend": [
+    22,
+    19,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "c4d6153e-3c18-45d9-bb06-247db201a47b",
+   "slug": "앤커-사운드코어-space-q45",
+   "name": "앤커 사운드코어 Space Q45",
+   "rank": 24,
+   "previousRank": 33,
+   "score": 17.9302,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    16.7983,
+    19.7126,
+    14.8741,
+    17.9302
+   ],
+   "rankTrend": [
+    33,
+    26,
+    33,
+    24
+   ]
+  },
+  {
+   "id": "b56fbd7a-5753-4802-a806-79a57e2bca9b",
+   "slug": "하이파이맨-서스바라-언베일드",
+   "name": "하이파이맨 서스바라 언베일드",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 16.9904,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2281,
+    17.3569,
+    20.0649,
+    16.9904
+   ],
+   "rankTrend": [
+    46,
+    30,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "ef1b4d2f-b04a-4501-8d01-2b0a08efa830",
+   "slug": "소니-wf-1000xm-시리즈",
+   "name": "소니 (WF-1000XM 시리즈)",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 16.6431,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.2083,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0144,
+    21.8048,
+    21.1436,
+    16.6431
+   ],
+   "rankTrend": [
+    19,
+    22,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "32f0170c-35b7-4da1-81f1-2c8838a2ff1b",
+   "slug": "apple-에어팟-프로-시리즈",
+   "name": "Apple 에어팟 프로 시리즈",
+   "rank": 27,
+   "previousRank": 24,
+   "score": 16,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20,
+    20,
+    20,
+    16
+   ],
+   "rankTrend": [
+    23,
+    24,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "dafc4f1f-1e70-4b31-946c-3bcf5e428512",
+   "slug": "필립스-tat2200",
+   "name": "필립스 TAT2200",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 15.9196,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    10.1696,
+    15.9196,
+    15.9196
+   ],
+   "rankTrend": [
+    130,
+    55,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "a55c9c6a-ecda-4fea-91a2-a89a05a261aa",
+   "slug": "sony-wh-ch730n",
+   "name": "Sony WH-CH730N",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 15.4142,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3426,
+    15.076,
+    15.2451,
+    15.4142
+   ],
+   "rankTrend": [
+    39,
+    37,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "4855265a-d7f7-42ed-af73-63f846da0945",
+   "slug": "샤오미-redmi-buds-6-lite",
+   "name": "샤오미 Redmi Buds 6 Lite",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 14.9466,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2235,
+    11.0539,
+    15.8578,
+    14.9466
+   ],
+   "rankTrend": [
+    57,
+    48,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "0c89dc4c-f8bb-4c41-97f6-0075cc1d191b",
+   "slug": "jbl-wave-beam",
+   "name": "JBL Wave Beam",
+   "rank": 31,
+   "previousRank": 39,
+   "score": 14.265,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7785,
+    11.1756,
+    13.9714,
+    14.265
+   ],
+   "rankTrend": [
+    69,
+    47,
+    39,
+    31
+   ]
+  },
+  {
+   "id": "5128e343-bcdc-4caa-bda7-50d3db3830fe",
+   "slug": "bowers-wilkins-px7-s3-2",
+   "name": "Bowers & Wilkins Px7 S3",
+   "rank": 32,
+   "previousRank": 38,
+   "score": 13.9772,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8296,
+    10.9306,
+    14.1464,
+    13.9772
+   ],
+   "rankTrend": [
+    41,
+    49,
+    38,
+    32
+   ]
+  },
+  {
+   "id": "b050ebe5-6f34-4e2e-baf4-a5e5317619bf",
+   "slug": "앤커-사운드코어-sport-x20",
+   "name": "앤커 사운드코어 Sport X20",
+   "rank": 33,
+   "previousRank": 40,
+   "score": 13.9667,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.574,
+    22.888,
+    13.9667,
+    13.9667
+   ],
+   "rankTrend": [
+    15,
+    21,
+    40,
+    33
+   ]
+  },
+  {
+   "id": "30fbe618-589f-4b5e-9e06-59f221e0db96",
+   "slug": "samsung-galaxy-buds-fe",
+   "name": "Samsung Galaxy Buds FE",
+   "rank": 34,
+   "previousRank": 25,
+   "score": 13.1069,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.449,
+    16.9526,
+    16.5893,
+    13.1069
+   ],
+   "rankTrend": [
+    16,
+    31,
+    25,
+    34
+   ]
+  },
+  {
+   "id": "ab94db9d-037f-480e-93f2-60dc248d455f",
+   "slug": "qcy-t13",
+   "name": "QCY T13",
+   "rank": 35,
+   "previousRank": 43,
+   "score": 12.8693,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    7.5584,
+    13.2171,
+    12.9687,
+    12.8693
+   ],
+   "rankTrend": [
+    72,
+    42,
+    43,
+    35
+   ]
+  },
+  {
+   "id": "fa02e1da-cda6-42d9-bb6f-ad507672cc96",
+   "slug": "1more-comfobuds-pro",
+   "name": "1MORE ComfoBuds Pro",
+   "rank": 36,
+   "previousRank": 46,
+   "score": 12.8629,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.1169,
+    9.2272,
+    12.443,
+    12.8629
+   ],
+   "rankTrend": [
+    87,
+    59,
+    46,
+    36
+   ]
+  },
+  {
+   "id": "51d2238b-68e4-4ecc-addc-93e451ec413b",
+   "slug": "베이스어스-bowie-mc2-air",
+   "name": "베이스어스 Bowie MC2 Air",
+   "rank": 37,
+   "previousRank": 64,
+   "score": 12.205,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    7.7854,
+    12.205
+   ],
+   "rankTrend": [
+    null,
+    145,
+    64,
+    37
+   ]
+  },
+  {
+   "id": "6895ad85-809a-408a-83fc-12625f932f00",
+   "slug": "샥즈-오픈핏-에어",
+   "name": "샥즈 오픈핏 에어",
+   "rank": 38,
+   "previousRank": 47,
+   "score": 12.0796,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6686,
+    5.4159,
+    12.0796,
+    12.0796
+   ],
+   "rankTrend": [
+    63,
+    96,
+    47,
+    38
+   ]
+  },
+  {
+   "id": "061dc05c-80fd-4f87-850a-cd94cc678cf6",
+   "slug": "에어팟",
+   "name": "에어팟",
+   "rank": 39,
+   "previousRank": 35,
+   "score": 11.9423,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0394,
+    14.5316,
+    14.4106,
+    11.9423
+   ],
+   "rankTrend": [
+    50,
+    38,
+    35,
+    39
+   ]
+  },
+  {
+   "id": "5c03616a-2bd4-4438-bb80-7602f66f364b",
+   "slug": "jbl-wave-beam2",
+   "name": "JBL WAVE BEAM2",
+   "rank": 40,
+   "previousRank": 49,
+   "score": 11.6008,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    12.1485,
+    13.5083,
+    11.424,
+    11.6008
+   ],
+   "rankTrend": [
+    49,
+    41,
+    49,
+    40
+   ]
+  },
+  {
+   "id": "d87ac8b7-dd99-4bea-8326-9691231b1ae1",
+   "slug": "보스-콰이어트컴포트-울트라-이어버드-1세대",
+   "name": "보스 콰이어트컴포트 울트라 이어버드 (1세대)",
+   "rank": 41,
+   "previousRank": 32,
+   "score": 11.2802,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4235,
+    12.6812,
+    14.9312,
+    11.2802
+   ],
+   "rankTrend": [
+    48,
+    43,
+    32,
+    41
+   ]
+  },
+  {
+   "id": "e2c713dc-185a-40ac-afc5-f36d95b938ad",
+   "slug": "jbl-tune-120",
+   "name": "JBL TUNE 120",
+   "rank": 42,
+   "previousRank": 60,
+   "score": 11.0587,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.7558,
+    8.2629,
+    8.2629,
+    11.0587
+   ],
+   "rankTrend": [
+    96,
+    65,
+    60,
+    42
+   ]
+  },
+  {
+   "id": "e0e17b47-80f1-4d64-a617-091dd68fed78",
+   "slug": "샤오미-redmi-buds-8-lite",
+   "name": "샤오미 REDMI Buds 8 Lite",
+   "rank": 43,
+   "previousRank": 84,
+   "score": 11.0539,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    6.25,
+    11.0539
+   ],
+   "rankTrend": [
+    91,
+    80,
+    84,
+    43
+   ]
+  },
+  {
+   "id": "1f320eef-7afd-4e37-9e4b-2e66a3b67169",
+   "slug": "sennheiser-momentum-4-wireless-2",
+   "name": "Sennheiser MOMENTUM 4 Wireless",
+   "rank": 44,
+   "previousRank": 48,
+   "score": 10.9814,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0419,
+    8.9943,
+    11.5627,
+    10.9814
+   ],
+   "rankTrend": [
+    68,
+    61,
+    48,
+    44
+   ]
+  },
+  {
+   "id": "b844201a-27b4-4333-bbec-4a870a913256",
+   "slug": "포칼-베띠스",
+   "name": "포칼 베띠스",
+   "rank": 45,
+   "previousRank": 31,
+   "score": 10.9263,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0254,
+    14.1977,
+    15.0657,
+    10.9263
+   ],
+   "rankTrend": [
+    21,
+    40,
+    31,
+    45
+   ]
+  },
+  {
+   "id": "2df950cb-e8e9-47ba-b01d-a707dce0843e",
+   "slug": "갤럭시-버즈3-프로",
+   "name": "갤럭시 버즈3 프로",
+   "rank": 46,
+   "previousRank": 69,
+   "score": 10.1703,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1261,
+    7.6001,
+    7.5303,
+    10.1703
+   ],
+   "rankTrend": [
+    60,
+    70,
+    69,
+    46
+   ]
+  },
+  {
+   "id": "06c4b1df-9109-42d5-8a16-99c69416b50c",
+   "slug": "볼티움-아쿠아본x",
+   "name": "볼티움 아쿠아본x",
+   "rank": 47,
+   "previousRank": 34,
+   "score": 9.4739,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    19.1033,
+    18.8466,
+    14.5915,
+    9.4739
+   ],
+   "rankTrend": [
+    26,
+    29,
+    34,
+    47
+   ]
+  },
+  {
+   "id": "bc15b616-0084-400f-b34d-23473bdc4ded",
+   "slug": "apple-airpods-pro-2",
+   "name": "Apple AirPods Pro 2",
+   "rank": 48,
+   "previousRank": 57,
+   "score": 8.8798,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4856,
+    6.1282,
+    8.8798,
+    8.8798
+   ],
+   "rankTrend": [
+    84,
+    87,
+    57,
+    48
+   ]
+  },
+  {
+   "id": "570eac28-605e-4fe0-afcc-c50e7c21a532",
+   "slug": "앤커-사운드코어-p40i",
+   "name": "앤커 사운드코어 P40i",
+   "rank": 49,
+   "previousRank": 41,
+   "score": 8.7526,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2471,
+    26.0385,
+    13.8788,
+    8.7526
+   ],
+   "rankTrend": [
+    18,
+    16,
+    41,
+    49
+   ]
+  },
+  {
+   "id": "e9c72fc9-ede8-489d-b3e1-c2011fe237c8",
+   "slug": "소니-wh-1000xm5",
+   "name": "소니 WH-1000XM5",
+   "rank": 50,
+   "previousRank": 30,
+   "score": 8.6826,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0833,
+    16.9335,
+    15.2041,
+    8.6826
+   ],
+   "rankTrend": [
+    29,
+    32,
+    30,
+    50
+   ]
   }
  ],
  "responses": {

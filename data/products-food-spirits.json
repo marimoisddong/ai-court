@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "06c0b161-aa8a-4e09-9e92-83c9f88b8afb",
+   "slug": "발베니-15년-마데이라-카스크",
+   "name": "발베니 15년 마데이라 카스크",
+   "rank": 21,
+   "previousRank": 27,
+   "score": 40.1822,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.6711,
+    23.1304,
+    29.4754,
+    40.1822
+   ],
+   "rankTrend": [
+    48,
+    34,
+    27,
+    21
+   ]
+  },
+  {
+   "id": "9d5dd10f-2fa0-4887-baf2-28f683013dde",
+   "slug": "evan-williams-black",
+   "name": "Evan Williams Black",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 34.36,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    35.7495,
+    30.1037,
+    41.8144,
+    34.36
+   ],
+   "rankTrend": [
+    24,
+    27,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "fb80439e-b2bb-4895-9e4d-398b543b09c7",
+   "slug": "octomore-bruichladdich-whisky-series",
+   "name": "옥토모어",
+   "rank": 23,
+   "previousRank": 26,
+   "score": 33.5628,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.9418,
+    34.1742,
+    33.445,
+    33.5628
+   ],
+   "rankTrend": [
+    23,
+    24,
+    26,
+    23
+   ]
+  },
+  {
+   "id": "47254f8b-574b-4fee-9264-1ecc46fc8353",
+   "slug": "조니워커-그린라벨",
+   "name": "조니워커 그린라벨",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 33.5221,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.0806,
+    35.4793,
+    36.733,
+    33.5221
+   ],
+   "rankTrend": [
+    20,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "e184aa71-3d88-479c-97ed-57e4c957330d",
+   "slug": "글렌피딕-15년",
+   "name": "글렌피딕 15년",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 33.1226,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    41.5904,
+    38.8208,
+    37.7512,
+    33.1226
+   ],
+   "rankTrend": [
+    19,
+    21,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "05dabeea-5a95-4e07-964d-2fde5e4c6c6c",
+   "slug": "발렌타인-파이니스트",
+   "name": "발렌타인 파이니스트",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 31.9184,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6211,
+    19.2808,
+    28.6285,
+    31.9184
+   ],
+   "rankTrend": [
+    40,
+    38,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "629615e7-8a4c-4c72-aacb-0e9b6a721c2a",
+   "slug": "화요-41",
+   "name": "화요 41",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 29.4629,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.27,
+    24.654,
+    28.8852,
+    29.4629
+   ],
+   "rankTrend": [
+    38,
+    32,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "aa92cf8d-8ef9-4a13-bd49-7094fe300080",
+   "slug": "히비키-하모니",
+   "name": "히비키 하모니",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 27.2656,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.4028,
+    28.5224,
+    33.5213,
+    27.2656
+   ],
+   "rankTrend": [
+    26,
+    29,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "1cbd4d9c-9bf6-48e6-b5e5-7ebf484aa0e7",
+   "slug": "포트-샤를롯-10년",
+   "name": "포트 샤를롯 10년",
+   "rank": 29,
+   "previousRank": 33,
+   "score": 26.3538,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.801,
+    20.1851,
+    24.4163,
+    26.3538
+   ],
+   "rankTrend": [
+    47,
+    36,
+    33,
+    29
+   ]
+  },
+  {
+   "id": "e4e47e20-e56d-4f8a-8fb4-e4c8c5b464d5",
+   "slug": "우드포드-리저브-더블-오크",
+   "name": "우드포드 리저브 더블 오크",
+   "rank": 30,
+   "previousRank": 24,
+   "score": 24.7151,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.095,
+    28.8743,
+    35.9374,
+    24.7151
+   ],
+   "rankTrend": [
+    43,
+    28,
+    24,
+    30
+   ]
+  },
+  {
+   "id": "9727e36b-8f85-4f08-91cd-43b9784621bb",
+   "slug": "와일드-터키-레어브리드",
+   "name": "와일드 터키 레어브리드",
+   "rank": 31,
+   "previousRank": 38,
+   "score": 24.6773,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3301,
+    17.3013,
+    19.9251,
+    24.6773
+   ],
+   "rankTrend": [
+    36,
+    44,
+    38,
+    31
+   ]
+  },
+  {
+   "id": "97ed4729-6f64-4a54-9273-d9f4c050cf90",
+   "slug": "맥켈란-12년-더블캐스크",
+   "name": "맥켈란 12년 더블캐스크",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 24.3802,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.7096,
+    34.2184,
+    25.3727,
+    24.3802
+   ],
+   "rankTrend": [
+    18,
+    23,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "5cd4376b-e5a4-4299-ba69-9a9095ee3aac",
+   "slug": "chivas-regal-12",
+   "name": "Chivas Regal 12",
+   "rank": 33,
+   "previousRank": 65,
+   "score": 22.7294,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5666,
+    13.4359,
+    11.1091,
+    22.7294
+   ],
+   "rankTrend": [
+    81,
+    58,
+    65,
+    33
+   ]
+  },
+  {
+   "id": "ba0334ff-4af8-4bf4-a8b6-57a85857ab2c",
+   "slug": "발렌타인-12년",
+   "name": "발렌타인 12년",
+   "rank": 34,
+   "previousRank": 40,
+   "score": 22.3774,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9363,
+    14.6532,
+    19.1095,
+    22.3774
+   ],
+   "rankTrend": [
+    55,
+    49,
+    40,
+    34
+   ]
+  },
+  {
+   "id": "8a846184-34d2-4942-8a6d-8bfc45cd8b49",
+   "slug": "yamazaki",
+   "name": "Yamazaki",
+   "rank": 35,
+   "previousRank": 28,
+   "score": 21.6085,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.5742,
+    31.7027,
+    29.1864,
+    21.6085
+   ],
+   "rankTrend": [
+    25,
+    25,
+    28,
+    35
+   ]
+  },
+  {
+   "id": "2ab451a2-3a33-4fd5-8d85-4d5e5cfd6c5b",
+   "slug": "발렌타인-17년",
+   "name": "발렌타인 17년",
+   "rank": 36,
+   "previousRank": 41,
+   "score": 21.505,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.9133,
+    31.0768,
+    18.9964,
+    21.505
+   ],
+   "rankTrend": [
+    31,
+    26,
+    41,
+    36
+   ]
+  },
+  {
+   "id": "a7cd52f8-1529-4502-8928-e45810db19c1",
+   "slug": "ballantine-s-30-years-old",
+   "name": "Ballantine's 30 Years Old",
+   "rank": 37,
+   "previousRank": 32,
+   "score": 21.4786,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.034,
+    19.17,
+    24.4874,
+    21.4786
+   ],
+   "rankTrend": [
+    28,
+    39,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "5c195813-e8e5-4285-8844-f014da52d8df",
+   "slug": "아드벡-우기다일",
+   "name": "아드벡 우기다일",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 19.6452,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5434,
+    16.572,
+    19.28,
+    19.6452
+   ],
+   "rankTrend": [
+    49,
+    47,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "9cd04706-bd00-4674-a7a2-44674813f459",
+   "slug": "the-macallan-12",
+   "name": "The Macallan 12",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 19.4501,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1987,
+    24.89,
+    23.8696,
+    19.4501
+   ],
+   "rankTrend": [
+    32,
+    31,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "a7d164cd-d20a-400f-9eac-6a102e2b981a",
+   "slug": "아드벡-코리브레칸",
+   "name": "아드벡 코리브레칸",
+   "rank": 40,
+   "previousRank": 48,
+   "score": 19.1605,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0588,
+    14.5866,
+    16.1048,
+    19.1605
+   ],
+   "rankTrend": [
+    54,
+    51,
+    48,
+    40
+   ]
+  },
+  {
+   "id": "85ef751a-066f-446c-92e9-2d6d6f663998",
+   "slug": "dewar-s-12-year-old",
+   "name": "Dewar's 12 Year Old",
+   "rank": 41,
+   "previousRank": 44,
+   "score": 18.9915,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    19.7392,
+    17.9192,
+    17.5558,
+    18.9915
+   ],
+   "rankTrend": [
+    39,
+    42,
+    44,
+    41
+   ]
+  },
+  {
+   "id": "8d49a603-b1e1-4207-a14c-cfdd24ebc949",
+   "slug": "이글-레어-10년",
+   "name": "이글 레어 10년",
+   "rank": 42,
+   "previousRank": 36,
+   "score": 18.8961,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.9761,
+    15.8378,
+    20.0784,
+    18.8961
+   ],
+   "rankTrend": [
+    44,
+    48,
+    36,
+    42
+   ]
+  },
+  {
+   "id": "7935b984-fa23-4d9b-8c26-fbb56429b1bd",
+   "slug": "짐빔",
+   "name": "짐빔",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 18.5263,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    22.3573,
+    21.7975,
+    18.8159,
+    18.5263
+   ],
+   "rankTrend": [
+    33,
+    35,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "fd1584ad-fc38-49e3-ba80-259a1a850fd5",
+   "slug": "산토리-토키",
+   "name": "산토리 토키",
+   "rank": 44,
+   "previousRank": 52,
+   "score": 18.1565,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.932,
+    18.0515,
+    14.2472,
+    18.1565
+   ],
+   "rankTrend": [
+    34,
+    41,
+    52,
+    44
+   ]
+  },
+  {
+   "id": "e4c46a9b-f9da-4918-b12d-4abb4b4f9cfe",
+   "slug": "evan-williams-bottled-in-bond-2",
+   "name": "Evan Williams Bottled-in-Bond",
+   "rank": 45,
+   "previousRank": 43,
+   "score": 17.901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.8295,
+    18.2529,
+    18.2529,
+    17.901
+   ],
+   "rankTrend": [
+    37,
+    40,
+    43,
+    45
+   ]
+  },
+  {
+   "id": "db5243aa-15f8-45cd-88a4-6358de7e2d46",
+   "slug": "label-5-scotch-whisky",
+   "name": "Label 5 Scotch Whisky",
+   "rank": 46,
+   "previousRank": 35,
+   "score": 17.8777,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.121,
+    12.2426,
+    21.8777,
+    17.8777
+   ],
+   "rankTrend": [
+    85,
+    62,
+    35,
+    46
+   ]
+  },
+  {
+   "id": "2225e08e-bbee-4bd6-abc5-72b0aa62fdc8",
+   "slug": "글렌모랑지-오리지널-10년",
+   "name": "글렌모랑지 오리지널 10년",
+   "rank": 47,
+   "previousRank": 75,
+   "score": 16.7552,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.2601,
+    9.1043,
+    9.1043,
+    16.7552
+   ],
+   "rankTrend": [
+    171,
+    78,
+    75,
+    47
+   ]
+  },
+  {
+   "id": "59617ae2-9f71-4b66-a94c-ae4bb7a66978",
+   "slug": "하쿠슈-12년",
+   "name": "하쿠슈 12년",
+   "rank": 48,
+   "previousRank": 47,
+   "score": 16.3751,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1959,
+    17.6783,
+    16.3751,
+    16.3751
+   ],
+   "rankTrend": [
+    51,
+    43,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "99a48d67-a53c-4b45-8223-df19bdc5cb19",
+   "slug": "부나하벤-12년",
+   "name": "부나하벤 12년",
+   "rank": 49,
+   "previousRank": 59,
+   "score": 15.7489,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.4337,
+    9.7786,
+    12.6536,
+    15.7489
+   ],
+   "rankTrend": [
+    68,
+    73,
+    59,
+    49
+   ]
+  },
+  {
+   "id": "f4e4fe8a-da58-4d46-acd8-71e84ef5dc49",
+   "slug": "조니워커-아일랜드-그린-1l",
+   "name": "조니워커 아일랜드 그린 1L",
+   "rank": 50,
+   "previousRank": 49,
+   "score": 15.2969,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.2743,
+    25.0516,
+    16.0148,
+    15.2969
+   ],
+   "rankTrend": [
+    29,
+    30,
+    49,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "9efdd6f0-1d0e-48cd-a6f8-077237895561",
+   "slug": "북촌-한옥마을",
+   "name": "북촌 한옥마을",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 40.5388,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    30.8489,
+    36.6977,
+    38.4255,
+    40.5388
+   ],
+   "rankTrend": [
+    25,
+    21,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "a591c595-7512-4883-8510-6223ad8e149d",
+   "slug": "마추픽추",
+   "name": "마추픽추",
+   "rank": 22,
+   "previousRank": 25,
+   "score": 36.4196,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.7893,
+    36.3406,
+    35.0935,
+    36.4196
+   ],
+   "rankTrend": [
+    20,
+    22,
+    25,
+    22
+   ]
+  },
+  {
+   "id": "1962b4b3-5edd-4344-916c-836d7f1a0e3a",
+   "slug": "해운대",
+   "name": "해운대",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 35.729,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    33.9194,
+    35.9523,
+    36.7324,
+    35.729
+   ],
+   "rankTrend": [
+    21,
+    23,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "b93ad9fd-4421-4531-9c00-037331ef4715",
+   "slug": "청계천",
+   "name": "청계천",
+   "rank": 24,
+   "previousRank": 22,
+   "score": 34.8351,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.2083,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.2917,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.158,
+    37.3184,
+    37.6227,
+    34.8351
+   ],
+   "rankTrend": [
+    19,
+    20,
+    22,
+    24
+   ]
+  },
+  {
+   "id": "0445ac63-d106-45e5-a2e2-0295370c16ae",
+   "slug": "여의도-더현대-서울",
+   "name": "여의도 더현대 서울",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 34.6005,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.2083,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.8195,
+    31.6379,
+    36.4425,
+    34.6005
+   ],
+   "rankTrend": [
+    22,
+    27,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "ffce8e17-5a1e-4f53-b351-0abebdb51b65",
+   "slug": "성산일출봉",
+   "name": "성산일출봉",
+   "rank": 26,
+   "previousRank": 29,
+   "score": 32.1464,
+   "mentionRate": 0.1111,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.1667,
+    "google_aio": 0.2083,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4598,
+    27.0108,
+    28.2896,
+    32.1464
+   ],
+   "rankTrend": [
+    42,
+    33,
+    29,
+    26
+   ]
+  },
+  {
+   "id": "0dcebad8-2fb8-44f8-9a94-99c71bf3a382",
+   "slug": "강릉",
+   "name": "강릉",
+   "rank": 27,
+   "previousRank": 41,
+   "score": 31.5335,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.9463,
+    25.5796,
+    22.7046,
+    31.5335
+   ],
+   "rankTrend": [
+    30,
+    34,
+    41,
+    27
+   ]
+  },
+  {
+   "id": "e868d831-f979-48d0-8ed6-45a8c4e5bab3",
+   "slug": "코엑스-쇼핑몰",
+   "name": "코엑스 (쇼핑몰)",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 31.3442,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.984,
+    27.3483,
+    28.3571,
+    31.3442
+   ],
+   "rankTrend": [
+    47,
+    32,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "7b10d5a3-933b-498a-a9b5-72bc72e9332f",
+   "slug": "불국사",
+   "name": "불국사",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 30.92,
+   "mentionRate": 0.1181,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    27.6479,
+    30.0135,
+    26.8919,
+    30.92
+   ],
+   "rankTrend": [
+    29,
+    28,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "224d4292-07bf-4ab9-8c33-563aa36de05f",
+   "slug": "황리단길",
+   "name": "황리단길",
+   "rank": 30,
+   "previousRank": 27,
+   "score": 28.1661,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.2917,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.0656,
+    29.2034,
+    30.2929,
+    28.1661
+   ],
+   "rankTrend": [
+    28,
+    29,
+    27,
+    30
+   ]
+  },
+  {
+   "id": "03042b6b-adf2-4364-8359-21a7c2bc387d",
+   "slug": "롯데월드-어드벤처",
+   "name": "롯데월드 어드벤처",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 27.6837,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.2917,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5087,
+    32.0254,
+    32.7344,
+    27.6837
+   ],
+   "rankTrend": [
+    38,
+    26,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "ee30bfb2-8dd0-43e3-a4fe-c19d614af841",
+   "slug": "첨성대",
+   "name": "첨성대",
+   "rank": 32,
+   "previousRank": 39,
+   "score": 26.4529,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    22.0393,
+    20.4465,
+    23.3827,
+    26.4529
+   ],
+   "rankTrend": [
+    40,
+    43,
+    39,
+    32
+   ]
+  },
+  {
+   "id": "6c6d988d-738b-437a-b6c9-d101e40d35ee",
+   "slug": "광안대교",
+   "name": "광안대교",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 26.446,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.2083,
+    "gemini": 0.2083,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4195,
+    22.3175,
+    26.315,
+    26.446
+   ],
+   "rankTrend": [
+    43,
+    42,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "8b2eb074-c88f-4b4b-963e-38ff49564d9e",
+   "slug": "국립현대미술관-서울",
+   "name": "국립현대미술관 서울",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 25.0286,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1244,
+    14.183,
+    24.609,
+    25.0286
+   ],
+   "rankTrend": [
+    87,
+    71,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "27c9b419-0128-45ef-9b24-6476bae9a3d7",
+   "slug": "광안리",
+   "name": "광안리",
+   "rank": 35,
+   "previousRank": 43,
+   "score": 24.1973,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6882,
+    18.9542,
+    21.3426,
+    24.1973
+   ],
+   "rankTrend": [
+    41,
+    47,
+    43,
+    35
+   ]
+  },
+  {
+   "id": "af3ac16e-e834-440b-a1d6-2b6897f10b32",
+   "slug": "앙코르-와트",
+   "name": "앙코르 와트",
+   "rank": 36,
+   "previousRank": 30,
+   "score": 23.5601,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7733,
+    24.9562,
+    27.776,
+    23.5601
+   ],
+   "rankTrend": [
+    37,
+    36,
+    30,
+    36
+   ]
+  },
+  {
+   "id": "5a3647ab-80e3-4a4e-8c41-919e6407069a",
+   "slug": "감천문화마을",
+   "name": "감천문화마을",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 21.8755,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.25,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    20.9933,
+    27.9798,
+    27.5508,
+    21.8755
+   ],
+   "rankTrend": [
+    45,
+    31,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "d8550a5f-a1f7-4e33-b2ee-306488373e65",
+   "slug": "반포한강공원",
+   "name": "반포한강공원",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 21.6719,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    25.9134,
+    23.3774,
+    24.1676,
+    21.6719
+   ],
+   "rankTrend": [
+    31,
+    39,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "ec6eebc6-866d-4ca0-985a-d8c99f5b7c32",
+   "slug": "서울",
+   "name": "서울",
+   "rank": 39,
+   "previousRank": 35,
+   "score": 21.505,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.1009,
+    22.6981,
+    25.0639,
+    21.505
+   ],
+   "rankTrend": [
+    33,
+    40,
+    35,
+    39
+   ]
+  },
+  {
+   "id": "4f7a2e30-52c4-4ee9-88f9-62ec2f92681a",
+   "slug": "성수동-카페거리",
+   "name": "성수동 카페거리",
+   "rank": 40,
+   "previousRank": 53,
+   "score": 21.0062,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8864,
+    17.3843,
+    17.0524,
+    21.0062
+   ],
+   "rankTrend": [
+    71,
+    52,
+    53,
+    40
+   ]
+  },
+  {
+   "id": "8218ae03-485b-4e8b-bd47-ba8b49c924f3",
+   "slug": "고수동굴",
+   "name": "고수동굴",
+   "rank": 41,
+   "previousRank": 87,
+   "score": 19.6201,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    8.5415,
+    9.2871,
+    12.2092,
+    19.6201
+   ],
+   "rankTrend": [
+    105,
+    105,
+    87,
+    41
+   ]
+  },
+  {
+   "id": "4de3a89c-acf3-467a-a39d-05483f50acbd",
+   "slug": "블루라인파크",
+   "name": "블루라인파크",
+   "rank": 42,
+   "previousRank": 38,
+   "score": 18.8387,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    24.4345,
+    24.0721,
+    24.026,
+    18.8387
+   ],
+   "rankTrend": [
+    35,
+    38,
+    38,
+    42
+   ]
+  },
+  {
+   "id": "d8eb599f-0c96-4782-8f5c-ad489b1ace8b",
+   "slug": "광안리-해수욕장",
+   "name": "광안리 해수욕장",
+   "rank": 43,
+   "previousRank": 34,
+   "score": 18.56,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    25.2748,
+    24.6766,
+    25.9856,
+    18.56
+   ],
+   "rankTrend": [
+    32,
+    37,
+    34,
+    43
+   ]
+  },
+  {
+   "id": "41038243-8b48-465d-9e23-f38b5f77a172",
+   "slug": "서울스카이-전망대",
+   "name": "서울스카이 전망대",
+   "rank": 44,
+   "previousRank": 66,
+   "score": 18.3454,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    14.5149,
+    20.0448,
+    14.6723,
+    18.3454
+   ],
+   "rankTrend": [
+    61,
+    45,
+    66,
+    44
+   ]
+  },
+  {
+   "id": "4fe9c5f4-8a68-4c53-834a-f46b0fa2c775",
+   "slug": "속초",
+   "name": "속초",
+   "rank": 45,
+   "previousRank": 68,
+   "score": 18.2408,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1149,
+    15.893,
+    14.4027,
+    18.2408
+   ],
+   "rankTrend": [
+    49,
+    58,
+    68,
+    45
+   ]
+  },
+  {
+   "id": "0d42bb8e-0439-430c-a1f0-531dc1e80ad3",
+   "slug": "덕수궁-돌담길",
+   "name": "덕수궁 돌담길",
+   "rank": 46,
+   "previousRank": 61,
+   "score": 18.2252,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.3663,
+    17.3892,
+    15.4966,
+    18.2252
+   ],
+   "rankTrend": [
+    53,
+    51,
+    61,
+    46
+   ]
+  },
+  {
+   "id": "83fed5b7-1353-4fc3-bccf-e58562c11b80",
+   "slug": "grand-canyon",
+   "name": "Grand Canyon",
+   "rank": 47,
+   "previousRank": 54,
+   "score": 17.99,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6455,
+    15.875,
+    16.8775,
+    17.99
+   ],
+   "rankTrend": [
+    66,
+    59,
+    54,
+    47
+   ]
+  },
+  {
+   "id": "a63555c0-90ef-4bd6-914a-688d837885ba",
+   "slug": "성수동",
+   "name": "성수동",
+   "rank": 48,
+   "previousRank": 40,
+   "score": 17.8801,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3904,
+    14.8001,
+    22.841,
+    17.8801
+   ],
+   "rankTrend": [
+    44,
+    67,
+    40,
+    48
+   ]
+  },
+  {
+   "id": "c8a5c350-b8ce-4a55-8599-e939ee6b4590",
+   "slug": "이집트의-피라미드와-스핑크스-기자-네크로폴리스",
+   "name": "이집트의 피라미드와 스핑크스 (기자 네크로폴리스)",
+   "rank": 49,
+   "previousRank": 49,
+   "score": 17.6469,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.1913,
+    28.2736,
+    18.2794,
+    17.6469
+   ],
+   "rankTrend": [
+    27,
+    30,
+    49,
+    49
+   ]
+  },
+  {
+   "id": "7edf54fc-b201-4ac0-baf1-13dc3401718d",
+   "slug": "sydney-opera-house-2",
+   "name": "Sydney Opera House",
+   "rank": 50,
+   "previousRank": 46,
+   "score": 17.2509,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.9247,
+    20.3404,
+    19.3491,
+    17.2509
+   ],
+   "rankTrend": [
+    36,
+    44,
+    46,
+    50
+   ]
   }
  ],
  "responses": {

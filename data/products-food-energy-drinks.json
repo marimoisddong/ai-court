@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "b1dffb0d-0005-47d9-8d02-126c68d83263",
+   "slug": "퓨어포커스-제로카페인",
+   "name": "퓨어포커스 제로카페인",
+   "rank": 21,
+   "previousRank": 29,
+   "score": 28.9684,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.0746,
+    22.1376,
+    19.9076,
+    28.9684
+   ],
+   "rankTrend": [
+    47,
+    35,
+    29,
+    21
+   ]
+  },
+  {
+   "id": "1fdc09a7-29a1-4609-b688-b63ab745713a",
+   "slug": "노브랜드-에너지드링크",
+   "name": "노브랜드 에너지드링크",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 26.1089,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.3565,
+    29.1267,
+    29.1267,
+    26.1089
+   ],
+   "rankTrend": [
+    20,
+    20,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "a261a5b2-bc2b-4ee5-8df1-98300b1dfaf0",
+   "slug": "얼박사",
+   "name": "얼박사",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 25.35,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    30.2167,
+    28.5219,
+    23.734,
+    25.35
+   ],
+   "rankTrend": [
+    22,
+    21,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "8c919523-6c29-467a-9c98-103b460678ff",
+   "slug": "오로나민-c",
+   "name": "오로나민 C",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 23.5863,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.2996,
+    22.4835,
+    20.511,
+    23.5863
+   ],
+   "rankTrend": [
+    29,
+    33,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "b969a859-83b1-4f3a-88aa-38735020e711",
+   "slug": "키레토레몬-구연산-2700",
+   "name": "키레토레몬 구연산 2700",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 23,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21,
+    23,
+    23,
+    23
+   ],
+   "rankTrend": [
+    34,
+    29,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "18ed4e4e-22e4-4c7e-be57-47e13f52dada",
+   "slug": "게토레이-제로",
+   "name": "게토레이 제로",
+   "rank": 26,
+   "previousRank": 37,
+   "score": 22.9683,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.1441,
+    19.1644,
+    17.5858,
+    22.9683
+   ],
+   "rankTrend": [
+    36,
+    39,
+    37,
+    26
+   ]
+  },
+  {
+   "id": "fdea65dd-aab7-458e-af9a-2367273a48d9",
+   "slug": "핫식스-제로",
+   "name": "핫식스 제로",
+   "rank": 27,
+   "previousRank": 34,
+   "score": 22.8069,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.5563,
+    23.5133,
+    18.0569,
+    22.8069
+   ],
+   "rankTrend": [
+    28,
+    28,
+    34,
+    27
+   ]
+  },
+  {
+   "id": "d276b834-b8d6-4878-9dce-f3716a3fec6e",
+   "slug": "celsius-functional-essential-energy",
+   "name": "Celsius Functional Essential Energy",
+   "rank": 28,
+   "previousRank": 22,
+   "score": 22.5004,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.5245,
+    38.2005,
+    26.4292,
+    22.5004
+   ],
+   "rankTrend": [
+    16,
+    15,
+    22,
+    28
+   ]
+  },
+  {
+   "id": "8eb3eee8-c128-4d2f-a4db-8fa7de336563",
+   "slug": "lmnt-2",
+   "name": "LMNT",
+   "rank": 29,
+   "previousRank": 23,
+   "score": 21.5942,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    41.4827,
+    32.1106,
+    23.7621,
+    21.5942
+   ],
+   "rankTrend": [
+    14,
+    18,
+    23,
+    29
+   ]
+  },
+  {
+   "id": "b92ccb87-ad48-4921-9af2-e7b1c26ba9a8",
+   "slug": "아르포텐-에너지-제로",
+   "name": "아르포텐 에너지 제로",
+   "rank": 30,
+   "previousRank": 20,
+   "score": 21.0628,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.66,
+    25.9906,
+    29.375,
+    21.0628
+   ],
+   "rankTrend": [
+    42,
+    24,
+    20,
+    30
+   ]
+  },
+  {
+   "id": "ba6af118-6fdb-420d-af99-eb57c52079d5",
+   "slug": "zevia-energy-2",
+   "name": "Zevia Energy",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 20.6794,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1696,
+    20.1798,
+    18.3948,
+    20.6794
+   ],
+   "rankTrend": [
+    31,
+    36,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "b6db71a6-a70a-4ec9-82a3-0c179ff017fc",
+   "slug": "핫식스더킹-포스-제로",
+   "name": "핫식스더킹 포스 제로",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 20.3569,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    7.5147,
+    14.6222,
+    17.8706,
+    20.3569
+   ],
+   "rankTrend": [
+    85,
+    48,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "38aa1185-4a85-4f05-b53e-3046f8f22f1d",
+   "slug": "몬스터-울트라-제로",
+   "name": "몬스터 울트라 제로",
+   "rank": 33,
+   "previousRank": 52,
+   "score": 19.7352,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2148,
+    8.458,
+    12.3507,
+    19.7352
+   ],
+   "rankTrend": [
+    76,
+    68,
+    52,
+    33
+   ]
+  },
+  {
+   "id": "1546dfd3-6ff4-4db7-abb1-37c29f57563e",
+   "slug": "핫식스-더킹-아이스피치-제로",
+   "name": "핫식스 더킹 아이스피치 제로",
+   "rank": 34,
+   "previousRank": 30,
+   "score": 19.6686,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    25.345,
+    24.3547,
+    18.5921,
+    19.6686
+   ],
+   "rankTrend": [
+    24,
+    25,
+    30,
+    34
+   ]
+  },
+  {
+   "id": "d51944b1-6875-4748-bc8b-bc0c0da271be",
+   "slug": "v8-energy-2",
+   "name": "V8 +Energy",
+   "rank": 35,
+   "previousRank": 28,
+   "score": 16.1083,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5765,
+    20.0556,
+    20.0556,
+    16.1083
+   ],
+   "rankTrend": [
+    35,
+    37,
+    28,
+    35
+   ]
+  },
+  {
+   "id": "c15f6a87-79cc-494a-9cb8-ebf9d518f601",
+   "slug": "ghost-energy-2",
+   "name": "GHOST Energy",
+   "rank": 36,
+   "previousRank": 43,
+   "score": 14.9836,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3001,
+    19.9785,
+    14.7328,
+    14.9836
+   ],
+   "rankTrend": [
+    30,
+    38,
+    43,
+    36
+   ]
+  },
+  {
+   "id": "2ded3a21-a8d4-4b19-a722-74f471df2190",
+   "slug": "큐앤피-힐링-드링크",
+   "name": "큐앤피 힐링 드링크",
+   "rank": 37,
+   "previousRank": 41,
+   "score": 14.7589,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8665,
+    15.7941,
+    15.2858,
+    14.7589
+   ],
+   "rankTrend": [
+    61,
+    43,
+    41,
+    37
+   ]
+  },
+  {
+   "id": "bfd9989d-4df3-4bd3-8dd9-aa9370e7b84c",
+   "slug": "닥터라인-하이드레이션",
+   "name": "닥터라인 하이드레이션",
+   "rank": 38,
+   "previousRank": 42,
+   "score": 14.4554,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.2168,
+    15.2672,
+    14.7589,
+    14.4554
+   ],
+   "rankTrend": [
+    46,
+    46,
+    42,
+    38
+   ]
+  },
+  {
+   "id": "30cad561-41fd-4af3-b05b-726dc8d845dc",
+   "slug": "익스트림-에너지-프로즌",
+   "name": "익스트림 에너지 프로즌",
+   "rank": 39,
+   "previousRank": 51,
+   "score": 14.4405,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.4196,
+    13.4859,
+    12.351,
+    14.4405
+   ],
+   "rankTrend": [
+    64,
+    51,
+    51,
+    39
+   ]
+  },
+  {
+   "id": "f83c2d6e-6673-427c-b5c3-7ac526f7ed55",
+   "slug": "링티",
+   "name": "링티",
+   "rank": 40,
+   "previousRank": 39,
+   "score": 14.4142,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.385,
+    13.4159,
+    15.7063,
+    14.4142
+   ],
+   "rankTrend": [
+    50,
+    52,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "e1cef10c-a618-45c2-8921-4160f5399164",
+   "slug": "링워터-레몬맛-전해질-파우더",
+   "name": "링워터 레몬맛 전해질 파우더",
+   "rank": 41,
+   "previousRank": 63,
+   "score": 14.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.75,
+    9.5,
+    14.25
+   ],
+   "rankTrend": [
+    null,
+    125,
+    63,
+    41
+   ]
+  },
+  {
+   "id": "ca6ba935-9411-4472-b4d4-25fa53eb10ac",
+   "slug": "타이거모닝-진저몬스터",
+   "name": "타이거모닝 진저몬스터",
+   "rank": 42,
+   "previousRank": 31,
+   "score": 14.1518,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8663,
+    14.9822,
+    18.5714,
+    14.1518
+   ],
+   "rankTrend": [
+    48,
+    47,
+    31,
+    42
+   ]
+  },
+  {
+   "id": "48753cec-e8b7-404d-abca-8fcbb493be46",
+   "slug": "몬스터-에너지-시리즈",
+   "name": "몬스터 에너지 시리즈",
+   "rank": 43,
+   "previousRank": 55,
+   "score": 14.1026,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    38.845,
+    23.6367,
+    10.9872,
+    14.1026
+   ],
+   "rankTrend": [
+    15,
+    27,
+    55,
+    43
+   ]
+  },
+  {
+   "id": "d69e07f5-cfc9-45a5-bc27-d0c0eb03a9fb",
+   "slug": "liquid-death-sparkling-energy",
+   "name": "Liquid Death Sparkling Energy",
+   "rank": 44,
+   "previousRank": 46,
+   "score": 13.4578,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1062,
+    11.1309,
+    13.9267,
+    13.4578
+   ],
+   "rankTrend": [
+    77,
+    57,
+    46,
+    44
+   ]
+  },
+  {
+   "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+   "slug": "gs25",
+   "name": "GS25",
+   "rank": 45,
+   "previousRank": 57,
+   "score": 12.8841,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0599,
+    13.2679,
+    10.5966,
+    12.8841
+   ],
+   "rankTrend": [
+    39,
+    54,
+    57,
+    45
+   ]
+  },
+  {
+   "id": "126b0170-3684-487a-9a6a-3d08bab641e0",
+   "slug": "노디카-nodica",
+   "name": "노디카 nodica",
+   "rank": 46,
+   "previousRank": 73,
+   "score": 12.7319,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    8.3123,
+    12.7319
+   ],
+   "rankTrend": [
+    null,
+    137,
+    73,
+    46
+   ]
+  },
+  {
+   "id": "0cb26563-8b1d-4099-9498-5bb34aa8f23a",
+   "slug": "red-bull-energy-drink-8-4-fl-oz",
+   "name": "Red Bull Energy Drink (8.4 fl oz)",
+   "rank": 47,
+   "previousRank": 40,
+   "score": 12.6612,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    5.3582,
+    10.8947,
+    15.4039,
+    12.6612
+   ],
+   "rankTrend": [
+    113,
+    59,
+    40,
+    47
+   ]
+  },
+  {
+   "id": "a0c976e2-3c25-4027-9fa0-ec820452ce20",
+   "slug": "마이프로틴-임팩트-하이드레이트",
+   "name": "마이프로틴 임팩트 하이드레이트",
+   "rank": 48,
+   "previousRank": 97,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    6.25,
+    12.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    97,
+    48
+   ]
+  },
+  {
+   "id": "a2aaf22b-6965-4a96-a42e-7183f6389a8f",
+   "slug": "링티-씨너지",
+   "name": "링티 씨너지",
+   "rank": 49,
+   "previousRank": 38,
+   "score": 12.2103,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    15.8977,
+    22.6533,
+    16.8305,
+    12.2103
+   ],
+   "rankTrend": [
+    41,
+    32,
+    38,
+    49
+   ]
+  },
+  {
+   "id": "52252005-cccd-42ec-926b-a746d62aae6c",
+   "slug": "리퀴드-iv-하이드레이션-멀티플라이어",
+   "name": "리퀴드 IV 하이드레이션 멀티플라이어",
+   "rank": 50,
+   "previousRank": 94,
+   "score": 12.2056,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9271,
+    6.4762,
+    6.4762,
+    12.2056
+   ],
+   "rankTrend": [
+    80,
+    87,
+    94,
+    50
+   ]
   }
  ],
  "responses": {

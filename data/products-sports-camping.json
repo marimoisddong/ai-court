@@ -599,6 +599,876 @@
     21,
     20
    ]
+  },
+  {
+   "id": "22dd0d44-8060-4fd4-a22f-58ff53fac150",
+   "slug": "파세코-camp-27",
+   "name": "파세코 CAMP-27",
+   "rank": 21,
+   "previousRank": 23,
+   "score": 29.8347,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.7848,
+    29.8577,
+    26.7115,
+    29.8347
+   ],
+   "rankTrend": [
+    18,
+    21,
+    23,
+    21
+   ]
+  },
+  {
+   "id": "02811554-7ea9-43fc-bbcb-1f004a0ef2f1",
+   "slug": "patagonia-2",
+   "name": "Patagonia",
+   "rank": 22,
+   "previousRank": 19,
+   "score": 29.7058,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.6402,
+    31.8542,
+    30.3169,
+    29.7058
+   ],
+   "rankTrend": [
+    19,
+    19,
+    19,
+    22
+   ]
+  },
+  {
+   "id": "c301145b-2aa1-4d2f-97a8-184202b0628b",
+   "slug": "헬리녹스-체어제로",
+   "name": "헬리녹스 체어제로",
+   "rank": 23,
+   "previousRank": 20,
+   "score": 28.8393,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    21.8472,
+    20.6621,
+    29.1428,
+    28.8393
+   ],
+   "rankTrend": [
+    27,
+    26,
+    20,
+    23
+   ]
+  },
+  {
+   "id": "0a0c7eec-a8bf-4137-ad8b-b12a0a22d736",
+   "slug": "gregory-2",
+   "name": "Gregory",
+   "rank": 24,
+   "previousRank": 29,
+   "score": 24.2109,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.7252,
+    17.4753,
+    19.3405,
+    24.2109
+   ],
+   "rankTrend": [
+    28,
+    29,
+    29,
+    24
+   ]
+  },
+  {
+   "id": "e3bfa276-6b68-4580-96cd-8a632ee4587e",
+   "slug": "campline",
+   "name": "Campline",
+   "rank": 25,
+   "previousRank": 34,
+   "score": 22.8931,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1786,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    11.3812,
+    16.8668,
+    16.7791,
+    22.8931
+   ],
+   "rankTrend": [
+    53,
+    31,
+    34,
+    25
+   ]
+  },
+  {
+   "id": "4c86e85a-ef14-4ef9-a99a-d5e0d9792c9f",
+   "slug": "신일-sfh-1200ir",
+   "name": "신일 SFH-1200IR",
+   "rank": 26,
+   "previousRank": 28,
+   "score": 21.7149,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.4679,
+    13.4461,
+    19.6961,
+    21.7149
+   ],
+   "rankTrend": [
+    23,
+    42,
+    28,
+    26
+   ]
+  },
+  {
+   "id": "b41f4b41-93e3-4e70-ac41-d8211d8eea0a",
+   "slug": "패스트캠프",
+   "name": "패스트캠프",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 20.3536,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2428,
+    26.9264,
+    22.5217,
+    20.3536
+   ],
+   "rankTrend": [
+    29,
+    22,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "39c54985-5246-49cb-9725-c3eb3f6a425c",
+   "slug": "살로몬-엑스-울트라-4-gtx",
+   "name": "살로몬 엑스 울트라 4 GTX",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 19.958,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.635,
+    16.3507,
+    23.958,
+    19.958
+   ],
+   "rankTrend": [
+    46,
+    34,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "2e78f5b6-a50b-4df1-9d29-e18a82e43855",
+   "slug": "토요토미-옴니230",
+   "name": "토요토미 옴니230",
+   "rank": 29,
+   "previousRank": 47,
+   "score": 18.6613,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    14.3332,
+    13.7104,
+    12.1731,
+    18.6613
+   ],
+   "rankTrend": [
+    43,
+    40,
+    47,
+    29
+   ]
+  },
+  {
+   "id": "79f2df2d-98b7-4787-a594-1fc325ca8010",
+   "slug": "deuter-2",
+   "name": "Deuter",
+   "rank": 30,
+   "previousRank": 39,
+   "score": 18.0038,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7705,
+    10.893,
+    14.7881,
+    18.0038
+   ],
+   "rankTrend": [
+    56,
+    52,
+    39,
+    30
+   ]
+  },
+  {
+   "id": "35c89343-9a07-480d-a1a1-13f4aebc4b4a",
+   "slug": "쿠디",
+   "name": "쿠디",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 17.2545,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    11.64,
+    13.6664,
+    18.4317,
+    17.2545
+   ],
+   "rankTrend": [
+    51,
+    41,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "3ff4d48d-f3d6-4c22-872f-3af36dc4d3f9",
+   "slug": "헬리녹스-체어원-re",
+   "name": "헬리녹스 체어원 (re)",
+   "rank": 32,
+   "previousRank": 30,
+   "score": 16.7312,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.8617,
+    17.3039,
+    18.75,
+    16.7312
+   ],
+   "rankTrend": [
+    22,
+    30,
+    30,
+    32
+   ]
+  },
+  {
+   "id": "7d46c671-6795-4841-8662-08b3f94d0e54",
+   "slug": "decathlon",
+   "name": "Decathlon",
+   "rank": 33,
+   "previousRank": 27,
+   "score": 16.5462,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1125,
+    25.2277,
+    20.4006,
+    16.5462
+   ],
+   "rankTrend": [
+    24,
+    23,
+    27,
+    33
+   ]
+  },
+  {
+   "id": "9d008bca-5125-4a65-9d83-2ba7c27f6401",
+   "slug": "머렐-모압3-gtx",
+   "name": "머렐 모압3 GTX",
+   "rank": 34,
+   "previousRank": 41,
+   "score": 16.482,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3241,
+    12.6931,
+    14.3861,
+    16.482
+   ],
+   "rankTrend": [
+    58,
+    47,
+    41,
+    34
+   ]
+  },
+  {
+   "id": "dc70dc33-9879-4117-97e6-a8d56b039944",
+   "slug": "leki",
+   "name": "Leki",
+   "rank": 35,
+   "previousRank": 49,
+   "score": 16.3017,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2143,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    8.1948,
+    9.6432,
+    11.7457,
+    16.3017
+   ],
+   "rankTrend": [
+    73,
+    57,
+    49,
+    35
+   ]
+  },
+  {
+   "id": "b8fcc637-4987-408e-bb8c-b4314b3775ba",
+   "slug": "zed-korean-camping-brand",
+   "name": "ZED (캠핑)",
+   "rank": 36,
+   "previousRank": 26,
+   "score": 16.2661,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.6602,
+    21.3509,
+    20.4506,
+    16.2661
+   ],
+   "rankTrend": [
+    33,
+    25,
+    26,
+    36
+   ]
+  },
+  {
+   "id": "fc3dce7a-851b-4533-94b7-a2b293334afb",
+   "slug": "로티캠프",
+   "name": "로티캠프",
+   "rank": 37,
+   "previousRank": 32,
+   "score": 16.1092,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    18.7494,
+    18.4188,
+    17.2658,
+    16.1092
+   ],
+   "rankTrend": [
+    32,
+    28,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "6b935c29-9599-4ed3-a376-253af0c07223",
+   "slug": "la-sportiva-2",
+   "name": "La Sportiva",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 15.9635,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5163,
+    6.5543,
+    13.5329,
+    15.9635
+   ],
+   "rankTrend": [
+    90,
+    91,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "a826677d-9e0f-4ad1-806f-d14bdf764381",
+   "slug": "알파카-ts-88s",
+   "name": "알파카 TS-88S",
+   "rank": 39,
+   "previousRank": 36,
+   "score": 15.879,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2831,
+    13.2077,
+    16.1726,
+    15.879
+   ],
+   "rankTrend": [
+    41,
+    44,
+    36,
+    39
+   ]
+  },
+  {
+   "id": "225cbbb8-f4ae-41bf-9938-f9db544e34e6",
+   "slug": "rei-2",
+   "name": "REI",
+   "rank": 40,
+   "previousRank": 53,
+   "score": 15.7561,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.3071,
+    13.3324,
+    10.7098,
+    15.7561
+   ],
+   "rankTrend": [
+    31,
+    43,
+    53,
+    40
+   ]
+  },
+  {
+   "id": "62e88826-34c9-4cce-a556-453b812e3d70",
+   "slug": "노스페이스",
+   "name": "노스페이스",
+   "rank": 41,
+   "previousRank": 42,
+   "score": 15.5251,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    15.2235,
+    14.1737,
+    14.2578,
+    15.5251
+   ],
+   "rankTrend": [
+    42,
+    39,
+    42,
+    41
+   ]
+  },
+  {
+   "id": "59b4947c-269a-43dd-a2bc-78cc1030776d",
+   "slug": "살로몬-x-ultra-5-wide-gtx",
+   "name": "살로몬 X ULTRA 5 WIDE GTX",
+   "rank": 42,
+   "previousRank": 66,
+   "score": 15.2851,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.8039,
+    9.0351,
+    15.2851
+   ],
+   "rankTrend": [
+    null,
+    124,
+    66,
+    42
+   ]
+  },
+  {
+   "id": "37e49996-8346-45f5-b454-7d35c4e65f01",
+   "slug": "hoka-2",
+   "name": "Hoka",
+   "rank": 43,
+   "previousRank": 63,
+   "score": 15.218,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4414,
+    2.9649,
+    9.3176,
+    15.218
+   ],
+   "rankTrend": [
+    523,
+    223,
+    63,
+    43
+   ]
+  },
+  {
+   "id": "96f00f12-28df-4b4c-810a-06cc2813f4f4",
+   "slug": "신일-팬히터-sfh-1200",
+   "name": "신일 팬히터 SFH-1200",
+   "rank": 44,
+   "previousRank": 67,
+   "score": 15.0399,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0612,
+    8.7518,
+    8.7518,
+    15.0399
+   ],
+   "rankTrend": [
+    74,
+    66,
+    67,
+    44
+   ]
+  },
+  {
+   "id": "56f43fa5-ebc4-4499-99c2-15cd70b98839",
+   "slug": "알리익스프레스",
+   "name": "알리익스프레스",
+   "rank": 45,
+   "previousRank": 58,
+   "score": 13.9284,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2215,
+    3.2337,
+    9.6645,
+    13.9284
+   ],
+   "rankTrend": [
+    144,
+    197,
+    58,
+    45
+   ]
+  },
+  {
+   "id": "2a669a83-6717-4cd0-b809-a53b8c2f5eec",
+   "slug": "노마드-캠핑-브랜드",
+   "name": "노마드 (캠핑 브랜드)",
+   "rank": 46,
+   "previousRank": 55,
+   "score": 13.9178,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    6.6159,
+    10.2668,
+    13.9178
+   ],
+   "rankTrend": [
+    227,
+    88,
+    55,
+    46
+   ]
+  },
+  {
+   "id": "a3ce8618-ed26-4931-a653-89d84eb9b3b3",
+   "slug": "코오롱스포츠",
+   "name": "코오롱스포츠",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 13.7839,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    18.3242,
+    12.723,
+    12.9982,
+    13.7839
+   ],
+   "rankTrend": [
+    35,
+    46,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "801924c2-e66f-4fad-b5b2-81c95707dad8",
+   "slug": "집디-체어",
+   "name": "집디 체어",
+   "rank": 48,
+   "previousRank": 62,
+   "score": 13.7587,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    9.3391,
+    9.3391,
+    13.7587
+   ],
+   "rankTrend": [
+    183,
+    63,
+    62,
+    48
+   ]
+  },
+  {
+   "id": "c96ea44e-d030-4081-88a6-fc3167665512",
+   "slug": "quechua-2",
+   "name": "Quechua",
+   "rank": 49,
+   "previousRank": 37,
+   "score": 13.4769,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4481,
+    22.2164,
+    15.3139,
+    13.4769
+   ],
+   "rankTrend": [
+    30,
+    24,
+    37,
+    49
+   ]
+  },
+  {
+   "id": "cd9c152d-28b6-4e90-8521-afb24f253ce5",
+   "slug": "호카-아나카파-2-로우-gtx",
+   "name": "호카 아나카파 2 로우 GTX",
+   "rank": 50,
+   "previousRank": 44,
+   "score": 13.2587,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.0087,
+    13.2587,
+    13.2587
+   ],
+   "rankTrend": [
+    155,
+    72,
+    44,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     21,
     20
    ]
+  },
+  {
+   "id": "c40d495c-122b-4efd-81e3-1d72b1f6c3c9",
+   "slug": "adobe-acrobat-pro-3",
+   "name": "Adobe Acrobat Pro",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 38.7262,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    35.0448,
+    44.1582,
+    37.5172,
+    38.7262
+   ],
+   "rankTrend": [
+    23,
+    19,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "fff6c5ba-73ac-4cb3-814f-0627ebc06e37",
+   "slug": "smallpdf",
+   "name": "Smallpdf",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 38.5228,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.6325,
+    34.0695,
+    40.4004,
+    38.5228
+   ],
+   "rankTrend": [
+    24,
+    23,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "ddd2104b-e043-4fe7-8944-d7b4a69fd070",
+   "slug": "폴라리스-오피스",
+   "name": "폴라리스 오피스",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 38.3691,
+   "mentionRate": 0.1319,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.2083,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    35.2342,
+    32.9223,
+    34.2333,
+    38.3691
+   ],
+   "rankTrend": [
+    22,
+    24,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "21abc4e6-8c6c-4986-b94c-43b1986fcd6e",
+   "slug": "ilovepdf",
+   "name": "ILovePDF",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 34.2332,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    33.7964,
+    32.0905,
+    33.8007,
+    34.2332
+   ],
+   "rankTrend": [
+    26,
+    26,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "4f7bd309-6f9d-42f4-baab-1822e9f793c4",
+   "slug": "alpdf",
+   "name": "ALPDF",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 33.3575,
+   "mentionRate": 0.0972,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    42.9308,
+    36.3105,
+    33.9982,
+    33.3575
+   ],
+   "rankTrend": [
+    20,
+    22,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "a1ab2e4c-5e07-41ae-baaf-981442649737",
+   "slug": "adobe-acrobat-pdf-software",
+   "name": "Adobe Acrobat (소프트웨어)",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 32.9826,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    28.8984,
+    20.7781,
+    31.8824,
+    32.9826
+   ],
+   "rankTrend": [
+    30,
+    40,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "08124969-f67b-4586-ae08-42c2e4076c92",
+   "slug": "onedrive-2",
+   "name": "OneDrive",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 26.5941,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0.1667,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    17.4334,
+    19.0716,
+    26.0344,
+    26.5941
+   ],
+   "rankTrend": [
+    44,
+    42,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "4c244dfb-dfba-411c-b5c0-93b95a31d74d",
+   "slug": "microsoft-365-personal",
+   "name": "Microsoft 365 Personal",
+   "rank": 28,
+   "previousRank": 36,
+   "score": 26.4453,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3868,
+    16.1376,
+    22.1755,
+    26.4453
+   ],
+   "rankTrend": [
+    47,
+    50,
+    36,
+    28
+   ]
+  },
+  {
+   "id": "b6c5c111-5747-4a08-a6f9-5a0193045fa1",
+   "slug": "miricanvas",
+   "name": "Miricanvas",
+   "rank": 29,
+   "previousRank": 39,
+   "score": 26.0969,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    15.0296,
+    23.2897,
+    20.7998,
+    26.0969
+   ],
+   "rankTrend": [
+    48,
+    36,
+    39,
+    29
+   ]
+  },
+  {
+   "id": "a809debd-1d26-4f3e-b1f5-523313e9e2ad",
+   "slug": "폭스잇-pdf-에디터",
+   "name": "폭스잇 PDF 에디터",
+   "rank": 30,
+   "previousRank": 30,
+   "score": 25.2848,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.0665,
+    24.6347,
+    25.4815,
+    25.2848
+   ],
+   "rankTrend": [
+    33,
+    32,
+    30,
+    30
+   ]
+  },
+  {
+   "id": "49399533-fc5d-45b7-9009-c3a020a52951",
+   "slug": "pdf-xchange-editor",
+   "name": "PDF-XChange Editor",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 25.1082,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    34.5929,
+    32.6431,
+    24.9147,
+    25.1082
+   ],
+   "rankTrend": [
+    25,
+    25,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "3f449ebf-a96b-4bf9-95c8-3db2c8eca312",
+   "slug": "asana-2",
+   "name": "Asana",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 24.6589,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    29.211,
+    25.0897,
+    25.3571,
+    24.6589
+   ],
+   "rankTrend": [
+    29,
+    31,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "d465a6d5-d28f-4b8e-b5de-71f9c6519276",
+   "slug": "sejda-pdf-editor",
+   "name": "Sejda PDF Editor",
+   "rank": 33,
+   "previousRank": 28,
+   "score": 24.3407,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.675,
+    26.2311,
+    26.6951,
+    24.3407
+   ],
+   "rankTrend": [
+    39,
+    29,
+    28,
+    33
+   ]
+  },
+  {
+   "id": "3d76714c-7f29-452c-820b-1a2ecf22353c",
+   "slug": "google-drive-2",
+   "name": "Google Drive",
+   "rank": 34,
+   "previousRank": 46,
+   "score": 23.9795,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0.2083,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    12.8387,
+    16.5158,
+    17.6328,
+    23.9795
+   ],
+   "rankTrend": [
+    53,
+    49,
+    46,
+    34
+   ]
+  },
+  {
+   "id": "51b1e3a2-9fd5-4d4d-a5fb-a879765e2f02",
+   "slug": "ms-오피스",
+   "name": "MS 오피스",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 22.7812,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    9.4308,
+    21.604,
+    21.4361,
+    22.7812
+   ],
+   "rankTrend": [
+    64,
+    38,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "1ada01c3-6563-4006-9086-80c617d5bda1",
+   "slug": "microsoft-365-웹-버전",
+   "name": "Microsoft 365 (웹 버전)",
+   "rank": 36,
+   "previousRank": 38,
+   "score": 22.0963,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9653,
+    14.1704,
+    21.3262,
+    22.0963
+   ],
+   "rankTrend": [
+    49,
+    52,
+    38,
+    36
+   ]
+  },
+  {
+   "id": "a575fcff-8a60-4699-ae1b-9eee5e577258",
+   "slug": "pages-2",
+   "name": "Pages",
+   "rank": 37,
+   "previousRank": 27,
+   "score": 21.6708,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5696,
+    23.9777,
+    28.336,
+    21.6708
+   ],
+   "rankTrend": [
+    36,
+    35,
+    27,
+    37
+   ]
+  },
+  {
+   "id": "7f78c651-9f94-4dbf-b41f-158918f71466",
+   "slug": "beautiful-ai-2",
+   "name": "Beautiful.ai",
+   "rank": 38,
+   "previousRank": 40,
+   "score": 20.9696,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.5025,
+    24.1058,
+    20.4636,
+    20.9696
+   ],
+   "rankTrend": [
+    31,
+    33,
+    40,
+    38
+   ]
+  },
+  {
+   "id": "5b9719e9-ce72-46c4-b38c-cfbd8f7d7290",
+   "slug": "microsoft-365-family",
+   "name": "Microsoft 365 Family",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 20.6102,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.8234,
+    29.0265,
+    23.3909,
+    20.6102
+   ],
+   "rankTrend": [
+    28,
+    27,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+   "slug": "microsoft-copilot-microsoft-365용",
+   "name": "Microsoft Copilot (Microsoft 365용)",
+   "rank": 40,
+   "previousRank": 44,
+   "score": 19.6053,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    9.5691,
+    9.1836,
+    18.3569,
+    19.6053
+   ],
+   "rankTrend": [
+    63,
+    69,
+    44,
+    40
+   ]
+  },
+  {
+   "id": "dbbb70bb-58c6-4cda-b84f-b647ec9f382e",
+   "slug": "keynote-2",
+   "name": "Keynote",
+   "rank": 41,
+   "previousRank": 35,
+   "score": 19.4292,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.3112,
+    24.0566,
+    22.6826,
+    19.4292
+   ],
+   "rankTrend": [
+    34,
+    34,
+    35,
+    41
+   ]
+  },
+  {
+   "id": "58d7a495-e0b1-4408-8b42-e41fa3ffe79b",
+   "slug": "wondershare-pdfelement",
+   "name": "Wondershare PDFelement",
+   "rank": 42,
+   "previousRank": 47,
+   "score": 18.0089,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.7912,
+    17.6424,
+    17.1023,
+    18.0089
+   ],
+   "rankTrend": [
+    42,
+    46,
+    47,
+    42
+   ]
+  },
+  {
+   "id": "8a627204-8bfb-438a-ad6c-0bf924edd4c1",
+   "slug": "미리보기-preview",
+   "name": "미리보기(Preview)",
+   "rank": 43,
+   "previousRank": 33,
+   "score": 17.9067,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7266,
+    16.7718,
+    23.6944,
+    17.9067
+   ],
+   "rankTrend": [
+    46,
+    47,
+    33,
+    43
+   ]
+  },
+  {
+   "id": "51d7e442-24a5-40d2-9814-9433c69083bd",
+   "slug": "office-home-2024-2",
+   "name": "Office Home 2024",
+   "rank": 44,
+   "previousRank": 65,
+   "score": 17.1279,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    7.1545,
+    3.2157,
+    10.2546,
+    17.1279
+   ],
+   "rankTrend": [
+    77,
+    106,
+    65,
+    44
+   ]
+  },
+  {
+   "id": "155e9666-f55b-4e0c-9036-d4de52fec58d",
+   "slug": "pitch-presentation-software",
+   "name": "Pitch",
+   "rank": 45,
+   "previousRank": 56,
+   "score": 17.0068,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7722,
+    10.1123,
+    12.3255,
+    17.0068
+   ],
+   "rankTrend": [
+    73,
+    63,
+    56,
+    45
+   ]
+  },
+  {
+   "id": "a570423b-9719-430b-8a3a-2cd814e43524",
+   "slug": "trello-2",
+   "name": "Trello",
+   "rank": 46,
+   "previousRank": 42,
+   "score": 15.1121,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0833,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    28.164,
+    26.8837,
+    19.8855,
+    15.1121
+   ],
+   "rankTrend": [
+    32,
+    28,
+    42,
+    46
+   ]
+  },
+  {
+   "id": "5a908897-4a46-499a-a1cd-0858ed124bb9",
+   "slug": "sharepoint-2",
+   "name": "SharePoint",
+   "rank": 47,
+   "previousRank": 55,
+   "score": 14.5681,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    5.5348,
+    6.3927,
+    12.5759,
+    14.5681
+   ],
+   "rankTrend": [
+    84,
+    82,
+    55,
+    47
+   ]
+  },
+  {
+   "id": "b47a5a3c-3b52-42a7-a990-3d509530ae61",
+   "slug": "ms-오피스-2024-프로플러스",
+   "name": "MS 오피스 2024 프로플러스",
+   "rank": 48,
+   "previousRank": 59,
+   "score": 14.4802,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    6.3423,
+    4.8375,
+    11.8359,
+    14.4802
+   ],
+   "rankTrend": [
+    81,
+    87,
+    59,
+    48
+   ]
+  },
+  {
+   "id": "fed9c029-5aaa-471c-96e4-7739551eb8f0",
+   "slug": "prezi",
+   "name": "Prezi",
+   "rank": 49,
+   "previousRank": 49,
+   "score": 13.9868,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4309,
+    17.8863,
+    16.0925,
+    13.9868
+   ],
+   "rankTrend": [
+    38,
+    44,
+    49,
+    49
+   ]
+  },
+  {
+   "id": "e3f614a1-fffb-4105-ac52-d72fb408fe87",
+   "slug": "네이버웍스",
+   "name": "네이버웍스",
+   "rank": 50,
+   "previousRank": 48,
+   "score": 13.5088,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    14.44,
+    15.4682,
+    16.3497,
+    13.5088
+   ],
+   "rankTrend": [
+    50,
+    51,
+    48,
+    50
+   ]
   }
  ],
  "responses": {

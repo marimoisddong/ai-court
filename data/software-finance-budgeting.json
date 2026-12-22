@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "86f66ee2-9326-4999-b07e-4cd5a8bc86aa",
+   "slug": "카카오페이",
+   "name": "카카오페이",
+   "rank": 21,
+   "previousRank": 16,
+   "score": 15.8684,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    21.8837,
+    20.7626,
+    19.4506,
+    15.8684
+   ],
+   "rankTrend": [
+    17,
+    16,
+    16,
+    21
+   ]
+  },
+  {
+   "id": "e7c1d927-d254-4229-b6eb-13530b236377",
+   "slug": "ynab-you-need-a-budget",
+   "name": "YNAB (You Need A Budget)",
+   "rank": 22,
+   "previousRank": 26,
+   "score": 15.7379,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2176,
+    10.4405,
+    10.662,
+    15.7379
+   ],
+   "rankTrend": [
+    24,
+    29,
+    26,
+    22
+   ]
+  },
+  {
+   "id": "a9d2f432-51b2-43e8-815a-58e6dd697eab",
+   "slug": "초록가계부",
+   "name": "초록가계부",
+   "rank": 23,
+   "previousRank": 20,
+   "score": 15.5747,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.2083
+   },
+   "trend": [
+    15.1927,
+    18.2134,
+    15.8882,
+    15.5747
+   ],
+   "rankTrend": [
+    20,
+    18,
+    20,
+    23
+   ]
+  },
+  {
+   "id": "75fca205-9942-4ce7-bf28-ecc1ffa5c79f",
+   "slug": "네이버-가계부",
+   "name": "네이버 가계부",
+   "rank": 24,
+   "previousRank": 32,
+   "score": 14.7425,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9487,
+    9.2708,
+    8.1784,
+    14.7425
+   ],
+   "rankTrend": [
+    30,
+    33,
+    32,
+    24
+   ]
+  },
+  {
+   "id": "8a4f19c3-ae29-4dfe-8c30-83ec7f7d6a89",
+   "slug": "manebo",
+   "name": "Manebo",
+   "rank": 25,
+   "previousRank": 24,
+   "score": 14.1585,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1262,
+    13.0334,
+    12.8134,
+    14.1585
+   ],
+   "rankTrend": [
+    23,
+    24,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "09036efc-4976-4281-9496-aa331d513e57",
+   "slug": "google-sheets-2",
+   "name": "Google Sheets",
+   "rank": 26,
+   "previousRank": 29,
+   "score": 14.0111,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.778,
+    8.3465,
+    9.2541,
+    14.0111
+   ],
+   "rankTrend": [
+    52,
+    34,
+    29,
+    26
+   ]
+  },
+  {
+   "id": "1b0379c9-0383-4268-9c9d-e96790f7a112",
+   "slug": "꼬박가계부",
+   "name": "꼬박가계부",
+   "rank": 27,
+   "previousRank": 17,
+   "score": 13.8593,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.1667,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.72,
+    31.0912,
+    19.3403,
+    13.8593
+   ],
+   "rankTrend": [
+    12,
+    14,
+    17,
+    27
+   ]
+  },
+  {
+   "id": "3f2e1eba-a1b0-4d30-912f-4ca9a650c676",
+   "slug": "monarch-money-2",
+   "name": "Monarch Money",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 11.664,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3918,
+    13.065,
+    10.2692,
+    11.664
+   ],
+   "rankTrend": [
+    21,
+    23,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "04fb8a87-c4e9-4eda-825c-7d8113c34fda",
+   "slug": "모니카의-머니레시피-재무-다이어리",
+   "name": "모니카의 머니레시피 재무 다이어리",
+   "rank": 29,
+   "previousRank": 22,
+   "score": 10.5627,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3671,
+    10.3579,
+    13.9471,
+    10.5627
+   ],
+   "rankTrend": [
+    41,
+    30,
+    22,
+    29
+   ]
+  },
+  {
+   "id": "9135b276-476e-4145-8c10-602b4e2a32c8",
+   "slug": "함쓰",
+   "name": "함쓰",
+   "rank": 30,
+   "previousRank": 25,
+   "score": 10.086,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    6.4065,
+    11.0539,
+    12.1048,
+    10.086
+   ],
+   "rankTrend": [
+    40,
+    26,
+    25,
+    30
+   ]
+  },
+  {
+   "id": "f4de045a-a0d7-4ff9-a5ca-0c278f35eb57",
+   "slug": "rocket-money-2",
+   "name": "Rocket Money",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 7.7232,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3764,
+    7.5009,
+    7.5794,
+    7.7232
+   ],
+   "rankTrend": [
+    35,
+    36,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "1b1ba0c3-0b64-4eaf-944e-e55e5e58ef73",
+   "slug": "microsoft-excel",
+   "name": "Microsoft Excel",
+   "rank": 32,
+   "previousRank": 27,
+   "score": 7.315,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    2.9525,
+    6.3501,
+    10.5487,
+    7.315
+   ],
+   "rankTrend": [
+    67,
+    39,
+    27,
+    32
+   ]
+  },
+  {
+   "id": "e6aa1914-e82b-4f9a-b6a5-a15f97cce88c",
+   "slug": "네온-가계부",
+   "name": "네온 가계부",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 6.9735,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    3.5891,
+    6.9735,
+    6.9735
+   ],
+   "rankTrend": [
+    63,
+    57,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "7a15b3dc-ee28-4b52-be90-7ab0ce1042c5",
+   "slug": "스마트-가계부",
+   "name": "스마트 가계부",
+   "rank": 34,
+   "previousRank": 54,
+   "score": 6.7688,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0426,
+    3.2337,
+    3.3844,
+    6.7688
+   ],
+   "rankTrend": [
+    44,
+    60,
+    54,
+    34
+   ]
+  },
+  {
+   "id": "7c2a42a4-101c-4d51-b590-279bfe85bcf0",
+   "slug": "함쓰가계부",
+   "name": "함쓰가계부",
+   "rank": 35,
+   "previousRank": 45,
+   "score": 6.7144,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    2.78,
+    5.1772,
+    5.1772,
+    6.7144
+   ],
+   "rankTrend": [
+    73,
+    46,
+    45,
+    35
+   ]
+  },
+  {
+   "id": "657ce8cf-53a8-4f26-8c19-7f33ef557786",
+   "slug": "kb스타뱅킹",
+   "name": "KB스타뱅킹",
+   "rank": 36,
+   "previousRank": 37,
+   "score": 6.5168,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.121,
+    2.4968,
+    6.5168,
+    6.5168
+   ],
+   "rankTrend": [
+    64,
+    73,
+    37,
+    36
+   ]
+  },
+  {
+   "id": "b4916269-2cbc-449f-a855-12aa918263b2",
+   "slug": "empower-personal-dashboard",
+   "name": "Empower Personal Dashboard",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 6.0532,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8867,
+    5.9323,
+    8.4282,
+    6.0532
+   ],
+   "rankTrend": [
+    32,
+    41,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "db8d20bb-cf61-4f9d-93e4-eb16f7439c1a",
+   "slug": "비주얼-가계부",
+   "name": "비주얼 가계부",
+   "rank": 38,
+   "previousRank": 41,
+   "score": 6.0115,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0926,
+    2.7958,
+    6.0115,
+    6.0115
+   ],
+   "rankTrend": [
+    58,
+    67,
+    41,
+    38
+   ]
+  },
+  {
+   "id": "b5874b73-ff8d-41d1-bec5-e39a270421fb",
+   "slug": "우리틴틴",
+   "name": "우리틴틴",
+   "rank": 39,
+   "previousRank": 48,
+   "score": 5.5555,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4218,
+    null,
+    4.2312,
+    5.5555
+   ],
+   "rankTrend": [
+    133,
+    null,
+    48,
+    39
+   ]
+  },
+  {
+   "id": "9cb56c4d-2109-46a2-b2d9-3e82af49ad97",
+   "slug": "머니랩-무가입-가계부-앱",
+   "name": "머니랩 (무가입 가계부 앱)",
+   "rank": 40,
+   "previousRank": 30,
+   "score": 5.4671,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1431,
+    11.0064,
+    8.4321,
+    5.4671
+   ],
+   "rankTrend": [
+    28,
+    27,
+    30,
+    40
+   ]
+  },
+  {
+   "id": "48d50e25-a242-4f02-9db6-30f202754d89",
+   "slug": "moneyboard",
+   "name": "Moneyboard",
+   "rank": 41,
+   "previousRank": 63,
+   "score": 5.3032,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7288,
+    2.7288,
+    2.7288,
+    5.3032
+   ],
+   "rankTrend": [
+    74,
+    68,
+    63,
+    41
+   ]
+  },
+  {
+   "id": "1b6ee4c9-3ac9-415a-80ba-887a4f723f1d",
+   "slug": "플로니",
+   "name": "플로니",
+   "rank": 42,
+   "previousRank": 34,
+   "score": 4.8039,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0506,
+    7.3783,
+    7.3783,
+    4.8039
+   ],
+   "rankTrend": [
+    37,
+    37,
+    34,
+    42
+   ]
+  },
+  {
+   "id": "3a84e63a-f616-4d4b-87f4-83263b0f8050",
+   "slug": "마주",
+   "name": "마주",
+   "rank": 43,
+   "previousRank": null,
+   "score": 4.8039,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    4.8039
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    43
+   ]
+  },
+  {
+   "id": "c2f30bab-accd-4d4d-87a9-2ade71d33c37",
+   "slug": "인디고어린이-초등-용돈기입장-6개월-수첩형-가계부-머니북-경제습관노트",
+   "name": "인디고어린이 초등 용돈기입장 6개월 수첩형 가계부 머니북 경제습관노트",
+   "rank": 44,
+   "previousRank": 77,
+   "score": 4,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    4.53,
+    3.1772,
+    2,
+    4
+   ],
+   "rankTrend": [
+    53,
+    62,
+    77,
+    44
+   ]
+  },
+  {
+   "id": "0f6f1923-73d9-40ff-87d0-b6f95a68d908",
+   "slug": "핀트",
+   "name": "핀트",
+   "rank": 45,
+   "previousRank": 50,
+   "score": 3.8927,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    3.8927,
+    3.8927
+   ],
+   "rankTrend": [
+    null,
+    53,
+    50,
+    45
+   ]
+  },
+  {
+   "id": "0a9e7353-301e-4399-ae14-b583f8285fc1",
+   "slug": "goodbudget-2",
+   "name": "Goodbudget",
+   "rank": 46,
+   "previousRank": 92,
+   "score": 3.7154,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.834,
+    3.7153,
+    1.2194,
+    3.7154
+   ],
+   "rankTrend": [
+    46,
+    56,
+    92,
+    46
+   ]
+  },
+  {
+   "id": "6e437709-2b53-407e-82df-03c427d19190",
+   "slug": "개인-재무pro",
+   "name": "개인 재무PRO",
+   "rank": 47,
+   "previousRank": 53,
+   "score": 3.3844,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.3844,
+    3.3844
+   ],
+   "rankTrend": [
+    null,
+    null,
+    53,
+    47
+   ]
+  },
+  {
+   "id": "89fd0f82-4525-487f-8d30-feb8d7699f4d",
+   "slug": "살림장부",
+   "name": "살림장부",
+   "rank": 48,
+   "previousRank": 55,
+   "score": 3.3844,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0901,
+    3.3844,
+    3.3844,
+    3.3844
+   ],
+   "rankTrend": [
+    65,
+    58,
+    55,
+    48
+   ]
+  },
+  {
+   "id": "ee97d7c7-d774-4adf-a0d8-a192e0afebcc",
+   "slug": "easy-자산성장-가계부",
+   "name": "Easy 자산성장 가계부",
+   "rank": 49,
+   "previousRank": 56,
+   "score": 3.3844,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.3844,
+    3.3844,
+    3.3844
+   ],
+   "rankTrend": [
+    null,
+    59,
+    56,
+    49
+   ]
+  },
+  {
+   "id": "ffbe03b1-577e-44b7-8330-84f57f8a75d2",
+   "slug": "sure",
+   "name": "Sure",
+   "rank": 50,
+   "previousRank": 39,
+   "score": 3.2337,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2969,
+    14.5581,
+    6.2551,
+    3.2337
+   ],
+   "rankTrend": [
+    27,
+    21,
+    39,
+    50
+   ]
   }
  ],
  "responses": {

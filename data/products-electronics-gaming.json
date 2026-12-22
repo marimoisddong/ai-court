@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "85f95315-0864-466f-9266-ba256a6a58c1",
+   "slug": "nvidia-geforce-rtx-5060-ti-16gb",
+   "name": "NVIDIA GeForce RTX 5060 Ti 16GB",
+   "rank": 21,
+   "previousRank": 30,
+   "score": 18.1318,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.6606,
+    16.7678,
+    14.6043,
+    18.1318
+   ],
+   "rankTrend": [
+    16,
+    19,
+    30,
+    21
+   ]
+  },
+  {
+   "id": "22b76eaa-02c9-4e5c-b1b1-dfd3a20533e5",
+   "slug": "core-ultra-5-250k-plus",
+   "name": "Core Ultra 5 250K Plus",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 17.7533,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8443,
+    8.6828,
+    17.7533,
+    17.7533
+   ],
+   "rankTrend": [
+    47,
+    53,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "41485120-399a-4e3f-8fba-be6f066e4bd1",
+   "slug": "asus-vg27aq5f",
+   "name": "ASUS VG27AQ5F",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 17.1514,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5895,
+    12.7319,
+    16.6246,
+    17.1514
+   ],
+   "rankTrend": [
+    54,
+    32,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "739cd58e-0808-46f1-9273-10be7ba121b2",
+   "slug": "lenovo-legion-go-2-3",
+   "name": "Lenovo Legion Go 2",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 17.0943,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5365,
+    9.8618,
+    15.8224,
+    17.0943
+   ],
+   "rankTrend": [
+    45,
+    49,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "5a493766-3184-475e-92d1-d406af0301ca",
+   "slug": "라이젠-5-7500f",
+   "name": "라이젠 5 7500F",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 16.8881,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    null,
+    11.1293,
+    16.8881,
+    16.8881
+   ],
+   "rankTrend": [
+    null,
+    40,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "eb363c06-283c-4b91-b50f-5183349e8d01",
+   "slug": "asus-rog-ally-x",
+   "name": "ASUS ROG Ally X",
+   "rank": 26,
+   "previousRank": 32,
+   "score": 15.1984,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4827,
+    14.7467,
+    14.3802,
+    15.1984
+   ],
+   "rankTrend": [
+    19,
+    25,
+    32,
+    26
+   ]
+  },
+  {
+   "id": "dd443a5e-8562-4368-aee8-a95371a1b30e",
+   "slug": "hp-hyperx-오멘-27e",
+   "name": "HP HyperX 오멘 27e",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 15.0891,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    11.5,
+    15.0891,
+    15.0891
+   ],
+   "rankTrend": [
+    79,
+    37,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "85e01674-6a92-455d-ab41-e3b5af9f6cad",
+   "slug": "msi-claw-8-ex-ai-2",
+   "name": "MSI Claw 8 EX AI+",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 14.755,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3751,
+    13.0627,
+    14.755,
+    14.755
+   ],
+   "rankTrend": [
+    30,
+    30,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "26a37781-4d9f-4c4c-b17e-b15b25bd106b",
+   "slug": "rtx-5070-ti-2",
+   "name": "RTX 5070 Ti",
+   "rank": 29,
+   "previousRank": 18,
+   "score": 14.4325,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.8958,
+    17.6394,
+    21.5062,
+    14.4325
+   ],
+   "rankTrend": [
+    20,
+    18,
+    18,
+    29
+   ]
+  },
+  {
+   "id": "4dc81803-38bd-463d-b7c8-cc4c95e6c3ab",
+   "slug": "msi-mpg-322ur-x24-qd-oled",
+   "name": "MSI MPG 322UR X24 QD-OLED",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 14.1521,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6075,
+    14.8477,
+    14.5173,
+    14.1521
+   ],
+   "rankTrend": [
+    39,
+    24,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "1ba3bdf0-1396-48bf-ab8d-e5ef5d3aa790",
+   "slug": "닌텐도-스위치-oled",
+   "name": "닌텐도 스위치 (OLED)",
+   "rank": 31,
+   "previousRank": 64,
+   "score": 14.0586,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6542,
+    3.1338,
+    6.7289,
+    14.0586
+   ],
+   "rankTrend": [
+    88,
+    127,
+    64,
+    31
+   ]
+  },
+  {
+   "id": "23f7633d-821d-43b6-b866-71f48df952bd",
+   "slug": "rog-ally",
+   "name": "ROG Ally",
+   "rank": 32,
+   "previousRank": 78,
+   "score": 13.4941,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    4.0559,
+    null,
+    5.0745,
+    13.4941
+   ],
+   "rankTrend": [
+    103,
+    null,
+    78,
+    32
+   ]
+  },
+  {
+   "id": "fc153a83-f4f9-4c44-b8d5-01c7c72bbe8b",
+   "slug": "amd-라이젠-5-7500f",
+   "name": "AMD 라이젠 5 7500F",
+   "rank": 33,
+   "previousRank": 53,
+   "score": 13.353,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    22.4719,
+    18.2599,
+    8.3436,
+    13.353
+   ],
+   "rankTrend": [
+    17,
+    17,
+    53,
+    33
+   ]
+  },
+  {
+   "id": "bbc88d6d-6e3f-411d-970e-2746f2e72539",
+   "slug": "스위치-라이트",
+   "name": "스위치 라이트",
+   "rank": 34,
+   "previousRank": 58,
+   "score": 12.7221,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8699,
+    5.8813,
+    7.4045,
+    12.7221
+   ],
+   "rankTrend": [
+    64,
+    68,
+    58,
+    34
+   ]
+  },
+  {
+   "id": "b465897d-3d5c-4147-9eee-0592cf473599",
+   "slug": "ryzen-5-7600x3d",
+   "name": "Ryzen 5 7600X3D",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 12.1922,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8964,
+    8.3351,
+    11.5508,
+    12.1922
+   ],
+   "rankTrend": [
+    52,
+    57,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "74436869-8973-457e-907e-8e5f6a1205cc",
+   "slug": "rtx-5060-ti-2",
+   "name": "RTX 5060 Ti",
+   "rank": 36,
+   "previousRank": 22,
+   "score": 12.126,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    9.8499,
+    13.7746,
+    17.4533,
+    12.126
+   ],
+   "rankTrend": [
+    43,
+    27,
+    22,
+    36
+   ]
+  },
+  {
+   "id": "7bbdd08b-cfcf-4599-86f4-9b196e5a3b4d",
+   "slug": "rtx-5070",
+   "name": "RTX 5070",
+   "rank": 37,
+   "previousRank": 26,
+   "score": 12.0908,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.6653,
+    16.4329,
+    16.0766,
+    12.0908
+   ],
+   "rankTrend": [
+    22,
+    21,
+    26,
+    37
+   ]
+  },
+  {
+   "id": "2a760669-c593-48ee-861b-b494733e95c7",
+   "slug": "xbox-series-s",
+   "name": "Xbox Series S",
+   "rank": 38,
+   "previousRank": 52,
+   "score": 11.3294,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1166,
+    5.1488,
+    8.3645,
+    11.3294
+   ],
+   "rankTrend": [
+    80,
+    77,
+    52,
+    38
+   ]
+  },
+  {
+   "id": "717ed76e-c121-46cd-a324-44b07f18bc9d",
+   "slug": "삼성-오디세이-g5-ls27fg500",
+   "name": "삼성 오디세이 G5 LS27FG500",
+   "rank": 39,
+   "previousRank": 70,
+   "score": 11.1412,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    2.1332,
+    3.9752,
+    5.9752,
+    11.1412
+   ],
+   "rankTrend": [
+    174,
+    102,
+    70,
+    39
+   ]
+  },
+  {
+   "id": "f4ceec9f-e403-4893-afc3-d71f93dbf5a0",
+   "slug": "lg-울트라기어-oled-27gx704a",
+   "name": "LG 울트라기어 OLED 27GX704A",
+   "rank": 40,
+   "previousRank": 38,
+   "score": 11.1369,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2349,
+    10.5643,
+    11.1369,
+    11.1369
+   ],
+   "rankTrend": [
+    31,
+    45,
+    38,
+    40
+   ]
+  },
+  {
+   "id": "b8355412-dd48-4152-85b0-63ada3c7ce00",
+   "slug": "asus-rog-swift-oled-pg27aqdp-2",
+   "name": "ASUS ROG Swift OLED PG27AQDP",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 10.5401,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5772,
+    10.637,
+    10.5401,
+    10.5401
+   ],
+   "rankTrend": [
+    75,
+    44,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "2ca18b75-685e-4d4d-a12d-82d63a401cfb",
+   "slug": "lg전자-울트라기어-24gs60f",
+   "name": "LG전자 울트라기어 24GS60F",
+   "rank": 42,
+   "previousRank": 51,
+   "score": 10.25,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6689,
+    4.6044,
+    8.5,
+    10.25
+   ],
+   "rankTrend": [
+    37,
+    87,
+    51,
+    42
+   ]
+  },
+  {
+   "id": "6ae7ae40-9c8c-479d-9d0a-cbf3814125b8",
+   "slug": "lenovo-legion-go",
+   "name": "Lenovo Legion Go",
+   "rank": 43,
+   "previousRank": 100,
+   "score": 10.1983,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.9432,
+    2.9277,
+    3.9012,
+    10.1983
+   ],
+   "rankTrend": [
+    108,
+    137,
+    100,
+    43
+   ]
+  },
+  {
+   "id": "5770205c-cabc-4066-b1e6-5c81dc8273a1",
+   "slug": "삼성-오디세이-oled-g6-g60sf",
+   "name": "삼성 오디세이 OLED G6 G60SF",
+   "rank": 44,
+   "previousRank": 75,
+   "score": 9.7278,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7452,
+    3.9012,
+    5.4966,
+    9.7278
+   ],
+   "rankTrend": [
+    112,
+    104,
+    75,
+    44
+   ]
+  },
+  {
+   "id": "e9774aef-c09e-448c-b2ea-7e2af3609b68",
+   "slug": "디엑스-fhd-180hz-dx24f165",
+   "name": "디엑스 FHD 180Hz DX24F165",
+   "rank": 45,
+   "previousRank": 50,
+   "score": 9.6512,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1632,
+    8.5522,
+    8.5522,
+    9.6512
+   ],
+   "rankTrend": [
+    42,
+    54,
+    50,
+    45
+   ]
+  },
+  {
+   "id": "17e9208a-0e19-40f1-94b5-55ff0b45fa6c",
+   "slug": "알파스캔-aoc-q27g40he",
+   "name": "알파스캔 AOC Q27G40HE",
+   "rank": 46,
+   "previousRank": 39,
+   "score": 9.3445,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0901,
+    13.3245,
+    10.8477,
+    9.3445
+   ],
+   "rankTrend": [
+    27,
+    29,
+    39,
+    46
+   ]
+  },
+  {
+   "id": "0494b716-fb62-45e9-ab57-72aca7b19277",
+   "slug": "lg-27gp850-b",
+   "name": "LG 27GP850-B",
+   "rank": 47,
+   "previousRank": 40,
+   "score": 9.2926,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.9008,
+    5.3243,
+    10.6169,
+    9.2926
+   ],
+   "rankTrend": [
+    181,
+    75,
+    40,
+    47
+   ]
+  },
+  {
+   "id": "048bed67-faa1-45c5-a523-841bf707ae98",
+   "slug": "이노스-27qls120m",
+   "name": "이노스 27QLS120M",
+   "rank": 48,
+   "previousRank": 34,
+   "score": 9.2467,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    12.8395,
+    12.3123,
+    13.6663,
+    9.2467
+   ],
+   "rankTrend": [
+    28,
+    33,
+    34,
+    48
+   ]
+  },
+  {
+   "id": "fef2ae28-81a0-455a-a402-b863de027f3e",
+   "slug": "gpd-win-시리즈",
+   "name": "GPD WIN 시리즈",
+   "rank": 49,
+   "previousRank": 73,
+   "score": 9.1344,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    5.75,
+    9.1344
+   ],
+   "rankTrend": [
+    null,
+    71,
+    73,
+    49
+   ]
+  },
+  {
+   "id": "0bf8d9a3-dbc6-4496-94cc-6bbf5f36e9c0",
+   "slug": "xbox-series-x-2",
+   "name": "Xbox Series X",
+   "rank": 50,
+   "previousRank": 42,
+   "score": 9.0206,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7124,
+    10.972,
+    10.286,
+    9.0206
+   ],
+   "rankTrend": [
+    36,
+    41,
+    42,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "2ee188d0-6a88-4ea6-80ac-2b8e48c67857",
+   "slug": "에코버-올인원-타블렛",
+   "name": "에코버 올인원 타블렛",
+   "rank": 21,
+   "previousRank": 24,
+   "score": 22.3808,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.9702,
+    24.7222,
+    19.9236,
+    22.3808
+   ],
+   "rankTrend": [
+    19,
+    18,
+    24,
+    21
+   ]
+  },
+  {
+   "id": "1f598c8c-a7aa-49fd-bf84-6fb4e7e1b600",
+   "slug": "허글리-8in1-캡슐",
+   "name": "허글리 8IN1 캡슐",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 21.323,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.8913,
+    22.5853,
+    26.9155,
+    21.323
+   ],
+   "rankTrend": [
+    34,
+    21,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "6a4a2ff0-5b38-475e-b75c-ca151da9e590",
+   "slug": "퍼플리-액체세제",
+   "name": "퍼플리 액체세제",
+   "rank": 23,
+   "previousRank": 20,
+   "score": 21.1427,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.562,
+    21.1427,
+    21.1427,
+    21.1427
+   ],
+   "rankTrend": [
+    35,
+    24,
+    20,
+    23
+   ]
+  },
+  {
+   "id": "463ab72d-80be-4526-9bfa-5803434dd4c3",
+   "slug": "크로바-엑티브겔-19l",
+   "name": "크로바 엑티브겔 19L",
+   "rank": 24,
+   "previousRank": 34,
+   "score": 21.0548,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.6486,
+    14.0353,
+    16.3125,
+    21.0548
+   ],
+   "rankTrend": [
+    63,
+    41,
+    34,
+    24
+   ]
+  },
+  {
+   "id": "5c5c3d4b-bfb6-4ca3-ae2f-570211e03538",
+   "slug": "액츠",
+   "name": "액츠",
+   "rank": 25,
+   "previousRank": 35,
+   "score": 20.9044,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8773,
+    12.3518,
+    16.0305,
+    20.9044
+   ],
+   "rankTrend": [
+    31,
+    47,
+    35,
+    25
+   ]
+  },
+  {
+   "id": "de902bca-1135-4f43-9096-5728302d0d89",
+   "slug": "사소시각-디어핸즈-무향-주방세제",
+   "name": "사소시각 디어핸즈 무향 주방세제",
+   "rank": 26,
+   "previousRank": 83,
+   "score": 18.3466,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    1.03,
+    7.065,
+    8.1898,
+    18.3466
+   ],
+   "rankTrend": [
+    510,
+    97,
+    83,
+    26
+   ]
+  },
+  {
+   "id": "0c1fd9e3-e864-41b9-960b-c95104db7ac5",
+   "slug": "안셈-물때제거제",
+   "name": "안셈 물때제거제",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 18.2544,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.7259,
+    17.8927,
+    18.9672,
+    18.2544
+   ],
+   "rankTrend": [
+    42,
+    30,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "834ed594-441b-46e0-97a2-75e2ff6b7317",
+   "slug": "허글리-8in1-딥-클린-초고농축-캡슐세제",
+   "name": "허글리 8in1 딥 클린 초고농축 캡슐세제",
+   "rank": 28,
+   "previousRank": 60,
+   "score": 17.9904,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.2162,
+    19.6872,
+    10.5325,
+    17.9904
+   ],
+   "rankTrend": [
+    27,
+    26,
+    60,
+    28
+   ]
+  },
+  {
+   "id": "693cbd12-b279-4fbe-b413-175e99a73af9",
+   "slug": "홈스타-핑크파워-욕실찌든때클리너",
+   "name": "홈스타 핑크파워 욕실찌든때클리너",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 17.899,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    27.075,
+    21.2175,
+    16.4136,
+    17.899
+   ],
+   "rankTrend": [
+    12,
+    23,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "2860238d-01b8-4791-a3dd-a8650c60ae26",
+   "slug": "다우니-고농축-화이트티와-릴리",
+   "name": "다우니 고농축 화이트티와 릴리",
+   "rank": 30,
+   "previousRank": 21,
+   "score": 17.641,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0392,
+    18.3785,
+    20.8567,
+    17.641
+   ],
+   "rankTrend": [
+    21,
+    29,
+    21,
+    30
+   ]
+  },
+  {
+   "id": "dd5d05ee-c705-4de2-8137-f826484f5649",
+   "slug": "다우니-실내건조-프레시-클린",
+   "name": "다우니 실내건조 프레시 클린",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 17.4559,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.0186,
+    17.8329,
+    18.5549,
+    17.4559
+   ],
+   "rankTrend": [
+    25,
+    31,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "d99d8478-5526-4ad6-b963-56e628870fb5",
+   "slug": "부케가르니-에코-주방세제-레몬향",
+   "name": "부케가르니 에코 주방세제 레몬향",
+   "rank": 32,
+   "previousRank": 40,
+   "score": 17.4023,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4588,
+    10.5356,
+    14.1866,
+    17.4023
+   ],
+   "rankTrend": [
+    219,
+    61,
+    40,
+    32
+   ]
+  },
+  {
+   "id": "7424102b-1886-4ef2-9a78-642525111812",
+   "slug": "에코버",
+   "name": "에코버",
+   "rank": 33,
+   "previousRank": 51,
+   "score": 16.4744,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8441,
+    11.8041,
+    12.0549,
+    16.4744
+   ],
+   "rankTrend": [
+    96,
+    50,
+    51,
+    33
+   ]
+  },
+  {
+   "id": "e62e0440-7663-43b5-8d91-1304d4c6c7aa",
+   "slug": "허글리-초고농축-액상-세탁세제-코튼캔디",
+   "name": "허글리 초고농축 액상 세탁세제 코튼캔디",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 16.3667,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4176,
+    16.802,
+    16.3667,
+    16.3667
+   ],
+   "rankTrend": [
+    47,
+    34,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "8949cd42-7514-4598-8150-fa74619e090c",
+   "slug": "유한락스-욕실청소용-세정제",
+   "name": "유한락스 욕실청소용 세정제",
+   "rank": 35,
+   "previousRank": 25,
+   "score": 16.3533,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2628,
+    23.181,
+    19.4277,
+    16.3533
+   ],
+   "rankTrend": [
+    20,
+    19,
+    25,
+    35
+   ]
+  },
+  {
+   "id": "72b0fd25-1daf-4d6f-b231-3b14e6cee668",
+   "slug": "프로쉬-frosch-알로에베라-주방세제",
+   "name": "프로쉬 (Frosch) - 알로에베라 주방세제",
+   "rank": 36,
+   "previousRank": 41,
+   "score": 15.945,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8888,
+    12.2888,
+    13.8491,
+    15.945
+   ],
+   "rankTrend": [
+    39,
+    48,
+    41,
+    36
+   ]
+  },
+  {
+   "id": "86b3f137-2520-436f-8f86-3fdf62f68795",
+   "slug": "시치미-쓱-라벤더향-중성-세제",
+   "name": "시치미 쓱 라벤더향 중성 세제",
+   "rank": 37,
+   "previousRank": 26,
+   "score": 15.7614,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5818,
+    19.4124,
+    19.4124,
+    15.7614
+   ],
+   "rankTrend": [
+    33,
+    27,
+    26,
+    37
+   ]
+  },
+  {
+   "id": "3f418b19-1a67-4dd6-958f-e94cbd722ed3",
+   "slug": "청정세상-바르는-곰팡이-제거제",
+   "name": "청정세상 바르는 곰팡이 제거제",
+   "rank": 38,
+   "previousRank": 36,
+   "score": 15.6799,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    10.4301,
+    14.8768,
+    14.8628,
+    15.6799
+   ],
+   "rankTrend": [
+    57,
+    39,
+    36,
+    38
+   ]
+  },
+  {
+   "id": "f671b920-7f74-4c74-b9ec-2f923699a030",
+   "slug": "에코버-제로-주방세제",
+   "name": "에코버 제로 주방세제",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 14.6282,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9492,
+    10.6282,
+    14.6282,
+    14.6282
+   ],
+   "rankTrend": [
+    50,
+    60,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "27ea525d-d028-4a26-857e-68de7ef4c372",
+   "slug": "와이즐리-뽀드득-맨손-주방세제",
+   "name": "와이즐리 뽀드득 맨손 주방세제",
+   "rank": 40,
+   "previousRank": 30,
+   "score": 14.5827,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.0293,
+    13.5742,
+    18.4754,
+    14.5827
+   ],
+   "rankTrend": [
+    62,
+    42,
+    30,
+    40
+   ]
+  },
+  {
+   "id": "1419cfd6-7602-48f0-9189-350eecadf92d",
+   "slug": "다우니-호텔-컬렉션-미스티크",
+   "name": "다우니 호텔 컬렉션 미스티크",
+   "rank": 41,
+   "previousRank": 45,
+   "score": 14.5017,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    4.0268,
+    7.0882,
+    12.9644,
+    14.5017
+   ],
+   "rankTrend": [
+    193,
+    96,
+    45,
+    41
+   ]
+  },
+  {
+   "id": "a010765f-9f10-4688-8151-30c2b8cedcdd",
+   "slug": "탐사-파워워시",
+   "name": "탐사 파워워시",
+   "rank": 42,
+   "previousRank": 28,
+   "score": 14.4523,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.1782,
+    25.4599,
+    18.6854,
+    14.4523
+   ],
+   "rankTrend": [
+    16,
+    15,
+    28,
+    42
+   ]
+  },
+  {
+   "id": "57875a9d-c57a-443d-9df7-e3a7d5d27286",
+   "slug": "리큐-미니파워캡슐-프레시코튼",
+   "name": "리큐 미니파워캡슐 프레시코튼",
+   "rank": 43,
+   "previousRank": 31,
+   "score": 14.3272,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6312,
+    18.416,
+    18.416,
+    14.3272
+   ],
+   "rankTrend": [
+    23,
+    28,
+    31,
+    43
+   ]
+  },
+  {
+   "id": "97e711ca-0043-4437-8e31-e05fab350692",
+   "slug": "리큐-미니파워캡슐",
+   "name": "리큐 미니파워캡슐",
+   "rank": 44,
+   "previousRank": 39,
+   "score": 14.2495,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7823,
+    12.5727,
+    14.2495,
+    14.2495
+   ],
+   "rankTrend": [
+    41,
+    46,
+    39,
+    44
+   ]
+  },
+  {
+   "id": "625a7d22-6677-453c-919e-e83feeb4a44f",
+   "slug": "프로쉬-그린레몬",
+   "name": "프로쉬 그린레몬",
+   "rank": 45,
+   "previousRank": 69,
+   "score": 13.9931,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    9.1892,
+    13.9931
+   ],
+   "rankTrend": [
+    null,
+    null,
+    69,
+    45
+   ]
+  },
+  {
+   "id": "ad260c3e-ed34-4daa-8a94-3a246f646141",
+   "slug": "유한락스-멀티액션-곰팡이제거제",
+   "name": "유한락스 멀티액션 곰팡이제거제",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 13.9919,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9575,
+    12,
+    12.9255,
+    13.9919
+   ],
+   "rankTrend": [
+    68,
+    49,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "75abe5a9-f581-438a-aacc-b0cc72e03116",
+   "slug": "프릴",
+   "name": "프릴",
+   "rank": 47,
+   "previousRank": 68,
+   "score": 13.0825,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.9586,
+    9.1898,
+    9.1898,
+    13.0825
+   ],
+   "rankTrend": [
+    155,
+    73,
+    68,
+    47
+   ]
+  },
+  {
+   "id": "ca332a93-ab5e-4b5d-b9bf-3ff8e79639c3",
+   "slug": "테크-클린앤리프레시-8l",
+   "name": "테크 클린앤리프레시 8L",
+   "rank": 48,
+   "previousRank": 84,
+   "score": 12.9936,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    8.6737,
+    6.9392,
+    8.1164,
+    12.9936
+   ],
+   "rankTrend": [
+    69,
+    102,
+    84,
+    48
+   ]
+  },
+  {
+   "id": "8ee01643-7a5c-4f74-b4c2-b77a81654289",
+   "slug": "대쉬랩-워터팝-물때-클리너-욕실-수전-청소세제",
+   "name": "대쉬랩 워터팝 물때 클리너 욕실 수전 청소세제",
+   "rank": 49,
+   "previousRank": 58,
+   "score": 12.7703,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.3877,
+    10.6643,
+    10.6643,
+    12.7703
+   ],
+   "rankTrend": [
+    65,
+    58,
+    58,
+    49
+   ]
+  },
+  {
+   "id": "ce147f11-dc83-44d8-8400-8f633489a06f",
+   "slug": "ecover-zero-all-in-one-dishwasher-tablets",
+   "name": "Ecover Zero All-in-One Dishwasher Tablets",
+   "rank": 50,
+   "previousRank": 44,
+   "score": 12.5188,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5353,
+    9.804,
+    13.554,
+    12.5188
+   ],
+   "rankTrend": [
+    84,
+    66,
+    44,
+    50
+   ]
   }
  ],
  "responses": {

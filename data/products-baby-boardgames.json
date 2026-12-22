@@ -599,6 +599,876 @@
     24,
     20
    ]
+  },
+  {
+   "id": "eac81668-9e9a-4dfe-80a9-e25f7ccfacce",
+   "slug": "루핑루이",
+   "name": "루핑루이",
+   "rank": 21,
+   "previousRank": 28,
+   "score": 31.0153,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    35.0882,
+    33.3277,
+    23.7141,
+    31.0153
+   ],
+   "rankTrend": [
+    18,
+    20,
+    28,
+    21
+   ]
+  },
+  {
+   "id": "16ad9c1e-b758-4da9-bb7c-bfb08ae9034b",
+   "slug": "치킨-차차",
+   "name": "치킨 차차",
+   "rank": 22,
+   "previousRank": 17,
+   "score": 29.1885,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.2188,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    49.6269,
+    40.7344,
+    39.0591,
+    29.1885
+   ],
+   "rankTrend": [
+    13,
+    16,
+    17,
+    22
+   ]
+  },
+  {
+   "id": "0685daef-ac40-460b-91fb-890efa61a00d",
+   "slug": "티켓투라이드-유럽",
+   "name": "티켓투라이드 유럽",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 26.8389,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.8043,
+    33.9453,
+    32.2189,
+    26.8389
+   ],
+   "rankTrend": [
+    19,
+    19,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "c824dd9c-9057-4460-8d75-c8f409ed7fa8",
+   "slug": "thinkfun-rush-hour",
+   "name": "ThinkFun Rush Hour",
+   "rank": 24,
+   "previousRank": 54,
+   "score": 26.7107,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.5034,
+    16.943,
+    13.7792,
+    26.7107
+   ],
+   "rankTrend": [
+    35,
+    42,
+    54,
+    24
+   ]
+  },
+  {
+   "id": "c63f6549-20e8-499a-b1e4-f346a4e63f42",
+   "slug": "dobble-kids",
+   "name": "Dobble Kids",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 26.1494,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.272,
+    29.3836,
+    29.2759,
+    26.1494
+   ],
+   "rankTrend": [
+    20,
+    23,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "5baa062f-b60e-4f9d-a465-146a7e186d4e",
+   "slug": "카탄",
+   "name": "카탄",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 25.2523,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.558,
+    34.2109,
+    30.1122,
+    25.2523
+   ],
+   "rankTrend": [
+    17,
+    18,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "e30f098d-16fd-470d-9dfb-31ceb87c63d7",
+   "slug": "코드네임",
+   "name": "코드네임",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 25.0519,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.2434,
+    22.9066,
+    24.8597,
+    25.0519
+   ],
+   "rankTrend": [
+    24,
+    29,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "97c92bce-6651-45dd-82db-6bbdc58ab8ac",
+   "slug": "아줄",
+   "name": "아줄",
+   "rank": 28,
+   "previousRank": 33,
+   "score": 21.1141,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7608,
+    18.0142,
+    19.5242,
+    21.1141
+   ],
+   "rankTrend": [
+    32,
+    38,
+    33,
+    28
+   ]
+  },
+  {
+   "id": "825a55a4-ea66-43e5-ac00-a51d13c1fbbc",
+   "slug": "딕싯-키즈",
+   "name": "딕싯 키즈",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 20.8462,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7175,
+    16.3723,
+    21.1762,
+    20.8462
+   ],
+   "rankTrend": [
+    46,
+    47,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "7f4868d5-b3ba-43d1-ac38-0b7b25d15656",
+   "slug": "달무티",
+   "name": "달무티",
+   "rank": 30,
+   "previousRank": 26,
+   "score": 20.5619,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    21.2004,
+    24.9186,
+    24.3846,
+    20.5619
+   ],
+   "rankTrend": [
+    29,
+    26,
+    26,
+    30
+   ]
+  },
+  {
+   "id": "31e6bd3f-0680-4982-8ef9-5b8971c26a94",
+   "slug": "류미큐브-클래식",
+   "name": "류미큐브 클래식",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 20.5508,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.0945,
+    20.5415,
+    23.0062,
+    20.5508
+   ],
+   "rankTrend": [
+    28,
+    33,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "53b9a700-1bee-4bb4-82b9-e8b7cf1eaeb1",
+   "slug": "로스트-시티",
+   "name": "로스트 시티",
+   "rank": 32,
+   "previousRank": 27,
+   "score": 19.963,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.596,
+    15.4525,
+    24.1001,
+    19.963
+   ],
+   "rankTrend": [
+    58,
+    52,
+    27,
+    32
+   ]
+  },
+  {
+   "id": "2416f0a1-3d47-48b5-a885-b8b128701da7",
+   "slug": "서펜티나",
+   "name": "서펜티나",
+   "rank": 33,
+   "previousRank": 39,
+   "score": 19.5731,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    32.1084,
+    25.2155,
+    16.6156,
+    19.5731
+   ],
+   "rankTrend": [
+    22,
+    25,
+    39,
+    33
+   ]
+  },
+  {
+   "id": "10f1c848-2cdd-4ee9-bc68-b59f2b828f3d",
+   "slug": "팬데믹",
+   "name": "팬데믹",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 19.4816,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0911,
+    13.3823,
+    18.8013,
+    19.4816
+   ],
+   "rankTrend": [
+    57,
+    59,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "2870da3f-baa7-4f26-8131-6e49762e5dad",
+   "slug": "도블-동물",
+   "name": "도블 동물",
+   "rank": 35,
+   "previousRank": 48,
+   "score": 18.8496,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2994,
+    14.9483,
+    14.9483,
+    18.8496
+   ],
+   "rankTrend": [
+    99,
+    53,
+    48,
+    35
+   ]
+  },
+  {
+   "id": "c7656af5-f636-4855-a5aa-2772f7ba3e21",
+   "slug": "원카드",
+   "name": "원카드",
+   "rank": 36,
+   "previousRank": 45,
+   "score": 18.6428,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.9922,
+    18.9787,
+    15.427,
+    18.6428
+   ],
+   "rankTrend": [
+    42,
+    35,
+    45,
+    36
+   ]
+  },
+  {
+   "id": "d2ac1f3b-fd62-4620-ab2c-04296f0aea88",
+   "slug": "개구리-사탕-먹기",
+   "name": "개구리 사탕 먹기",
+   "rank": 37,
+   "previousRank": 52,
+   "score": 18.4207,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5067,
+    10.7155,
+    14.3047,
+    18.4207
+   ],
+   "rankTrend": [
+    109,
+    70,
+    52,
+    37
+   ]
+  },
+  {
+   "id": "f02f6451-2cf9-4a14-a614-573b3c3909a9",
+   "slug": "킹도미노",
+   "name": "킹도미노",
+   "rank": 38,
+   "previousRank": 46,
+   "score": 17.8912,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.351,
+    6.0537,
+    15.2137,
+    17.8912
+   ],
+   "rankTrend": [
+    65,
+    105,
+    46,
+    38
+   ]
+  },
+  {
+   "id": "3a01fd84-18aa-4664-b66d-b599cc774d14",
+   "slug": "애들랜드-흔들흔들-피자토핑",
+   "name": "애들랜드 흔들흔들 피자토핑",
+   "rank": 39,
+   "previousRank": 32,
+   "score": 17.5449,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.2756,
+    19.6809,
+    20.9293,
+    17.5449
+   ],
+   "rankTrend": [
+    54,
+    34,
+    32,
+    39
+   ]
+  },
+  {
+   "id": "d0d7c21e-2b0a-49ca-81f2-96b17af37719",
+   "slug": "animal-upon-animal-2",
+   "name": "Animal Upon Animal",
+   "rank": 40,
+   "previousRank": 37,
+   "score": 16.7028,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4006,
+    18.8856,
+    16.7028,
+    16.7028
+   ],
+   "rankTrend": [
+    26,
+    36,
+    37,
+    40
+   ]
+  },
+  {
+   "id": "c08434f7-f65d-4f52-85d3-16bd2f3912a3",
+   "slug": "컬러-코드",
+   "name": "컬러 코드",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 16.6667,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8083,
+    14.9373,
+    16.6667,
+    16.6667
+   ],
+   "rankTrend": [
+    68,
+    54,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "fdf9511e-7711-4618-9da2-d89150dd7296",
+   "slug": "고-피시",
+   "name": "고 피시",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 16.347,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.8902,
+    16.5978,
+    16.347,
+    16.347
+   ],
+   "rankTrend": [
+    78,
+    45,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "7a31b82b-4b41-461b-abcf-eb25eb93cd1b",
+   "slug": "go-fish-card-game",
+   "name": "고피쉬 (게임)",
+   "rank": 43,
+   "previousRank": 60,
+   "score": 16.3429,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2691,
+    8.6296,
+    11.7439,
+    16.3429
+   ],
+   "rankTrend": [
+    111,
+    85,
+    60,
+    43
+   ]
+  },
+  {
+   "id": "bb9cac51-ebd5-4bf2-8a8f-d487fa7480b7",
+   "slug": "카르카손",
+   "name": "카르카손",
+   "rank": 44,
+   "previousRank": 36,
+   "score": 15.9241,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3647,
+    21.6369,
+    17.4421,
+    15.9241
+   ],
+   "rankTrend": [
+    27,
+    31,
+    36,
+    44
+   ]
+  },
+  {
+   "id": "12adc1f0-0926-4f85-b173-de222aef7f6f",
+   "slug": "라비린스",
+   "name": "라비린스",
+   "rank": 45,
+   "previousRank": 51,
+   "score": 15.8426,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6059,
+    16.6166,
+    14.4033,
+    15.8426
+   ],
+   "rankTrend": [
+    71,
+    43,
+    51,
+    45
+   ]
+  },
+  {
+   "id": "9143ef08-38fb-424d-ac32-cafe231545b2",
+   "slug": "카탄-주니어",
+   "name": "카탄 주니어",
+   "rank": 46,
+   "previousRank": 40,
+   "score": 15.1957,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4473,
+    16.6135,
+    16.6135,
+    15.1957
+   ],
+   "rankTrend": [
+    53,
+    44,
+    40,
+    46
+   ]
+  },
+  {
+   "id": "ac431c0c-74da-4503-9e02-e9291eda465f",
+   "slug": "타코-캣-고트-치즈-피자",
+   "name": "타코 캣 고트 치즈 피자",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 15.0235,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.819,
+    22.867,
+    15.866,
+    15.0235
+   ],
+   "rankTrend": [
+    37,
+    30,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "f9ad213b-361c-48bc-88ca-37f2267982a1",
+   "slug": "꼬마오리-첫나들이",
+   "name": "꼬마오리 첫나들이",
+   "rank": 48,
+   "previousRank": 47,
+   "score": 14.9551,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    11.0539,
+    14.9551,
+    14.9551
+   ],
+   "rankTrend": [
+    118,
+    68,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "7804cbea-8e83-4d37-b444-c8c8fdeb98d7",
+   "slug": "젝스님트",
+   "name": "젝스님트",
+   "rank": 49,
+   "previousRank": 30,
+   "score": 14.1872,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.1561,
+    17.4263,
+    21.4263,
+    14.1872
+   ],
+   "rankTrend": [
+    60,
+    41,
+    30,
+    49
+   ]
+  },
+  {
+   "id": "94f12845-7cb1-4c1d-bde6-6a842f7dd8e9",
+   "slug": "shark-island-board-game",
+   "name": "상어 아일랜드",
+   "rank": 50,
+   "previousRank": 43,
+   "score": 14.0722,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    15.5688,
+    15.4696,
+    15.934,
+    14.0722
+   ],
+   "rankTrend": [
+    47,
+    51,
+    43,
+    50
+   ]
   }
  ],
  "responses": {

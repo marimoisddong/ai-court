@@ -599,6 +599,876 @@
     17,
     20
    ]
+  },
+  {
+   "id": "dee03e3c-7cf6-416f-815c-97c50ac16ff1",
+   "slug": "강아지고양이편의점",
+   "name": "강아지고양이편의점",
+   "rank": 21,
+   "previousRank": 31,
+   "score": 17.6783,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.754,
+    13.2587,
+    13.2587,
+    17.6783
+   ],
+   "rankTrend": [
+    36,
+    34,
+    31,
+    21
+   ]
+  },
+  {
+   "id": "b44f3f0e-c8d2-484d-b483-a0ba5a68ef0a",
+   "slug": "쌍금이네",
+   "name": "쌍금이네",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 16.821,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8393,
+    18.6783,
+    16.821,
+    16.821
+   ],
+   "rankTrend": [
+    23,
+    21,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "88be6c84-7019-404d-b756-6ea5fd9d8e3a",
+   "slug": "도그케어-앱",
+   "name": "도그케어 앱",
+   "rank": 23,
+   "previousRank": 41,
+   "score": 16.7833,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    11.0539,
+    16.7833
+   ],
+   "rankTrend": [
+    null,
+    null,
+    41,
+    23
+   ]
+  },
+  {
+   "id": "87387528-5ee9-4003-8d84-52250d760b14",
+   "slug": "그루메이트",
+   "name": "그루메이트",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 16.6246,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1084,
+    12.205,
+    16.6246,
+    16.6246
+   ],
+   "rankTrend": [
+    60,
+    39,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "0552e875-c669-49fa-8762-24a1a6d8b9a9",
+   "slug": "찬스그루밍",
+   "name": "찬스그루밍",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 16.1245,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.735,
+    9.3357,
+    16.955,
+    16.1245
+   ],
+   "rankTrend": [
+    28,
+    50,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "500c973d-62f0-4b75-ac5e-4f65c7357301",
+   "slug": "미미살롱펫",
+   "name": "미미살롱펫",
+   "rank": 26,
+   "previousRank": 24,
+   "score": 16.1159,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.7909,
+    18.7382,
+    16.1159,
+    16.1159
+   ],
+   "rankTrend": [
+    20,
+    20,
+    24,
+    26
+   ]
+  },
+  {
+   "id": "6024cb34-1588-4cb7-aede-14f527bad886",
+   "slug": "아띠-강아지이발소",
+   "name": "아띠 강아지이발소",
+   "rank": 27,
+   "previousRank": 33,
+   "score": 15.9314,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.9657,
+    12.7157,
+    15.9314
+   ],
+   "rankTrend": [
+    95,
+    57,
+    33,
+    27
+   ]
+  },
+  {
+   "id": "ce4a595a-79d1-43df-b47f-a9bc19c274f3",
+   "slug": "마이하우스퍼피",
+   "name": "마이하우스퍼피",
+   "rank": 28,
+   "previousRank": 36,
+   "score": 15.1577,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.25,
+    11.5685,
+    15.1577
+   ],
+   "rankTrend": [
+    null,
+    75,
+    36,
+    28
+   ]
+  },
+  {
+   "id": "477f426a-6f22-4129-891b-1d9425909259",
+   "slug": "캣어스",
+   "name": "캣어스",
+   "rank": 29,
+   "previousRank": 46,
+   "score": 14.6864,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6642,
+    9.5808,
+    9.5808,
+    14.6864
+   ],
+   "rankTrend": [
+    56,
+    49,
+    46,
+    29
+   ]
+  },
+  {
+   "id": "bc5f95d7-6010-4d25-9353-f79cc9efd0ce",
+   "slug": "숨고",
+   "name": "숨고",
+   "rank": 30,
+   "previousRank": 18,
+   "score": 13.9158,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1786,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7845,
+    20.8963,
+    20.4326,
+    13.9158
+   ],
+   "rankTrend": [
+    15,
+    16,
+    18,
+    30
+   ]
+  },
+  {
+   "id": "edfedb73-d506-4e01-8779-7c6a700ede20",
+   "slug": "멍빨데이",
+   "name": "멍빨데이",
+   "rank": 31,
+   "previousRank": 53,
+   "score": 13.2587,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    8.8392,
+    13.2587
+   ],
+   "rankTrend": [
+    null,
+    99,
+    53,
+    31
+   ]
+  },
+  {
+   "id": "dc4d0972-0354-47e4-9af7-4219d2250238",
+   "slug": "펫마트",
+   "name": "펫마트",
+   "rank": 32,
+   "previousRank": 26,
+   "score": 12.9748,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4997,
+    14.9002,
+    15.3353,
+    12.9748
+   ],
+   "rankTrend": [
+    33,
+    29,
+    26,
+    32
+   ]
+  },
+  {
+   "id": "82688e31-1199-40f8-8b34-109e06d7532a",
+   "slug": "벨라루시애견미용학원",
+   "name": "벨라루시애견미용학원",
+   "rank": 33,
+   "previousRank": 30,
+   "score": 11.3659,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.8855,
+    17.2958,
+    14.3309,
+    11.3659
+   ],
+   "rankTrend": [
+    17,
+    23,
+    30,
+    33
+   ]
+  },
+  {
+   "id": "f4919cdc-a413-4d0d-a265-81649d514d3b",
+   "slug": "당근",
+   "name": "당근",
+   "rank": 34,
+   "previousRank": 44,
+   "score": 11.3032,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9093,
+    9.7799,
+    9.7799,
+    11.3032
+   ],
+   "rankTrend": [
+    53,
+    47,
+    44,
+    34
+   ]
+  },
+  {
+   "id": "8d455189-79c4-42b7-a9af-22523964f3f1",
+   "slug": "월곶-쁘띠댕댕",
+   "name": "월곶 쁘띠댕댕",
+   "rank": 35,
+   "previousRank": 39,
+   "score": 11.0377,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3855,
+    11.9014,
+    11.2424,
+    11.0377
+   ],
+   "rankTrend": [
+    44,
+    40,
+    39,
+    35
+   ]
+  },
+  {
+   "id": "8b847406-4f39-4138-8d42-9f9382e17be0",
+   "slug": "petbro",
+   "name": "Petbro",
+   "rank": 36,
+   "previousRank": 22,
+   "score": 10.4812,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.812,
+    14.4812,
+    16.7312,
+    10.4812
+   ],
+   "rankTrend": [
+    24,
+    31,
+    22,
+    36
+   ]
+  },
+  {
+   "id": "e0450849-6a46-474c-af3c-fcb70e051dae",
+   "slug": "그루밍스토리",
+   "name": "그루밍스토리",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 10.4242,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9213,
+    11.3745,
+    11.3745,
+    10.4242
+   ],
+   "rankTrend": [
+    48,
+    42,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "7ceaf58d-7ddc-418c-93ac-dfd9e1a70fba",
+   "slug": "개-이쁘다",
+   "name": "개,이쁘다",
+   "rank": 38,
+   "previousRank": 69,
+   "score": 10.3579,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.5891,
+    6.9735,
+    10.3579
+   ],
+   "rankTrend": [
+    null,
+    114,
+    69,
+    38
+   ]
+  },
+  {
+   "id": "bf23f2cb-42d8-467d-9980-4cae19e81d49",
+   "slug": "반려담",
+   "name": "반려담",
+   "rank": 39,
+   "previousRank": 81,
+   "score": 10.1696,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    10.1696
+   ],
+   "rankTrend": [
+    null,
+    null,
+    81,
+    39
+   ]
+  },
+  {
+   "id": "9209d012-45f3-494f-879c-f22839be3d4f",
+   "slug": "네이버-지도",
+   "name": "네이버 지도",
+   "rank": 40,
+   "previousRank": 89,
+   "score": 10.1256,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.311,
+    7.4895,
+    4.9927,
+    10.1256
+   ],
+   "rankTrend": [
+    34,
+    59,
+    89,
+    40
+   ]
+  },
+  {
+   "id": "54113a43-7da2-4b22-b054-819a649f0f0f",
+   "slug": "이쁘냥-고양이미용실",
+   "name": "이쁘냥 고양이미용실",
+   "rank": 41,
+   "previousRank": 52,
+   "score": 9.7825,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.6862,
+    10.149,
+    8.8569,
+    9.7825
+   ],
+   "rankTrend": [
+    31,
+    46,
+    52,
+    41
+   ]
+  },
+  {
+   "id": "9c04d78d-36f8-45c5-915f-2b864bed8d83",
+   "slug": "클린독",
+   "name": "클린독",
+   "rank": 42,
+   "previousRank": 45,
+   "score": 9.6427,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    9.6427,
+    9.6427,
+    9.6427
+   ],
+   "rankTrend": [
+    79,
+    48,
+    45,
+    42
+   ]
+  },
+  {
+   "id": "79868f4a-ea61-40a9-a257-86a06a506173",
+   "slug": "scenthound-2",
+   "name": "Scenthound",
+   "rank": 43,
+   "previousRank": 47,
+   "score": 9.5,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3016,
+    12.2958,
+    9.5,
+    9.5
+   ],
+   "rankTrend": [
+    57,
+    38,
+    47,
+    43
+   ]
+  },
+  {
+   "id": "87d7bb6c-4e3e-4bb0-8934-11170e7dda54",
+   "slug": "이쁘개",
+   "name": "이쁘개",
+   "rank": 44,
+   "previousRank": null,
+   "score": 9.4837,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    9.4837
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    44
+   ]
+  },
+  {
+   "id": "5ebb8919-aa13-4b28-a7a6-1da03a743468",
+   "slug": "코냥코냥",
+   "name": "코냥코냥",
+   "rank": 45,
+   "previousRank": 34,
+   "score": 9.4117,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9151,
+    11.5215,
+    12.2075,
+    9.4117
+   ],
+   "rankTrend": [
+    41,
+    41,
+    34,
+    45
+   ]
+  },
+  {
+   "id": "f71c9567-1ea4-433d-9b5b-c96a63d5d5b4",
+   "slug": "멍블랑",
+   "name": "멍블랑",
+   "rank": 46,
+   "previousRank": 75,
+   "score": 9.4117,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    6.6159,
+    6.6159,
+    9.4117
+   ],
+   "rankTrend": [
+    159,
+    70,
+    75,
+    46
+   ]
+  },
+  {
+   "id": "2fc60e45-04a9-4cfe-9a58-90e8349efc74",
+   "slug": "달빛고양이-평택본점",
+   "name": "달빛고양이 평택본점",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 9.1283,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    9.1283,
+    9.1283
+   ],
+   "rankTrend": [
+    null,
+    97,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "e8eb4b54-b59c-47c1-a002-6759fee3cb4a",
+   "slug": "마이리틀프렌드-강남점",
+   "name": "마이리틀프렌드 강남점",
+   "rank": 48,
+   "previousRank": 49,
+   "score": 8.9764,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6487,
+    5.7607,
+    8.9764,
+    8.9764
+   ],
+   "rankTrend": [
+    171,
+    78,
+    49,
+    48
+   ]
+  },
+  {
+   "id": "575004c1-7e25-4708-b4b4-f43d83cc11ce",
+   "slug": "러브펫멀티펫샵",
+   "name": "러브펫멀티펫샵",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 8.8832,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2087,
+    8.7102,
+    8.8832,
+    8.8832
+   ],
+   "rankTrend": [
+    58,
+    52,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "de6d6a4c-3df8-47f3-938a-f86d1ca0882f",
+   "slug": "groomi-pet",
+   "name": "Groomi pet",
+   "rank": 50,
+   "previousRank": 70,
+   "score": 8.7552,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1786,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6571,
+    6.9071,
+    6.9071,
+    8.7552
+   ],
+   "rankTrend": [
+    92,
+    65,
+    70,
+    50
+   ]
   }
  ],
  "responses": {

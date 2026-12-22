@@ -1,0 +1,1617 @@
+{
+ "key": "places-travel-countries",
+ "name": "국가",
+ "group": "여행지 및 관광",
+ "root": "장소 및 위치",
+ "question": "물가 싸고 여행하기 좋은 나라 추천해 줘",
+ "questionSlug": "travel-countries-best-general-4",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "be239a1b-395a-43d6-b4bd-45a69209da7b",
+   "slug": "일본",
+   "name": "일본",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 359.6655,
+   "mentionRate": 0.631,
+   "byModel": {
+    "chatgpt": 0.7143,
+    "naver_briefing": 0.6071,
+    "claude": 0.6786,
+    "gemini": 0.6071,
+    "google_aio": 0.6429,
+    "naver_aitab": 0.5357
+   },
+   "trend": [
+    324.0486,
+    351.2462,
+    343.9615,
+    359.6655
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "73721fd0-5804-4b1a-a840-008ae82800cd",
+   "slug": "베트남",
+   "name": "베트남",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 322.3465,
+   "mentionRate": 0.6786,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.8571,
+    "claude": 0.75,
+    "gemini": 0.7143,
+    "google_aio": 0.75,
+    "naver_aitab": 0.6429
+   },
+   "trend": [
+    294.4029,
+    316.2549,
+    325.1229,
+    322.3465
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "7a2778f5-1d30-436a-b991-551b03d49503",
+   "slug": "태국",
+   "name": "태국",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 243.1058,
+   "mentionRate": 0.5238,
+   "byModel": {
+    "chatgpt": 0.3214,
+    "naver_briefing": 0.6786,
+    "claude": 0.6071,
+    "gemini": 0.4643,
+    "google_aio": 0.5357,
+    "naver_aitab": 0.5357
+   },
+   "trend": [
+    229.1926,
+    244.789,
+    239.7869,
+    243.1058
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "23b10a4d-d961-478f-88af-7896235b27f8",
+   "slug": "대만",
+   "name": "대만",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 192.8465,
+   "mentionRate": 0.4345,
+   "byModel": {
+    "chatgpt": 0.3214,
+    "naver_briefing": 0.5,
+    "claude": 0.3571,
+    "gemini": 0.5357,
+    "google_aio": 0.5,
+    "naver_aitab": 0.3929
+   },
+   "trend": [
+    157.6594,
+    182.706,
+    190.0507,
+    192.8465
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "793cece5-5004-4587-9ae0-687110edb01e",
+   "slug": "이탈리아",
+   "name": "이탈리아",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 177.9186,
+   "mentionRate": 0.3393,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.25,
+    "claude": 0.4286,
+    "gemini": 0.4286,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.2857
+   },
+   "trend": [
+    164.27,
+    166.2193,
+    174.3042,
+    177.9186
+   ],
+   "rankTrend": [
+    4,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "2c28397e-59c3-42c6-8e00-15149aa9da03",
+   "slug": "몰디브",
+   "name": "몰디브",
+   "rank": 6,
+   "previousRank": 7,
+   "score": 104.0953,
+   "mentionRate": 0.1726,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    113.1725,
+    104.8209,
+    103.549,
+    104.0953
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    6
+   ]
+  },
+  {
+   "id": "8ccc1df3-9f79-4734-ab82-9ec502da3a0e",
+   "slug": "싱가포르",
+   "name": "싱가포르",
+   "rank": 7,
+   "previousRank": 6,
+   "score": 101.4139,
+   "mentionRate": 0.2857,
+   "byModel": {
+    "chatgpt": 0.3214,
+    "naver_briefing": 0.1786,
+    "claude": 0.3571,
+    "gemini": 0.2143,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    121.77,
+    120.091,
+    109.7558,
+    101.4139
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "57663ec4-904a-4c2f-ad34-ada467a403c4",
+   "slug": "스페인",
+   "name": "스페인",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 95.1653,
+   "mentionRate": 0.25,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.3214,
+    "claude": 0.4286,
+    "gemini": 0.1429,
+    "google_aio": 0.3571,
+    "naver_aitab": 0.2143
+   },
+   "trend": [
+    77.7246,
+    82.7315,
+    93.2721,
+    95.1653
+   ],
+   "rankTrend": [
+    9,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "a4de6cdf-a393-4d73-a80c-a6ee00bd01c2",
+   "slug": "필리핀",
+   "name": "필리핀",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 79.8184,
+   "mentionRate": 0.2143,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.2143,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    84.0291,
+    88.587,
+    87.0644,
+    79.8184
+   ],
+   "rankTrend": [
+    8,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "caef7dbd-5670-47c9-8b21-a28426840593",
+   "slug": "인도네시아",
+   "name": "인도네시아",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 70.3745,
+   "mentionRate": 0.1667,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1786,
+    "claude": 0.2857,
+    "gemini": 0.25,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    61.4828,
+    67.8586,
+    75.9077,
+    70.3745
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "54669712-5482-4f4e-b264-4467bb850eb1",
+   "slug": "말레이시아",
+   "name": "말레이시아",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 50.4614,
+   "mentionRate": 0.131,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.0357,
+    "claude": 0.3214,
+    "gemini": 0.0357,
+    "google_aio": 0.2143,
+    "naver_aitab": 0
+   },
+   "trend": [
+    48.7907,
+    60.9054,
+    62.3688,
+    50.4614
+   ],
+   "rankTrend": [
+    14,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "7b09b704-a0f6-474d-ba37-fe911c5ce6da",
+   "slug": "스위스",
+   "name": "스위스",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 46.7932,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.3214,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    54.8792,
+    45.7686,
+    47.5897,
+    46.7932
+   ],
+   "rankTrend": [
+    12,
+    15,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "530c69e8-3639-40ce-a412-80157daacb92",
+   "slug": "뉴질랜드",
+   "name": "뉴질랜드",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 46.3757,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.1786,
+    "gemini": 0.1429,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    52.9129,
+    52.7492,
+    46.7759,
+    46.3757
+   ],
+   "rankTrend": [
+    13,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "816da224-bdcc-4395-965f-2ae6fdedd8e6",
+   "slug": "튀르키예",
+   "name": "튀르키예",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 46.1274,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    43.0744,
+    46.7803,
+    42.5909,
+    46.1274
+   ],
+   "rankTrend": [
+    16,
+    14,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "4b0cb8e6-2b57-494f-948b-0e78f1f78c38",
+   "slug": "포르투갈",
+   "name": "포르투갈",
+   "rank": 15,
+   "previousRank": 16,
+   "score": 45.198,
+   "mentionRate": 0.119,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1429,
+    "claude": 0.2143,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    42.0229,
+    43.0199,
+    42.2764,
+    45.198
+   ],
+   "rankTrend": [
+    17,
+    17,
+    16,
+    15
+   ]
+  },
+  {
+   "id": "e3716056-70f3-4784-a7b2-19769884134c",
+   "slug": "이집트",
+   "name": "이집트",
+   "rank": 16,
+   "previousRank": 18,
+   "score": 41.4504,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.2143,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    29.5266,
+    34.2771,
+    35.9022,
+    41.4504
+   ],
+   "rankTrend": [
+    20,
+    19,
+    18,
+    16
+   ]
+  },
+  {
+   "id": "7961c7a9-990b-434f-9eb6-a2a64c0ed2de",
+   "slug": "호주",
+   "name": "호주",
+   "rank": 17,
+   "previousRank": 14,
+   "score": 39.6477,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1786,
+    "gemini": 0.0714,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    55.9005,
+    54.8285,
+    44.6632,
+    39.6477
+   ],
+   "rankTrend": [
+    11,
+    12,
+    14,
+    17
+   ]
+  },
+  {
+   "id": "46a4f413-84c6-4518-91e5-7bdb3c38fa23",
+   "slug": "라오스",
+   "name": "라오스",
+   "rank": 18,
+   "previousRank": 22,
+   "score": 38.5516,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    24.547,
+    21.5696,
+    28.4997,
+    38.5516
+   ],
+   "rankTrend": [
+    21,
+    24,
+    22,
+    18
+   ]
+  },
+  {
+   "id": "a0629f80-ed8f-4fe9-8a66-533a7fd32856",
+   "slug": "프랑스",
+   "name": "프랑스",
+   "rank": 19,
+   "previousRank": 17,
+   "score": 33.4173,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1786,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    45.6837,
+    43.8006,
+    40.7364,
+    33.4173
+   ],
+   "rankTrend": [
+    15,
+    16,
+    17,
+    19
+   ]
+  },
+  {
+   "id": "7c0de20e-1326-4549-a955-91142dc6b004",
+   "slug": "미국",
+   "name": "미국",
+   "rank": 20,
+   "previousRank": 20,
+   "score": 29.3698,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.235,
+    27.183,
+    30.837,
+    29.3698
+   ],
+   "rankTrend": [
+    23,
+    20,
+    20,
+    20
+   ]
+  },
+  {
+   "id": "e164a30d-7bc4-4c73-8b2d-59cd827249fd",
+   "slug": "그리스",
+   "name": "그리스",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 28.7458,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    38.128,
+    39.7909,
+    33.8756,
+    28.7458
+   ],
+   "rankTrend": [
+    18,
+    18,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "211f673e-d3af-46c9-bcc1-f66066c8dba2",
+   "slug": "조지아-국가",
+   "name": "조지아 (국가)",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 26.565,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    31.069,
+    25.9556,
+    28.8846,
+    26.565
+   ],
+   "rankTrend": [
+    19,
+    21,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "ea63deb3-7884-4238-b523-9c59c71d6f89",
+   "slug": "아이슬란드",
+   "name": "아이슬란드",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 26.1132,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    24.0053,
+    23.6225,
+    21.0543,
+    26.1132
+   ],
+   "rankTrend": [
+    24,
+    22,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "d731da68-ab42-4edb-8b4b-1fc9a6d73dfc",
+   "slug": "캄보디아",
+   "name": "캄보디아",
+   "rank": 24,
+   "previousRank": 29,
+   "score": 21.8132,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    18.5168,
+    13.4766,
+    17.1343,
+    21.8132
+   ],
+   "rankTrend": [
+    29,
+    31,
+    29,
+    24
+   ]
+  },
+  {
+   "id": "8e8653c5-ab63-4060-bb99-db0ca4b1d585",
+   "slug": "멕시코",
+   "name": "멕시코",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 21.7963,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.9587,
+    12.8604,
+    23.6179,
+    21.7963
+   ],
+   "rankTrend": [
+    28,
+    32,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "92f3d04a-109c-42fa-8526-6719e86738a0",
+   "slug": "헝가리",
+   "name": "헝가리",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 20.8959,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.9965,
+    14.9286,
+    20.374,
+    20.8959
+   ],
+   "rankTrend": [
+    37,
+    29,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "7d7734c4-9ece-475f-a0cd-7238f734870c",
+   "slug": "중국",
+   "name": "중국",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 18.7661,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    21.5876,
+    19.6061,
+    17.7374,
+    18.7661
+   ],
+   "rankTrend": [
+    26,
+    25,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "0e1f7498-fb82-4969-9a93-da8841eb706c",
+   "slug": "인도",
+   "name": "인도",
+   "rank": 28,
+   "previousRank": 34,
+   "score": 17.737,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    13.046,
+    10.4554,
+    11.4692,
+    17.737
+   ],
+   "rankTrend": [
+    32,
+    35,
+    34,
+    28
+   ]
+  },
+  {
+   "id": "ea512ce3-7ece-4acf-b29b-0f5259ffdef1",
+   "slug": "유럽",
+   "name": "유럽",
+   "rank": 29,
+   "previousRank": 24,
+   "score": 17.6543,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    21.8701,
+    16.927,
+    21.163,
+    17.6543
+   ],
+   "rankTrend": [
+    25,
+    28,
+    24,
+    29
+   ]
+  },
+  {
+   "id": "da7ba3e1-7a26-4c86-a73e-73e3afeac0fb",
+   "slug": "페루",
+   "name": "페루",
+   "rank": 30,
+   "previousRank": 35,
+   "score": 14.1982,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    11.4535,
+    11.7348,
+    10.2005,
+    14.1982
+   ],
+   "rankTrend": [
+    36,
+    34,
+    35,
+    30
+   ]
+  },
+  {
+   "id": "9fc8ec64-81ec-4899-ab01-1240c8f438f2",
+   "slug": "바티칸-시국",
+   "name": "바티칸 시국",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 13.8967,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9694,
+    18.1442,
+    15.3484,
+    13.8967
+   ],
+   "rankTrend": [
+    30,
+    27,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "f551b96f-9d26-40cd-914b-be28d0fcaadd",
+   "slug": "불가리아-국가",
+   "name": "불가리아 (국가)",
+   "rank": 32,
+   "previousRank": 27,
+   "score": 13.2542,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.285,
+    23.1533,
+    18.5778,
+    13.2542
+   ],
+   "rankTrend": [
+    22,
+    23,
+    27,
+    32
+   ]
+  },
+  {
+   "id": "b0904038-65c2-446b-a282-563f2bda643c",
+   "slug": "ireland-country",
+   "name": "Ireland",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 12.5307,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3184,
+    12.1843,
+    11.6423,
+    12.5307
+   ],
+   "rankTrend": [
+    34,
+    33,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "2cabd900-e534-42f6-8d28-62ac61e77347",
+   "slug": "네팔",
+   "name": "네팔",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 12.2549,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.084,
+    10.0007,
+    12.3986,
+    12.2549
+   ],
+   "rankTrend": [
+    39,
+    37,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "4288281d-6dbc-4913-8a66-f4dd791414c0",
+   "slug": "캐나다",
+   "name": "캐나다",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 12.2199,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9831,
+    9.6019,
+    9.7772,
+    12.2199
+   ],
+   "rankTrend": [
+    33,
+    38,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "c3639818-6c8c-48e8-818d-d6c09d14c942",
+   "slug": "독일",
+   "name": "독일",
+   "rank": 36,
+   "previousRank": 42,
+   "score": 11.6336,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    10.0695,
+    10.3176,
+    7.3752,
+    11.6336
+   ],
+   "rankTrend": [
+    40,
+    36,
+    42,
+    36
+   ]
+  },
+  {
+   "id": "0237930d-b961-4d2e-9bd1-c92c4503999b",
+   "slug": "동남아시아",
+   "name": "동남아시아",
+   "rank": 37,
+   "previousRank": 36,
+   "score": 9.9694,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9694,
+    14.7194,
+    9.9694,
+    9.9694
+   ],
+   "rankTrend": [
+    31,
+    30,
+    36,
+    37
+   ]
+  },
+  {
+   "id": "0779fd68-4a41-4e21-b644-03ba3a86527c",
+   "slug": "영국",
+   "name": "영국",
+   "rank": 38,
+   "previousRank": 49,
+   "score": 9.3561,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6612,
+    1.5372,
+    4.4949,
+    9.3561
+   ],
+   "rankTrend": [
+    43,
+    80,
+    49,
+    38
+   ]
+  },
+  {
+   "id": "58c2ea90-7910-404f-ade6-225e09fb8cc8",
+   "slug": "덴마크",
+   "name": "덴마크",
+   "rank": 39,
+   "previousRank": 45,
+   "score": 9.2534,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6154,
+    9.0411,
+    6.0197,
+    9.2534
+   ],
+   "rankTrend": [
+    35,
+    39,
+    45,
+    39
+   ]
+  },
+  {
+   "id": "6030700f-600a-4d9d-8043-710b29439b76",
+   "slug": "루마니아",
+   "name": "루마니아",
+   "rank": 40,
+   "previousRank": 31,
+   "score": 9.1642,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.0926,
+    18.358,
+    14.081,
+    9.1642
+   ],
+   "rankTrend": [
+    27,
+    26,
+    31,
+    40
+   ]
+  },
+  {
+   "id": "25862bfc-e432-4aab-8171-649ee8c2f033",
+   "slug": "체코",
+   "name": "체코",
+   "rank": 41,
+   "previousRank": 40,
+   "score": 9.0355,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.7965,
+    6.3214,
+    9.1483,
+    9.0355
+   ],
+   "rankTrend": [
+    52,
+    45,
+    40,
+    41
+   ]
+  },
+  {
+   "id": "ac52de68-9430-44f7-99fd-003360439e73",
+   "slug": "알바니아",
+   "name": "알바니아",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 8.6841,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.535,
+    8.2978,
+    8.7482,
+    8.6841
+   ],
+   "rankTrend": [
+    38,
+    40,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "5c574507-4b3e-4f07-b5b9-e0c5e092900e",
+   "slug": "모로코",
+   "name": "모로코",
+   "rank": 43,
+   "previousRank": 37,
+   "score": 7.9564,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9871,
+    7.9981,
+    9.8854,
+    7.9564
+   ],
+   "rankTrend": [
+    51,
+    41,
+    37,
+    43
+   ]
+  },
+  {
+   "id": "060b6c38-1a44-4e7d-8099-77ce77fd4615",
+   "slug": "노르웨이",
+   "name": "노르웨이",
+   "rank": 44,
+   "previousRank": 39,
+   "score": 7.6032,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6702,
+    7.8412,
+    9.7051,
+    7.6032
+   ],
+   "rankTrend": [
+    41,
+    42,
+    39,
+    44
+   ]
+  },
+  {
+   "id": "2d3d1b60-b7da-43cf-ab6c-0ec1f8b95752",
+   "slug": "united-arab-emirates",
+   "name": "United Arab Emirates",
+   "rank": 45,
+   "previousRank": 43,
+   "score": 6.8126,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.4478,
+    6.915,
+    6.7649,
+    6.8126
+   ],
+   "rankTrend": [
+    44,
+    44,
+    43,
+    45
+   ]
+  },
+  {
+   "id": "e5464750-450c-436c-add6-5a7587d235d3",
+   "slug": "볼리비아",
+   "name": "볼리비아",
+   "rank": 46,
+   "previousRank": 44,
+   "score": 6.5091,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8741,
+    6.0983,
+    6.3307,
+    6.5091
+   ],
+   "rankTrend": [
+    42,
+    46,
+    44,
+    46
+   ]
+  },
+  {
+   "id": "37ea4dbf-cf28-44c2-8b23-a8163e88b98b",
+   "slug": "동유럽",
+   "name": "동유럽",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 5.928,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7455,
+    6.9686,
+    5.928,
+    5.928
+   ],
+   "rankTrend": [
+    55,
+    43,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "c0c8b6bf-f816-4d24-8aec-cdd023999a43",
+   "slug": "발트-3국",
+   "name": "발트 3국",
+   "rank": 48,
+   "previousRank": 47,
+   "score": 5.7587,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7405,
+    5.1919,
+    5.7587,
+    5.7587
+   ],
+   "rankTrend": [
+    56,
+    47,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "40a04768-a8c8-4bb5-8f86-8eace79b0af8",
+   "slug": "바티칸",
+   "name": "바티칸",
+   "rank": 49,
+   "previousRank": 48,
+   "score": 5.5916,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.7958,
+    5.5916,
+    5.5916
+   ],
+   "rankTrend": [
+    null,
+    62,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "49bcc3ba-59b6-49b6-b005-062cce0db4bf",
+   "slug": "세이셸",
+   "name": "세이셸",
+   "rank": 50,
+   "previousRank": 50,
+   "score": 5.4839,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.4103,
+    4.4196,
+    4.4196,
+    5.4839
+   ],
+   "rankTrend": [
+    60,
+    54,
+    50,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "물가가 싸면서 여행 만족도도 괜찮은 나라를 지역별로 정리했습니다. 일일 예산 수치는 출처마다 차이가 있어 범위로 보시면 됩니다.\n\n**1. 동남아시아 (가장 무난한 선택)**\n- **베트남**: 여러 여행 매체가 가성비 1순위로 꼽습니다. 숙소, 식사, 교통, 액티비티를 포함해 하루 25~35달러 정도면 쾌적하게 다닐 수 있다는 평가가 많습니다. 처음 떠나는 저예산 여행이라면 가장 안정적인 답입니다.\n- **라오스**: 느긋한 시골 풍경과 강변 마을이 매력적이고, 지상 비용이 동남아에서도 특히 낮은 편입니다. 하루 15~25달러 수준으로 보는 곳도 있습니다.\n- **캄보디아**: 앙코르와트가 있는 시엠립 외에도 외곽의 소도시가 저렴하고 한적합니다.\n- **인도네시아(발리 등)**: 리조트와 섬 여행을 원하면 좋습니다. 일일 예산은 대략 22~30유로 선으로 제시됩니다.\n- **태국**: 치안과 인프라가 좋고 길거리 음식과 마사지가 저렴합니다. 다만 베트남보다 조금 비싸서 하루 35~55달러 정도로 잡는 것이 일반적입니다.\n\n**2. 남아시아**\n- **네팔**: 트레킹을 좋아한다면 최고의 선택입니다. 일일 예산이 가장 낮은 축에 속하지만, 항공료가 비싸서 긴 일정에 유리합니다.\n- **인도**: 기차 여행과 현지 음식이 저렴하고, 특히 주요 관광지를 벗어나면 물가가 훨씬 낮아집니다. 다만 여행 난이도는 높은 편입니다.\n- **스리랑카**: 동남아와 인도 사이에서 해변과 문화유산을 함께 누리기 좋습니다.\n\n**3. 중남미**\n- **볼리비아**: 우유니 소금사막 같은 풍경을 적은 돈으로 볼 수 있어 남미에서 가장 저렴한 나라로 자주 꼽힙니다. 하루 25~30달러 수준입니다.\n- **과테말라**: 미국에서 가깝고 마야 유적이 많아, 중미 여행지로 인기가 높습니다.\n\n**4. 유럽 내 저렴한 나라**\n- **알바니아**: 지중해 해변과 역사 유적이 있으며, 서유럽보다 훨씬 저렴합니다. 유럽에서 가성비 여행지로 자주 추천됩니다.\n- **조지아**: 와인, 산악 풍경, 음식이 좋고 숙소와 식사 비용이 낮은 편입니다.\n- **불가리아·루마니아**: 동유럽 중에서도 물가가 낮아 유럽을 저렴하게 여행하고 싶을 때 좋습니다.\n\n**참고할 점**\n- **항공료가 전체 예산을 좌우합니다.** 같은 나라라도 출발 공항에 따라 비행기 값이 크게 달라서, 가장 싼 나라는 항공권을 먼저 비교해 보고 정하는 것이 좋습니다.\n- **환율도 영향을 줍니다.** 2026년 4월 기사에 따르면 엔저가 이어지면서 일본 여행의 체감 물가가 낮아졌다고 합니다. 현재 환율을 확인해 보시면 좋습니다.\n\n**추천 조합**\n- 처음 떠나는 가성비 여행: **베트남**\n- 자연과 트레킹: **네팔, 라오스**\n- 유럽을 싸게: **알바니아, 조지아**\n- 남미를 싸게: **볼리비아**\n\n어떤 스타일(휴양, 도시, 트레킹 등)을 원하시는지, 출발지와 기간이 어떻게 되는지 알려주시면 더 구체적으로 골라 드릴 수 있습니다.",
+  "gemini": "물가 부담을 줄이면서도 훌륭한 여행 인프라와 매력을 갖춘 가성비 여행지들을 아시아와 그 외 지역으로 나누어 추천해 드립니다. 본인의 여행 스타일에 맞는 곳을 골라보세요!\n\n---\n\n### 1. 베트남 (하노이, 다낭, 나트랑, 호치민)\n*   **특징:** 한국인에게 가장 사랑받는 대표적인 가성비 여행지입니다. \n*   **물가:** 쌀국수 한 그릇에 2,000~4,000원 대, 훌륭한 퀄리티의 호텔/리조트 숙박비가 매우 저렴하며, 마사지와 택시비 등 체류 비용 부담이 적습니다.\n*   **추천 이유:** 관광 인프라(그랩 택시, 한국어 메뉴판 등)가 잘 갖추어져 있어 자유여행 초보자도 난이도가 낮고 실패 확률이 적습니다.\n\n### 2. 태국 (방콕, 치앙마이)\n*   **특징:** 화려한 대도시의 매력(방콕)과 여유롭고 고즈넉한 한 달 살기의 성지(치앙마이) 중 선택할 수 있습니다.\n*   **물가:** 맛있는 길거리 음식과 야시장 물가가 저렴하며, 마사지 [12.1]와 대중교통 이용 비용이 합리적입니다.\n*   **추천 이유:** 미식의 나라답게 가성비 좋은 로컬 식당부터 분위기 좋은 카페, 루프탑 바까지 선택지가 다양합니다. 치안도 동남아 내에서 비교적 안전한 편입니다 [12.1].\n\n### 3. 대만 (타이베이, 가오슝)\n*   **특징:** 동남아의 더위나 치안이 살짝 걱정되는 분들에게 안성맞춤인 깔끔하고 현대적인 여행지입니다.\n*   **물가:** 일본이나 서구권에 비해 식비와 대중교통비가 저렴한 편입니다. 특히 야시장 탕후루나 우육면, 지파이 등 저렴하고 맛있는 길거리 음식이 가득합니다.\n*   **추천 이유:** 비행시간이 약 2시간 30분~3시간으로 짧고, 지하철(MRT) 시스템이 한국과 비슷하게 잘 되어 있어 대중교통만으로도 여행하기 매우 편리합니다.\n\n### 4. 일본 소도시 (가고시마, 히로시마, 후쿠오카 근교 등)\n*   **특징:** 최근 엔저 현상과 저가항공(LCC) 취항 확대 덕분에 부담 없이 다녀올 수 있는 알짜배기 여행지들입니다.\n*   **물가:** 대도시(도쿄, 오사카)에 비해 숙박비와 현지 물가가 저렴하며, 훌륭한 퀄리티의 식사를 합리적인 가격에 즐길 수 있습니다.\n*   **추천 이유:** 한국에서 가까워 짧은 일정(2박 3일 또는 3박 4일)으로 다녀오기 좋고, 온천이나 맛있는 미식, 깨끗한 거리 등 높은 여행 만족도를 자랑합니다.\n\n### 5. 동유럽 (헝가리 부다페스트, 폴란드 등)\n*   **특징:** \"유럽은 무조건 비싸다\"는 편견을 깨주는 가성비 유럽 여행지입니다.\n*   **물가:** 서유럽 국가들에 비해 숙박비, 식비, 관광지 입장료 등이 훨씬 저렴합니다.\n*   **추천 이유:** 적은 예산으로 이국적인 유럽의 중세 건축물과 야경, 문화를 만끽할 수 있어 대학생들이나 배낭여행객들에게 인기가 많습니다.\n\n---\n\n💡 **여행지 선택 팁:**\n*   **처음 해외여행이거나 휴양과 편안함을 원한다면:** 베트남 (다낭, 나트랑)\n*   **식도락과 다채로운 도시 분위기를 원한다면:** ",
+  "chatgpt": "한국 출발 기준으로 **물가와 여행 재미를 함께 보면 베트남을 가장 추천**해요. 다만 항공권·숙소값은 날짜와 여행 스타일에 따라 달라서, 현지 물가만으로 총경비가 결정되지는 않아요.\n\n- **베트남 — 가성비 좋은 첫 선택**: 다낭·호이안은 바다와 구시가지, 하노이는 음식과 도시 구경을 즐기기 좋아요. 현지 음식과 대중교통을 이용하면 경비를 아끼기 편한 편이에요. ([kr.trip.com](https://kr.trip.com/guide/info/cheap-overseas-travel.html?utm_source=openai))\n- **태국 — 볼거리와 편의성**: 방콕은 먹거리·쇼핑·야시장, 치앙마이는 여유로운 분위기를 즐기기 좋아요. 섬이나 유명 휴양지에서 투어와 숙소를 많이 이용하면 비용이 올라갈 수 있어요. ([kr.trip.com](https://kr.trip.com/guide/info/cheap-overseas-travel.html?utm_source=openai))\n- **말레이시아 — 음식과 도시 여행**: 쿠알라룸푸르와 페낭을 묶으면 도시 구경과 다양한 음식을 즐길 수 있어요. 현지 음식은 저렴한 선택지가 많지만, 여행 스타일에 따라 총경비 차이가 커요. ([kr.trip.com](https://kr.trip.com/guide/info/cheap-overseas-travel.html?utm_source=openai))\n- **라오스 — 자연 속에서 느긋하게**: 루앙프라방이나 방비엥에서 풍경과 휴식을 즐기기 좋아요. 여러 도시를 빠르게 도는 일정이라면 이동 편의를 먼저 확인해 보세요.\n\n**짧은 일정이면 베트남 다낭**, **먹거리와 도시 구경이면 방콕**, **느긋한 자연 여행이면 라오스**를 골라 보세요. 원하시면 여행 기간과 예산에 맞춰 더 좁혀 드릴게요.",
+  "google_aio": "한국에서 출발해 가성비 있게 다녀오기 좋은 곳은\n\n## 한국 기준 추천 여행지\n\n- 베트남: 비행시간이 짧고 식비·카페·교통 부담이 적은 편이라 입문용으로 무난합니다. 트립닷컴 안전하고 가성비 좋은 여행지 가이드 기준으로도 현지 식당에서 쌀국수를 수천 원대에 즐기기 좋다고 안내됩니다. 하노이·다낭·나트랑처럼 도시 성격이 갈려 취향 맞추기도 쉽습니다.\n\n- 태국: 관광 인프라가 잘 갖춰져 있어 초행자도 편하게 움직일 수 있습니다. 방콕은 시티·미식 위주, 치앙마이는 여유로운 휴식이나 장기 체류형으로 잘 맞습니다.\n\n- 라오스: 비교적 차분한 분위기에서 자연과 액티비티, 야시장을 즐기기 좋고 숙박 선택지가 넓은 편입니다.\n\n- 캄보디아: 앙코르와트 같은 유적 중심 일정에 어울리며, 내일투어 가성비 해외여행지 추천 글처럼 상대적으로 합리적인 가격대의 숙소·기념품 매력이 언급됩니다.\n\n- 포르투갈·동유럽(헝가리·체코 등): 장거리라도 유럽 감성을 원할 때 대안이 됩니다. 뉴스트래블 한 달 살기 분석에서도 포르투갈·헝가리·체코 등이 거론됩니다.\n\n## 고를 때 체크할 포인트\n\n- 항공권 포함 총액 보기: 현지 물가가 싸도 성수기 항공권이 뛰면 전체 예산이 커집니다.\n\n- 체류 스타일: 리조트·마사지 중심인지, 도보·야시장 위주인지에 따라 체감 가성비가 갈립니다.\n\n- 계절·우기: 동남아는 건기·우기 확인이 우선이고, 유럽은 비수기·어깨시즌이 유리합니다.\n\n몇 가지만 알려주시면 예산 대비 동선과 도시를 더 좁혀드릴게요:\n\n- 여행 기간과 출발 예정 시기\n\n- 선호 스타일 (휴양, 맛집·카페, 액티비티, 유적·건축)\n\n- 동행 구성 (혼자, 커플, 친구, 가족)",
+  "naver_aitab": "물가가 저렴하고 여행하기 좋은 나라로 **베트남, 태국, 라오스**를 추천해요. 베트남은 다낭과 하노이로 접근하기 좋고, 태국은 다양한 문화와 볼거리가 있으며, 라오스는 루앙프라방에서 여유롭게 여행하기 좋아요. [1, 2]\n\n### 베트남: 나트랑과 다낭의 가성비\n\n**나트랑**은 해변 산책과 휴양을 즐기기 좋고, **다낭**은 직항편이 많아 이동 부담이 적어요. 나트랑의 로컬 식당 한 끼는 약 4,000원 안팎으로 소개됐으며, 중급 호텔은 1박에 3만 ~ 6만 원대입니다. [1, 3]\n\n### 태국: 접근성과 다양한 볼거리\n\n태국은 **물가가 저렴하면서도 볼거리가 다양해** 첫 해외여행지로도 고려할 만해요. 다만 항공권 가격에 따라 전체 여행비가 달라지므로, 숙소와 식비뿐 아니라 왕복 항공권까지 포함해 비교하는 편이 좋아요. [4, 1]\n\n### 라오스: 동남아 최저 수준의 물가\n\n**루앙프라방**은 게스트하우스와 현지 식당을 이용하면 체류비를 아끼기 좋아요. 이동 시간이 넉넉한 편이라 짧게 찍고 오는 일정보다, 한곳에 머물며 여유롭게 둘러보는 일정에 잘 맞습니다. [1]\n\n### 인도네시아: 발리와 로컬 지역의 가격 차이\n\n**발리**는 관광 중심지의 숙박비가 오르는 추세지만, 현지 식당인 와룽에서는 3,000 ~ 4,000원대로 식사할 수 있어요. 숙박비를 더 아끼고 싶다면 우붓이나 롬복 쪽을 살펴보는 편이 좋습니다. [1]\n\n### 조지아: 유럽 감성의 반값 여행\n\n**트빌리시**는 유럽풍 분위기를 즐기면서도 서유럽보다 낮은 물가로 여행할 수 있는 곳이에요. 대중교통 요금이 저렴하고 일반 식당의 1인 식사비도 부담이 적지만, 항공권은 동남아보다 비쌀 수 있으니 출발 전 함께 비교해 보세요. [5, 1]\n\n누구와 함께 떠나실 계획인가요? 동행에 따라 물가가 저렴하면서도 만족도가 높은 여행지를 더 알맞게 추천해 드릴 수 있어요.\n\n[1] [2026 물가 싼 해외여행지, 환율까지 계산한 가성비 랭킹](https://smartravel.kr/magazine/cheap-travel-destinations)\n[2] [물가 싸고 여행하기 좋은 나라 질문, AI 6곳 모두 베트남 첫 추천 | GenRank.com](https://www.genrank.com/ko-kr/newsroom/2026-12-13-travel-countries-best-general-4)\n[3] [\"한국에서 연말에 외식할 돈으로 여기선 하루를 보냅니다\" 물가 저렴한 가성비 해외여행지 | 꿀단지여행](https://v.daum.net/v/2qUFJdnQxH)\n[4] [치안좋고 물가 싼나라 추천: 안전하고 가성비 좋은 여행지](https://kr.trip.com/guide/theme/country-with-good-public-safety-and-low-prices.html)\n[5] [물가 싸고 치안이 좋은 나라는 어디인가요?](https://kr.thamhiemmekong.com/%EC%97%AC%ED%96%89/mulga-ssago-chian-i-joh-eun-nalane",
+  "naver_briefing": "물가가 저렴하면서 여행하기 좋은 나라로는 베트남, 태국, 인도네시아 등이 추천되며, 각 나라마다의 매력과 특징이 다릅니다.\n\n### 물가 저렴하고 여행하기 좋은 나라 추천[1] [3]\n\n| 추천 국가 | 주요 특징 | 참고 사항 |\n|---|---|---|\n| 베트남 | 저렴한 물가, 풍성한 볼거리, 리조트 휴양에 최적 | 체류비 부담이 적고, 주요 휴양 도시의 인프라가 잘 갖춰져 있습니다. |\n| 태국 | 미식의 천국, 화려한 야경, 활동과 휴양 조화 | 물가는 저렴하며 관광 인프라 수준이 높습니다. |\n| 인도네시아 | 물가 지수가 낮아 장기 체류에 유리 | 발리 등 지역은 치안이 비교적 안정되어 휴양을 즐기기 좋습니다. |\n| 조지아 | 유럽 감성을 합리적인 물가로 경험 가능 | 생활 물가 지수가 비교적 낮아 유럽 대안으로 언급됩니다. |\n\n### 기타 고려할 만한 여행지\n\n*   라오스, 말레이시아 등도 물가가 저렴한 여행지로 언급되지만, 각 나라별로 치안이나 인프라 상태를 고려할 필요가 있습니다.[1] [8]\n*   여행 목적에 따라 일본처럼 가까운 곳을 선택하거나, 유럽의 합리적인 물가를 가진 동부 유럽 국가를 고려해 볼 수 있습니다.[7] [10]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "ko.phongnhaexplorer.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 6
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "brunch.co.kr",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 3
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "kin.naver.com",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "japan.travel",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "0404.go.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 3
+   },
+   {
+    "domain": "ko.skyticket.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "kr.trip.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "kkday.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 1
+   }
+  ]
+ }
+}

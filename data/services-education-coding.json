@@ -599,6 +599,876 @@
     34,
     20
    ]
+  },
+  {
+   "id": "8d0a7d57-a548-40e8-a996-cb5bc1c1e347",
+   "slug": "sw마에스트로",
+   "name": "SW마에스트로",
+   "rank": 21,
+   "previousRank": 27,
+   "score": 28.9461,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9331,
+    14.8375,
+    20.9105,
+    28.9461
+   ],
+   "rankTrend": [
+    36,
+    34,
+    27,
+    21
+   ]
+  },
+  {
+   "id": "3213aed5-af07-4ebe-ae93-f1b7f6a7f000",
+   "slug": "청년취업사관학교",
+   "name": "청년취업사관학교",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 28.6224,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.2605,
+    21.6889,
+    28.4856,
+    28.6224
+   ],
+   "rankTrend": [
+    29,
+    25,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "b2cc5462-9026-47d6-8f31-de396001fbdc",
+   "slug": "hack-reactor",
+   "name": "Hack Reactor",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 28.6125,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1618,
+    19.5592,
+    26.2315,
+    28.6125
+   ],
+   "rankTrend": [
+    26,
+    27,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "b6f04bd9-1617-45f4-b5b7-bb12bc5d144b",
+   "slug": "크래프톤-정글",
+   "name": "크래프톤 정글",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 25.8391,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.2708,
+    16.9361,
+    22.4161,
+    25.8391
+   ],
+   "rankTrend": [
+    32,
+    28,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "85b06487-cf88-46e3-9741-1958015a5d35",
+   "slug": "부트텐트",
+   "name": "부트텐트",
+   "rank": 25,
+   "previousRank": 28,
+   "score": 25.0622,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.3848,
+    27.2397,
+    20.0528,
+    25.0622
+   ],
+   "rankTrend": [
+    14,
+    19,
+    28,
+    25
+   ]
+  },
+  {
+   "id": "12fcc84a-c1b8-4972-ba71-01ecb4185958",
+   "slug": "nucamp-2",
+   "name": "Nucamp",
+   "rank": 26,
+   "previousRank": 23,
+   "score": 23.0373,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.2659,
+    26.9011,
+    24.9915,
+    23.0373
+   ],
+   "rankTrend": [
+    20,
+    20,
+    23,
+    26
+   ]
+  },
+  {
+   "id": "239dfe03-e06b-4cbc-94b7-6071a494bf07",
+   "slug": "kt-aivle-school",
+   "name": "KT AIVLE School",
+   "rank": 27,
+   "previousRank": 44,
+   "score": 20.064,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0021,
+    14.2067,
+    12.2305,
+    20.064
+   ],
+   "rankTrend": [
+    34,
+    40,
+    44,
+    27
+   ]
+  },
+  {
+   "id": "39c03018-38f8-41f7-b41a-ebc219ac9d03",
+   "slug": "42-seoul",
+   "name": "42 Seoul",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 19.8923,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.592,
+    23.3125,
+    18.0155,
+    19.8923
+   ],
+   "rankTrend": [
+    28,
+    23,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "e41b7e32-1e56-4389-bbb3-43fc38497e7f",
+   "slug": "codesmith-2",
+   "name": "Codesmith",
+   "rank": 29,
+   "previousRank": 24,
+   "score": 19.683,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1859,
+    23.4197,
+    24.1855,
+    19.683
+   ],
+   "rankTrend": [
+    24,
+    22,
+    24,
+    29
+   ]
+  },
+  {
+   "id": "28e361ec-b8a6-4558-9d80-a5707f67cd09",
+   "slug": "코드스테이츠",
+   "name": "코드스테이츠",
+   "rank": 30,
+   "previousRank": 26,
+   "score": 16.993,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.0071,
+    24.7909,
+    21.7781,
+    16.993
+   ],
+   "rankTrend": [
+    16,
+    21,
+    26,
+    30
+   ]
+  },
+  {
+   "id": "af00bc6f-5012-47bb-9d0f-b9a6c973f2a7",
+   "slug": "general-assembly",
+   "name": "General Assembly",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 16.7925,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5749,
+    12.0653,
+    17.4608,
+    16.7925
+   ],
+   "rankTrend": [
+    40,
+    46,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "17f16cca-fbfb-44b6-a4a0-dabd23a9da23",
+   "slug": "아이티윌",
+   "name": "아이티윌",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 15.3441,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.5764,
+    8.7566,
+    15.3441,
+    15.3441
+   ],
+   "rankTrend": [
+    183,
+    60,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "a3160616-426f-4465-a299-877cb3083fbb",
+   "slug": "네이버-부스트캠프-web-mobile-트랙",
+   "name": "네이버 부스트캠프 Web·Mobile 트랙",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 15.0666,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2526,
+    16.5898,
+    19.2978,
+    15.0666
+   ],
+   "rankTrend": [
+    55,
+    29,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "24d6b109-a365-4d20-9d1a-fdc89f2fe426",
+   "slug": "아시아경제-교육센터",
+   "name": "아시아경제 교육센터",
+   "rank": 34,
+   "previousRank": 59,
+   "score": 14.9466,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    8.6966,
+    8.6966,
+    14.9466
+   ],
+   "rankTrend": [
+    null,
+    62,
+    59,
+    34
+   ]
+  },
+  {
+   "id": "46e84880-2393-444e-b29f-9d9c5eb04c4c",
+   "slug": "코드잇",
+   "name": "코드잇",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 14.2793,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.1851,
+    14.607,
+    13.8571,
+    14.2793
+   ],
+   "rankTrend": [
+    50,
+    36,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "8d307da1-5111-4aa0-9d8d-a3f8c48c813d",
+   "slug": "kt-cloud-tech-up-백엔드",
+   "name": "KT Cloud Tech Up — 백엔드",
+   "rank": 36,
+   "previousRank": 21,
+   "score": 14.2144,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    19.0793,
+    21.1127,
+    26.8627,
+    14.2144
+   ],
+   "rankTrend": [
+    27,
+    26,
+    21,
+    36
+   ]
+  },
+  {
+   "id": "1fb167e6-8969-458d-8da9-625ff4cec9ef",
+   "slug": "ada-developers-academy-2",
+   "name": "Ada Developers Academy",
+   "rank": 37,
+   "previousRank": 32,
+   "score": 14.1862,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8325,
+    15.268,
+    17.6199,
+    14.1862
+   ],
+   "rankTrend": [
+    38,
+    31,
+    32,
+    37
+   ]
+  },
+  {
+   "id": "40a94c80-07f5-4536-aab3-5d4d6c302244",
+   "slug": "메타코드",
+   "name": "메타코드",
+   "rank": 38,
+   "previousRank": 61,
+   "score": 14.0623,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    8.3123,
+    14.0623
+   ],
+   "rankTrend": [
+    null,
+    102,
+    61,
+    38
+   ]
+  },
+  {
+   "id": "cd383204-4a6b-465e-bb4e-5782dc1ab453",
+   "slug": "flatiron-school",
+   "name": "Flatiron School",
+   "rank": 39,
+   "previousRank": 39,
+   "score": 13.8992,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1523,
+    13.5615,
+    13.8022,
+    13.8992
+   ],
+   "rankTrend": [
+    33,
+    42,
+    39,
+    39
+   ]
+  },
+  {
+   "id": "f73962ba-a6ca-486a-8d2a-4ba85c53fdd6",
+   "slug": "제로베이스",
+   "name": "제로베이스",
+   "rank": 40,
+   "previousRank": 66,
+   "score": 13.5632,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5127,
+    11.3931,
+    7.1782,
+    13.5632
+   ],
+   "rankTrend": [
+    25,
+    49,
+    66,
+    40
+   ]
+  },
+  {
+   "id": "c19684fd-897f-4364-923f-19f068cc4e14",
+   "slug": "tech-elevator-2",
+   "name": "Tech Elevator",
+   "rank": 41,
+   "previousRank": 50,
+   "score": 13.0149,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0954,
+    13.0149,
+    10.519,
+    13.0149
+   ],
+   "rankTrend": [
+    51,
+    44,
+    50,
+    41
+   ]
+  },
+  {
+   "id": "04f671c7-59a6-4f95-bc06-01f11417bc0e",
+   "slug": "인프런",
+   "name": "인프런",
+   "rank": 42,
+   "previousRank": 56,
+   "score": 12.8717,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.3142,
+    15.1363,
+    9.322,
+    12.8717
+   ],
+   "rankTrend": [
+    31,
+    33,
+    56,
+    42
+   ]
+  },
+  {
+   "id": "8c5d5c4d-97c1-433e-8c53-2db672dd153d",
+   "slug": "coding-temple",
+   "name": "Coding Temple",
+   "rank": 43,
+   "previousRank": 43,
+   "score": 12.5937,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1131,
+    13.6242,
+    12.3001,
+    12.5937
+   ],
+   "rankTrend": [
+    35,
+    41,
+    43,
+    43
+   ]
+  },
+  {
+   "id": "aa931084-49f4-49c9-a880-68abb5811c14",
+   "slug": "쌍용교육센터",
+   "name": "쌍용교육센터",
+   "rank": 44,
+   "previousRank": 36,
+   "score": 12.3947,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.8036,
+    15.2503,
+    15.2503,
+    12.3947
+   ],
+   "rankTrend": [
+    54,
+    32,
+    36,
+    44
+   ]
+  },
+  {
+   "id": "5cf83484-312e-4270-b1db-8bc30848b93a",
+   "slug": "per-scholas-2",
+   "name": "Per Scholas",
+   "rank": 45,
+   "previousRank": 37,
+   "score": 12.1856,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0852,
+    14.377,
+    14.632,
+    12.1856
+   ],
+   "rankTrend": [
+    42,
+    37,
+    37,
+    45
+   ]
+  },
+  {
+   "id": "178e9f2e-1a3b-40f7-9e3e-ede7ae4b053b",
+   "slug": "kt-에이블스쿨",
+   "name": "KT 에이블스쿨",
+   "rank": 46,
+   "previousRank": 40,
+   "score": 11.5949,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.212,
+    14.8228,
+    13.5889,
+    11.5949
+   ],
+   "rankTrend": [
+    22,
+    35,
+    40,
+    46
+   ]
+  },
+  {
+   "id": "77fb4531-e312-44e7-8237-366c73ea9954",
+   "slug": "소프트웨어캠퍼스",
+   "name": "소프트웨어캠퍼스",
+   "rank": 47,
+   "previousRank": 45,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    null,
+    80,
+    45,
+    47
+   ]
+  },
+  {
+   "id": "a43223aa-42e0-42a7-bd56-f173e4e019f7",
+   "slug": "패스트캠퍼스-부트캠프",
+   "name": "패스트캠퍼스 부트캠프",
+   "rank": 48,
+   "previousRank": 41,
+   "score": 11.4099,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5179,
+    13.0309,
+    13.3338,
+    11.4099
+   ],
+   "rankTrend": [
+    46,
+    43,
+    41,
+    48
+   ]
+  },
+  {
+   "id": "56cb6257-20f6-49ab-8365-0646cfff223a",
+   "slug": "fullstack-academy",
+   "name": "Fullstack Academy",
+   "rank": 49,
+   "previousRank": 47,
+   "score": 11.2278,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9899,
+    10.8834,
+    11.0525,
+    11.2278
+   ],
+   "rankTrend": [
+    43,
+    51,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "7fac1f31-8208-4ed0-a4e9-d9923a0889a2",
+   "slug": "tripleten",
+   "name": "TripleTen",
+   "rank": 50,
+   "previousRank": 30,
+   "score": 11.2269,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4516,
+    14.2221,
+    19.2684,
+    11.2269
+   ],
+   "rankTrend": [
+    47,
+    39,
+    30,
+    50
+   ]
   }
  ],
  "responses": {

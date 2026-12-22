@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "7e6e82af-490a-464a-b4df-b666a6bf7a81",
+   "slug": "beelink-ser8",
+   "name": "Beelink SER8",
+   "rank": 21,
+   "previousRank": 15,
+   "score": 19.5636,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.3696,
+    33.558,
+    27.4527,
+    19.5636
+   ],
+   "rankTrend": [
+    6,
+    11,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "12ae58bb-2b76-45a9-84ae-01d6325ced72",
+   "slug": "맥미니-m4",
+   "name": "맥미니 M4",
+   "rank": 22,
+   "previousRank": 37,
+   "score": 19.3279,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2467,
+    15.1643,
+    13.4648,
+    19.3279
+   ],
+   "rankTrend": [
+    60,
+    31,
+    37,
+    22
+   ]
+  },
+  {
+   "id": "1544b245-77aa-4d68-b295-80e722fe6562",
+   "slug": "new-갤럭시-북6-14형",
+   "name": "New 갤럭시 북6 14형",
+   "rank": 23,
+   "previousRank": 45,
+   "score": 18.75,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    6.25,
+    12.5,
+    18.75
+   ],
+   "rankTrend": [
+    125,
+    117,
+    45,
+    23
+   ]
+  },
+  {
+   "id": "96b899d4-7f4e-47ad-98e8-16648c9cf356",
+   "slug": "삼성-올인원-pro-dm970aga-lc51g",
+   "name": "삼성 올인원 Pro DM970AGA-LC51G",
+   "rank": 24,
+   "previousRank": 48,
+   "score": 17.3039,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.0901,
+    6.25,
+    12.5,
+    17.3039
+   ],
+   "rankTrend": [
+    82,
+    121,
+    48,
+    24
+   ]
+  },
+  {
+   "id": "bb98ae55-d4d2-4a26-bf01-ab53da962a1f",
+   "slug": "apple-맥북-에어-m3",
+   "name": "Apple 맥북 에어 M3",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 17.2414,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.2143,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    19.4911,
+    16.3998,
+    20.9984,
+    17.2414
+   ],
+   "rankTrend": [
+    24,
+    27,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "f5ad9658-5bf9-4316-9d6f-136c0b02da1e",
+   "slug": "레노버-v15-g5",
+   "name": "레노버 V15 G5",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 17.0291,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.025,
+    13.0718,
+    15.4641,
+    17.0291
+   ],
+   "rankTrend": [
+    34,
+    44,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "cb84cf9b-a364-4220-92f5-5af7984c62df",
+   "slug": "asus-tuf-gaming-a16",
+   "name": "ASUS TUF Gaming A16",
+   "rank": 27,
+   "previousRank": 49,
+   "score": 16.6315,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9306,
+    12.7328,
+    11.8276,
+    16.6315
+   ],
+   "rankTrend": [
+    43,
+    46,
+    49,
+    27
+   ]
+  },
+  {
+   "id": "e7c997d8-a61c-4493-af41-7eacebb78c95",
+   "slug": "레노버-loq-15irx10",
+   "name": "레노버 LOQ 15IRX10",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 16.584,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    null,
+    9.334,
+    16.584,
+    16.584
+   ],
+   "rankTrend": [
+    null,
+    80,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "56fe2311-9bd5-4f71-81db-76e57755ec50",
+   "slug": "베이직스-베이직북16-pro",
+   "name": "베이직스 베이직북16 Pro",
+   "rank": 29,
+   "previousRank": 386,
+   "score": 16.5588,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    9.7385,
+    8.7527,
+    2.0743,
+    16.5588
+   ],
+   "rankTrend": [
+    74,
+    83,
+    386,
+    29
+   ]
+  },
+  {
+   "id": "37aa62d3-ed32-413d-8ea7-f08195f5b3e8",
+   "slug": "dell-xps-2",
+   "name": "Dell XPS",
+   "rank": 30,
+   "previousRank": 25,
+   "score": 16.2969,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8724,
+    15.6424,
+    16.9533,
+    16.2969
+   ],
+   "rankTrend": [
+    44,
+    28,
+    25,
+    30
+   ]
+  },
+  {
+   "id": "8e569934-8877-442d-994a-4b4d35de98fe",
+   "slug": "애플-맥북-에어-13-m5",
+   "name": "애플 맥북 에어 13 M5",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 16.2831,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.1198,
+    17.7425,
+    14.7873,
+    16.2831
+   ],
+   "rankTrend": [
+    17,
+    25,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "cd00c9db-c55d-4405-8552-5b84c5233361",
+   "slug": "레노버-legion-5",
+   "name": "레노버 Legion 5",
+   "rank": 32,
+   "previousRank": 93,
+   "score": 15.7497,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0473,
+    8.1252,
+    7.7587,
+    15.7497
+   ],
+   "rankTrend": [
+    32,
+    93,
+    93,
+    32
+   ]
+  },
+  {
+   "id": "2a344a07-8235-4278-a62e-f41dcc5e0a3e",
+   "slug": "기가바이트-aero-x16",
+   "name": "기가바이트 AERO X16",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 15.5708,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1084,
+    11.6781,
+    15.5708,
+    15.5708
+   ],
+   "rankTrend": [
+    107,
+    53,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "986d627a-a972-401c-a1a2-6b1f30e5079b",
+   "slug": "lenovo-thinkpad-x1-carbon-gen-14",
+   "name": "Lenovo ThinkPad X1 Carbon Gen 14",
+   "rank": 34,
+   "previousRank": 67,
+   "score": 15.2472,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    21.3894,
+    13.1933,
+    9.5743,
+    15.2472
+   ],
+   "rankTrend": [
+    21,
+    42,
+    67,
+    34
+   ]
+  },
+  {
+   "id": "8df9618b-eb9e-4a85-82c6-f4db35a7123a",
+   "slug": "apple-imac-24인치",
+   "name": "Apple iMac 24인치",
+   "rank": 35,
+   "previousRank": 21,
+   "score": 14.8017,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6236,
+    28.3721,
+    21.6441,
+    14.8017
+   ],
+   "rankTrend": [
+    15,
+    13,
+    21,
+    35
+   ]
+  },
+  {
+   "id": "7b5dffbb-efcd-45c1-bfe5-d9da38288279",
+   "slug": "레노버-legion-5-15ahp11",
+   "name": "레노버 Legion 5 15AHP11",
+   "rank": 36,
+   "previousRank": 66,
+   "score": 14.4117,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    9.6078,
+    14.4117
+   ],
+   "rankTrend": [
+    null,
+    null,
+    66,
+    36
+   ]
+  },
+  {
+   "id": "3b76bac7-96b5-4dda-b38d-3f91a1c97127",
+   "slug": "apple-imac-시리즈",
+   "name": "Apple iMac 시리즈",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 13.8739,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.038,
+    13.8739,
+    13.8739,
+    13.8739
+   ],
+   "rankTrend": [
+    96,
+    35,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "8f20e0af-ed0a-4790-abca-603c567c93c6",
+   "slug": "레노버-아이디어센터-aio",
+   "name": "레노버 아이디어센터 AIO",
+   "rank": 38,
+   "previousRank": 33,
+   "score": 13.4915,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0733,
+    10.2327,
+    14.3165,
+    13.4915
+   ],
+   "rankTrend": [
+    38,
+    65,
+    33,
+    38
+   ]
+  },
+  {
+   "id": "75ced434-2604-4acc-a056-dbc0c39cd48a",
+   "slug": "dell-xps-14-2",
+   "name": "Dell XPS 14",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 13.4584,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6365,
+    20.7718,
+    12.8171,
+    13.4584
+   ],
+   "rankTrend": [
+    18,
+    22,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "b320132f-13f0-48d9-ad47-83459c7d9bb5",
+   "slug": "asus-tuf-gaming-f16",
+   "name": "ASUS TUF Gaming F16",
+   "rank": 40,
+   "previousRank": 36,
+   "score": 13.3255,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    12.6831,
+    15.2052,
+    13.5087,
+    13.3255
+   ],
+   "rankTrend": [
+    48,
+    30,
+    36,
+    40
+   ]
+  },
+  {
+   "id": "70342928-d4cf-4df5-919e-7b6b524d660a",
+   "slug": "hp-omnistudio-27",
+   "name": "HP OmniStudio 27",
+   "rank": 41,
+   "previousRank": 24,
+   "score": 13.2652,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.2222,
+    22.0586,
+    18.0142,
+    13.2652
+   ],
+   "rankTrend": [
+    25,
+    21,
+    24,
+    41
+   ]
+  },
+  {
+   "id": "c0671a0b-28d2-47e9-8235-7132d3194af9",
+   "slug": "mac-mini-m6",
+   "name": "Mac mini M6",
+   "rank": 42,
+   "previousRank": 28,
+   "score": 13.2166,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    16.2107,
+    12.8335,
+    15.5768,
+    13.2166
+   ],
+   "rankTrend": [
+    31,
+    45,
+    28,
+    42
+   ]
+  },
+  {
+   "id": "52a225e5-22b7-4918-91f8-70b9f69cd224",
+   "slug": "애플-맥북-에어-m4",
+   "name": "애플 맥북 에어 M4",
+   "rank": 43,
+   "previousRank": 110,
+   "score": 12.9368,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2567,
+    4.4196,
+    6.7946,
+    12.9368
+   ],
+   "rankTrend": [
+    104,
+    177,
+    110,
+    43
+   ]
+  },
+  {
+   "id": "69d64395-9a8d-49a3-8e5d-61921918e47c",
+   "slug": "asus-젠북-a14",
+   "name": "ASUS 젠북 A14",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 12.7319,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5654,
+    4.4196,
+    12.7319,
+    12.7319
+   ],
+   "rankTrend": [
+    91,
+    178,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "ebe52932-f51e-4c0a-b3e2-413070820ea8",
+   "slug": "lenovo-legion-pro-7i-gen-10-16-2026",
+   "name": "Lenovo Legion Pro 7i Gen 10 16 (2026)",
+   "rank": 45,
+   "previousRank": 90,
+   "score": 12.7157,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2157,
+    7.9657,
+    12.7157
+   ],
+   "rankTrend": [
+    null,
+    234,
+    90,
+    45
+   ]
+  },
+  {
+   "id": "1475ef3e-da42-486b-b542-2fc7e2b89603",
+   "slug": "hp-2026-하이퍼엑스-오멘-16",
+   "name": "HP 2026 하이퍼엑스 오멘 16",
+   "rank": 46,
+   "previousRank": 99,
+   "score": 12.5619,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    4.5,
+    5.9984,
+    7.2468,
+    12.5619
+   ],
+   "rankTrend": [
+    170,
+    129,
+    99,
+    46
+   ]
+  },
+  {
+   "id": "7f4c056b-944a-426b-bb0d-00b8353dcbeb",
+   "slug": "macbook-air-15형-m5",
+   "name": "MacBook Air 15형 M5",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 12.5,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    12.5,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    129,
+    47,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "d0aff07b-2510-4e50-8d13-0695c450d191",
+   "slug": "asus-tuf-gaming-a18",
+   "name": "ASUS TUF Gaming A18",
+   "rank": 48,
+   "previousRank": 42,
+   "score": 12.3267,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.3214
+   },
+   "trend": [
+    13.2062,
+    10.7764,
+    12.8448,
+    12.3267
+   ],
+   "rankTrend": [
+    47,
+    59,
+    42,
+    48
+   ]
+  },
+  {
+   "id": "42ca9d3d-eb14-4420-9aa0-5d0f9667609e",
+   "slug": "뉴-갤럭시북6",
+   "name": "뉴 갤럭시북6",
+   "rank": 49,
+   "previousRank": 70,
+   "score": 11.5822,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    9.7378,
+    10.2512,
+    9.2278,
+    11.5822
+   ],
+   "rankTrend": [
+    75,
+    64,
+    70,
+    49
+   ]
+  },
+  {
+   "id": "52bf5abb-d05a-4b89-b27e-d91925badabe",
+   "slug": "apple-맥북-에어-m2",
+   "name": "Apple 맥북 에어 M2",
+   "rank": 50,
+   "previousRank": 76,
+   "score": 11.4132,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1786,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0218,
+    6.4174,
+    8.667,
+    11.4132
+   ],
+   "rankTrend": [
+    97,
+    111,
+    76,
+    50
+   ]
   }
  ],
  "responses": {

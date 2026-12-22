@@ -599,6 +599,876 @@
     18,
     20
    ]
+  },
+  {
+   "id": "14de2527-b9f8-4350-a5ce-f644c138e337",
+   "slug": "노티드",
+   "name": "노티드",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 28.7818,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.6323,
+    27.8025,
+    29.6901,
+    28.7818
+   ],
+   "rankTrend": [
+    21,
+    21,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "35824908-8428-4886-ac19-6341a1f50af9",
+   "slug": "할리스",
+   "name": "할리스",
+   "rank": 22,
+   "previousRank": 21,
+   "score": 26.5856,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.5299,
+    30.9443,
+    28.7327,
+    26.5856
+   ],
+   "rankTrend": [
+    17,
+    18,
+    21,
+    22
+   ]
+  },
+  {
+   "id": "cc842302-9e41-4408-800f-6e18600d9cad",
+   "slug": "풍년제과",
+   "name": "풍년제과",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 26.4274,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6509,
+    23.5438,
+    24.8475,
+    26.4274
+   ],
+   "rankTrend": [
+    35,
+    24,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "48998487-5be0-4c89-af50-9667163e3985",
+   "slug": "스타벅스-리저브",
+   "name": "스타벅스 리저브",
+   "rank": 24,
+   "previousRank": 29,
+   "score": 24.8039,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3655,
+    15.6887,
+    19.4475,
+    24.8039
+   ],
+   "rankTrend": [
+    28,
+    38,
+    29,
+    24
+   ]
+  },
+  {
+   "id": "504ae866-6783-4d74-84d2-4e346dcbe067",
+   "slug": "런던-베이글-뮤지엄",
+   "name": "런던 베이글 뮤지엄",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 23.0614,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.3481,
+    22.8209,
+    20.5713,
+    23.0614
+   ],
+   "rankTrend": [
+    48,
+    25,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "b51e8d81-40ca-4295-b24e-db06dfa15b6f",
+   "slug": "옵스",
+   "name": "옵스",
+   "rank": 26,
+   "previousRank": 23,
+   "score": 20.8196,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.1984,
+    24.4119,
+    26.5138,
+    20.8196
+   ],
+   "rankTrend": [
+    23,
+    23,
+    23,
+    26
+   ]
+  },
+  {
+   "id": "1ebd5987-5fae-4ba2-8413-856b88a123ea",
+   "slug": "매머드익스프레스",
+   "name": "매머드익스프레스",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 20.7455,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    24.1508,
+    18.601,
+    23.1886,
+    20.7455
+   ],
+   "rankTrend": [
+    25,
+    32,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "2c3e6c22-7dd6-4c7a-9d69-b50412c22538",
+   "slug": "문지리535",
+   "name": "문지리535",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 19.4941,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.3431,
+    19.4941,
+    19.4941,
+    19.4941
+   ],
+   "rankTrend": [
+    29,
+    28,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "5861307c-5521-45d6-86ba-30bd5b4044d6",
+   "slug": "테라로사-강남점",
+   "name": "테라로사 강남점",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 17.901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    19,
+    17.901,
+    17.901
+   ],
+   "rankTrend": [
+    31,
+    30,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "52237eea-f32c-4438-bb0e-94d38580ebcd",
+   "slug": "궁전제과",
+   "name": "궁전제과",
+   "rank": 30,
+   "previousRank": 45,
+   "score": 17.7383,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.8682,
+    16.3323,
+    12.5127,
+    17.7383
+   ],
+   "rankTrend": [
+    33,
+    36,
+    45,
+    30
+   ]
+  },
+  {
+   "id": "7dc827f5-23ca-4b9f-aec1-a7801d153309",
+   "slug": "설빙",
+   "name": "설빙",
+   "rank": 31,
+   "previousRank": 36,
+   "score": 17.4039,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.2499,
+    9.5708,
+    14.827,
+    17.4039
+   ],
+   "rankTrend": [
+    36,
+    74,
+    36,
+    31
+   ]
+  },
+  {
+   "id": "9ff63e78-3b2f-482a-bb27-38d8311f530a",
+   "slug": "커피리브레",
+   "name": "커피리브레",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 16.3722,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.056,
+    18.411,
+    14.8689,
+    16.3722
+   ],
+   "rankTrend": [
+    39,
+    33,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "a3379c43-7a8c-4de2-863c-f8680eb4fd2d",
+   "slug": "프릳츠-커피",
+   "name": "프릳츠 커피",
+   "rank": 33,
+   "previousRank": 41,
+   "score": 16.2814,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.597,
+    18.8999,
+    13.1694,
+    16.2814
+   ],
+   "rankTrend": [
+    26,
+    31,
+    41,
+    33
+   ]
+  },
+  {
+   "id": "7a7342a7-3d66-419a-bfe3-1d4b7145fba0",
+   "slug": "코롬방제과",
+   "name": "코롬방제과",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 15.9245,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1038,
+    14.8667,
+    15.5046,
+    15.9245
+   ],
+   "rankTrend": [
+    44,
+    39,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "67726ae7-2f90-4eb7-a711-727db44e40cb",
+   "slug": "하삼동커피",
+   "name": "하삼동커피",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 15.8629,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.1767,
+    11.5134,
+    13.6882,
+    15.8629
+   ],
+   "rankTrend": [
+    37,
+    52,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "597aa1c7-3f90-4327-86c2-7733cef5b858",
+   "slug": "히떼로스터리-광안점",
+   "name": "히떼로스터리 광안점",
+   "rank": 36,
+   "previousRank": 48,
+   "score": 15.5719,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8454,
+    8.8664,
+    11.9827,
+    15.5719
+   ],
+   "rankTrend": [
+    229,
+    78,
+    48,
+    36
+   ]
+  },
+  {
+   "id": "5a7bdf11-a482-4c36-afbc-f790c1fa33cc",
+   "slug": "포레스트-아웃팅스-인천-송도점",
+   "name": "포레스트 아웃팅스 (인천 송도점)",
+   "rank": 37,
+   "previousRank": 31,
+   "score": 14.5127,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1576,
+    12.691,
+    17.2207,
+    14.5127
+   ],
+   "rankTrend": [
+    50,
+    48,
+    31,
+    37
+   ]
+  },
+  {
+   "id": "b862fec0-2581-403f-888a-b32ae9300314",
+   "slug": "의정부-아나키아-anatkh",
+   "name": "의정부 아나키아 (ANATKH)",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 14.3138,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6024,
+    9.0162,
+    13.356,
+    14.3138
+   ],
+   "rankTrend": [
+    63,
+    76,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "b8d6c555-c062-4ef2-b05c-f8cbe6868558",
+   "slug": "매머드커피",
+   "name": "매머드커피",
+   "rank": 39,
+   "previousRank": 27,
+   "score": 14.1791,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4756,
+    20.2606,
+    20.0602,
+    14.1791
+   ],
+   "rankTrend": [
+    27,
+    27,
+    27,
+    39
+   ]
+  },
+  {
+   "id": "e1efa1bc-51ff-4b1c-8730-a6203774b76a",
+   "slug": "나무사이로",
+   "name": "나무사이로",
+   "rank": 40,
+   "previousRank": 51,
+   "score": 14.1756,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0779,
+    7.5591,
+    11.5591,
+    14.1756
+   ],
+   "rankTrend": [
+    93,
+    92,
+    51,
+    40
+   ]
+  },
+  {
+   "id": "6b7f748f-651e-4517-bac4-22a595d566c1",
+   "slug": "안스베이커리",
+   "name": "안스베이커리",
+   "rank": 41,
+   "previousRank": 37,
+   "score": 13.8165,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5347,
+    5.3778,
+    13.8165,
+    13.8165
+   ],
+   "rankTrend": [
+    54,
+    136,
+    37,
+    41
+   ]
+  },
+  {
+   "id": "49c3f6e1-d09f-4886-b1fa-b3a876f1962a",
+   "slug": "모모스커피",
+   "name": "모모스커피",
+   "rank": 42,
+   "previousRank": 42,
+   "score": 13.703,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8611,
+    13.7825,
+    12.9575,
+    13.703
+   ],
+   "rankTrend": [
+    45,
+    42,
+    42,
+    42
+   ]
+  },
+  {
+   "id": "c2670490-1a7c-4a68-8684-7f41447fa826",
+   "slug": "만동제과",
+   "name": "만동제과",
+   "rank": 43,
+   "previousRank": 32,
+   "score": 13.2951,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4054,
+    13.5658,
+    15.6083,
+    13.2951
+   ],
+   "rankTrend": [
+    47,
+    44,
+    32,
+    43
+   ]
+  },
+  {
+   "id": "a3c3ae08-02d9-443d-8678-d44099324a1b",
+   "slug": "동양염전베이커리카페",
+   "name": "동양염전베이커리카페",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 12.0744,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9,
+    14.25,
+    12.0744,
+    12.0744
+   ],
+   "rankTrend": [
+    71,
+    41,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "be4d0195-3667-41d1-af4a-256724863e06",
+   "slug": "포레스트아웃팅스",
+   "name": "포레스트아웃팅스",
+   "rank": 45,
+   "previousRank": 52,
+   "score": 12.0471,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6379,
+    11.1293,
+    11.1293,
+    12.0471
+   ],
+   "rankTrend": [
+    119,
+    56,
+    52,
+    45
+   ]
+  },
+  {
+   "id": "d4d520df-85c6-41f5-96e3-c61750eaf9ce",
+   "slug": "아티스트-베이커리",
+   "name": "아티스트 베이커리",
+   "rank": 46,
+   "previousRank": 40,
+   "score": 11.7728,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    18.2479,
+    17.1383,
+    13.31,
+    11.7728
+   ],
+   "rankTrend": [
+    30,
+    34,
+    40,
+    46
+   ]
+  },
+  {
+   "id": "b8ba24ea-b038-4841-b1f6-e39f83ee8afa",
+   "slug": "센터커피",
+   "name": "센터커피",
+   "rank": 47,
+   "previousRank": 49,
+   "score": 11.5649,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.613,
+    11.5649,
+    11.9314,
+    11.5649
+   ],
+   "rankTrend": [
+    62,
+    51,
+    49,
+    47
+   ]
+  },
+  {
+   "id": "dc07fc35-fadd-46ca-8f3d-46a008d99dff",
+   "slug": "어니언-안국",
+   "name": "어니언 안국",
+   "rank": 48,
+   "previousRank": 117,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    11.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    117,
+    48
+   ]
+  },
+  {
+   "id": "310924a7-176f-46ef-ad4e-38aedf2bfedb",
+   "slug": "칼리오페",
+   "name": "칼리오페",
+   "rank": 49,
+   "previousRank": 34,
+   "score": 11.3312,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9145,
+    16.361,
+    15.4721,
+    11.3312
+   ],
+   "rankTrend": [
+    40,
+    35,
+    34,
+    49
+   ]
+  },
+  {
+   "id": "407ee012-a92b-40a2-8e22-b76cb585db90",
+   "slug": "탐앤탐스",
+   "name": "탐앤탐스",
+   "rank": 50,
+   "previousRank": 66,
+   "score": 10.5176,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5119,
+    9.7417,
+    9.7417,
+    10.5176
+   ],
+   "rankTrend": [
+    42,
+    71,
+    66,
+    50
+   ]
   }
  ],
  "responses": {

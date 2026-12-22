@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "7b312fb7-cb16-45e6-ad68-9f378c927260",
+   "slug": "현대-아반떼-1-6-가솔린",
+   "name": "현대 아반떼 (1.6 가솔린)",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 37.3023,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.2143,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    29.9945,
+    36.0539,
+    36.0539,
+    37.3023
+   ],
+   "rankTrend": [
+    25,
+    21,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "37937e01-0e99-47b0-9828-c85c536bc9ee",
+   "slug": "토요타-캠리-하이브리드",
+   "name": "토요타 캠리 하이브리드",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 34.8674,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    51.386,
+    44.3741,
+    37.3891,
+    34.8674
+   ],
+   "rankTrend": [
+    17,
+    20,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "90e5d856-efc4-4283-90b9-37db025f86a7",
+   "slug": "bmw-7시리즈",
+   "name": "BMW 7시리즈",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 34.4572,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    32.4738,
+    31.3619,
+    28.5963,
+    34.4572
+   ],
+   "rankTrend": [
+    23,
+    22,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "e4fd57dd-3211-41bd-84a8-3a2ac4eff7d5",
+   "slug": "lexus-es-model-line",
+   "name": "Lexus ES",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 27.4766,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1786,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.3857,
+    30.8089,
+    21.7303,
+    27.4766
+   ],
+   "rankTrend": [
+    26,
+    24,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "53efe8dc-12fb-4378-9ce0-ef0e58aecc58",
+   "slug": "토요타-프리우스",
+   "name": "토요타 프리우스",
+   "rank": 25,
+   "previousRank": 31,
+   "score": 26.1685,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0777,
+    17.2199,
+    17.2613,
+    26.1685
+   ],
+   "rankTrend": [
+    29,
+    31,
+    31,
+    25
+   ]
+  },
+  {
+   "id": "7f0fd3d0-51df-43f6-89b8-c85a1ddf9264",
+   "slug": "현대-코나",
+   "name": "현대 코나",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 25.2222,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    10.8474,
+    19.1345,
+    21.2488,
+    25.2222
+   ],
+   "rankTrend": [
+    43,
+    29,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "ae121226-1709-400a-acae-bff9088f6b66",
+   "slug": "기아-니로-하이브리드",
+   "name": "기아 니로 하이브리드",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 25.0059,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.41,
+    18.1409,
+    18.8424,
+    25.0059
+   ],
+   "rankTrend": [
+    33,
+    30,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+   "slug": "기아-레이-ev",
+   "name": "기아 레이 EV",
+   "rank": 28,
+   "previousRank": 24,
+   "score": 22.2305,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4664,
+    25.1746,
+    25.1064,
+    22.2305
+   ],
+   "rankTrend": [
+    27,
+    26,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "154e455f-b22b-4098-937d-1d9474f2d197",
+   "slug": "bmw-3시리즈",
+   "name": "BMW 3시리즈",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 20.8286,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8007,
+    12.2093,
+    16.783,
+    20.8286
+   ],
+   "rankTrend": [
+    34,
+    39,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "45029ab6-83f0-4d71-bd76-78020b6b220b",
+   "slug": "현대-아반떼-cn7",
+   "name": "현대 아반떼 (CN7)",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 18.2172,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.6141,
+    13.7959,
+    14.2172,
+    18.2172
+   ],
+   "rankTrend": [
+    31,
+    36,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "76ff934e-1016-48c8-9159-ccbf016ed36c",
+   "slug": "bmw-520i",
+   "name": "BMW 520i",
+   "rank": 31,
+   "previousRank": 27,
+   "score": 17.9944,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6158,
+    17.0149,
+    18.9944,
+    17.9944
+   ],
+   "rankTrend": [
+    48,
+    32,
+    27,
+    31
+   ]
+  },
+  {
+   "id": "eca519c5-fcd4-4f68-8790-da1727021ce4",
+   "slug": "쉐보레-스파크",
+   "name": "쉐보레 스파크",
+   "rank": 32,
+   "previousRank": 29,
+   "score": 15.6808,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7721,
+    16.8676,
+    18.272,
+    15.6808
+   ],
+   "rankTrend": [
+    30,
+    33,
+    29,
+    32
+   ]
+  },
+  {
+   "id": "ba44f0b6-2e9c-46d9-b7ba-f62a064f0e0f",
+   "slug": "현대-쏘나타-디-엣지-하이브리드",
+   "name": "현대 쏘나타 디 엣지 하이브리드",
+   "rank": 33,
+   "previousRank": 46,
+   "score": 15.6397,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    4.6117,
+    2.6482,
+    9.5874,
+    15.6397
+   ],
+   "rankTrend": [
+    70,
+    100,
+    46,
+    33
+   ]
+  },
+  {
+   "id": "f31e3050-c5cc-475f-8105-7638db62ba43",
+   "slug": "audi-a6-2",
+   "name": "Audi A6",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 15.442,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    22.6768,
+    20.8352,
+    13.887,
+    15.442
+   ],
+   "rankTrend": [
+    28,
+    28,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "665be8f0-16b9-4979-b571-624a1accd87e",
+   "slug": "k5-하이브리드",
+   "name": "K5 하이브리드",
+   "rank": 35,
+   "previousRank": 30,
+   "score": 15.0616,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.6665,
+    30.7957,
+    18.0265,
+    15.0616
+   ],
+   "rankTrend": [
+    21,
+    25,
+    30,
+    35
+   ]
+  },
+  {
+   "id": "eff71be7-b745-48f1-97c8-6c3aa4205d03",
+   "slug": "벤츠-c클래스",
+   "name": "벤츠 C클래스",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 14.3063,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1786,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3589,
+    11.5177,
+    11.4671,
+    14.3063
+   ],
+   "rankTrend": [
+    40,
+    41,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "a5a40c3d-25ae-4c09-938c-239c8f8c15b8",
+   "slug": "기아-k9",
+   "name": "기아 K9",
+   "rank": 37,
+   "previousRank": 43,
+   "score": 13.9386,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    16.8241,
+    13.7069,
+    10.8662,
+    13.9386
+   ],
+   "rankTrend": [
+    32,
+    37,
+    43,
+    37
+   ]
+  },
+  {
+   "id": "e2d7b73c-0566-499c-8815-2b247f4b2b4b",
+   "slug": "쏘나타-디-엣지",
+   "name": "쏘나타 디 엣지",
+   "rank": 38,
+   "previousRank": 36,
+   "score": 13.662,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    7.4615,
+    13.9581,
+    13.662,
+    13.662
+   ],
+   "rankTrend": [
+    53,
+    35,
+    36,
+    38
+   ]
+  },
+  {
+   "id": "84a2fcaf-b822-4d54-96d9-83aeaddf8767",
+   "slug": "eq900",
+   "name": "EQ900",
+   "rank": 39,
+   "previousRank": 37,
+   "score": 12.8764,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.9525,
+    7.1264,
+    12.8764,
+    12.8764
+   ],
+   "rankTrend": [
+    93,
+    56,
+    37,
+    39
+   ]
+  },
+  {
+   "id": "477062bb-923a-4e5c-8c36-56d8d253e430",
+   "slug": "그랜저-ig",
+   "name": "그랜저 IG",
+   "rank": 40,
+   "previousRank": 48,
+   "score": 11.6919,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.963,
+    10.4954,
+    9.1951,
+    11.6919
+   ],
+   "rankTrend": [
+    37,
+    42,
+    48,
+    40
+   ]
+  },
+  {
+   "id": "bce317db-7081-46f1-8682-f08f9d0181cd",
+   "slug": "k8-구형",
+   "name": "K8 (구형)",
+   "rank": 41,
+   "previousRank": 42,
+   "score": 11.6781,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0901,
+    7.2771,
+    11.1698,
+    11.6781
+   ],
+   "rankTrend": [
+    86,
+    55,
+    42,
+    41
+   ]
+  },
+  {
+   "id": "ca4524b3-f20d-4c59-abbc-be97960c419c",
+   "slug": "bmw-i7",
+   "name": "BMW i7",
+   "rank": 42,
+   "previousRank": 62,
+   "score": 11.6613,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.6356,
+    5.7125,
+    5.7125,
+    11.6613
+   ],
+   "rankTrend": [
+    57,
+    62,
+    62,
+    42
+   ]
+  },
+  {
+   "id": "9a76b559-f0f5-41b8-8c98-aecd5b79a56a",
+   "slug": "토요타-캠리",
+   "name": "토요타 캠리",
+   "rank": 43,
+   "previousRank": 41,
+   "score": 11.2292,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0347,
+    14.0496,
+    11.3341,
+    11.2292
+   ],
+   "rankTrend": [
+    42,
+    34,
+    41,
+    43
+   ]
+  },
+  {
+   "id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+   "slug": "현대-캐스퍼-일렉트릭",
+   "name": "현대 캐스퍼 일렉트릭",
+   "rank": 44,
+   "previousRank": 38,
+   "score": 9.8049,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    13.1942,
+    12.7699,
+    12.7699,
+    9.8049
+   ],
+   "rankTrend": [
+    36,
+    38,
+    38,
+    44
+   ]
+  },
+  {
+   "id": "64dbd009-28f5-4491-9fca-45677e74e725",
+   "slug": "재규어-xf",
+   "name": "재규어 XF",
+   "rank": 45,
+   "previousRank": 45,
+   "score": 9.5838,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7504,
+    9.7011,
+    9.7011,
+    9.5838
+   ],
+   "rankTrend": [
+    49,
+    43,
+    45,
+    45
+   ]
+  },
+  {
+   "id": "65c1f778-c6b9-47a6-b741-0cb0a1d6bb99",
+   "slug": "크라이슬러-300",
+   "name": "크라이슬러 300",
+   "rank": 46,
+   "previousRank": 47,
+   "score": 9.2541,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.4494,
+    9.3491,
+    9.3491,
+    9.2541
+   ],
+   "rankTrend": [
+    50,
+    45,
+    47,
+    46
+   ]
+  },
+  {
+   "id": "b697b970-0e28-48b0-b4e6-16c78729d225",
+   "slug": "르노-sm6",
+   "name": "르노 SM6",
+   "rank": 47,
+   "previousRank": 39,
+   "score": 9.1921,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9903,
+    9.3675,
+    11.8634,
+    9.1921
+   ],
+   "rankTrend": [
+    54,
+    44,
+    39,
+    47
+   ]
+  },
+  {
+   "id": "6eb89990-e68f-4356-ab04-e2a61f7623d5",
+   "slug": "렉서스-es-300h",
+   "name": "렉서스 ES 300h",
+   "rank": 48,
+   "previousRank": 34,
+   "score": 9.0672,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.7837,
+    22.049,
+    13.9792,
+    9.0672
+   ],
+   "rankTrend": [
+    24,
+    27,
+    34,
+    48
+   ]
+  },
+  {
+   "id": "f63117ec-51f2-4378-b869-7f6c83237b49",
+   "slug": "현대-디-올-뉴-아반떼-하이브리드",
+   "name": "현대 디 올 뉴 아반떼 하이브리드",
+   "rank": 49,
+   "previousRank": 51,
+   "score": 8.5,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.25,
+    8.5,
+    8.5
+   ],
+   "rankTrend": [
+    null,
+    120,
+    51,
+    49
+   ]
+  },
+  {
+   "id": "1dc6243f-a8a8-490d-a5b7-c3362d8cbc06",
+   "slug": "e-200",
+   "name": "E 200",
+   "rank": 50,
+   "previousRank": 54,
+   "score": 8.0354,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.3674,
+    3.1718,
+    8.0354,
+    8.0354
+   ],
+   "rankTrend": [
+    202,
+    87,
+    54,
+    50
+   ]
   }
  ],
  "responses": {

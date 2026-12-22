@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "2f9a6c22-d0c9-45a4-bd0f-f446bb8f9670",
+   "slug": "로지텍-k380-k380s",
+   "name": "로지텍 K380 / K380s",
+   "rank": 21,
+   "previousRank": 17,
+   "score": 16.2106,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.4741,
+    30.727,
+    19.8856,
+    16.2106
+   ],
+   "rankTrend": [
+    10,
+    11,
+    17,
+    21
+   ]
+  },
+  {
+   "id": "d9a0009d-4a72-4b64-a58f-9496de28a75a",
+   "slug": "aula-f99-2",
+   "name": "AULA F99",
+   "rank": 22,
+   "previousRank": 13,
+   "score": 16.1002,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.9197,
+    21.2945,
+    23.4624,
+    16.1002
+   ],
+   "rankTrend": [
+    23,
+    16,
+    13,
+    22
+   ]
+  },
+  {
+   "id": "815fe892-c71c-49c0-80b4-f96a1d107e38",
+   "slug": "razer-deathadder-v3-pro",
+   "name": "Razer DeathAdder V3 Pro",
+   "rank": 23,
+   "previousRank": 33,
+   "score": 15.7328,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.1667,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.1508,
+    6.3957,
+    13.8089,
+    15.7328
+   ],
+   "rankTrend": [
+    99,
+    96,
+    33,
+    23
+   ]
+  },
+  {
+   "id": "e7d6623a-7eda-41f2-9a5a-9b1e1375ff6d",
+   "slug": "로지텍-k120",
+   "name": "로지텍 K120",
+   "rank": 24,
+   "previousRank": 29,
+   "score": 15.5346,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    20.9061,
+    20.4039,
+    14.3157,
+    15.5346
+   ],
+   "rankTrend": [
+    17,
+    17,
+    29,
+    24
+   ]
+  },
+  {
+   "id": "eb211fa1-e7c8-48fd-9aa9-389c613775eb",
+   "slug": "logitech-g-pro-x-tkl-rapid",
+   "name": "Logitech G PRO X TKL RAPID",
+   "rank": 25,
+   "previousRank": 63,
+   "score": 15.4154,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    1.8922,
+    9.1654,
+    15.4154
+   ],
+   "rankTrend": [
+    null,
+    314,
+    63,
+    25
+   ]
+  },
+  {
+   "id": "29cf4d6b-528c-43e6-b94b-7807fd95e352",
+   "slug": "앱코-hacker-k150",
+   "name": "앱코 HACKER K150",
+   "rank": 26,
+   "previousRank": 38,
+   "score": 15.2594,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.465,
+    12.5881,
+    12.5881,
+    15.2594
+   ],
+   "rankTrend": [
+    55,
+    36,
+    38,
+    26
+   ]
+  },
+  {
+   "id": "75931649-a251-4334-9912-f70f6da28fe7",
+   "slug": "iriver-eqwear-ev3-vertical-mouse",
+   "name": "iRiver EQwear-EV3 vertical mouse",
+   "rank": 27,
+   "previousRank": 36,
+   "score": 14.6814,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    17.1095,
+    12.6452,
+    12.947,
+    14.6814
+   ],
+   "rankTrend": [
+    20,
+    35,
+    36,
+    27
+   ]
+  },
+  {
+   "id": "dbad83c6-8952-4b6c-ba09-fba072b8ed97",
+   "slug": "로지텍-mk235",
+   "name": "로지텍 MK235",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 14.5928,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    14.9691,
+    16.8742,
+    16.9501,
+    14.5928
+   ],
+   "rankTrend": [
+    28,
+    24,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "613c2890-90b9-4807-ab00-b3b879779ccb",
+   "slug": "spm-pl87w-몽돌",
+   "name": "SPM PL87W (몽돌)",
+   "rank": 29,
+   "previousRank": 56,
+   "score": 14.5288,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.413,
+    11.4266,
+    9.802,
+    14.5288
+   ],
+   "rankTrend": [
+    34,
+    51,
+    56,
+    29
+   ]
+  },
+  {
+   "id": "ee9f1316-d001-4675-9024-24cc9205c235",
+   "slug": "삼성-sm-m1300qb",
+   "name": "삼성 SM-M1300QB",
+   "rank": 30,
+   "previousRank": 44,
+   "score": 14.296,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    8.9091,
+    12.1298,
+    10.9541,
+    14.296
+   ],
+   "rankTrend": [
+    63,
+    40,
+    44,
+    30
+   ]
+  },
+  {
+   "id": "1d4e8065-2d23-4863-abd2-d105bb278e9a",
+   "slug": "logitech-lift-vertical-ergonomic-mouse",
+   "name": "Logitech Lift Vertical Ergonomic Mouse",
+   "rank": 31,
+   "previousRank": 59,
+   "score": 14.2907,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    7.1789,
+    9.5057,
+    14.2907
+   ],
+   "rankTrend": [
+    145,
+    85,
+    59,
+    31
+   ]
+  },
+  {
+   "id": "375d30e0-4409-4637-9c81-fd2342bcfc16",
+   "slug": "cox-ck87",
+   "name": "COX CK87",
+   "rank": 32,
+   "previousRank": 24,
+   "score": 14.0623,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2155,
+    15.0811,
+    17.4467,
+    14.0623
+   ],
+   "rankTrend": [
+    56,
+    31,
+    24,
+    32
+   ]
+  },
+  {
+   "id": "48b74cc6-e100-4ca8-8b7a-496e4b3da6aa",
+   "slug": "앱코-hacker-k660",
+   "name": "앱코 HACKER K660",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 13.4826,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3007,
+    15.7771,
+    13.1889,
+    13.4826
+   ],
+   "rankTrend": [
+    46,
+    26,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "a78cfbb5-c921-4430-a806-7ec113b01a55",
+   "slug": "지클릭커-wk50-사일런스-m",
+   "name": "지클릭커 WK50 사일런스 M",
+   "rank": 34,
+   "previousRank": 15,
+   "score": 13.4402,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4775,
+    23.1722,
+    20.9222,
+    13.4402
+   ],
+   "rankTrend": [
+    16,
+    14,
+    15,
+    34
+   ]
+  },
+  {
+   "id": "daa862dc-b9d0-4e7a-bcc2-0f6c1a528bff",
+   "slug": "로지텍-mk295-세트",
+   "name": "로지텍 MK295 세트",
+   "rank": 35,
+   "previousRank": null,
+   "score": 13.3221,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    7.75,
+    null,
+    null,
+    13.3221
+   ],
+   "rankTrend": [
+    75,
+    null,
+    null,
+    35
+   ]
+  },
+  {
+   "id": "9e2bca89-9cde-4b3c-8a88-d76899db54c7",
+   "slug": "logitech-g102-lightsync",
+   "name": "Logitech G102 Lightsync",
+   "rank": 36,
+   "previousRank": 28,
+   "score": 13.2508,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7818,
+    20.3309,
+    15.0358,
+    13.2508
+   ],
+   "rankTrend": [
+    14,
+    18,
+    28,
+    36
+   ]
+  },
+  {
+   "id": "074cbd73-5cdc-4fc0-b8e5-827841494505",
+   "slug": "한성-gk204",
+   "name": "한성 GK204",
+   "rank": 37,
+   "previousRank": 16,
+   "score": 12.7696,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.6684,
+    19.9803,
+    20.7353,
+    12.7696
+   ],
+   "rankTrend": [
+    15,
+    19,
+    16,
+    37
+   ]
+  },
+  {
+   "id": "60e31c20-7198-4249-87a8-1a110d2def0f",
+   "slug": "aula-f108-저소음-바다축",
+   "name": "AULA F108 저소음 바다축",
+   "rank": 38,
+   "previousRank": 54,
+   "score": 12.6266,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.2839,
+    9.9553,
+    12.6266
+   ],
+   "rankTrend": [
+    null,
+    81,
+    54,
+    38
+   ]
+  },
+  {
+   "id": "7b37a846-4319-4ace-b792-13c0ca429e82",
+   "slug": "aula-f108",
+   "name": "AULA F108",
+   "rank": 39,
+   "previousRank": 23,
+   "score": 12.4638,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.5451,
+    17.785,
+    17.785,
+    12.4638
+   ],
+   "rankTrend": [
+    24,
+    23,
+    23,
+    39
+   ]
+  },
+  {
+   "id": "c49fa83a-e1bc-429f-b72c-f2cb4a9a7f6d",
+   "slug": "앱코-축교환-레인보우-무빙-led-기계식-키보드",
+   "name": "앱코 축교환 레인보우 무빙 LED 기계식 키보드",
+   "rank": 40,
+   "previousRank": 61,
+   "score": 12.4507,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3625,
+    6.8667,
+    9.4411,
+    12.4507
+   ],
+   "rankTrend": [
+    81,
+    91,
+    61,
+    40
+   ]
+  },
+  {
+   "id": "2f32b67c-e36f-41dd-af55-ac11921b16f6",
+   "slug": "앤커-a7852",
+   "name": "앤커 A7852",
+   "rank": 41,
+   "previousRank": 83,
+   "score": 11.9335,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    4.3199,
+    7.2604,
+    7.2604,
+    11.9335
+   ],
+   "rankTrend": [
+    157,
+    82,
+    83,
+    41
+   ]
+  },
+  {
+   "id": "91a09ef7-1d16-441f-9e34-53f1c7fa88f6",
+   "slug": "razer-deathadder-v4-pro-2",
+   "name": "Razer DeathAdder V4 Pro",
+   "rank": 42,
+   "previousRank": 18,
+   "score": 11.8781,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7366,
+    22.3367,
+    19.154,
+    11.8781
+   ],
+   "rankTrend": [
+    13,
+    15,
+    18,
+    42
+   ]
+  },
+  {
+   "id": "2ac21ff2-2989-464f-81f9-37d62166bc1c",
+   "slug": "logitech-g502-x-plus-2",
+   "name": "Logitech G502 X PLUS",
+   "rank": 43,
+   "previousRank": 40,
+   "score": 11.8476,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5148,
+    11.6433,
+    12.0168,
+    11.8476
+   ],
+   "rankTrend": [
+    54,
+    48,
+    40,
+    43
+   ]
+  },
+  {
+   "id": "7b738a8f-f623-4cfc-a401-642d436d789b",
+   "slug": "한성컴퓨터-gk104",
+   "name": "한성컴퓨터 GK104",
+   "rank": 44,
+   "previousRank": 62,
+   "score": 11.7743,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    null,
+    5.0118,
+    9.2784,
+    11.7743
+   ],
+   "rankTrend": [
+    null,
+    126,
+    62,
+    44
+   ]
+  },
+  {
+   "id": "fe2b3e0e-e3a0-44cb-8e40-848a1eea3b48",
+   "slug": "razer-huntsman-v3-pro-tkl-2",
+   "name": "Razer Huntsman V3 Pro TKL",
+   "rank": 45,
+   "previousRank": 32,
+   "score": 11.6326,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2414,
+    12.1532,
+    13.8826,
+    11.6326
+   ],
+   "rankTrend": [
+    160,
+    39,
+    32,
+    45
+   ]
+  },
+  {
+   "id": "e60e3bd7-442a-4f7d-9322-ad1b25303e8d",
+   "slug": "지클릭커-opk50",
+   "name": "지클릭커 OPK50",
+   "rank": 46,
+   "previousRank": 21,
+   "score": 11.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.238,
+    19.9504,
+    18.7732,
+    11.5
+   ],
+   "rankTrend": [
+    31,
+    20,
+    21,
+    46
+   ]
+  },
+  {
+   "id": "e96a1f39-b530-4bef-9935-aa0a2ecefac2",
+   "slug": "로지텍-ergo-k860",
+   "name": "로지텍 ERGO K860",
+   "rank": 47,
+   "previousRank": 41,
+   "score": 11.4096,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0892,
+    12.0509,
+    11.4096,
+    11.4096
+   ],
+   "rankTrend": [
+    102,
+    41,
+    41,
+    47
+   ]
+  },
+  {
+   "id": "84d416d6-71da-4739-a4b8-f51bdf2e7645",
+   "slug": "지클릭커-오피스프로-wmk50",
+   "name": "지클릭커 오피스프로 WMK50",
+   "rank": 48,
+   "previousRank": 58,
+   "score": 11.2645,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7029,
+    11.4385,
+    9.6535,
+    11.2645
+   ],
+   "rankTrend": [
+    51,
+    50,
+    58,
+    48
+   ]
+  },
+  {
+   "id": "439d36cd-6d9f-4ec9-a91f-9e937083a31a",
+   "slug": "logitech-g-pro-x-superlight-2-dex-2",
+   "name": "Logitech G Pro X Superlight 2 DEX",
+   "rank": 49,
+   "previousRank": 70,
+   "score": 11.0888,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    8.1239,
+    11.0888
+   ],
+   "rankTrend": [
+    null,
+    null,
+    70,
+    49
+   ]
+  },
+  {
+   "id": "671e0565-81ba-4bdb-8ac1-2d8be6c4c617",
+   "slug": "aula-f108-pro",
+   "name": "AULA F108 Pro",
+   "rank": 50,
+   "previousRank": 37,
+   "score": 11.0887,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    11.09,
+    11.8408,
+    12.7597,
+    11.0887
+   ],
+   "rankTrend": [
+    47,
+    43,
+    37,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     16,
     20
    ]
+  },
+  {
+   "id": "51b3fb04-5ca7-441d-b1d1-07c22faa846d",
+   "slug": "요가룩스-신림점",
+   "name": "요가룩스 신림점",
+   "rank": 21,
+   "previousRank": 39,
+   "score": 14.5892,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    10.1696,
+    14.5892
+   ],
+   "rankTrend": [
+    null,
+    136,
+    39,
+    21
+   ]
+  },
+  {
+   "id": "5c8e804a-5e45-4c69-a1c9-71e0be914676",
+   "slug": "올곧필라테스",
+   "name": "올곧필라테스",
+   "rank": 22,
+   "previousRank": 56,
+   "score": 13.3065,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.943,
+    6.3544,
+    7.8776,
+    13.3065
+   ],
+   "rankTrend": [
+    252,
+    76,
+    56,
+    22
+   ]
+  },
+  {
+   "id": "5fc75c39-5fda-4aab-b2b6-16e3515173a8",
+   "slug": "오붓",
+   "name": "오붓",
+   "rank": 23,
+   "previousRank": 43,
+   "score": 12.9282,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    9.3391,
+    12.9282
+   ],
+   "rankTrend": [
+    111,
+    92,
+    43,
+    23
+   ]
+  },
+  {
+   "id": "f99ac343-74b1-4e91-86e8-19122db70f46",
+   "slug": "쁘램요가-제주점",
+   "name": "쁘램요가 제주점",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 12.8021,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4854,
+    8.3645,
+    12.7841,
+    12.8021
+   ],
+   "rankTrend": [
+    104,
+    51,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "ae4f4902-6e21-4e9d-a727-491c5dd1e9a2",
+   "slug": "락쉬미핫요가-인천-연수구",
+   "name": "락쉬미핫요가 (인천 연수구)",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 12.7157,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    7.9657,
+    12.7157,
+    12.7157
+   ],
+   "rankTrend": [
+    244,
+    58,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "b185bd51-80bd-4a21-aa3b-4ff0d7a81d4a",
+   "slug": "젠요가",
+   "name": "젠요가",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 12.4904,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8324,
+    7.9127,
+    12.4904,
+    12.4904
+   ],
+   "rankTrend": [
+    61,
+    60,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "aee18e84-45a7-431c-8dd9-8e74b2291be7",
+   "slug": "다짐",
+   "name": "다짐",
+   "rank": 27,
+   "previousRank": 12,
+   "score": 12.3306,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.8747,
+    22.1821,
+    21.6784,
+    12.3306
+   ],
+   "rankTrend": [
+    6,
+    13,
+    12,
+    27
+   ]
+  },
+  {
+   "id": "2ff2435f-918a-46ea-8bd7-3c66f744e055",
+   "slug": "요가룩스",
+   "name": "요가룩스",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 12.298,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4362,
+    14.149,
+    13.2235,
+    12.298
+   ],
+   "rankTrend": [
+    16,
+    22,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "7dcffa9e-f824-4b73-b775-557c76b479a4",
+   "slug": "align-pilates",
+   "name": "Align-Pilates",
+   "rank": 29,
+   "previousRank": 46,
+   "score": 12.2236,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.813,
+    4.4196,
+    8.8392,
+    12.2236
+   ],
+   "rankTrend": [
+    482,
+    139,
+    46,
+    29
+   ]
+  },
+  {
+   "id": "a5c45912-5525-4751-8552-d7cc1b2595b8",
+   "slug": "롱슬로우필라테스",
+   "name": "롱슬로우필라테스",
+   "rank": 30,
+   "previousRank": 52,
+   "score": 11.9014,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    8.3123,
+    11.9014
+   ],
+   "rankTrend": [
+    null,
+    141,
+    52,
+    30
+   ]
+  },
+  {
+   "id": "da4ec251-a67a-4069-8e35-3a07e094c9a9",
+   "slug": "턴트필라테스",
+   "name": "턴트필라테스",
+   "rank": 31,
+   "previousRank": 85,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.75,
+    11.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    85,
+    31
+   ]
+  },
+  {
+   "id": "01dff04a-1ae2-4248-be48-257a36a46786",
+   "slug": "basi-pilates",
+   "name": "BASI Pilates",
+   "rank": 32,
+   "previousRank": 33,
+   "score": 11.3684,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.2371,
+    8.2939,
+    11.3684,
+    11.3684
+   ],
+   "rankTrend": [
+    309,
+    53,
+    33,
+    32
+   ]
+  },
+  {
+   "id": "66383426-7178-4c44-bba9-616b0ec6f2fe",
+   "slug": "핫요가코리아",
+   "name": "핫요가코리아",
+   "rank": 33,
+   "previousRank": 36,
+   "score": 10.9529,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9921,
+    14.9529,
+    10.9529,
+    10.9529
+   ],
+   "rankTrend": [
+    24,
+    20,
+    36,
+    33
+   ]
+  },
+  {
+   "id": "7200ccde-af54-4cf4-baaf-0cdcf7030bd7",
+   "slug": "스타일핫요가",
+   "name": "스타일핫요가",
+   "rank": 34,
+   "previousRank": 29,
+   "score": 10.651,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9489,
+    13.1297,
+    11.7757,
+    10.651
+   ],
+   "rankTrend": [
+    44,
+    26,
+    29,
+    34
+   ]
+  },
+  {
+   "id": "196240d0-ca8c-489a-81be-33cdb2a4a6d0",
+   "slug": "서초-라움아트센터",
+   "name": "서초 라움아트센터",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 10.3579,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3855,
+    10.8662,
+    10.3579,
+    10.3579
+   ],
+   "rankTrend": [
+    39,
+    37,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "1a65e530-57d3-4ca4-918b-aeb1373981bc",
+   "slug": "하나필라테스스튜디오",
+   "name": "하나필라테스스튜디오",
+   "rank": 36,
+   "previousRank": 32,
+   "score": 10.1635,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    12.8243,
+    11.4939,
+    10.1635
+   ],
+   "rankTrend": [
+    23,
+    27,
+    32,
+    36
+   ]
+  },
+  {
+   "id": "52a153d0-9ea2-4dc7-9f76-fc966addaa14",
+   "slug": "플라잉요가인뉴욕-압구정본점",
+   "name": "플라잉요가인뉴욕 압구정본점",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 10.1344,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5517,
+    11.9461,
+    11.2184,
+    10.1344
+   ],
+   "rankTrend": [
+    45,
+    32,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "4f675e01-1931-48cd-ad75-91389cd092d2",
+   "slug": "룩스필라테스",
+   "name": "룩스필라테스",
+   "rank": 38,
+   "previousRank": 357,
+   "score": 10.1282,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    1.3243,
+    1.3243,
+    10.1282
+   ],
+   "rankTrend": [
+    null,
+    373,
+    357,
+    38
+   ]
+  },
+  {
+   "id": "69545ce0-acd5-4aa5-bfb8-f1776bdbf8f0",
+   "slug": "베이키-스튜디오",
+   "name": "베이키 스튜디오",
+   "rank": 39,
+   "previousRank": 68,
+   "score": 9.9392,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.1164,
+    6.7055,
+    9.9392
+   ],
+   "rankTrend": [
+    null,
+    221,
+    68,
+    39
+   ]
+  },
+  {
+   "id": "3b2f8f96-6a1b-4405-ab25-82de79bd66ad",
+   "slug": "요가스토리-서울숲",
+   "name": "요가스토리 서울숲",
+   "rank": 40,
+   "previousRank": 28,
+   "score": 9.8362,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.9224,
+    12.29,
+    12.333,
+    9.8362
+   ],
+   "rankTrend": [
+    30,
+    29,
+    28,
+    40
+   ]
+  },
+  {
+   "id": "11ec9167-ce99-4f85-86ec-117a00418e91",
+   "slug": "필라앤피-마곡점",
+   "name": "필라앤피 마곡점",
+   "rank": 41,
+   "previousRank": 63,
+   "score": 9.8316,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.651,
+    6.8667,
+    9.8316
+   ],
+   "rankTrend": [
+    null,
+    174,
+    63,
+    41
+   ]
+  },
+  {
+   "id": "6f267f03-a2dc-4285-91c5-d2ab97e54e55",
+   "slug": "어필필라테스-체형교정센터-조아짐",
+   "name": "어필필라테스 체형교정센터 조아짐",
+   "rank": 42,
+   "previousRank": 72,
+   "score": 9.6471,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0929,
+    9.6471,
+    6.4314,
+    9.6471
+   ],
+   "rankTrend": [
+    92,
+    43,
+    72,
+    42
+   ]
+  },
+  {
+   "id": "aa10d0a3-91bc-4b9d-ab1d-7cf40ee6752c",
+   "slug": "아리아요가-대치삼성점",
+   "name": "아리아요가 대치삼성점",
+   "rank": 43,
+   "previousRank": 19,
+   "score": 9.6427,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2853,
+    14.0623,
+    14.0623,
+    9.6427
+   ],
+   "rankTrend": [
+    47,
+    23,
+    19,
+    43
+   ]
+  },
+  {
+   "id": "16cc2349-440f-4050-8956-0d115116aad6",
+   "slug": "데이브-요가-스튜디오",
+   "name": "데이브 요가 스튜디오",
+   "rank": 44,
+   "previousRank": 71,
+   "score": 9.5838,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2337,
+    6.4674,
+    9.5838
+   ],
+   "rankTrend": [
+    null,
+    204,
+    71,
+    44
+   ]
+  },
+  {
+   "id": "380f5691-f261-4f49-b76f-3e31108eda31",
+   "slug": "플라잉요가인",
+   "name": "플라잉요가인",
+   "rank": 45,
+   "previousRank": 41,
+   "score": 9.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5,
+    9.5,
+    9.5,
+    9.5
+   ],
+   "rankTrend": [
+    27,
+    45,
+    41,
+    45
+   ]
+  },
+  {
+   "id": "c048a599-72b5-44b3-982f-deefe7f39869",
+   "slug": "센트리얼필라테스",
+   "name": "센트리얼필라테스",
+   "rank": 46,
+   "previousRank": 109,
+   "score": 9.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    null,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    145,
+    null,
+    109,
+    46
+   ]
+  },
+  {
+   "id": "2a570751-0123-48df-9a45-5a92443c5c01",
+   "slug": "basi-systems",
+   "name": "BASI Systems",
+   "rank": 47,
+   "previousRank": 44,
+   "score": 9.1181,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3859,
+    9.2426,
+    9.2426,
+    9.1181
+   ],
+   "rankTrend": [
+    31,
+    48,
+    44,
+    47
+   ]
+  },
+  {
+   "id": "9209d012-45f3-494f-879c-f22839be3d4f",
+   "slug": "네이버-지도",
+   "name": "네이버 지도",
+   "rank": 48,
+   "previousRank": 30,
+   "score": 8.9436,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4044,
+    11.9506,
+    11.7394,
+    8.9436
+   ],
+   "rankTrend": [
+    13,
+    31,
+    30,
+    48
+   ]
+  },
+  {
+   "id": "2eec5335-6635-4498-ace5-e433c3f694b2",
+   "slug": "fs8-2",
+   "name": "FS8",
+   "rank": 49,
+   "previousRank": 115,
+   "score": 8.6039,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.2495,
+    4.6039,
+    8.6039
+   ],
+   "rankTrend": [
+    null,
+    309,
+    115,
+    49
+   ]
+  },
+  {
+   "id": "da15eb0a-5628-41a1-9e29-598d9469ac96",
+   "slug": "포그로스",
+   "name": "포그로스",
+   "rank": 50,
+   "previousRank": 47,
+   "score": 8.4789,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.4196,
+    6.149,
+    8.4789,
+    8.4789
+   ],
+   "rankTrend": [
+    149,
+    80,
+    47,
+    50
+   ]
   }
  ],
  "responses": {

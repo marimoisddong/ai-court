@@ -1,0 +1,1181 @@
+{
+ "key": "animals-cats",
+ "name": "고양이",
+ "group": "동물 및 자연",
+ "root": "동물 및 자연",
+ "question": "털 덜 빠지는 고양이 품종 뭐야?",
+ "questionSlug": "cats-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "8c43bc11-eb6c-4924-853f-1026501821d5",
+   "slug": "랙돌",
+   "name": "랙돌",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 256.4973,
+   "mentionRate": 0.7188,
+   "byModel": {
+    "chatgpt": 0.625,
+    "naver_briefing": 0.6875,
+    "claude": 0.75,
+    "gemini": 0.75,
+    "google_aio": 0.75,
+    "naver_aitab": 0.75
+   },
+   "trend": [
+    244.2296,
+    252.8581,
+    257.1397,
+    256.4973
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "69178266-db79-4680-bf0b-eaf8926c8269",
+   "slug": "메인쿤",
+   "name": "메인쿤",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 137.3269,
+   "mentionRate": 0.5104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.5,
+    "claude": 0.6875,
+    "gemini": 0.625,
+    "google_aio": 0.625,
+    "naver_aitab": 0.5625
+   },
+   "trend": [
+    137.0481,
+    143.0911,
+    146.5959,
+    137.3269
+   ],
+   "rankTrend": [
+    3,
+    3,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "fd470bee-0fd8-42e2-a732-07dbdfcd48a3",
+   "slug": "러시안-블루",
+   "name": "러시안 블루",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 135.1518,
+   "mentionRate": 0.5313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.875,
+    "claude": 0.5,
+    "gemini": 0.75,
+    "google_aio": 0.625,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    155.9626,
+    144.953,
+    137.616,
+    135.1518
+   ],
+   "rankTrend": [
+    2,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "c7336b8f-d182-40de-80f5-1588ca598564",
+   "slug": "샴",
+   "name": "샴",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 128.1511,
+   "mentionRate": 0.5104,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.8125,
+    "claude": 0.5,
+    "gemini": 0.625,
+    "google_aio": 0.5625,
+    "naver_aitab": 0.4375
+   },
+   "trend": [
+    119.7265,
+    111.7373,
+    114.9834,
+    128.1511
+   ],
+   "rankTrend": [
+    5,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "69c9451a-74bd-4532-b5fb-a087a6c210c2",
+   "slug": "스핑크스-고양이",
+   "name": "스핑크스 고양이",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 111.6888,
+   "mentionRate": 0.3542,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.5,
+    "claude": 0.375,
+    "gemini": 0.3125,
+    "google_aio": 0.25,
+    "naver_aitab": 0.4375
+   },
+   "trend": [
+    106.9204,
+    107.3837,
+    111.0882,
+    111.6888
+   ],
+   "rankTrend": [
+    7,
+    6,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "57b64122-fa25-4ac7-8de2-0fa284e1160e",
+   "slug": "브리티시-숏헤어",
+   "name": "브리티시 숏헤어",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 101.8265,
+   "mentionRate": 0.3646,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.5,
+    "claude": 0.5,
+    "gemini": 0.4375,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.4375
+   },
+   "trend": [
+    105.04,
+    100.186,
+    100.4335,
+    101.8265
+   ],
+   "rankTrend": [
+    8,
+    8,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "5609ff87-df0b-4611-9250-0aca5e964e36",
+   "slug": "데본-렉스",
+   "name": "데본 렉스",
+   "rank": 7,
+   "previousRank": 8,
+   "score": 100.4899,
+   "mentionRate": 0.3125,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.3125,
+    "claude": 0.5,
+    "gemini": 0.25,
+    "google_aio": 0.25,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    107.2829,
+    103.4548,
+    98.3059,
+    100.4899
+   ],
+   "rankTrend": [
+    6,
+    7,
+    8,
+    7
+   ]
+  },
+  {
+   "id": "586562b0-a3b0-4ae3-a028-80c3ac1d35bf",
+   "slug": "코리안-숏헤어",
+   "name": "코리안 숏헤어",
+   "rank": 8,
+   "previousRank": 7,
+   "score": 85.7321,
+   "mentionRate": 0.2917,
+   "byModel": {
+    "chatgpt": 0.1875,
+    "naver_briefing": 0.3125,
+    "claude": 0.1875,
+    "gemini": 0.4375,
+    "google_aio": 0.375,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    129.8164,
+    109.2273,
+    99.4638,
+    85.7321
+   ],
+   "rankTrend": [
+    4,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "6047f80f-488e-4e5f-999a-8a3a2867ef23",
+   "slug": "코니쉬-렉스",
+   "name": "코니쉬 렉스",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 69.6068,
+   "mentionRate": 0.2396,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0.25,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    64.9531,
+    66.8834,
+    70.3175,
+    69.6068
+   ],
+   "rankTrend": [
+    11,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "7d08412a-55d0-48a7-9bbd-63d6a04eddda",
+   "slug": "페르시안",
+   "name": "페르시안",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 63.1129,
+   "mentionRate": 0.2396,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.375,
+    "claude": 0.3125,
+    "gemini": 0.1875,
+    "google_aio": 0.25,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    71.1876,
+    64.9039,
+    69.6712,
+    63.1129
+   ],
+   "rankTrend": [
+    10,
+    11,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "bed06f6f-1921-47d5-8630-cef35e6ea6b7",
+   "slug": "스코티시-폴드",
+   "name": "스코티시 폴드",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 61.6563,
+   "mentionRate": 0.2813,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.3125,
+    "claude": 0.1875,
+    "gemini": 0.25,
+    "google_aio": 0.625,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    81.3904,
+    72.7348,
+    67.047,
+    61.6563
+   ],
+   "rankTrend": [
+    9,
+    9,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "6a65b7bb-d143-4414-bdd4-979e65efda7d",
+   "slug": "아메리칸-숏헤어",
+   "name": "아메리칸 숏헤어",
+   "rank": 12,
+   "previousRank": 13,
+   "score": 47.8797,
+   "mentionRate": 0.1771,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.1875,
+    "claude": 0.375,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    37.5336,
+    43.6643,
+    39.9715,
+    47.8797
+   ],
+   "rankTrend": [
+    14,
+    13,
+    13,
+    12
+   ]
+  },
+  {
+   "id": "452e2eb8-5aba-43ec-8fae-b5b68290d937",
+   "slug": "아비시니안",
+   "name": "아비시니안",
+   "rank": 13,
+   "previousRank": 12,
+   "score": 46.7862,
+   "mentionRate": 0.2083,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.5625,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    62.9488,
+    58.5202,
+    51.4603,
+    46.7862
+   ],
+   "rankTrend": [
+    12,
+    12,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "fa900ad3-faa0-4beb-a803-93a86381c8a2",
+   "slug": "버만",
+   "name": "버만",
+   "rank": 14,
+   "previousRank": 15,
+   "score": 39.2727,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.5,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.0522,
+    38.9878,
+    35.9439,
+    39.2727
+   ],
+   "rankTrend": [
+    15,
+    15,
+    15,
+    14
+   ]
+  },
+  {
+   "id": "302d67f9-0b60-4a68-a3c1-e7de74053a05",
+   "slug": "버미즈",
+   "name": "버미즈",
+   "rank": 15,
+   "previousRank": 14,
+   "score": 35.9365,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.25,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    44.7232,
+    43.4386,
+    37.523,
+    35.9365
+   ],
+   "rankTrend": [
+    13,
+    14,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "c23fb448-7772-4bb1-868d-c3333205dfc0",
+   "slug": "벵갈",
+   "name": "벵갈",
+   "rank": 16,
+   "previousRank": 16,
+   "score": 26.9653,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.3125,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    22.5152,
+    15.7453,
+    20.391,
+    26.9653
+   ],
+   "rankTrend": [
+    16,
+    17,
+    16,
+    16
+   ]
+  },
+  {
+   "id": "5acca0b7-42dd-4c39-aa84-69c9093e5ce1",
+   "slug": "오리엔탈-숏헤어",
+   "name": "오리엔탈 숏헤어",
+   "rank": 17,
+   "previousRank": 19,
+   "score": 17.4614,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6422,
+    12.9624,
+    15.2119,
+    17.4614
+   ],
+   "rankTrend": [
+    24,
+    23,
+    19,
+    17
+   ]
+  },
+  {
+   "id": "dc17b331-3c8b-4bac-a774-5123a866fe46",
+   "slug": "먼치킨-고양이",
+   "name": "먼치킨 고양이",
+   "rank": 18,
+   "previousRank": 17,
+   "score": 16.0349,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9197,
+    13.1431,
+    15.9369,
+    16.0349
+   ],
+   "rankTrend": [
+    18,
+    21,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "a58508ad-f37a-4fbb-a4b3-2e8228de07b5",
+   "slug": "싱가푸라",
+   "name": "싱가푸라",
+   "rank": 19,
+   "previousRank": 22,
+   "score": 15.5221,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.792,
+    13.3107,
+    12.1377,
+    15.5221
+   ],
+   "rankTrend": [
+    23,
+    20,
+    22,
+    19
+   ]
+  },
+  {
+   "id": "7f9a2f58-587f-4fcd-abd0-b6ee286d7ef2",
+   "slug": "시베리안",
+   "name": "시베리안",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 14.3274,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    15.8602,
+    15.7318,
+    15.7318,
+    14.3274
+   ],
+   "rankTrend": [
+    19,
+    18,
+    18,
+    20
+   ]
+  },
+  {
+   "id": "50207c7c-c172-439d-b3c9-823710a42708",
+   "slug": "봄베이",
+   "name": "봄베이",
+   "rank": 21,
+   "previousRank": 25,
+   "score": 11.7591,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.9762,
+    8.2566,
+    8.5254,
+    11.7591
+   ],
+   "rankTrend": [
+    22,
+    25,
+    25,
+    21
+   ]
+  },
+  {
+   "id": "bda16525-2fbb-4ae0-a35b-9e417d0e7c56",
+   "slug": "엑조틱-숏헤어",
+   "name": "엑조틱 숏헤어",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 10.1432,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    17.8043,
+    17.3925,
+    13.5441,
+    10.1432
+   ],
+   "rankTrend": [
+    17,
+    16,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "ecd6d80e-996c-42dc-b01e-f3cb617b7672",
+   "slug": "통키니즈",
+   "name": "통키니즈",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 9.8277,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4922,
+    13.0445,
+    12.3244,
+    9.8277
+   ],
+   "rankTrend": [
+    21,
+    22,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "a9a4562d-e992-4b17-9ab5-9fc71ca6feae",
+   "slug": "발리네즈",
+   "name": "발리네즈",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 8.8063,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    10.8877,
+    8.7603,
+    8.9817,
+    8.8063
+   ],
+   "rankTrend": [
+    26,
+    24,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "18e18055-d134-4c1c-ae32-20ca12b331dc",
+   "slug": "히말라얀-고양이-품종",
+   "name": "히말라얀 (고양이 품종)",
+   "rank": 25,
+   "previousRank": 27,
+   "score": 7.7848,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6573,
+    6.8537,
+    6.8537,
+    7.7848
+   ],
+   "rankTrend": [
+    27,
+    26,
+    27,
+    25
+   ]
+  },
+  {
+   "id": "e3a963bd-b184-45ac-b49f-c7bc8b4224ab",
+   "slug": "성묘",
+   "name": "성묘",
+   "rank": 26,
+   "previousRank": null,
+   "score": 6.25,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    6.25
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    26
+   ]
+  },
+  {
+   "id": "1b2353e8-f844-4273-a456-5d214aaa78f8",
+   "slug": "뱅갈",
+   "name": "뱅갈",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 6.0149,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.1113,
+    2.4425,
+    4.6104,
+    6.0149
+   ],
+   "rankTrend": [
+    31,
+    36,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "2afb2345-9cbc-4a28-ad6b-e6fe6a498177",
+   "slug": "믹스묘",
+   "name": "믹스묘",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 4.2312,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7533,
+    15.4126,
+    10.6554,
+    4.2312
+   ],
+   "rankTrend": [
+    20,
+    19,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "e34fc78a-6827-444c-8296-bd7f22f57ea2",
+   "slug": "치토",
+   "name": "치토",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 3.2337,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.9525,
+    3.2337,
+    3.2337,
+    3.2337
+   ],
+   "rankTrend": [
+    33,
+    31,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "0c7ff8de-867a-4fd7-abdb-b6cfda3e33cf",
+   "slug": "익조틱",
+   "name": "익조틱",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 2.9649,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    2.9649,
+    2.9649,
+    2.9649
+   ],
+   "rankTrend": [
+    35,
+    33,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "0aea1c7f-6224-43d5-87c5-12b47500d78a",
+   "slug": "셀커크렉스",
+   "name": "셀커크렉스",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 2.875,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.35,
+    5.3207,
+    7.1448,
+    2.875
+   ],
+   "rankTrend": [
+    25,
+    27,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "f35c8451-9b3b-4263-8d17-2b878052a7f9",
+   "slug": "버멀",
+   "name": "버멀",
+   "rank": 32,
+   "previousRank": null,
+   "score": 2.5744,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    2.5744
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    32
+   ]
+  },
+  {
+   "id": "3f0e1526-5a3d-400b-a54b-23cff4dcf806",
+   "slug": "터키시앙고라",
+   "name": "터키시앙고라",
+   "rank": 33,
+   "previousRank": 30,
+   "score": 2.2495,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0165,
+    1.2654,
+    3.5149,
+    2.2495
+   ],
+   "rankTrend": [
+    46,
+    40,
+    30,
+    33
+   ]
+  },
+  {
+   "id": "01a88c53-385f-43f3-a89f-944a27ee6624",
+   "slug": "미누에트",
+   "name": "미누에트",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 2.247,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.1287,
+    2.247,
+    2.247,
+    2.247
+   ],
+   "rankTrend": [
+    42,
+    37,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "e9dedb66-170c-41b3-a803-aa26b826a8c9",
+   "slug": "노르웨이-숲고양이",
+   "name": "노르웨이 숲고양이",
+   "rank": 35,
+   "previousRank": 29,
+   "score": 2.2133,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0043,
+    4.3683,
+    4.3683,
+    2.2133
+   ],
+   "rankTrend": [
+    28,
+    29,
+    29,
+    35
+   ]
+  },
+  {
+   "id": "3f33f1a6-86bc-4d35-b812-6259db74570e",
+   "slug": "벵갈고양이",
+   "name": "벵갈고양이",
+   "rank": 36,
+   "previousRank": 39,
+   "score": 1.1772,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    null,
+    1.1772,
+    1.1772
+   ],
+   "rankTrend": [
+    null,
+    null,
+    39,
+    36
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "털이 적게 빠지는 고양이 품종은 다음과 같아요.\n\n**짧은 털 또는 털이 거의 없는 품종**\n- **스핑크스**: 털이 거의 없어서 빠지는 털은 적지만, 피지 관리를 위해 목욕과 피부 관리가 필요해요.\n- **데본 렉스**: 곱슬거리고 짧은 털이라 잘 빠지지 않고 하루 1~2회 정도 빗질하면 충분해요.\n- **코니시 렉스**: 얇고 곱슬한 단모종이라 털 빠짐이 적은 편이에요.\n- **러시안 블루**: 짧고 촘촘한 이중모라 빠짐이 적고 알레르기 반응이 덜하다고 알려져 있어요.\n- **오리엔탈 쇼트헤어**, **샴**, **버미즈**: 짧은 단모종이라 털 관리가 쉬워요.\n\n**중간 길이 털이지만 언더코트가 적은 품종**\n- **발리니즈**: 실크 같은 중장모지만 언더코트가 거의 없어 털 엉킴과 빠짐이 적은 편이에요.\n\n**참고할 점**\n- 완전히 털이 안 빠지는 고양이는 없어요. \"저알레르겐(hypoallergenic)\" 품종도 알레르기 반응을 완전히 막아주지는 않아요. 알레르기 유발 단백질(Fel d 1)은 털뿐 아니라 침과 피지에도 있기 때문이에요.\n- 털 빠짐은 개체차가 커서 같은 품종이라도 차이가 날 수 있어요.\n- 털 빠짐을 줄이려면 주기적인 빗질, 오메가-3가 포함된 식단, 실내 습도 관리, 스트레스 줄이기가 도움이 돼요.\n\n알레르기 때문에 고르시는 거라면, 품종보다 직접 만나서 반응을 확인해 보는 것이 가장 확실해요.",
+  "gemini": "세상에 **'털이 전혀 안 빠지는 고양이'는 없지만**, 다른 품종에 비해 털이 현저히 적게 빠지거나 날리는 품종들은 있습니다. 털 빠짐이 적어 상대적으로 관리가 수월한 대표적인 고양이 품종들은 다음과 같습니다.\n\n### 1. 털이 아예 없는 품종\n* **스핑크스 (Sphynx)**\n  * 털이 아예 없는 것처럼 보이지만, 사실 피치 스킨(복숭아 껍질)처럼 얇고 부드러운 아주 미세한 잔털이 덮여 있습니다. \n  * 털갈이 자체를 하지 않기 때문에 날리는 털은 없지만, 몸에서 나오는 유분(피지)을 닦아주기 위해 주기적으로 목욕과 피부기관리를 해줘야 합니다.\n\n### 2. 곱슬거리는 털을 가진 렉스(Rex) 계열\n* **데본 렉스 (Devon Rex) & 코니시 렉스 (Cornish Rex)**\n  * 털이 물결치듯 곱슬거리고 숏헤어 중에서도 속털(다운 코어)이나 겉털이 거의 없거나 매우 독특하게 이루어져 있습니다.\n  * 일반 고양이들처럼 털이 둥둥 날리는 일이 적어 '털 덜 빠지는 고양이'로 유명합니다.\n\n### 3. 털이 얇고 짧은 단모종 품종\n* **러시안 블루 (Russian Blue)**\n  * 은빛이 도는 숏헤어 품종으로, 털이 촘촘하긴 하지만 단모종 중에서도 비교적 털 빠짐이 적은 편에 속합니다. (물론 털갈이 시기에는 어느 정도 빠집니다.)\n* **샴 (Siamese) & 오리엔탈 숏헤어**\n  * 속털이 거의 없고 털이 얇고 짧아, 다른 풍성한 단모종(브리티시 쇼트헤어 등)이나 장모종에 비해 상대적으로 털 날림이 적은 편입니다.\n* **벵갈 (Bengal)**\n  * 표범 무늬의 아름다운 단모종으로, 털이 짧고 촘촘하며 가늘어 털 빠짐이 적은 편에 속합니다.\n\n---\n\n💡 **참고사항 (알레르기 관련):**\n많은 분들이 '털이 안 빠지면 알레르기에도 안전하겠지'라고 생각하시지만, 알레르기를 유발하는 주원인은 털 자체가 아니라 **고양이의 타액(침), 피지, 비듬에 섞인 'Fel d 1'이라는 단백질**입니다. 고양이가 그루밍을 하면서 이 침이 털에 묻어 공기 중으로 날리기 때문에, 털이 안 빠지는 품종이라도 알레르기 반응이 완전히 없기는 어렵습니다. \n\n만약 알레르기나 청소 때문에 털 덜 빠지는 품종을 찾고 계신다면, 입양 전에 알레르기 반응이 있는지 미리 직접 만나서 테스트를 해보시는 것을 추천합니다!",
+  "chatgpt": "털이 **가장 적게 빠지는 편**은 보통 **스핑크스**, 그다음으로 **데본 렉스·코니시 렉스**예요. 렉스 품종은 털이 짧고 곱슬거려 털 빠짐이 덜 눈에 띄지만, 아예 안 빠지는 건 아니에요. ([tica.org](https://tica.org/breed/devon-rex/?utm_source=openai))\n\n참고로 스핑크스도 피부 관리와 목욕이 필요하고, **털이 적다고 고양이 알레르기 유발 물질까지 없는 건 아니에요.** 알레르기 때문에 찾는 거라면 입양 전에 해당 고양이와 시간을 보내며 반응을 확인하는 게 좋아요. ([petmd.com](https://www.petmd.com/cat/breeds/sphynx?utm_source=openai))",
+  "google_aio": "털이 덜 빠지는 편으로 꼽히는 대표적인 고양이 품종은 스핑크스\n\n## 대표 품종 특징\n\n- 스핑크스 : 미세한 솜털만 있어 날리는 털은 거의 없지만, 피부 유분기가 많아 목욕·피부 관리가 따로 필요합니다.\n\n- 데본 렉스 / 코니시 렉스: 곱슬·웨이브 결의 짧은 털이라 직모 단모종보다 빠짐이 덜하게 느껴지는 편이고, 사람과의 교감을 좋아하는 성향이 강합니다. (자세한 특징은 데본 렉스 곱슬털 묘종 정리 _-Kwma_SoJpHk5NoP-8LAgAw_31 에서 볼 수 있어요.)\n\n- 뱅갈 : 짧고 매끄러운 코트 구조라 빗질 관리를 하면 털 관리가 비교적 수월한 편입니다.\n\n- 샴 / 러시안 블루: 단모 계열로 일상적인 털 날림이 상대적으로 덜하다고 자주 언급됩니다.\n\n## 입양 전에 알아둘 점\n\n- 알레르기 문제: 털 길이·양보다 침이나 비듬 속 단백질(알레르겐)이 원인인 경우가 많아서, 털이 덜 빠진다고 알레르기가 꼭 해결되진 않습니다.\n\n- 단모의 함정 : 털이 짧아도 촘촘하고 억센 편이면 옷이나 패브릭에 박혀 치우기 더 번거롭다고 느끼는 집사들도 있어요.\n\n원하는 조건을 알려주시면 생활·관리 기준에 맞춰 더 좁혀드릴게요:\n\n- 알레르기 여부 또는 민감도\n\n- 성향 선호 (조용한 편, 활발한 스킨십 선호 등)\n\n- 관리 여력 (주간 빗질·목욕 가능 정도)",
+  "naver_aitab": "털이 상대적으로 덜 빠지는 품종으로는 **스핑크스, 데본 렉스, 코니시 렉스**가 있어요. 스핑크스는 털이 거의 없고, 데본 렉스와 코니시 렉스는 짧고 곱슬거리는 털이 특징입니다. 다만 **털이 전혀 안 빠지는 것은 아니며**, 개체 차이와 계절에 따른 털갈이의 영향도 커요. [1, 2, 3]\n\n### 털 관리와 알레르기 관련 주의사항\n\n스핑크스는 털 대신 **피부에 쌓이는 유분**을 관리해야 해요. 데본 렉스는 털이 가늘어 과하게 빗질하면 끊어질 수 있으니 부드럽게 정돈하는 편이 좋아요. 고양이 알레르기는 털뿐 아니라 **침과 피부 분비물**에서도 생길 수 있으므로, 알레르기가 걱정된다면 입양 전에 직접 접촉해 반응을 살펴보는 편이 좋습니다. [4, 5, 6]\n\n고양이를 처음 맞이하신다면 품종의 외형뿐만 아니라 관리 난이도나 성격도 함께 고려하는 것이 좋아요.\n추천해 드린 품종들의 성격과 특징을 정리해 드릴까요?\n\n[1] [고양이 중에 가장 털이 덜 빠지는 품종이 있을까요?](https://www.a-ha.io/questions/4a607eb8a6dcc13388e3dadc8a03e0b5)\n[2] [털 안빠지는 고양이 순위 TOP5, 털 날림 적은 품종은?](https://blog.naver.com/aim2blog/224446607398)\n[3] [털을 많이 흘리지 않는 고양이 품종 | Royal Canin KR](https://www.royalcanin.com/kr/cats/breeds/cat-breeds-that-dont-shed)\n[4] [털없는 고양이 품종, 스핑크스 고양이 키우기 쉽지 않은 이유](https://blog.naver.com/bichon-haru/224496660510)\n[5] [곱슬털 데본렉스 셀커크렉스 뭐가 다를까? 고양이 성격 지능 털빠짐 비교](https://blog.naver.com/ryuys0826/224501501481)\n[6] [갈 고양이 성격과 털빠짐 스노우 뱅갈 차이와 분양 전 확인할 것](https://blog.naver.com/gee0403/224507800485)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "털 빠짐이 적은 고양이 품종을 찾는 경우, 털의 특성이나 체감상 덜 날리는 품종들이 언급되지만, 털이 전혀 빠지지 않는 고양이는 없다는 점을 염두에 두셔야 합니다.[3] [8]\n\n### 털 빠짐이 적거나 관리가 수월하다고 언급되는 품종[4] [5]\n\n| 품종 | 털의 특징 | 털 빠짐 관련 특징 | 주요 관리 사항 |\n|---|---|---|---|\n| 데본 렉스 | 짧고 가느다란 곱슬털 | 털이 덜 눈에 띄는 편 | 부드럽게 관리하며, 추위에 민감 |\n| 코니시 렉스 | 짧고 곱슬거리는 털 | 속털이 거의 없어 털 빠짐이 적음 | 가벼운 브러싱으로 관리 |\n| 스핑크스 | 거의 털이 없음 | 털 날림이 거의 없음 | 피부 기름 관리를 위한 정기적인 목욕 필요 |\n| 러시안 블루 | 빽빽한 은빛 회색 단모 | 모근이 튼튼하여 탈모량이 적음 | 주 1 \\~ 2회 가벼운 빗질 |\n| 샴 | 짧고 촘촘한 단모 | 속털 빠짐이 적은 편 | 손으로 가볍게 빗어주는 것이 가능 |\n\n### 품종별 털 빠짐 및 관리 관련 추가 정보\n\n*   브리티쉬 숏헤어는 털이 짧아 눈에 덜 띄지만, 속털이 촘촘하여 빠지는 양 자체가 적지는 않다고 합니다.[1]\n*   새끼 고양이의 털은 성묘보다 짧고 윤기가 적어 빠진 털이 눈에 덜 띌 수 있으나, 성묘가 되면 계절 털갈이가 기본 패턴이 됩니다.[2]\n*   시베리안 고양이는 삼중모로 인해 봄과 가을 환절기에 죽은 털이 한꺼번에 많이 빠지므로, 평소와 달리 빗질에 신경 써야 합니다.[10]\n*   털이 덜 빠지는 품종이라도 알레르기 유발 물질인 Fel d 1 단백질은 피부, 침, 비듬 등에 존재하므로 알레르기에서 완전히 안전한 품종은 없습니다.[3] [9]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "biteme.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "reddit.com",
+    "type": "community",
+    "count": 3
+   },
+   {
+    "domain": "v.daum.net",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 2
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "royalcanin.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "biteme.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "mypetlife.co.kr",
+    "type": "official",
+    "count": 3
+   },
+   {
+    "domain": "00sangsang00.tistory.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "a-ha.io",
+    "type": "community",
+    "count": 1
+   },
+   {
+    "domain": "kikikatlitter.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "tica.org",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "avma.org",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "battersea.org.uk",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "animalso.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "f9fbac83-0c79-4fba-9ceb-9a740b05b357",
+   "slug": "jefit-2",
+   "name": "Jefit",
+   "rank": 21,
+   "previousRank": 17,
+   "score": 28.357,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    47.281,
+    36.6802,
+    34.7371,
+    28.357
+   ],
+   "rankTrend": [
+    13,
+    14,
+    17,
+    21
+   ]
+  },
+  {
+   "id": "d03ddd6e-3aed-44a7-94c4-a54bd10837e5",
+   "slug": "서울시-손목닥터-9988",
+   "name": "서울시 손목닥터 9988",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 27.3738,
+   "mentionRate": 0.0903,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.125,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    14.0188,
+    17.5883,
+    21.246,
+    27.3738
+   ],
+   "rankTrend": [
+    30,
+    27,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "7a89587c-2b8c-42bc-8bfc-12b9cb9dfee5",
+   "slug": "home-workout-앱",
+   "name": "Home Workout 앱",
+   "rank": 23,
+   "previousRank": 26,
+   "score": 25.399,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.3524,
+    26.156,
+    17.6389,
+    25.399
+   ],
+   "rankTrend": [
+    21,
+    21,
+    26,
+    23
+   ]
+  },
+  {
+   "id": "a0ae59d9-c93c-40f4-907a-5629168c83cd",
+   "slug": "바벨로그",
+   "name": "바벨로그",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 21.651,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    5.5541,
+    9.7807,
+    14.547,
+    21.651
+   ],
+   "rankTrend": [
+    59,
+    41,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "251c4900-2bf0-4d6c-a00f-414995e9514a",
+   "slug": "카우치-투-5k",
+   "name": "카우치 투 5K",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 20.0791,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.962,
+    26.3914,
+    22.7404,
+    20.0791
+   ],
+   "rankTrend": [
+    23,
+    20,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "dfe42fb1-1c54-43e9-a8b0-e88eeaf7fda9",
+   "slug": "gymkc",
+   "name": "GYMKC",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 18.0689,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.375
+   },
+   "trend": [
+    16.4944,
+    22.7873,
+    20.5928,
+    18.0689
+   ],
+   "rankTrend": [
+    25,
+    23,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "9c80b446-57ad-46c3-afc6-1e1d90ce782d",
+   "slug": "runna-2",
+   "name": "Runna",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 17.9819,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1638,
+    9.9404,
+    15.4075,
+    17.9819
+   ],
+   "rankTrend": [
+    41,
+    40,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "3176e9a2-3cbd-4b13-8a31-cd99317fdc46",
+   "slug": "boostcamp-2",
+   "name": "Boostcamp",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 17.4801,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.3671,
+    22.3294,
+    22.3294,
+    17.4801
+   ],
+   "rankTrend": [
+    20,
+    25,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "4ebadf3f-6f20-4a69-ad0b-69f7a45ce602",
+   "slug": "fitnotes",
+   "name": "FitNotes",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 17.4031,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8738,
+    15.8909,
+    13.3458,
+    17.4031
+   ],
+   "rankTrend": [
+    26,
+    28,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "f4efcb86-bce3-432b-b3ae-555637d4013a",
+   "slug": "맥스워크",
+   "name": "맥스워크",
+   "rank": 30,
+   "previousRank": 36,
+   "score": 15.2856,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    8.1959,
+    10.2921,
+    10.2921,
+    15.2856
+   ],
+   "rankTrend": [
+    43,
+    37,
+    36,
+    30
+   ]
+  },
+  {
+   "id": "3327a29c-bb4f-4b0e-9d90-439e7ac4b551",
+   "slug": "setnora",
+   "name": "SETNORA",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 13.8012,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.3333
+   },
+   "trend": [
+    7.9134,
+    15.0496,
+    14.8663,
+    13.8012
+   ],
+   "rankTrend": [
+    45,
+    29,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "daf09ece-bc53-42bb-b61d-68ee9874a81f",
+   "slug": "발로소득",
+   "name": "발로소득",
+   "rank": 32,
+   "previousRank": 45,
+   "score": 12.0691,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    10.1828,
+    6.7057,
+    8.2184,
+    12.0691
+   ],
+   "rankTrend": [
+    35,
+    52,
+    45,
+    32
+   ]
+  },
+  {
+   "id": "b0561dc7-df19-4b50-a6c0-68faa8eca7cf",
+   "slug": "nhs-couch-to-5k",
+   "name": "NHS Couch to 5K",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 11.6167,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1882,
+    8.5961,
+    11.6167,
+    11.6167
+   ],
+   "rankTrend": [
+    66,
+    43,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "4f3683d3-34de-4a99-8387-3f154f871a4a",
+   "slug": "비트버니",
+   "name": "비트버니",
+   "rank": 34,
+   "previousRank": 33,
+   "score": 10.9798,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1275,
+    13.439,
+    13.3342,
+    10.9798
+   ],
+   "rankTrend": [
+    33,
+    31,
+    33,
+    34
+   ]
+  },
+  {
+   "id": "84a4a69c-9892-4dcf-9694-72b8e1340ed7",
+   "slug": "peloton-app-2",
+   "name": "Peloton App",
+   "rank": 35,
+   "previousRank": 48,
+   "score": 10.3945,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.4389,
+    5.2457,
+    7.8201,
+    10.3945
+   ],
+   "rankTrend": [
+    102,
+    63,
+    48,
+    35
+   ]
+  },
+  {
+   "id": "871ae67e-3ae2-461c-bf03-2f79feffa800",
+   "slug": "케이뱅크-뚜벅뚜벅-만보기",
+   "name": "케이뱅크 뚜벅뚜벅 만보기",
+   "rank": 36,
+   "previousRank": 28,
+   "score": 9.6038,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    9.7512,
+    14.0158,
+    15.193,
+    9.6038
+   ],
+   "rankTrend": [
+    38,
+    30,
+    28,
+    36
+   ]
+  },
+  {
+   "id": "71d95196-b54c-43c3-81d7-c4e3a938b8c4",
+   "slug": "플릭",
+   "name": "플릭",
+   "rank": 37,
+   "previousRank": 46,
+   "score": 9.5229,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    10.9906,
+    11.5681,
+    8.2052,
+    9.5229
+   ],
+   "rankTrend": [
+    34,
+    33,
+    46,
+    37
+   ]
+  },
+  {
+   "id": "a40aef2c-215d-4ded-9137-6d0fc400d49f",
+   "slug": "이즐워크",
+   "name": "이즐워크",
+   "rank": 38,
+   "previousRank": 40,
+   "score": 8.6113,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2199,
+    8.6766,
+    8.6113,
+    8.6113
+   ],
+   "rankTrend": [
+    42,
+    42,
+    40,
+    38
+   ]
+  },
+  {
+   "id": "632be701-7d5d-407c-bac6-c53459252541",
+   "slug": "google-fit",
+   "name": "Google Fit",
+   "rank": 39,
+   "previousRank": 41,
+   "score": 8.5028,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3465,
+    6.4674,
+    8.5028,
+    8.5028
+   ],
+   "rankTrend": [
+    39,
+    55,
+    41,
+    39
+   ]
+  },
+  {
+   "id": "f824e448-4c0f-4f28-8fa3-b30721ed8f7c",
+   "slug": "apple-운동-앱",
+   "name": "Apple 운동 앱",
+   "rank": 40,
+   "previousRank": 55,
+   "score": 8.3434,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    5.1693,
+    10.5869,
+    6.4196,
+    8.3434
+   ],
+   "rankTrend": [
+    67,
+    36,
+    55,
+    40
+   ]
+  },
+  {
+   "id": "5651c789-4f95-487d-a767-18f906cf2cc4",
+   "slug": "카카오뱅크-앱",
+   "name": "카카오뱅크 앱",
+   "rank": 41,
+   "previousRank": 44,
+   "score": 8.3351,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4575,
+    8.3351,
+    8.3351,
+    8.3351
+   ],
+   "rankTrend": [
+    61,
+    46,
+    44,
+    41
+   ]
+  },
+  {
+   "id": "8da3952a-bea4-4f48-a72f-0a779dfe0a79",
+   "slug": "mekimeki",
+   "name": "Mekimeki",
+   "rank": 42,
+   "previousRank": 31,
+   "score": 8.3123,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.1546,
+    19.8123,
+    14.0623,
+    8.3123
+   ],
+   "rankTrend": [
+    22,
+    26,
+    31,
+    42
+   ]
+  },
+  {
+   "id": "2608922f-c20b-408e-ae8e-21117bfda1d5",
+   "slug": "캐시슬라이드-스텝업",
+   "name": "캐시슬라이드 스텝업",
+   "rank": 43,
+   "previousRank": 35,
+   "score": 7.8025,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5316,
+    7.5799,
+    11.4812,
+    7.8025
+   ],
+   "rankTrend": [
+    81,
+    49,
+    35,
+    43
+   ]
+  },
+  {
+   "id": "9535b4d3-c46d-495c-adc0-c032cfb128b6",
+   "slug": "sweatcoin",
+   "name": "Sweatcoin",
+   "rank": 44,
+   "previousRank": 65,
+   "score": 7.0291,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.4314,
+    2.4306,
+    4.5985,
+    7.0291
+   ],
+   "rankTrend": [
+    71,
+    103,
+    65,
+    44
+   ]
+  },
+  {
+   "id": "34a38222-1714-47f1-b446-f5806261b64b",
+   "slug": "오락",
+   "name": "오락",
+   "rank": 45,
+   "previousRank": 38,
+   "score": 6.7271,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.8077,
+    11.5459,
+    8.9716,
+    6.7271
+   ],
+   "rankTrend": [
+    37,
+    34,
+    38,
+    45
+   ]
+  },
+  {
+   "id": "53c6a585-18ab-4800-8db9-7e93157181bc",
+   "slug": "apple-health-2",
+   "name": "Apple Health",
+   "rank": 46,
+   "previousRank": 64,
+   "score": 6.6849,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.3776,
+    2.5867,
+    4.6335,
+    6.6849
+   ],
+   "rankTrend": [
+    85,
+    97,
+    64,
+    46
+   ]
+  },
+  {
+   "id": "cb99a7ba-41d7-4308-9f48-722de29d3232",
+   "slug": "mapmyrun-2",
+   "name": "MapMyRun",
+   "rank": 47,
+   "previousRank": 50,
+   "score": 6.672,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.3011,
+    5.1488,
+    7.7232,
+    6.672
+   ],
+   "rankTrend": [
+    86,
+    64,
+    50,
+    47
+   ]
+  },
+  {
+   "id": "51459e71-069a-45a8-a098-9a0e49d52f18",
+   "slug": "서울페이",
+   "name": "서울페이",
+   "rank": 48,
+   "previousRank": 68,
+   "score": 6.5429,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.375,
+    4.375,
+    6.5429
+   ],
+   "rankTrend": [
+    null,
+    69,
+    68,
+    48
+   ]
+  },
+  {
+   "id": "1b69289d-5ba8-4cbf-a51f-3dffecaef2cd",
+   "slug": "aifitness",
+   "name": "AiFitness",
+   "rank": 49,
+   "previousRank": 37,
+   "score": 6.4058,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2125,
+    10.0899,
+    9.5222,
+    6.4058
+   ],
+   "rankTrend": [
+    40,
+    38,
+    37,
+    49
+   ]
+  },
+  {
+   "id": "e6e413a6-e3a2-4ceb-a457-68a2e1f71a00",
+   "slug": "fitners",
+   "name": "FITNERS",
+   "rank": 50,
+   "previousRank": 56,
+   "score": 6.4058,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.4058,
+    6.4058,
+    6.4058
+   ],
+   "rankTrend": [
+    null,
+    56,
+    56,
+    50
+   ]
   }
  ],
  "responses": {

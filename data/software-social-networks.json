@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "1554cafe-d5e1-46f5-be2b-478d07e8f2fb",
+   "slug": "셋로그-소규모-일상-공유-sns",
+   "name": "셋로그 (소규모 일상 공유 SNS)",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 26.388,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    28.0538,
+    28.9298,
+    26.7645,
+    26.388
+   ],
+   "rankTrend": [
+    21,
+    20,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "56ed8a13-3ca5-40ed-9732-2f16fb093151",
+   "slug": "substack-2",
+   "name": "Substack",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 24.7834,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.6517,
+    25.0578,
+    28.8607,
+    24.7834
+   ],
+   "rankTrend": [
+    24,
+    23,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "5a0e2642-a128-4050-8b0d-53d403482dd8",
+   "slug": "mastodon-2",
+   "name": "Mastodon",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 23.8376,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.8205,
+    19.4348,
+    19.6856,
+    23.8376
+   ],
+   "rankTrend": [
+    28,
+    27,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "19ae5482-590f-42c9-b37a-e239d0bcd083",
+   "slug": "커리어리",
+   "name": "커리어리",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 21.3472,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.9121,
+    26.7876,
+    21.9364,
+    21.3472
+   ],
+   "rankTrend": [
+    23,
+    22,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "5c684bd3-d33b-48da-af87-28c5b9752049",
+   "slug": "rocketpunch",
+   "name": "RocketPunch",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 21.2454,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1667,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4351,
+    21.4077,
+    22.2958,
+    21.2454
+   ],
+   "rankTrend": [
+    27,
+    25,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "9eaa9cd5-82f0-4a85-8e20-f36097017fa3",
+   "slug": "카카오-오픈채팅",
+   "name": "카카오 오픈채팅",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 19.1941,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.4834,
+    36.4762,
+    20.7191,
+    19.1941
+   ],
+   "rankTrend": [
+    18,
+    19,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "d6b4f994-a02c-4e76-95a6-6d944c7a97b3",
+   "slug": "잡브레인",
+   "name": "잡브레인",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 18.3099,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.376,
+    20.1408,
+    16.9558,
+    18.3099
+   ],
+   "rankTrend": [
+    22,
+    26,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "89ff02fd-cb2a-4610-8fe5-c5f2000d4996",
+   "slug": "discord-2",
+   "name": "Discord",
+   "rank": 28,
+   "previousRank": 22,
+   "score": 18.2293,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8677,
+    19.1187,
+    23.2411,
+    18.2293
+   ],
+   "rankTrend": [
+    26,
+    28,
+    22,
+    28
+   ]
+  },
+  {
+   "id": "0355934f-fd82-46a0-b451-b4e75de67102",
+   "slug": "라운지-직장인-커뮤니티",
+   "name": "라운지 (직장인 커뮤니티)",
+   "rank": 29,
+   "previousRank": 33,
+   "score": 18.1604,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    5.6208,
+    8.4321,
+    13.6002,
+    18.1604
+   ],
+   "rankTrend": [
+    45,
+    36,
+    33,
+    29
+   ]
+  },
+  {
+   "id": "3bfde764-83aa-440c-9710-6e22b969a7dc",
+   "slug": "slack-2",
+   "name": "Slack",
+   "rank": 30,
+   "previousRank": 30,
+   "score": 17.5985,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6103,
+    13.1575,
+    15.2235,
+    17.5985
+   ],
+   "rankTrend": [
+    31,
+    30,
+    30,
+    30
+   ]
+  },
+  {
+   "id": "e3f614a1-fffb-4105-ac52-d72fb408fe87",
+   "slug": "네이버웍스",
+   "name": "네이버웍스",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 16.9545,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8418,
+    12.4871,
+    14.6276,
+    16.9545
+   ],
+   "rankTrend": [
+    32,
+    32,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "878fd972-3732-4fb5-9740-8b9cfcffdb80",
+   "slug": "카카오워크",
+   "name": "카카오워크",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 16.4393,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.138,
+    11.9921,
+    14.1547,
+    16.4393
+   ],
+   "rankTrend": [
+    36,
+    34,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "e5e19638-6d97-413a-90f6-4302c99a99ff",
+   "slug": "whatsapp-messenger",
+   "name": "WhatsApp Messenger",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 16.0321,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6752,
+    12.4583,
+    15.6122,
+    16.0321
+   ],
+   "rankTrend": [
+    30,
+    33,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "caa2448b-a0e5-4f5b-a247-2bd2df572ee2",
+   "slug": "wanted",
+   "name": "Wanted",
+   "rank": 34,
+   "previousRank": 35,
+   "score": 12.2047,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5663,
+    7.7223,
+    11.6801,
+    12.2047
+   ],
+   "rankTrend": [
+    39,
+    40,
+    35,
+    34
+   ]
+  },
+  {
+   "id": "ca3ea322-6737-4399-a11e-5a5bf9886c7b",
+   "slug": "pinterest-2",
+   "name": "Pinterest",
+   "rank": 35,
+   "previousRank": 36,
+   "score": 10.39,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    4.8005,
+    4.6884,
+    11.3743,
+    10.39
+   ],
+   "rankTrend": [
+    50,
+    51,
+    36,
+    35
+   ]
+  },
+  {
+   "id": "ac4bde61-645a-4f4e-a606-735820867792",
+   "slug": "패트리온-patreon",
+   "name": "패트리온 (Patreon)",
+   "rank": 36,
+   "previousRank": 34,
+   "score": 10.1687,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2105,
+    12.7903,
+    12.1687,
+    10.1687
+   ],
+   "rankTrend": [
+    35,
+    31,
+    34,
+    36
+   ]
+  },
+  {
+   "id": "9ec920bc-c067-464a-80af-82baaa8e100b",
+   "slug": "substack-notes",
+   "name": "Substack Notes",
+   "rank": 37,
+   "previousRank": 43,
+   "score": 8.5566,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.9649,
+    5.7607,
+    8.5566
+   ],
+   "rankTrend": [
+    null,
+    59,
+    43,
+    37
+   ]
+  },
+  {
+   "id": "4218d5f9-7066-42df-9dac-fe8bb384cd72",
+   "slug": "치지직",
+   "name": "치지직",
+   "rank": 38,
+   "previousRank": 39,
+   "score": 8.2732,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5544,
+    5.581,
+    9.081,
+    8.2732
+   ],
+   "rankTrend": [
+    41,
+    43,
+    39,
+    38
+   ]
+  },
+  {
+   "id": "09bac544-e162-4a22-bd72-8f72ba21e7d5",
+   "slug": "tiktok-lite",
+   "name": "TikTok Lite",
+   "rank": 39,
+   "previousRank": 41,
+   "score": 7.4065,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    6.7759,
+    7.4167,
+    7.4065,
+    7.4065
+   ],
+   "rankTrend": [
+    40,
+    41,
+    41,
+    39
+   ]
+  },
+  {
+   "id": "f21a6080-b982-4746-8eef-533e78e56509",
+   "slug": "noplace-2",
+   "name": "Noplace",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 6.1469,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7561,
+    8.9427,
+    8.9427,
+    6.1469
+   ],
+   "rankTrend": [
+    38,
+    35,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "65c23200-e00b-43d9-94b1-62727396ce57",
+   "slug": "에브리타임",
+   "name": "에브리타임",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 6.0954,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0968,
+    13.2628,
+    9.6103,
+    6.0954
+   ],
+   "rankTrend": [
+    33,
+    29,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "b398ba3e-d796-40c4-9135-b7aef4a93a61",
+   "slug": "블라인드-캠퍼스",
+   "name": "블라인드 캠퍼스",
+   "rank": 42,
+   "previousRank": 50,
+   "score": 5.807,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    4.1038,
+    4.5586,
+    4.5586,
+    5.807
+   ],
+   "rankTrend": [
+    52,
+    53,
+    50,
+    42
+   ]
+  },
+  {
+   "id": "83fcc7f2-14e7-4cb0-acea-b6523010155b",
+   "slug": "tumblr-3",
+   "name": "Tumblr",
+   "rank": 43,
+   "previousRank": 61,
+   "score": 5.2457,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.5077,
+    2.5744,
+    2.5744,
+    5.2457
+   ],
+   "rankTrend": [
+    108,
+    63,
+    61,
+    43
+   ]
+  },
+  {
+   "id": "305c077e-8828-4c0a-80ae-74951fb89ace",
+   "slug": "clip",
+   "name": "Clip",
+   "rank": 44,
+   "previousRank": 56,
+   "score": 5.1673,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    2.6713,
+    5.1673
+   ],
+   "rankTrend": [
+    null,
+    null,
+    56,
+    44
+   ]
+  },
+  {
+   "id": "b9bf11d8-599d-4d7d-8836-ffa2e0b94ff5",
+   "slug": "디시인사이드",
+   "name": "디시인사이드",
+   "rank": 45,
+   "previousRank": 47,
+   "score": 4.9265,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    2.375,
+    4.8709,
+    4.9265
+   ],
+   "rankTrend": [
+    77,
+    70,
+    47,
+    45
+   ]
+  },
+  {
+   "id": "02a49b91-70f2-4c76-949c-770f8f93f06c",
+   "slug": "telegram-2",
+   "name": "Telegram",
+   "rank": 46,
+   "previousRank": 68,
+   "score": 4.8612,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5194,
+    4.9266,
+    2.4306,
+    4.8612
+   ],
+   "rankTrend": [
+    46,
+    48,
+    68,
+    46
+   ]
+  },
+  {
+   "id": "29f37173-5f70-49cc-aac5-30da7f262387",
+   "slug": "티스토리",
+   "name": "티스토리",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 4.8512,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4972,
+    8.2454,
+    4.7087,
+    4.8512
+   ],
+   "rankTrend": [
+    34,
+    38,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "f5836699-a340-42d2-b013-6d1d3b498c68",
+   "slug": "모이다",
+   "name": "모이다",
+   "rank": 48,
+   "previousRank": 37,
+   "score": 4.753,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    9.6004,
+    8.4039,
+    9.9412,
+    4.753
+   ],
+   "rankTrend": [
+    37,
+    37,
+    37,
+    48
+   ]
+  },
+  {
+   "id": "31b3c015-6c03-41c2-86d5-991d0b49caa3",
+   "slug": "medium-2",
+   "name": "Medium",
+   "rank": 49,
+   "previousRank": 49,
+   "score": 4.6039,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0111,
+    4.6039,
+    4.6039,
+    4.6039
+   ],
+   "rankTrend": [
+    43,
+    52,
+    49,
+    49
+   ]
+  },
+  {
+   "id": "254c78b1-96a1-4389-9e8d-03d1d15919e4",
+   "slug": "모임즈",
+   "name": "모임즈",
+   "rank": 50,
+   "previousRank": 51,
+   "score": 4.2312,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.062,
+    4.2312,
+    4.2312,
+    4.2312
+   ],
+   "rankTrend": [
+    53,
+    54,
+    51,
+    50
+   ]
   }
  ],
  "responses": {

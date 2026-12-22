@@ -599,6 +599,876 @@
     16,
     20
    ]
+  },
+  {
+   "id": "11e26b69-6737-4ee7-8a1f-db41dda80d5d",
+   "slug": "ateez-2",
+   "name": "ATEEZ",
+   "rank": 21,
+   "previousRank": 14,
+   "score": 67.6689,
+   "mentionRate": 0.1406,
+   "byModel": {
+    "chatgpt": 0.1563,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.2188
+   },
+   "trend": [
+    87.2258,
+    85.2526,
+    82.441,
+    67.6689
+   ],
+   "rankTrend": [
+    13,
+    15,
+    14,
+    21
+   ]
+  },
+  {
+   "id": "23160389-3d49-4fa0-b9a4-cf6de8848116",
+   "slug": "베이비몬스터",
+   "name": "베이비몬스터",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 67.3704,
+   "mentionRate": 0.151,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    54.2621,
+    59.892,
+    63.23,
+    67.3704
+   ],
+   "rankTrend": [
+    26,
+    24,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "2fbcb967-7585-4576-bed7-9843b2e60ae3",
+   "slug": "lisa-2",
+   "name": "Lisa",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 66.7307,
+   "mentionRate": 0.1354,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.125,
+    "claude": 0.25,
+    "gemini": 0.25,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    65.6849,
+    61.0141,
+    65.2119,
+    66.7307
+   ],
+   "rankTrend": [
+    21,
+    23,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "41cdda28-2d0b-45d7-b86b-9c9749532a34",
+   "slug": "동방신기",
+   "name": "동방신기",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 60.7432,
+   "mentionRate": 0.1146,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    60.9803,
+    59.7352,
+    62.1389,
+    60.7432
+   ],
+   "rankTrend": [
+    23,
+    25,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "a963b67d-a54b-4e58-986e-b3805351fa7f",
+   "slug": "엑소",
+   "name": "엑소",
+   "rank": 25,
+   "previousRank": 21,
+   "score": 57.4404,
+   "mentionRate": 0.1302,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.1563,
+    "claude": 0.2188,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    78.0214,
+    76.4974,
+    67.883,
+    57.4404
+   ],
+   "rankTrend": [
+    16,
+    17,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "fd07200e-4928-4f64-a7fc-ec72ff934aad",
+   "slug": "lngshot-보이그룹",
+   "name": "LNGSHOT (보이그룹)",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 56.1059,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    37.7963,
+    50.3366,
+    53.766,
+    56.1059
+   ],
+   "rankTrend": [
+    35,
+    27,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "a73801d5-4d17-46cc-85bc-8fd2aec1ffd9",
+   "slug": "젝스키스",
+   "name": "젝스키스",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 52.4509,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.1563,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    48.873,
+    52.9654,
+    53.7575,
+    52.4509
+   ],
+   "rankTrend": [
+    29,
+    26,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "85cde11e-55ee-4981-b72e-8c958677817b",
+   "slug": "뉴진스",
+   "name": "뉴진스",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 52.2371,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.25,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    54.3499,
+    48.9749,
+    51.4598,
+    52.2371
+   ],
+   "rankTrend": [
+    25,
+    30,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "30094f1b-e15a-40bb-901e-28dc0640c3fe",
+   "slug": "s-e-s",
+   "name": "S.E.S.",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 45.5048,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    52.5847,
+    49.7993,
+    49.9454,
+    45.5048
+   ],
+   "rankTrend": [
+    27,
+    28,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "6078526a-fd08-46d8-b3b2-ebfb751f7d02",
+   "slug": "bts-뷔",
+   "name": "BTS 뷔",
+   "rank": 30,
+   "previousRank": 34,
+   "score": 45.419,
+   "mentionRate": 0.099,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.1875,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    33.0156,
+    33.0582,
+    39.5734,
+    45.419
+   ],
+   "rankTrend": [
+    41,
+    40,
+    34,
+    30
+   ]
+  },
+  {
+   "id": "efc694b6-81d5-4b8a-8db7-27494868ffe5",
+   "slug": "르세라핌",
+   "name": "르세라핌",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 43.1161,
+   "mentionRate": 0.0938,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.2188,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    52.2773,
+    49.0075,
+    44.2535,
+    43.1161
+   ],
+   "rankTrend": [
+    28,
+    29,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "9a3f62e5-84b8-4edb-a9aa-3329709ae21a",
+   "slug": "투모로우바이투게더",
+   "name": "투모로우바이투게더",
+   "rank": 32,
+   "previousRank": 39,
+   "score": 41.0857,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.1563,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    30.6763,
+    32.3434,
+    33.3404,
+    41.0857
+   ],
+   "rankTrend": [
+    45,
+    43,
+    39,
+    32
+   ]
+  },
+  {
+   "id": "8efa2ff0-7e6d-4541-86a4-85803d45b32e",
+   "slug": "슈퍼주니어",
+   "name": "슈퍼주니어",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 40.0143,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.0391,
+    41.4924,
+    39.78,
+    40.0143
+   ],
+   "rankTrend": [
+    33,
+    33,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "6c86c746-7722-4399-b796-bf88efb47a27",
+   "slug": "핑클",
+   "name": "핑클",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 39.351,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    32.9218,
+    32.2569,
+    37.4415,
+    39.351
+   ],
+   "rankTrend": [
+    42,
+    44,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "fb161203-1fd2-4886-94e7-688e098e52e3",
+   "slug": "보이넥스트도어",
+   "name": "보이넥스트도어",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 39.0929,
+   "mentionRate": 0.1042,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    45.6463,
+    37.4286,
+    36.1492,
+    39.0929
+   ],
+   "rankTrend": [
+    31,
+    35,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "2373621b-d530-43c2-94bb-e2321d03cab7",
+   "slug": "지수",
+   "name": "지수",
+   "rank": 36,
+   "previousRank": 31,
+   "score": 38.9419,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.25,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    44.9218,
+    46.1896,
+    41.288,
+    38.9419
+   ],
+   "rankTrend": [
+    32,
+    31,
+    31,
+    36
+   ]
+  },
+  {
+   "id": "5e45412a-d4ea-403f-8d59-160420dc4b29",
+   "slug": "a2o-lite",
+   "name": "A2O LITE",
+   "rank": 37,
+   "previousRank": 51,
+   "score": 38.6394,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.125,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    30.9116,
+    27.5726,
+    23.9918,
+    38.6394
+   ],
+   "rankTrend": [
+    44,
+    50,
+    51,
+    37
+   ]
+  },
+  {
+   "id": "0a4e7b3a-0829-4b4e-96c0-ed86c9570f8a",
+   "slug": "mamamoo-2",
+   "name": "Mamamoo",
+   "rank": 38,
+   "previousRank": 32,
+   "score": 37.9066,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    46.4309,
+    42.6202,
+    39.8576,
+    37.9066
+   ],
+   "rankTrend": [
+    30,
+    32,
+    32,
+    38
+   ]
+  },
+  {
+   "id": "66f7ba4d-c267-47f6-a905-76d920ea3383",
+   "slug": "hearts2hearts-2",
+   "name": "Hearts2Hearts",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 37.4866,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    21.2437,
+    33.325,
+    31.9227,
+    37.4866
+   ],
+   "rankTrend": [
+    57,
+    38,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "70933f82-49d2-4edc-8274-d42b923246bd",
+   "slug": "지민",
+   "name": "지민",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 35.4037,
+   "mentionRate": 0.0885,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    39.0814,
+    37.4074,
+    33.2236,
+    35.4037
+   ],
+   "rankTrend": [
+    34,
+    36,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "e4243fb3-0177-4d17-9feb-5ee97cecfd05",
+   "slug": "btob-south-korean-boy-group",
+   "name": "BTOB",
+   "rank": 41,
+   "previousRank": 43,
+   "score": 34.8598,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    37.3011,
+    35.2368,
+    31.5581,
+    34.8598
+   ],
+   "rankTrend": [
+    37,
+    37,
+    43,
+    41
+   ]
+  },
+  {
+   "id": "9360cdf2-b2a0-45af-aa0f-3c185558391a",
+   "slug": "tuide-걸그룹",
+   "name": "TUIDE (걸그룹)",
+   "rank": 42,
+   "previousRank": 58,
+   "score": 34.7634,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    14.5815,
+    15.1633,
+    19.1355,
+    34.7634
+   ],
+   "rankTrend": [
+    65,
+    67,
+    58,
+    42
+   ]
+  },
+  {
+   "id": "f22fa3c3-cd62-4057-920d-c49864762934",
+   "slug": "지드래곤",
+   "name": "지드래곤",
+   "rank": 43,
+   "previousRank": 38,
+   "score": 33.3597,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.9002,
+    40.0518,
+    35.8168,
+    33.3597
+   ],
+   "rankTrend": [
+    38,
+    34,
+    38,
+    43
+   ]
+  },
+  {
+   "id": "a3c8cb01-4bd5-4e13-b3b6-23849ceb2749",
+   "slug": "red-velvet",
+   "name": "Red Velvet",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 29.7414,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    37.4971,
+    32.9092,
+    33.1912,
+    29.7414
+   ],
+   "rankTrend": [
+    36,
+    41,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "afc48ccc-98f0-4f12-88bc-d03f1d99c931",
+   "slug": "신화",
+   "name": "신화",
+   "rank": 45,
+   "previousRank": 35,
+   "score": 29.0293,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.5363,
+    33.2496,
+    37.8745,
+    29.0293
+   ],
+   "rankTrend": [
+    50,
+    39,
+    35,
+    45
+   ]
+  },
+  {
+   "id": "7a5ca39d-56c4-4f3c-a548-8d300f27f8e2",
+   "slug": "태연",
+   "name": "태연",
+   "rank": 46,
+   "previousRank": 49,
+   "score": 28.2201,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    33.6557,
+    28.6695,
+    25.7242,
+    28.2201
+   ],
+   "rankTrend": [
+    40,
+    47,
+    49,
+    46
+   ]
+  },
+  {
+   "id": "90ed25f3-6245-4ad0-b627-d8e3543b9f6f",
+   "slug": "투어스",
+   "name": "투어스",
+   "rank": 47,
+   "previousRank": 45,
+   "score": 27.2175,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.4916,
+    31.5656,
+    27.9978,
+    27.2175
+   ],
+   "rankTrend": [
+    51,
+    45,
+    45,
+    47
+   ]
+  },
+  {
+   "id": "11b6a752-3ff4-4023-a422-6a6ca4d63cec",
+   "slug": "god",
+   "name": "god",
+   "rank": 48,
+   "previousRank": 48,
+   "score": 27.1504,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    18.7632,
+    18.9667,
+    26.7044,
+    27.1504
+   ],
+   "rankTrend": [
+    61,
+    59,
+    48,
+    48
+   ]
+  },
+  {
+   "id": "0837dbee-e72a-446f-aa63-82ba2c805e5e",
+   "slug": "원더걸스",
+   "name": "원더걸스",
+   "rank": 49,
+   "previousRank": 44,
+   "score": 26.6461,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.214,
+    32.4757,
+    31.0862,
+    26.6461
+   ],
+   "rankTrend": [
+    43,
+    42,
+    44,
+    49
+   ]
+  },
+  {
+   "id": "f24e3421-6634-4eee-8d65-176699d8e5a3",
+   "slug": "키스오브라이프",
+   "name": "키스오브라이프",
+   "rank": 50,
+   "previousRank": 50,
+   "score": 26.6017,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2188,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    29.4828,
+    24.3749,
+    24.4165,
+    26.6017
+   ],
+   "rankTrend": [
+    47,
+    53,
+    50,
+    50
+   ]
   }
  ],
  "responses": {

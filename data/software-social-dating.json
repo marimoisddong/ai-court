@@ -599,6 +599,876 @@
     20,
     20
    ]
+  },
+  {
+   "id": "2f0d0974-9cee-4817-b631-3aacdc3a7ade",
+   "slug": "아만다",
+   "name": "아만다",
+   "rank": 21,
+   "previousRank": 18,
+   "score": 21.7325,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2083,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    34.7198,
+    28.3937,
+    27.5614,
+    21.7325
+   ],
+   "rankTrend": [
+    15,
+    17,
+    18,
+    21
+   ]
+  },
+  {
+   "id": "7829c394-6a6f-4257-acc0-5b4a7b7ef3dc",
+   "slug": "이음-dating-app",
+   "name": "이음 (앱)",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 19.0769,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    8.2258,
+    12.6301,
+    13.4852,
+    19.0769
+   ],
+   "rankTrend": [
+    37,
+    29,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "80a0c94f-94b7-43ed-a643-d23815e3feb6",
+   "slug": "너랑나랑",
+   "name": "너랑나랑",
+   "rank": 23,
+   "previousRank": 26,
+   "score": 18.1061,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.2761,
+    13.1486,
+    15.7886,
+    18.1061
+   ],
+   "rankTrend": [
+    28,
+    27,
+    26,
+    23
+   ]
+  },
+  {
+   "id": "8adf61c3-6f90-4b5a-b0ff-a0b329ba0df3",
+   "slug": "튤립",
+   "name": "튤립",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 16.0889,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7251,
+    18.3674,
+    19.5868,
+    16.0889
+   ],
+   "rankTrend": [
+    36,
+    24,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "b7fbc0e0-8bec-42a9-a673-1d7c2421ab3d",
+   "slug": "케이데이팅",
+   "name": "케이데이팅",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 15.4304,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1667,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    33.2139,
+    27.7916,
+    20.8689,
+    15.4304
+   ],
+   "rankTrend": [
+    16,
+    19,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "8fdeb537-05b9-4724-ab32-4fa125118ace",
+   "slug": "plenty-of-fish-2",
+   "name": "Plenty of Fish",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 15.2607,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9821,
+    17.901,
+    15.9468,
+    15.2607
+   ],
+   "rankTrend": [
+    23,
+    25,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "9f1e0c44-5a67-4518-b627-f6e46d08653c",
+   "slug": "블라인드",
+   "name": "블라인드",
+   "rank": 27,
+   "previousRank": 23,
+   "score": 14.5745,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9717,
+    20.3245,
+    20.3245,
+    14.5745
+   ],
+   "rankTrend": [
+    29,
+    23,
+    23,
+    27
+   ]
+  },
+  {
+   "id": "1c6e1358-afa1-46ad-97b4-c68b8648020a",
+   "slug": "폴잇",
+   "name": "폴잇",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 13.5941,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8403,
+    12.0709,
+    13.4754,
+    13.5941
+   ],
+   "rankTrend": [
+    26,
+    30,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "321a6763-8150-4363-888d-11103f57634a",
+   "slug": "internationalcupid",
+   "name": "InternationalCupid",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 13.3083,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3324,
+    11.397,
+    11.2279,
+    13.3083
+   ],
+   "rankTrend": [
+    30,
+    31,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "ad04d4a7-ff78-4161-b57f-0cb59e38791f",
+   "slug": "pairs",
+   "name": "Pairs",
+   "rank": 30,
+   "previousRank": 33,
+   "score": 11.7279,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0774,
+    8.0961,
+    9.2784,
+    11.7279
+   ],
+   "rankTrend": [
+    39,
+    37,
+    33,
+    30
+   ]
+  },
+  {
+   "id": "8779f09c-9a5d-43d4-8164-39254dc2d4ce",
+   "slug": "코코-데이팅-앱",
+   "name": "코코 (데이팅 앱)",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 11.0539,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.6117,
+    11.0539,
+    11.0539,
+    11.0539
+   ],
+   "rankTrend": [
+    51,
+    32,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "c6e1a264-3560-472e-b2e2-a17cb2cc6cef",
+   "slug": "bumpy",
+   "name": "Bumpy",
+   "rank": 32,
+   "previousRank": 37,
+   "score": 10.2156,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9213,
+    4.6762,
+    7.6412,
+    10.2156
+   ],
+   "rankTrend": [
+    35,
+    53,
+    37,
+    32
+   ]
+  },
+  {
+   "id": "9e7d8cb4-5e0a-4e1d-b0b2-a33bd0051631",
+   "slug": "팰리스-dating-app",
+   "name": "팰리스 (앱)",
+   "rank": 33,
+   "previousRank": 43,
+   "score": 8.4842,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.8343,
+    9.8886,
+    6.2377,
+    8.4842
+   ],
+   "rankTrend": [
+    31,
+    33,
+    43,
+    33
+   ]
+  },
+  {
+   "id": "54ce839a-856d-49da-bbb3-2478ea735136",
+   "slug": "luxy-dating-app",
+   "name": "Luxy (dating app)",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 8.3244,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5577,
+    15.0891,
+    9.3391,
+    8.3244
+   ],
+   "rankTrend": [
+    20,
+    26,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "7d54ba63-69b4-4498-be50-8bd311662690",
+   "slug": "온모임",
+   "name": "온모임",
+   "rank": 35,
+   "previousRank": 35,
+   "score": 8.3068,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1667
+   },
+   "trend": [
+    7.2803,
+    7.8439,
+    8.2356,
+    8.3068
+   ],
+   "rankTrend": [
+    41,
+    39,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "29b66903-0df0-49c9-bb24-0865c5cd4f2d",
+   "slug": "눈데이트",
+   "name": "눈데이트",
+   "rank": 36,
+   "previousRank": 36,
+   "score": 8.0046,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    15.0746,
+    8.0046,
+    8.0046,
+    8.0046
+   ],
+   "rankTrend": [
+    24,
+    38,
+    36,
+    36
+   ]
+  },
+  {
+   "id": "b4ed0270-c189-466e-b54a-228978a824e8",
+   "slug": "온도-소개팅-앱",
+   "name": "온도 (소개팅 앱)",
+   "rank": 37,
+   "previousRank": 52,
+   "score": 7.4818,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.8927,
+    7.4818
+   ],
+   "rankTrend": [
+    null,
+    null,
+    52,
+    37
+   ]
+  },
+  {
+   "id": "65bef47f-7ba4-42d7-9e77-64c6af66ec21",
+   "slug": "loviam",
+   "name": "Loviam",
+   "rank": 38,
+   "previousRank": 83,
+   "score": 6.9272,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    0.75,
+    null,
+    1.1772,
+    6.9272
+   ],
+   "rankTrend": [
+    91,
+    null,
+    83,
+    38
+   ]
+  },
+  {
+   "id": "e494d9bb-fb3c-4566-81c2-6aa0bf8bea04",
+   "slug": "스위터",
+   "name": "스위터",
+   "rank": 39,
+   "previousRank": 41,
+   "score": 6.6181,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1327,
+    6.6181,
+    6.6181,
+    6.6181
+   ],
+   "rankTrend": [
+    33,
+    42,
+    41,
+    39
+   ]
+  },
+  {
+   "id": "0eba3f57-ca58-48ce-a207-13b36aee3988",
+   "slug": "케이메이트",
+   "name": "케이메이트",
+   "rank": 40,
+   "previousRank": 47,
+   "score": 6.3811,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    1.5912,
+    5.0271,
+    5.0271,
+    6.3811
+   ],
+   "rankTrend": [
+    76,
+    47,
+    47,
+    40
+   ]
+  },
+  {
+   "id": "c18c1990-dd9f-42af-8746-78c29f5fa59d",
+   "slug": "바두",
+   "name": "바두",
+   "rank": 41,
+   "previousRank": 58,
+   "score": 6.1806,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7946,
+    5.3399,
+    2.9649,
+    6.1806
+   ],
+   "rankTrend": [
+    49,
+    45,
+    58,
+    41
+   ]
+  },
+  {
+   "id": "2b0ec0fc-f37d-41e0-ace8-6f6cae50fb49",
+   "slug": "데이톡",
+   "name": "데이톡",
+   "rank": 42,
+   "previousRank": 40,
+   "score": 5.75,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.6455,
+    1.0234,
+    6.7734,
+    5.75
+   ],
+   "rankTrend": [
+    75,
+    85,
+    40,
+    42
+   ]
+  },
+  {
+   "id": "5e43f9ba-a8ea-4158-b24b-9dd2449e0cf4",
+   "slug": "리미티드",
+   "name": "리미티드",
+   "rank": 43,
+   "previousRank": 34,
+   "score": 5.6362,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9257,
+    8.4321,
+    8.4321,
+    5.6362
+   ],
+   "rankTrend": [
+    43,
+    36,
+    34,
+    43
+   ]
+  },
+  {
+   "id": "27ee4f3a-ab11-4a6d-b1d0-b7da346525f2",
+   "slug": "w-클럽",
+   "name": "W 클럽",
+   "rank": 44,
+   "previousRank": 65,
+   "score": 5.4498,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.6377,
+    2.6698,
+    2.5308,
+    5.4498
+   ],
+   "rankTrend": [
+    42,
+    65,
+    65,
+    44
+   ]
+  },
+  {
+   "id": "42ff4879-8bea-4561-bf95-785d7d68888e",
+   "slug": "다이아매치",
+   "name": "다이아매치",
+   "rank": 45,
+   "previousRank": 39,
+   "score": 5.282,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9458,
+    5.6209,
+    7.0253,
+    5.282
+   ],
+   "rankTrend": [
+    34,
+    44,
+    39,
+    45
+   ]
+  },
+  {
+   "id": "379ac4a1-8062-471f-91ac-8ef273f0bdf2",
+   "slug": "만나컴퍼니",
+   "name": "만나컴퍼니",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 5.1502,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0531,
+    4.2003,
+    5.1502,
+    5.1502
+   ],
+   "rankTrend": [
+    54,
+    54,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "a49f1a15-a8a3-420c-9557-64840bb53119",
+   "slug": "아파팅",
+   "name": "아파팅",
+   "rank": 47,
+   "previousRank": 38,
+   "score": 4.9575,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3505,
+    4.7463,
+    7.4543,
+    4.9575
+   ],
+   "rankTrend": [
+    32,
+    51,
+    38,
+    47
+   ]
+  },
+  {
+   "id": "804e413c-d08a-4bab-88a5-c87af056d5b3",
+   "slug": "비긴즈",
+   "name": "비긴즈",
+   "rank": 48,
+   "previousRank": 50,
+   "score": 4.8039,
+   "mentionRate": 0.0069,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.7041,
+    4.8039,
+    4.8039,
+    4.8039
+   ],
+   "rankTrend": [
+    44,
+    49,
+    50,
+    48
+   ]
+  },
+  {
+   "id": "2499367e-6d91-4057-a86c-186301d13cc4",
+   "slug": "파파고",
+   "name": "파파고",
+   "rank": 49,
+   "previousRank": 71,
+   "score": 4.4774,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.4306,
+    2.4306,
+    4.4774
+   ],
+   "rankTrend": [
+    null,
+    70,
+    71,
+    49
+   ]
+  },
+  {
+   "id": "529fc33b-2dbd-48af-a3db-78d0d35b56a5",
+   "slug": "튤립-2ulip",
+   "name": "튤립 (2ulip)",
+   "rank": 50,
+   "previousRank": 31,
+   "score": 4.4562,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.7768,
+    12.8191,
+    10.2883,
+    4.4562
+   ],
+   "rankTrend": [
+    27,
+    28,
+    31,
+    50
+   ]
   }
  ],
  "responses": {

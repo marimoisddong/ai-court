@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "3fbade36-31fd-4a2f-aff1-790c00c990f6",
+   "slug": "기기괴괴-웹툰",
+   "name": "기기괴괴 (웹툰)",
+   "rank": 21,
+   "previousRank": 24,
+   "score": 39.1171,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    24.9295,
+    30.7735,
+    35.1214,
+    39.1171
+   ],
+   "rankTrend": [
+    41,
+    30,
+    24,
+    21
+   ]
+  },
+  {
+   "id": "8c51f06b-c05d-46fc-a1e3-e82a25f45565",
+   "slug": "카카오페이지",
+   "name": "카카오페이지",
+   "rank": 22,
+   "previousRank": 30,
+   "score": 37.8177,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.1786,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    30.4371,
+    30.1066,
+    28.4793,
+    37.8177
+   ],
+   "rankTrend": [
+    28,
+    31,
+    30,
+    22
+   ]
+  },
+  {
+   "id": "97aa2823-a81b-4b55-8a0e-e86c3f752cc0",
+   "slug": "여신강림-야옹이",
+   "name": "여신강림 (야옹이)",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 37.5093,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.25,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    28.3611,
+    32.1267,
+    32.828,
+    37.5093
+   ],
+   "rankTrend": [
+    33,
+    28,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "0dad86d2-06d8-478a-9553-8bea64e5d571",
+   "slug": "신과-함께",
+   "name": "신과 함께",
+   "rank": 24,
+   "previousRank": 21,
+   "score": 36.7587,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.7431,
+    35.7017,
+    36.5053,
+    36.7587
+   ],
+   "rankTrend": [
+    21,
+    24,
+    21,
+    24
+   ]
+  },
+  {
+   "id": "be42c025-3f35-4583-bd42-db1a209c4496",
+   "slug": "이태원-클라쓰",
+   "name": "이태원 클라쓰",
+   "rank": 25,
+   "previousRank": 40,
+   "score": 36.2661,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.262,
+    23.0237,
+    23.8365,
+    36.2661
+   ],
+   "rankTrend": [
+    42,
+    40,
+    40,
+    25
+   ]
+  },
+  {
+   "id": "94cd3343-34ca-48b6-acaf-7a71cb6417e8",
+   "slug": "죽음에-관하여",
+   "name": "죽음에 관하여",
+   "rank": 26,
+   "previousRank": 28,
+   "score": 33.3285,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    31.3703,
+    33.779,
+    32.5119,
+    33.3285
+   ],
+   "rankTrend": [
+    26,
+    27,
+    28,
+    26
+   ]
+  },
+  {
+   "id": "c88969d4-b1c0-4149-9cbc-2cbe25e42267",
+   "slug": "후레자식",
+   "name": "후레자식",
+   "rank": 27,
+   "previousRank": 22,
+   "score": 33.0294,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    41.5929,
+    36.1712,
+    36.2873,
+    33.0294
+   ],
+   "rankTrend": [
+    18,
+    23,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "4e1b48d1-84df-499d-aff0-7e4d16979036",
+   "slug": "별이삼샵",
+   "name": "별이삼샵",
+   "rank": 28,
+   "previousRank": 16,
+   "score": 32.9332,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    25.8062,
+    36.861,
+    45.7244,
+    32.9332
+   ],
+   "rankTrend": [
+    37,
+    20,
+    16,
+    28
+   ]
+  },
+  {
+   "id": "5b0e9e26-66fd-466a-88cf-fa77674b535d",
+   "slug": "이태원-클라쓰-조광진",
+   "name": "이태원 클라쓰 (조광진)",
+   "rank": 29,
+   "previousRank": 20,
+   "score": 29.4844,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.8403,
+    38.7473,
+    37.596,
+    29.4844
+   ],
+   "rankTrend": [
+    22,
+    18,
+    20,
+    29
+   ]
+  },
+  {
+   "id": "d6c109f1-3e0f-4963-af2b-8b360ca99284",
+   "slug": "별을-품은-소드마스터",
+   "name": "별을 품은 소드마스터",
+   "rank": 30,
+   "previousRank": 32,
+   "score": 28.1265,
+   "mentionRate": 0.0714,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    29.2985,
+    27.3572,
+    27.0603,
+    28.1265
+   ],
+   "rankTrend": [
+    29,
+    35,
+    32,
+    30
+   ]
+  },
+  {
+   "id": "200f9f2d-ba13-4ae2-920a-9b2cdb31de6e",
+   "slug": "세기말-풋사과-보습학원",
+   "name": "세기말 풋사과 보습학원",
+   "rank": 31,
+   "previousRank": 23,
+   "score": 27.3916,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    45.198,
+    42.0303,
+    36.1017,
+    27.3916
+   ],
+   "rankTrend": [
+    16,
+    16,
+    23,
+    31
+   ]
+  },
+  {
+   "id": "2d1f303e-9214-4383-8cad-9d530e55fc3d",
+   "slug": "돼지우리",
+   "name": "돼지우리",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 27.0168,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.7061,
+    21.9504,
+    27.8819,
+    27.0168
+   ],
+   "rankTrend": [
+    38,
+    46,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "cbc93976-0ec3-41e7-9664-0e915bf5bdb2",
+   "slug": "고수",
+   "name": "고수",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 26.5211,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.2143,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    37.2608,
+    36.8635,
+    30.2191,
+    26.5211
+   ],
+   "rankTrend": [
+    20,
+    19,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "cfe0fb92-c682-4d5e-b9d3-4cd7f1a57aa1",
+   "slug": "일렉시드",
+   "name": "일렉시드",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 25.4658,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    27.4906,
+    31.694,
+    26.7824,
+    25.4658
+   ],
+   "rankTrend": [
+    34,
+    29,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "ddfb50cb-784b-4a31-ae69-0cb857fe501a",
+   "slug": "픽-미-업",
+   "name": "픽 미 업!",
+   "rank": 35,
+   "previousRank": 36,
+   "score": 24.6442,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.1361,
+    25.3346,
+    25.3346,
+    24.6442
+   ],
+   "rankTrend": [
+    36,
+    37,
+    36,
+    35
+   ]
+  },
+  {
+   "id": "fe429111-fd9b-420e-98d1-7c6a5713b29f",
+   "slug": "재혼-황후-웹툰",
+   "name": "재혼 황후 (웹툰)",
+   "rank": 36,
+   "previousRank": 43,
+   "score": 23.6847,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    15.573,
+    22.4273,
+    23.2553,
+    23.6847
+   ],
+   "rankTrend": [
+    60,
+    42,
+    43,
+    36
+   ]
+  },
+  {
+   "id": "f4fb2543-c741-4062-9881-b60916330acd",
+   "slug": "청춘-블라썸",
+   "name": "청춘 블라썸",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 23.4886,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0829,
+    22.0682,
+    24.5697,
+    23.4886
+   ],
+   "rankTrend": [
+    39,
+    45,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "b97040db-c91b-42d8-aa52-099f532fab40",
+   "slug": "초인의-시대",
+   "name": "초인의 시대",
+   "rank": 38,
+   "previousRank": 71,
+   "score": 21.4946,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.864,
+    4.0323,
+    12.0699,
+    21.4946
+   ],
+   "rankTrend": [
+    78,
+    189,
+    71,
+    38
+   ]
+  },
+  {
+   "id": "f037f931-4bd8-4248-a060-4d84a1dbadc4",
+   "slug": "광마회귀",
+   "name": "광마회귀",
+   "rank": 39,
+   "previousRank": 35,
+   "score": 20.8447,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.3633,
+    24.3535,
+    25.7008,
+    20.8447
+   ],
+   "rankTrend": [
+    48,
+    38,
+    35,
+    39
+   ]
+  },
+  {
+   "id": "34cfac2d-d5ca-4e4e-a7cc-4b07c826f7f7",
+   "slug": "나노마신",
+   "name": "나노마신",
+   "rank": 40,
+   "previousRank": 41,
+   "score": 19.4402,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.569,
+    27.8621,
+    23.3979,
+    19.4402
+   ],
+   "rankTrend": [
+    43,
+    34,
+    41,
+    40
+   ]
+  },
+  {
+   "id": "9a2ea17c-2938-431b-8242-bf43167aa871",
+   "slug": "정년이",
+   "name": "정년이",
+   "rank": 41,
+   "previousRank": 39,
+   "score": 17.7474,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    31.5253,
+    29.1963,
+    24.0196,
+    17.7474
+   ],
+   "rankTrend": [
+    25,
+    33,
+    39,
+    41
+   ]
+  },
+  {
+   "id": "2d4b781f-104e-4de5-b5a3-ee88fb3bbefc",
+   "slug": "입학용병",
+   "name": "입학용병",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 17.5899,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.8845,
+    15.7058,
+    19.1271,
+    17.5899
+   ],
+   "rankTrend": [
+    51,
+    58,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "ee70f3ba-1b2e-4b1c-b668-02593ee5ef32",
+   "slug": "피라미드-게임-웹툰",
+   "name": "피라미드 게임 (웹툰)",
+   "rank": 43,
+   "previousRank": 50,
+   "score": 17.1024,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3019,
+    15.4635,
+    17.0318,
+    17.1024
+   ],
+   "rankTrend": [
+    56,
+    59,
+    50,
+    43
+   ]
+  },
+  {
+   "id": "740c9d64-fd82-4a8b-bad6-96fe34acc235",
+   "slug": "괴력난신",
+   "name": "괴력난신",
+   "rank": 44,
+   "previousRank": 60,
+   "score": 17.0763,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    12.679,
+    15.7695,
+    13.8707,
+    17.0763
+   ],
+   "rankTrend": [
+    66,
+    57,
+    60,
+    44
+   ]
+  },
+  {
+   "id": "19dee13e-d635-47a4-96b0-5d8c1984b50e",
+   "slug": "외모지상주의",
+   "name": "외모지상주의",
+   "rank": 45,
+   "previousRank": 33,
+   "score": 16.6858,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.3737,
+    26.7932,
+    26.7932,
+    16.6858
+   ],
+   "rankTrend": [
+    32,
+    36,
+    33,
+    45
+   ]
+  },
+  {
+   "id": "736baa7b-683b-4e91-a679-c61f65684890",
+   "slug": "노블레스",
+   "name": "노블레스",
+   "rank": 46,
+   "previousRank": 42,
+   "score": 16.5656,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    31.0571,
+    23.1149,
+    23.2879,
+    16.5656
+   ],
+   "rankTrend": [
+    27,
+    39,
+    42,
+    46
+   ]
+  },
+  {
+   "id": "8d50dc3f-8fed-4ad0-b7ed-a34f0bc217d5",
+   "slug": "이끼",
+   "name": "이끼",
+   "rank": 47,
+   "previousRank": 81,
+   "score": 16.4445,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    14.0671,
+    14.5353,
+    10.153,
+    16.4445
+   ],
+   "rankTrend": [
+    62,
+    62,
+    81,
+    47
+   ]
+  },
+  {
+   "id": "4351772e-243e-4742-9bef-462b9646bc4c",
+   "slug": "간-떨어지는-동거",
+   "name": "간 떨어지는 동거",
+   "rank": 48,
+   "previousRank": 45,
+   "score": 16.303,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.995,
+    15.4056,
+    19.0996,
+    16.303
+   ],
+   "rankTrend": [
+    63,
+    60,
+    45,
+    48
+   ]
+  },
+  {
+   "id": "bc82d1ed-cf1d-40cd-b421-0a9fbc4ac126",
+   "slug": "귀촌리",
+   "name": "귀촌리",
+   "rank": 49,
+   "previousRank": 55,
+   "score": 15.9352,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    12.0665,
+    16.1134,
+    14.9118,
+    15.9352
+   ],
+   "rankTrend": [
+    68,
+    55,
+    55,
+    49
+   ]
+  },
+  {
+   "id": "dd097c86-35d9-4834-9032-faf38edecd1f",
+   "slug": "조의-영역",
+   "name": "조의 영역",
+   "rank": 50,
+   "previousRank": 53,
+   "score": 15.8287,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5318,
+    12.5159,
+    15.5373,
+    15.8287
+   ],
+   "rankTrend": [
+    145,
+    67,
+    53,
+    50
+   ]
   }
  ],
  "responses": {

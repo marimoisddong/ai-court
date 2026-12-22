@@ -599,6 +599,876 @@
     15,
     20
    ]
+  },
+  {
+   "id": "93fe8565-cdfb-4153-946a-7a437dff2df2",
+   "slug": "cerave-2",
+   "name": "CeraVe",
+   "rank": 21,
+   "previousRank": 26,
+   "score": 21.8793,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.3,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.085,
+    14.7883,
+    17.1293,
+    21.8793
+   ],
+   "rankTrend": [
+    37,
+    25,
+    26,
+    21
+   ]
+  },
+  {
+   "id": "c5eb9868-cb9a-4b1d-bb9a-d573df1f3e49",
+   "slug": "비플레인-녹두-약산성-클렌징폼",
+   "name": "비플레인 녹두 약산성 클렌징폼",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 20.2063,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.3,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.284,
+    19.9927,
+    20.9506,
+    20.2063
+   ],
+   "rankTrend": [
+    15,
+    18,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "d76464b9-c176-4abb-a602-ee1983579025",
+   "slug": "centellian24-센텔리안24",
+   "name": "Centellian24 (센텔리안24)",
+   "rank": 23,
+   "previousRank": 30,
+   "score": 19.3546,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0.3
+   },
+   "trend": [
+    11.3004,
+    8.7661,
+    12.6103,
+    19.3546
+   ],
+   "rankTrend": [
+    32,
+    39,
+    30,
+    23
+   ]
+  },
+  {
+   "id": "ba796e8e-b25d-43ab-a141-f4efc563f1c3",
+   "slug": "폴라초이스",
+   "name": "폴라초이스",
+   "rank": 24,
+   "previousRank": 14,
+   "score": 18.6729,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8613,
+    19.7127,
+    27.9738,
+    18.6729
+   ],
+   "rankTrend": [
+    23,
+    19,
+    14,
+    24
+   ]
+  },
+  {
+   "id": "dfa99170-a9d0-44d4-a0e9-bc1a2a13e2af",
+   "slug": "skinceuticals",
+   "name": "SkinCeuticals",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 18.5196,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5151,
+    14.0571,
+    17.8567,
+    18.5196
+   ],
+   "rankTrend": [
+    25,
+    28,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "ce0e2059-e73c-408f-b4c7-47d6b9733425",
+   "slug": "라운드랩-자작나무-수분-선크림",
+   "name": "라운드랩 자작나무 수분 선크림",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 18.3421,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.4693,
+    20.9202,
+    18.0935,
+    18.3421
+   ],
+   "rankTrend": [
+    21,
+    17,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "945ae29c-6fe1-4d6d-bf4a-1c009802ba98",
+   "slug": "에스네이처",
+   "name": "에스네이처",
+   "rank": 27,
+   "previousRank": 27,
+   "score": 14.958,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.2,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1282,
+    14.4865,
+    15.8817,
+    14.958
+   ],
+   "rankTrend": [
+    22,
+    26,
+    27,
+    27
+   ]
+  },
+  {
+   "id": "5352e3db-0a8d-4e0a-b12d-f8622389e392",
+   "slug": "일리윤-히알루론-모이스춰-수분크림",
+   "name": "일리윤 히알루론 모이스춰 수분크림",
+   "rank": 28,
+   "previousRank": 33,
+   "score": 13.8527,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3272,
+    13.012,
+    11.4777,
+    13.8527
+   ],
+   "rankTrend": [
+    29,
+    29,
+    33,
+    28
+   ]
+  },
+  {
+   "id": "eeefc081-28f9-4ef5-a44c-7721ccbabdf2",
+   "slug": "cetaphil-2",
+   "name": "Cetaphil",
+   "rank": 29,
+   "previousRank": 32,
+   "score": 13.5181,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.9474,
+    8.2441,
+    11.4778,
+    13.5181
+   ],
+   "rankTrend": [
+    101,
+    42,
+    32,
+    29
+   ]
+  },
+  {
+   "id": "92c3c2af-9512-4a16-8100-4a534aed12cc",
+   "slug": "라로슈포제-케어링-워시",
+   "name": "라로슈포제 케어링 워시",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 12.5,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    12.5,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    60,
+    30,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "a3ed2d5b-b218-4d45-850f-fb2c5d3df28f",
+   "slug": "닥터지-그린-마일드-업-선-플러스",
+   "name": "닥터지 그린 마일드 업 선 플러스",
+   "rank": 31,
+   "previousRank": 42,
+   "score": 12.0325,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2028,
+    8.1322,
+    8.1322,
+    12.0325
+   ],
+   "rankTrend": [
+    59,
+    43,
+    42,
+    31
+   ]
+  },
+  {
+   "id": "657d2018-1468-4697-ac1c-1c00cd1a6e77",
+   "slug": "cetaphil-gentle-skin-cleanser",
+   "name": "Cetaphil Gentle Skin Cleanser",
+   "rank": 32,
+   "previousRank": 38,
+   "score": 11.6789,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8431,
+    3.0745,
+    9.3245,
+    11.6789
+   ],
+   "rankTrend": [
+    102,
+    141,
+    38,
+    32
+   ]
+  },
+  {
+   "id": "d11abb40-868e-4794-9095-0f631972d886",
+   "slug": "리에종드로렌",
+   "name": "리에종드로렌",
+   "rank": 33,
+   "previousRank": 44,
+   "score": 11.5978,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.0087,
+    8.0087,
+    11.5978
+   ],
+   "rankTrend": [
+    99,
+    46,
+    44,
+    33
+   ]
+  },
+  {
+   "id": "a3076cc4-f4d2-4586-b485-52aef9d3b16d",
+   "slug": "토니모리-원더-세라마이드-모찌-토너",
+   "name": "토니모리 원더 세라마이드 모찌 토너",
+   "rank": 34,
+   "previousRank": 25,
+   "score": 11.4833,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    15.4835,
+    19.1288,
+    17.5226,
+    11.4833
+   ],
+   "rankTrend": [
+    24,
+    22,
+    25,
+    34
+   ]
+  },
+  {
+   "id": "ea4a0c3f-24df-4f27-9ebc-524e686983f8",
+   "slug": "세타필-시카-고요세럼",
+   "name": "세타필 시카 고요세럼",
+   "rank": 35,
+   "previousRank": 47,
+   "score": 11.3745,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.5891,
+    7.4818,
+    11.3745
+   ],
+   "rankTrend": [
+    null,
+    122,
+    47,
+    35
+   ]
+  },
+  {
+   "id": "230a2534-08c9-41cb-a0f9-866a0387ab90",
+   "slug": "바이오더마",
+   "name": "바이오더마",
+   "rank": 36,
+   "previousRank": 46,
+   "score": 10.6009,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    4.5646,
+    5.6156,
+    7.5839,
+    10.6009
+   ],
+   "rankTrend": [
+    83,
+    73,
+    46,
+    36
+   ]
+  },
+  {
+   "id": "30c15290-20b7-46d1-ab23-eeca80396118",
+   "slug": "토리든-다이브인-저분자-히알루론산-수딩-크림",
+   "name": "토리든 다이브인 저분자 히알루론산 수딩 크림",
+   "rank": 37,
+   "previousRank": 52,
+   "score": 10.5702,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    13.1127,
+    10.029,
+    7.1092,
+    10.5702
+   ],
+   "rankTrend": [
+    27,
+    33,
+    52,
+    37
+   ]
+  },
+  {
+   "id": "8d2af8d7-fc67-4987-b9e6-d7d95b8507f1",
+   "slug": "시카-세라-고요크림",
+   "name": "시카-세라 고요크림",
+   "rank": 38,
+   "previousRank": 56,
+   "score": 10.5627,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.3844,
+    6.9735,
+    10.5627
+   ],
+   "rankTrend": [
+    null,
+    124,
+    56,
+    38
+   ]
+  },
+  {
+   "id": "cd74ad8a-283b-4f56-8597-7e3f13c9fb0c",
+   "slug": "아이소이",
+   "name": "아이소이",
+   "rank": 39,
+   "previousRank": 51,
+   "score": 10.3598,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4227,
+    4.8596,
+    7.1441,
+    10.3598
+   ],
+   "rankTrend": [
+    118,
+    78,
+    51,
+    39
+   ]
+  },
+  {
+   "id": "402b7eba-9cdc-4021-bd90-e921bff01bbf",
+   "slug": "웰라쥬-리얼-히알루로닉-블루-100-앰플",
+   "name": "웰라쥬 리얼 히알루로닉 블루 100 앰플",
+   "rank": 40,
+   "previousRank": 28,
+   "score": 10.0701,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    10.9749,
+    14.2986,
+    13.7784,
+    10.0701
+   ],
+   "rankTrend": [
+    33,
+    27,
+    28,
+    40
+   ]
+  },
+  {
+   "id": "2ff15e35-81c4-48ce-839f-702a3801e756",
+   "slug": "라로슈포제-la-roche-posay-시카플라스트-밤-b5",
+   "name": "라로슈포제 (La Roche-Posay) 시카플라스트 밤 B5",
+   "rank": 41,
+   "previousRank": 29,
+   "score": 9.8226,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    10.5527,
+    10.8421,
+    12.8971,
+    9.8226
+   ],
+   "rankTrend": [
+    34,
+    31,
+    29,
+    41
+   ]
+  },
+  {
+   "id": "e6854b48-4a6b-4b7c-bb08-3cc88f3767ff",
+   "slug": "estée-lauder",
+   "name": "Estée Lauder",
+   "rank": 42,
+   "previousRank": 36,
+   "score": 9.6994,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8875,
+    10.055,
+    9.8693,
+    9.6994
+   ],
+   "rankTrend": [
+    56,
+    32,
+    36,
+    42
+   ]
+  },
+  {
+   "id": "e899156e-f249-4855-b1ca-8a9e34a65f72",
+   "slug": "아누아-어성초-77-토너",
+   "name": "아누아 어성초 77 토너",
+   "rank": 43,
+   "previousRank": 57,
+   "score": 9.6625,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.651,
+    6.8667,
+    9.6625
+   ],
+   "rankTrend": [
+    null,
+    118,
+    57,
+    43
+   ]
+  },
+  {
+   "id": "daebcd00-b175-4641-8e0d-dd30c1ee61a6",
+   "slug": "la-mer-2",
+   "name": "La Mer",
+   "rank": 44,
+   "previousRank": 48,
+   "score": 9.5125,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.3966,
+    4.2124,
+    7.4281,
+    9.5125
+   ],
+   "rankTrend": [
+    67,
+    101,
+    48,
+    44
+   ]
+  },
+  {
+   "id": "52c0f375-f7dd-4f44-b720-19b169ba8310",
+   "slug": "라로슈포제-톨러리앙-약산성-클렌저",
+   "name": "라로슈포제 톨러리앙 약산성 클렌저",
+   "rank": 45,
+   "previousRank": 87,
+   "score": 9.5,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    87,
+    45
+   ]
+  },
+  {
+   "id": "a5b74d41-2994-404a-bf0f-a3ae1bb98686",
+   "slug": "달바",
+   "name": "달바",
+   "rank": 46,
+   "previousRank": 60,
+   "score": 9.4547,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    9.1055,
+    8.8233,
+    6.678,
+    9.4547
+   ],
+   "rankTrend": [
+    42,
+    38,
+    60,
+    46
+   ]
+  },
+  {
+   "id": "9480b832-0ba5-48c0-9616-1798d6cf999a",
+   "slug": "eucerin-2",
+   "name": "Eucerin",
+   "rank": 47,
+   "previousRank": 34,
+   "score": 9.018,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1,
+    "gemini": 0.05,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1946,
+    7.7155,
+    11.3449,
+    9.018
+   ],
+   "rankTrend": [
+    36,
+    50,
+    34,
+    47
+   ]
+  },
+  {
+   "id": "8e41e4de-a41c-4499-9a67-8b695d634de6",
+   "slug": "라운드랩-1025-독도-클렌저",
+   "name": "라운드랩 1025 독도 클렌저",
+   "rank": 48,
+   "previousRank": 65,
+   "score": 8.958,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9615,
+    8.958,
+    6.25,
+    8.958
+   ],
+   "rankTrend": [
+    38,
+    37,
+    65,
+    48
+   ]
+  },
+  {
+   "id": "7b402373-bff7-4b28-a0de-1848f9c68eea",
+   "slug": "라운드랩-자작나무-수분-크림",
+   "name": "라운드랩 자작나무 수분 크림",
+   "rank": 49,
+   "previousRank": 40,
+   "score": 8.6966,
+   "mentionRate": 0.0167,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    3.8927,
+    8.6966,
+    8.6966
+   ],
+   "rankTrend": [
+    108,
+    110,
+    40,
+    49
+   ]
+  },
+  {
+   "id": "efe29a15-87cc-4e60-a7e7-4cdf35d81f5a",
+   "slug": "토리든-다이브인-저분자-히알루론산-토너",
+   "name": "토리든 다이브인 저분자 히알루론산 토너",
+   "rank": 50,
+   "previousRank": 66,
+   "score": 8.6458,
+   "mentionRate": 0.025,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0439,
+    8.5034,
+    6.149,
+    8.6458
+   ],
+   "rankTrend": [
+    48,
+    41,
+    66,
+    50
+   ]
   }
  ],
  "responses": {

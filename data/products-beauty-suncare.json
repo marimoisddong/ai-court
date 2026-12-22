@@ -599,6 +599,876 @@
     23,
     20
    ]
+  },
+  {
+   "id": "34e4b5ae-6faa-4743-a3bb-9513dd436163",
+   "slug": "달바-비건-워터풀-핑크",
+   "name": "달바 비건 워터풀 핑크",
+   "rank": 21,
+   "previousRank": 19,
+   "score": 21.7972,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    11.7285,
+    18.6535,
+    22.4941,
+    21.7972
+   ],
+   "rankTrend": [
+    50,
+    25,
+    19,
+    21
+   ]
+  },
+  {
+   "id": "5b594774-8ec0-479a-936d-3443b611a224",
+   "slug": "마녀공장-파데프리-선크림",
+   "name": "마녀공장 파데프리 선크림",
+   "rank": 22,
+   "previousRank": 33,
+   "score": 21.7722,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.3438
+   },
+   "trend": [
+    14.7534,
+    13.7694,
+    15.9989,
+    21.7722
+   ],
+   "rankTrend": [
+    33,
+    41,
+    33,
+    22
+   ]
+  },
+  {
+   "id": "8ec9163b-6b4d-4234-810f-678e02f98a93",
+   "slug": "eltamd-uv-clear",
+   "name": "EltaMD UV Clear",
+   "rank": 23,
+   "previousRank": 22,
+   "score": 20.276,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.4561,
+    16.3667,
+    20.276,
+    20.276
+   ],
+   "rankTrend": [
+    31,
+    32,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "aff4cefa-9cc6-4686-b731-00f16fdde7c2",
+   "slug": "오브제-포어제로-오일-컨트롤-선스틱",
+   "name": "오브제 포어제로 오일 컨트롤 선스틱",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 20.0103,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0353,
+    19.1659,
+    21.7403,
+    20.0103
+   ],
+   "rankTrend": [
+    32,
+    22,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "17e39077-21ee-4322-9096-bda8378db8f0",
+   "slug": "오브제-액티브-스웨트프루프-선스틱",
+   "name": "오브제 액티브 스웨트프루프 선스틱",
+   "rank": 25,
+   "previousRank": 38,
+   "score": 19.6307,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    14.104,
+    14.5043,
+    14.2007,
+    19.6307
+   ],
+   "rankTrend": [
+    37,
+    38,
+    38,
+    25
+   ]
+  },
+  {
+   "id": "9279a28c-629c-4d36-b1ce-d0abf104359a",
+   "slug": "일리윤-세라마이드-아토-선로션",
+   "name": "일리윤 세라마이드 아토 선로션",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 18.6698,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    11.6839,
+    15.8554,
+    16.3692,
+    18.6698
+   ],
+   "rankTrend": [
+    51,
+    35,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "d454833d-e97f-401b-8030-bade0a9c8be1",
+   "slug": "미샤-올-어라운드-세이프-블록-아쿠아-선크림",
+   "name": "미샤 올 어라운드 세이프 블록 아쿠아 선크림",
+   "rank": 27,
+   "previousRank": 44,
+   "score": 17.901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.3278,
+    8.401,
+    13.151,
+    17.901
+   ],
+   "rankTrend": [
+    112,
+    82,
+    44,
+    27
+   ]
+  },
+  {
+   "id": "439f56f8-0b7b-4380-a3b7-aa36515b2ead",
+   "slug": "헤라-uv-프로텍터-익스트림-포스-레포츠",
+   "name": "헤라 UV 프로텍터 익스트림 포스 레포츠",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 17.2026,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.9421,
+    17.5396,
+    17.8887,
+    17.2026
+   ],
+   "rankTrend": [
+    20,
+    27,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "fb3ad321-6a6d-4631-94c0-89d66d54ff72",
+   "slug": "듀이트리-어반쉐이드-쿨-카밍-선스틱",
+   "name": "듀이트리 어반쉐이드 쿨 카밍 선스틱",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 16.8517,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.3519,
+    17.3926,
+    17.2681,
+    16.8517
+   ],
+   "rankTrend": [
+    23,
+    28,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "d0646e98-062b-420a-a7a6-926e017ad468",
+   "slug": "에스트라-더마uv365-레드진정-톤업-선크림",
+   "name": "에스트라 더마UV365 레드진정 톤업 선크림",
+   "rank": 30,
+   "previousRank": 25,
+   "score": 16.6901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1194,
+    12.2791,
+    18.5291,
+    16.6901
+   ],
+   "rankTrend": [
+    120,
+    46,
+    25,
+    30
+   ]
+  },
+  {
+   "id": "ee8fb250-42f0-44f7-a9d5-f14a79718170",
+   "slug": "아넷사-퍼펙트-uv-선스크린-스킨케어-밀크",
+   "name": "아넷사 퍼펙트 UV 선스크린 스킨케어 밀크",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 16.6452,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.3575,
+    24.9123,
+    18.5287,
+    16.6452
+   ],
+   "rankTrend": [
+    14,
+    16,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "03db651d-a01a-4ec9-92c2-4e92720e94b7",
+   "slug": "마일드랩-에어베리어-미네랄-무기자차-선크림",
+   "name": "마일드랩 에어베리어 미네랄 무기자차 선크림",
+   "rank": 32,
+   "previousRank": 29,
+   "score": 16.4404,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    14.1586,
+    14.5217,
+    17.5147,
+    16.4404
+   ],
+   "rankTrend": [
+    36,
+    37,
+    29,
+    32
+   ]
+  },
+  {
+   "id": "7d2b9fba-e5b0-4122-a0bf-1504ddec6c0c",
+   "slug": "벤튼-스킨핏-미네랄-선크림",
+   "name": "벤튼 스킨핏 미네랄 선크림",
+   "rank": 33,
+   "previousRank": 32,
+   "score": 16.4367,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    9.83,
+    11.7747,
+    16.1573,
+    16.4367
+   ],
+   "rankTrend": [
+    60,
+    53,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "c88769bc-e3c1-476f-ac58-d1c84a5b529a",
+   "slug": "닥터지-메디-uv-울트라-선-선크림",
+   "name": "닥터지 메디 UV 울트라 선 선크림",
+   "rank": 34,
+   "previousRank": 48,
+   "score": 16.321,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    12.4283,
+    16.321
+   ],
+   "rankTrend": [
+    null,
+    131,
+    48,
+    34
+   ]
+  },
+  {
+   "id": "f6e8b3dd-02a1-4e2a-b072-c3fa8c40631a",
+   "slug": "그린핑거-물놀이-선크림-워터프루프",
+   "name": "그린핑거 물놀이 선크림 워터프루프",
+   "rank": 35,
+   "previousRank": 35,
+   "score": 14.7847,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1159,
+    12.0767,
+    14.7847,
+    14.7847
+   ],
+   "rankTrend": [
+    70,
+    47,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "4b46f6de-8089-45aa-8601-edc0d097db60",
+   "slug": "헤라-uv프로텍터-톤업-피치",
+   "name": "헤라 UV프로텍터 톤업 피치",
+   "rank": 36,
+   "previousRank": 40,
+   "score": 14.7612,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    12.9623,
+    21.4419,
+    14.0147,
+    14.7612
+   ],
+   "rankTrend": [
+    40,
+    19,
+    40,
+    36
+   ]
+  },
+  {
+   "id": "9d97909a-653a-4b3b-a423-b41e295a1705",
+   "slug": "토코보-코튼-소프트-선스틱",
+   "name": "토코보 코튼 소프트 선스틱",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 14.7403,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4893,
+    12.0323,
+    15.1068,
+    14.7403
+   ],
+   "rankTrend": [
+    42,
+    48,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "5f26fdff-dbe0-4f15-b914-ef0dc6db8aea",
+   "slug": "김정문알로에-큐어-워터-스플래쉬-쿨링-선스틱",
+   "name": "김정문알로에 큐어 워터 스플래쉬 쿨링 선스틱",
+   "rank": 38,
+   "previousRank": 27,
+   "score": 14.6672,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    25.2194,
+    16.9163,
+    17.9621,
+    14.6672
+   ],
+   "rankTrend": [
+    15,
+    30,
+    27,
+    38
+   ]
+  },
+  {
+   "id": "79ae3041-b84b-44b7-8942-9a2cfa3cfb28",
+   "slug": "비오레-uv-아쿠아-리치-워터리-에센스",
+   "name": "비오레 UV 아쿠아 리치 워터리 에센스",
+   "rank": 39,
+   "previousRank": 58,
+   "score": 14.4407,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.3125
+   },
+   "trend": [
+    6.9942,
+    10.2022,
+    11.2862,
+    14.4407
+   ],
+   "rankTrend": [
+    80,
+    60,
+    58,
+    39
+   ]
+  },
+  {
+   "id": "85e6eef4-f15f-4268-9c9e-abc4251a9244",
+   "slug": "유세린-선-오일-컨트롤-데일리-uv-세럼-spf-50",
+   "name": "유세린 선 오일 컨트롤 데일리 UV 세럼 SPF 50+",
+   "rank": 40,
+   "previousRank": 37,
+   "score": 14.4117,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2572,
+    14.0372,
+    14.5808,
+    14.4117
+   ],
+   "rankTrend": [
+    44,
+    40,
+    37,
+    40
+   ]
+  },
+  {
+   "id": "a9dc7b79-4d16-4ec2-b6dd-bd925d462504",
+   "slug": "anua-어성초-톤업-선크림",
+   "name": "ANUA 어성초 톤업 선크림",
+   "rank": 41,
+   "previousRank": 36,
+   "score": 14.4098,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.828,
+    11.9139,
+    14.7097,
+    14.4098
+   ],
+   "rankTrend": [
+    73,
+    52,
+    36,
+    41
+   ]
+  },
+  {
+   "id": "c011f50a-1838-4f85-81b4-e161d48651a2",
+   "slug": "supergoop-play-spf50",
+   "name": "Supergoop Play SPF50",
+   "rank": 42,
+   "previousRank": 39,
+   "score": 13.4826,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6539,
+    13.3134,
+    14.1686,
+    13.4826
+   ],
+   "rankTrend": [
+    39,
+    42,
+    39,
+    42
+   ]
+  },
+  {
+   "id": "a59a0d69-312b-446a-ba20-c71773c445b4",
+   "slug": "라로슈포제-유비데아-안뗄리오스-멜트인-틴티드-선크림",
+   "name": "라로슈포제 유비데아 안뗄리오스 멜트인 틴티드 선크림",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 13.3134,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4641,
+    14.8477,
+    13.7487,
+    13.3134
+   ],
+   "rankTrend": [
+    35,
+    36,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "a89f4c6b-754f-4b54-9e63-e90d535fa4cf",
+   "slug": "이니스프리-톤업-노세범-선스크린-ex",
+   "name": "이니스프리 톤업 노세범 선스크린 EX",
+   "rank": 44,
+   "previousRank": 82,
+   "score": 13.151,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0128,
+    4.75,
+    8.401,
+    13.151
+   ],
+   "rankTrend": [
+    100,
+    121,
+    82,
+    44
+   ]
+  },
+  {
+   "id": "73892c9f-cbf6-4913-92ce-6352456dab0a",
+   "slug": "에스네이처-아쿠아-365-유브이-선크림",
+   "name": "에스네이처 아쿠아 365 유브이 선크림",
+   "rank": 45,
+   "previousRank": 66,
+   "score": 12.5299,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.121,
+    6.4968,
+    10.1755,
+    12.5299
+   ],
+   "rankTrend": [
+    69,
+    97,
+    66,
+    45
+   ]
+  },
+  {
+   "id": "b8009321-5787-41f1-ac6e-e66bd883efdf",
+   "slug": "조선미녀-맑은쌀선크림-아쿠아프레쉬",
+   "name": "조선미녀 맑은쌀선크림 아쿠아프레쉬",
+   "rank": 46,
+   "previousRank": 24,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    18.75,
+    18.75,
+    12.5
+   ],
+   "rankTrend": [
+    45,
+    24,
+    24,
+    46
+   ]
+  },
+  {
+   "id": "6596c7d5-d267-49be-9477-362fbefcef5d",
+   "slug": "일리윤-무기자차-저자극-무향-장벽-선크림",
+   "name": "일리윤 무기자차 저자극 무향 장벽 선크림",
+   "rank": 47,
+   "previousRank": 56,
+   "score": 12.4495,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    2.821,
+    4.9862,
+    11.3274,
+    12.4495
+   ],
+   "rankTrend": [
+    213,
+    116,
+    56,
+    47
+   ]
+  },
+  {
+   "id": "51c090a1-ba5f-47cb-972d-7c918db8cac0",
+   "slug": "그린핑거-파워쉴드-선스틱-워터프루프",
+   "name": "그린핑거 파워쉴드 선스틱 워터프루프",
+   "rank": 48,
+   "previousRank": 78,
+   "score": 12.1921,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5307,
+    2.6713,
+    8.6828,
+    12.1921
+   ],
+   "rankTrend": [
+    235,
+    225,
+    78,
+    48
+   ]
+  },
+  {
+   "id": "505b243e-2d6f-40b3-aef5-820eed6ae71a",
+   "slug": "스킨1004-히알루-시카-워터핏-선세럼",
+   "name": "스킨1004 히알루-시카 워터핏 선세럼",
+   "rank": 49,
+   "previousRank": 43,
+   "score": 11.9342,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.6977,
+    9.6422,
+    13.6422,
+    11.9342
+   ],
+   "rankTrend": [
+    41,
+    65,
+    43,
+    49
+   ]
+  },
+  {
+   "id": "8d42e1ea-ccbf-44b1-880a-30d13b0b53dd",
+   "slug": "썸머홀릭-울트라-스포츠-선크림",
+   "name": "썸머홀릭 울트라 스포츠 선크림",
+   "rank": 50,
+   "previousRank": 63,
+   "score": 11.9233,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    6.4466,
+    11.2821,
+    10.3861,
+    11.9233
+   ],
+   "rankTrend": [
+    91,
+    56,
+    63,
+    50
+   ]
   }
  ],
  "responses": {

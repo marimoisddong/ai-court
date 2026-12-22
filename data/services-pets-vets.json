@@ -599,6 +599,876 @@
     33,
     20
    ]
+  },
+  {
+   "id": "c420ca5e-a173-454d-bd07-0e1dfb53f2e2",
+   "slug": "로얄동물메디컬센터",
+   "name": "로얄동물메디컬센터",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 20.2659,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.2723,
+    19.6481,
+    21.1714,
+    20.2659
+   ],
+   "rankTrend": [
+    22,
+    22,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "71df695b-b0c0-48a2-b4ad-bd8d35cb50b4",
+   "slug": "그레이스-고양이병원",
+   "name": "그레이스 고양이병원",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 20.0877,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    24.5778,
+    26.1077,
+    22.4928,
+    20.0877
+   ],
+   "rankTrend": [
+    16,
+    12,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "4b7fdc78-8c92-494c-aac9-22add6519b78",
+   "slug": "오복동물치과병원",
+   "name": "오복동물치과병원",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 19.25,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.0115,
+    17.8316,
+    19.151,
+    19.25
+   ],
+   "rankTrend": [
+    47,
+    29,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "dedfaab6-67a8-4c55-ac47-651932e7d67e",
+   "slug": "스마트-정형외과-신경외과-동물병원",
+   "name": "스마트 정형외과 신경외과 동물병원",
+   "rank": 24,
+   "previousRank": 32,
+   "score": 19.2017,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.4888,
+    13.9321,
+    15.5507,
+    19.2017
+   ],
+   "rankTrend": [
+    138,
+    41,
+    32,
+    24
+   ]
+  },
+  {
+   "id": "1947bbe9-f976-4ae3-9a29-ccc36f851bf7",
+   "slug": "캣앤캣고양이병원",
+   "name": "캣앤캣고양이병원",
+   "rank": 25,
+   "previousRank": 10,
+   "score": 19.059,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.2274,
+    25.0287,
+    29.2879,
+    19.059
+   ],
+   "rankTrend": [
+    15,
+    15,
+    10,
+    25
+   ]
+  },
+  {
+   "id": "0bdfc989-8a3c-4acb-bc03-7d67cd0407be",
+   "slug": "고려동물메디컬센터",
+   "name": "고려동물메디컬센터",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 18.3801,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1635,
+    18.5849,
+    18.9226,
+    18.3801
+   ],
+   "rankTrend": [
+    23,
+    26,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "e521a569-3530-460e-991c-16590ac5e58f",
+   "slug": "케어덴동물치과병원",
+   "name": "케어덴동물치과병원",
+   "rank": 27,
+   "previousRank": 40,
+   "score": 17.9201,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2806,
+    8.8784,
+    12.2979,
+    17.9201
+   ],
+   "rankTrend": [
+    56,
+    68,
+    40,
+    27
+   ]
+  },
+  {
+   "id": "722d099b-4fde-4f9f-bbd7-e1388c51d4f7",
+   "slug": "백슬동물병원",
+   "name": "백슬동물병원",
+   "rank": 28,
+   "previousRank": 16,
+   "score": 16.854,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    29.5653,
+    29.2304,
+    23.2736,
+    16.854
+   ],
+   "rankTrend": [
+    10,
+    9,
+    16,
+    28
+   ]
+  },
+  {
+   "id": "281fcfb7-44e0-4feb-ac53-2aa1f8b43d44",
+   "slug": "리본동물의료센터",
+   "name": "리본동물의료센터",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 16.2495,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7504,
+    16.3955,
+    18.8239,
+    16.2495
+   ],
+   "rankTrend": [
+    42,
+    33,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "142eb675-6032-4a50-976a-8c8fe297707f",
+   "slug": "아우름동물병원",
+   "name": "아우름동물병원",
+   "rank": 30,
+   "previousRank": 49,
+   "score": 14.6601,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3855,
+    11.071,
+    11.071,
+    14.6601
+   ],
+   "rankTrend": [
+    50,
+    50,
+    49,
+    30
+   ]
+  },
+  {
+   "id": "7a4d0ee8-c887-44db-896f-d1c72f0793b8",
+   "slug": "메이동물치과병원",
+   "name": "메이동물치과병원",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 14.6053,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    29.2495,
+    17.9476,
+    17.0221,
+    14.6053
+   ],
+   "rankTrend": [
+    11,
+    28,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "0b44ef5a-006c-4674-a0cb-3e2dcc3cd42d",
+   "slug": "vip동물의료센터-청담점",
+   "name": "VIP동물의료센터 청담점",
+   "rank": 32,
+   "previousRank": 28,
+   "score": 14.0785,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.5952,
+    21.4998,
+    17.0991,
+    14.0785
+   ],
+   "rankTrend": [
+    31,
+    19,
+    28,
+    32
+   ]
+  },
+  {
+   "id": "263b4758-d190-4202-8c74-205d0b33292a",
+   "slug": "장승준-동물치과병원",
+   "name": "장승준 동물치과병원",
+   "rank": 33,
+   "previousRank": 38,
+   "score": 13.7388,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    7.9062,
+    12.0665,
+    13.026,
+    13.7388
+   ],
+   "rankTrend": [
+    70,
+    45,
+    38,
+    33
+   ]
+  },
+  {
+   "id": "ccf4f7ea-4347-4e88-a354-924d4d50701d",
+   "slug": "올스타동물의료센터",
+   "name": "올스타동물의료센터",
+   "rank": 34,
+   "previousRank": 41,
+   "score": 13.7265,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2664,
+    11.9414,
+    11.9414,
+    13.7265
+   ],
+   "rankTrend": [
+    66,
+    46,
+    41,
+    34
+   ]
+  },
+  {
+   "id": "3f2bef03-e11c-4ae5-a5f7-c1168133f6d9",
+   "slug": "n-동물의료센터",
+   "name": "N 동물의료센터",
+   "rank": 35,
+   "previousRank": 36,
+   "score": 13.6026,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6775,
+    18.5314,
+    13.6026,
+    13.6026
+   ],
+   "rankTrend": [
+    30,
+    27,
+    36,
+    35
+   ]
+  },
+  {
+   "id": "b2f5248c-fe19-4f6c-a369-698f025c2b7e",
+   "slug": "건국대학교-부속-동물병원",
+   "name": "건국대학교 부속 동물병원",
+   "rank": 36,
+   "previousRank": 29,
+   "score": 13.3053,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.9934,
+    16.9797,
+    17.0815,
+    13.3053
+   ],
+   "rankTrend": [
+    25,
+    31,
+    29,
+    36
+   ]
+  },
+  {
+   "id": "3e892c87-444b-451c-96db-74fa10cb3410",
+   "slug": "두티동물병원-대구",
+   "name": "두티동물병원 (대구)",
+   "rank": 37,
+   "previousRank": 62,
+   "score": 13.1365,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1254,
+    4.4196,
+    9.9028,
+    13.1365
+   ],
+   "rankTrend": [
+    83,
+    145,
+    62,
+    37
+   ]
+  },
+  {
+   "id": "b1fe49a9-2376-4312-8dbf-10e4b6e38a74",
+   "slug": "채움동물의료센터",
+   "name": "채움동물의료센터",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 12.8395,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.1157,
+    10.346,
+    11.7505,
+    12.8395
+   ],
+   "rankTrend": [
+    96,
+    59,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "588711dc-b9d7-49af-8dfb-4767a047c67d",
+   "slug": "클라리티-동물치과병원",
+   "name": "클라리티 동물치과병원",
+   "rank": 39,
+   "previousRank": 77,
+   "score": 12.5977,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5867,
+    4.9797,
+    8,
+    12.5977
+   ],
+   "rankTrend": [
+    215,
+    132,
+    77,
+    39
+   ]
+  },
+  {
+   "id": "90156d73-20a4-457f-86d1-61485a1a14c5",
+   "slug": "농림축산식품부의-동물병원-진료비-조사-공개-시스템",
+   "name": "농림축산식품부의 '동물병원 진료비 조사 공개 시스템'",
+   "rank": 40,
+   "previousRank": 127,
+   "score": 12.401,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6847,
+    4.75,
+    4.75,
+    12.401
+   ],
+   "rankTrend": [
+    44,
+    137,
+    127,
+    40
+   ]
+  },
+  {
+   "id": "04ff3da9-e5ca-4592-a259-39000884fa7f",
+   "slug": "대구24시바른동물의료센터",
+   "name": "대구24시바른동물의료센터",
+   "rank": 41,
+   "previousRank": 57,
+   "score": 11.6587,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0653,
+    6.7486,
+    10.5074,
+    11.6587
+   ],
+   "rankTrend": [
+    97,
+    102,
+    57,
+    41
+   ]
+  },
+  {
+   "id": "6c161ed1-b0cd-431f-b26a-6d5b90257c7d",
+   "slug": "소래동물병원-인천논현점",
+   "name": "소래동물병원 인천논현점",
+   "rank": 42,
+   "previousRank": 47,
+   "score": 11.3745,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1984,
+    14.9637,
+    11.3745,
+    11.3745
+   ],
+   "rankTrend": [
+    36,
+    39,
+    47,
+    42
+   ]
+  },
+  {
+   "id": "c09e7cad-0398-4da2-91d5-76c44d8cae54",
+   "slug": "24시율동물의료센터",
+   "name": "24시율동물의료센터",
+   "rank": 43,
+   "previousRank": 52,
+   "score": 11.2572,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5003,
+    10.7128,
+    10.7128,
+    11.2572
+   ],
+   "rankTrend": [
+    76,
+    53,
+    52,
+    43
+   ]
+  },
+  {
+   "id": "5b2f8819-4d27-4349-95f8-900f694df779",
+   "slug": "24시-un동물의료센터-부산-남구",
+   "name": "24시 UN동물의료센터 (부산 남구)",
+   "rank": 44,
+   "previousRank": 30,
+   "score": 10.9994,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.8045,
+    15.5607,
+    17.0254,
+    10.9994
+   ],
+   "rankTrend": [
+    41,
+    36,
+    30,
+    44
+   ]
+  },
+  {
+   "id": "cd9c7eb0-8b53-4eac-b877-93e4c28a9c1e",
+   "slug": "해운대플러스동물병원",
+   "name": "해운대플러스동물병원",
+   "rank": 45,
+   "previousRank": 63,
+   "score": 10.934,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.9525,
+    6.4674,
+    9.8518,
+    10.934
+   ],
+   "rankTrend": [
+    187,
+    107,
+    63,
+    45
+   ]
+  },
+  {
+   "id": "fbee7ff3-422e-43b1-b5fb-8ed15a164d49",
+   "slug": "24시-유앤미동물병원",
+   "name": "24시 유앤미동물병원",
+   "rank": 46,
+   "previousRank": 51,
+   "score": 10.829,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7045,
+    12.1351,
+    10.9977,
+    10.829
+   ],
+   "rankTrend": [
+    43,
+    44,
+    51,
+    46
+   ]
+  },
+  {
+   "id": "ac7e4859-104a-43f0-8b53-758f748d23e2",
+   "slug": "강서yd동물의료센터",
+   "name": "강서YD동물의료센터",
+   "rank": 47,
+   "previousRank": 59,
+   "score": 10.7066,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2424,
+    10.316,
+    10.316,
+    10.7066
+   ],
+   "rankTrend": [
+    82,
+    60,
+    59,
+    47
+   ]
+  },
+  {
+   "id": "d3ab2858-2437-410c-a99e-9439c33b7516",
+   "slug": "강서늘봄동물병원",
+   "name": "강서늘봄동물병원",
+   "rank": 48,
+   "previousRank": 61,
+   "score": 10.2968,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.0318,
+    9.9969,
+    9.9969,
+    10.2968
+   ],
+   "rankTrend": [
+    86,
+    61,
+    61,
+    48
+   ]
+  },
+  {
+   "id": "6a71e37a-c2b9-4add-8c8d-b2e50776c978",
+   "slug": "권앤정동물병원",
+   "name": "권앤정동물병원",
+   "rank": 49,
+   "previousRank": 81,
+   "score": 10.1696,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0849,
+    10.6182,
+    7.6533,
+    10.1696
+   ],
+   "rankTrend": [
+    40,
+    55,
+    81,
+    49
+   ]
+  },
+  {
+   "id": "56647c88-3eab-4c57-8348-f7319adbcb52",
+   "slug": "조형선외과동물병원",
+   "name": "조형선외과동물병원",
+   "rank": 50,
+   "previousRank": 48,
+   "score": 10.0099,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    7.761,
+    11.0063,
+    11.2583,
+    10.0099
+   ],
+   "rankTrend": [
+    72,
+    51,
+    48,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     28,
     20
    ]
+  },
+  {
+   "id": "964c4d43-7321-41fa-9778-0b198803e981",
+   "slug": "tsm",
+   "name": "TSM",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 8.096,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    15.7107,
+    10.8949,
+    8.848,
+    8.096
+   ],
+   "rankTrend": [
+    20,
+    21,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "237521cb-7d46-4cd4-b8cd-99e2bee1b6b0",
+   "slug": "jdg",
+   "name": "JDG",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 7.5431,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0745,
+    2.6713,
+    7.5431,
+    7.5431
+   ],
+   "rankTrend": [
+    43,
+    37,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "39f32ed2-3102-4e2d-8715-3eea3dff200f",
+   "slug": "젠지-e스포츠",
+   "name": "젠지 e스포츠",
+   "rank": 23,
+   "previousRank": 41,
+   "score": 7.494,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    null,
+    1.5372,
+    1.5372,
+    7.494
+   ],
+   "rankTrend": [
+    null,
+    42,
+    41,
+    23
+   ]
+  },
+  {
+   "id": "dfd343ab-767a-4a66-9e0e-7258ac7beb9a",
+   "slug": "sentinels",
+   "name": "Sentinels",
+   "rank": 24,
+   "previousRank": 21,
+   "score": 7.275,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    5.2973,
+    9.7717,
+    8.5233,
+    7.275
+   ],
+   "rankTrend": [
+    30,
+    22,
+    21,
+    24
+   ]
+  },
+  {
+   "id": "8c46e5d6-0c66-4a24-98e8-a30890662572",
+   "slug": "alter-ego",
+   "name": "Alter Ego",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 6.8847,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.3179,
+    4.5578,
+    4.5578,
+    6.8847
+   ],
+   "rankTrend": [
+    34,
+    31,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "ffb7760b-dd8a-4f56-be41-f267029efe90",
+   "slug": "furia-2",
+   "name": "FURIA",
+   "rank": 26,
+   "previousRank": 32,
+   "score": 4.7877,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0254,
+    3.4327,
+    3.4327,
+    4.7877
+   ],
+   "rankTrend": [
+    35,
+    35,
+    32,
+    26
+   ]
+  },
+  {
+   "id": "ea3eca31-3e82-4b15-ab71-3fb86400447a",
+   "slug": "drx",
+   "name": "DRX",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 4.6535,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.301,
+    9.2412,
+    4.6535,
+    4.6535
+   ],
+   "rankTrend": [
+    23,
+    23,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "68dcdbee-c169-40dd-85ed-58535825b1e5",
+   "slug": "카르민-코프",
+   "name": "카르민 코프",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 4.622,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2126,
+    4.5315,
+    4.5315,
+    4.622
+   ],
+   "rankTrend": [
+    31,
+    32,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "27701be9-0684-4bd8-9748-85c5c1cb27a4",
+   "slug": "edg",
+   "name": "EDG",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 3.4586,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3753,
+    11.6275,
+    3.4586,
+    3.4586
+   ],
+   "rankTrend": [
+    21,
+    20,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "9b4b6268-f9c8-493c-b70e-1b66269ec3fe",
+   "slug": "paper-rex",
+   "name": "Paper Rex",
+   "rank": 30,
+   "previousRank": 24,
+   "score": 3.265,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4427,
+    7.8388,
+    5.512,
+    3.265
+   ],
+   "rankTrend": [
+    28,
+    25,
+    24,
+    30
+   ]
+  },
+  {
+   "id": "8dad5232-7d64-4a5a-8c24-266ae7e84b10",
+   "slug": "invictus-gaming",
+   "name": "Invictus Gaming",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 3.1982,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6718,
+    5.3953,
+    4.3004,
+    3.1982
+   ],
+   "rankTrend": [
+    24,
+    30,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "9e3cc504-5cd6-4609-a531-8b496beea2a2",
+   "slug": "g2-e스포츠-게임단",
+   "name": "G2 (e스포츠 게임단)",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 2.5856,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    0.4218,
+    2.5856,
+    2.5856,
+    2.5856
+   ],
+   "rankTrend": [
+    83,
+    38,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "1154196f-706b-4fb7-b147-f90797126e77",
+   "slug": "top-esports",
+   "name": "Top Esports",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 2.5744,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.5744,
+    2.5744,
+    2.5744
+   ],
+   "rankTrend": [
+    null,
+    39,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "e980e1d2-7233-40ee-8bc2-0efc09f24c2e",
+   "slug": "100-thieves-2",
+   "name": "100 Thieves",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 2.3034,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    16.3084,
+    8.7779,
+    2.3034,
+    2.3034
+   ],
+   "rankTrend": [
+    19,
+    24,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "eb83c015-f3b6-4225-9df4-43a332e8ca9f",
+   "slug": "aurora-gaming-ph-2",
+   "name": "Aurora Gaming PH",
+   "rank": 35,
+   "previousRank": null,
+   "score": 2.2846,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0679,
+    null,
+    null,
+    2.2846
+   ],
+   "rankTrend": [
+    44,
+    null,
+    null,
+    35
+   ]
+  },
+  {
+   "id": "ef317d58-3c41-4372-9c45-10ed4eb27dc8",
+   "slug": "team-secret-2",
+   "name": "Team Secret",
+   "rank": 36,
+   "previousRank": 37,
+   "score": 2.2846,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.2846,
+    2.2846,
+    2.2846
+   ],
+   "rankTrend": [
+    null,
+    40,
+    37,
+    36
+   ]
+  },
+  {
+   "id": "9ae4548a-27f5-4432-a3a7-b386992cb09b",
+   "slug": "buriram-united-esports",
+   "name": "Buriram United Esports",
+   "rank": 37,
+   "previousRank": 39,
+   "score": 2.1551,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0416,
+    2.1551,
+    2.1551,
+    2.1551
+   ],
+   "rankTrend": [
+    45,
+    41,
+    39,
+    37
+   ]
+  },
+  {
+   "id": "137e60cf-2d56-43de-b1d6-102d9556529a",
+   "slug": "nrg-e스포츠",
+   "name": "NRG e스포츠",
+   "rank": 38,
+   "previousRank": 40,
+   "score": 2.1331,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    5.9119,
+    5.6331,
+    2.1331,
+    2.1331
+   ],
+   "rankTrend": [
+    27,
+    29,
+    40,
+    38
+   ]
+  },
+  {
+   "id": "2aa4fb5b-cfc1-4f29-b9cf-b3e3b798dd57",
+   "slug": "나투빈시네레",
+   "name": "나투빈시네레",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    null,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    null,
+    null,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "329224ff-d991-4d84-9770-0a30ce23bc60",
+   "slug": "농심-레드포스",
+   "name": "농심 레드포스",
+   "rank": 40,
+   "previousRank": 44,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.0923,
+    1.2484,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    54,
+    45,
+    44,
+    40
+   ]
+  },
+  {
+   "id": "6be98000-061b-4ca0-9a33-7374b7e5056a",
+   "slug": "디알엑스",
+   "name": "디알엑스",
+   "rank": 41,
+   "previousRank": 45,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.0923,
+    1.2484,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    55,
+    46,
+    45,
+    41
+   ]
+  },
+  {
+   "id": "7d06c872-9b23-4df0-a8b8-87673a421f21",
+   "slug": "리브-샌드박스",
+   "name": "리브 샌드박스",
+   "rank": 42,
+   "previousRank": 46,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.0923,
+    1.2484,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    56,
+    47,
+    46,
+    42
+   ]
+  },
+  {
+   "id": "8e3c431e-6d1b-4ab6-a392-b4f5980508d0",
+   "slug": "광동-프릭스",
+   "name": "광동 프릭스",
+   "rank": 43,
+   "previousRank": 47,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.0923,
+    1.2484,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    58,
+    49,
+    47,
+    43
+   ]
+  },
+  {
+   "id": "a578b01f-a4d1-4643-b66e-315b928dcead",
+   "slug": "오버워치-서울-다이너스티",
+   "name": "오버워치 서울 다이너스티",
+   "rank": 44,
+   "previousRank": 48,
+   "score": 1.2484,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.0923,
+    1.2484,
+    1.2484,
+    1.2484
+   ],
+   "rankTrend": [
+    59,
+    50,
+    48,
+    44
+   ]
+  },
+  {
+   "id": "b0ace25f-1a79-484e-8b9c-1a6ee9e417ab",
+   "slug": "한화생명-e스포츠-팀",
+   "name": "한화생명 (e스포츠 팀)",
+   "rank": 45,
+   "previousRank": 49,
+   "score": 1.1823,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    1.1823,
+    1.1823,
+    1.1823
+   ],
+   "rankTrend": [
+    null,
+    52,
+    49,
+    45
+   ]
+  },
+  {
+   "id": "83727033-a9e7-4167-be8a-4c501e7a2d61",
+   "slug": "망누스-칼센",
+   "name": "망누스 칼센",
+   "rank": 46,
+   "previousRank": 51,
+   "score": 1.1772,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    1.03,
+    1.1772,
+    1.1772,
+    1.1772
+   ],
+   "rankTrend": [
+    61,
+    54,
+    51,
+    46
+   ]
+  },
+  {
+   "id": "daff704e-ff3d-4ed1-aa52-e9e8947897f3",
+   "slug": "팀-발리티",
+   "name": "팀 발리티",
+   "rank": 47,
+   "previousRank": 52,
+   "score": 1.1772,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    null,
+    null,
+    1.1772,
+    1.1772
+   ],
+   "rankTrend": [
+    null,
+    null,
+    52,
+    47
+   ]
+  },
+  {
+   "id": "34847bc6-d992-477f-8e46-f1ebadefe066",
+   "slug": "royal-never-give-up",
+   "name": "Royal Never Give Up",
+   "rank": 48,
+   "previousRank": 54,
+   "score": 1.125,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.2194,
+    1.125,
+    1.125,
+    1.125
+   ],
+   "rankTrend": [
+    50,
+    57,
+    54,
+    48
+   ]
+  },
+  {
+   "id": "8c7f8b27-ae90-46cd-a267-381cb5eafc00",
+   "slug": "pvision",
+   "name": "PVISION",
+   "rank": 49,
+   "previousRank": 56,
+   "score": 1.1248,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.2869,
+    3.5554,
+    1.1248,
+    1.1248
+   ],
+   "rankTrend": [
+    38,
+    34,
+    56,
+    49
+   ]
+  },
+  {
+   "id": "724cb076-9f21-41d8-a241-255e63205ed7",
+   "slug": "virtus-pro-2",
+   "name": "Virtus.pro",
+   "rank": 50,
+   "previousRank": 33,
+   "score": 1.0234,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.1455,
+    3.3984,
+    3.3984,
+    1.0234
+   ],
+   "rankTrend": [
+    39,
+    36,
+    33,
+    50
+   ]
   }
  ],
  "responses": {

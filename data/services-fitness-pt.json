@@ -599,6 +599,876 @@
     18,
     20
    ]
+  },
+  {
+   "id": "6734675f-0802-47ea-9751-98966d9ee1f1",
+   "slug": "와이짐강남점",
+   "name": "와이짐강남점",
+   "rank": 21,
+   "previousRank": 40,
+   "score": 12.205,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    4.4196,
+    8.3123,
+    12.205
+   ],
+   "rankTrend": [
+    116,
+    113,
+    40,
+    21
+   ]
+  },
+  {
+   "id": "5e697879-479d-46f3-acfb-07480b43fd0a",
+   "slug": "우리짐",
+   "name": "우리짐",
+   "rank": 22,
+   "previousRank": 34,
+   "score": 12.0337,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.0951,
+    5.4384,
+    9.3397,
+    12.0337
+   ],
+   "rankTrend": [
+    221,
+    86,
+    34,
+    22
+   ]
+  },
+  {
+   "id": "f210b5ba-de87-4f88-b405-e837a68f5cbd",
+   "slug": "리얼무브먼트-pt",
+   "name": "리얼무브먼트 PT",
+   "rank": 23,
+   "previousRank": 44,
+   "score": 12,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.4706,
+    8,
+    8,
+    12
+   ],
+   "rankTrend": [
+    53,
+    43,
+    44,
+    23
+   ]
+  },
+  {
+   "id": "024257bd-4cb2-40b8-b8cd-d6ef4cc681cc",
+   "slug": "원스핏-레이디-송죽점",
+   "name": "원스핏 레이디 송죽점",
+   "rank": 24,
+   "previousRank": 14,
+   "score": 11.9014,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3937,
+    16.6246,
+    15.7941,
+    11.9014
+   ],
+   "rankTrend": [
+    14,
+    16,
+    14,
+    24
+   ]
+  },
+  {
+   "id": "9f3745f8-e4d2-4edb-904e-04f3e18d3ad6",
+   "slug": "레몬짐",
+   "name": "레몬짐",
+   "rank": 25,
+   "previousRank": 43,
+   "score": 11.8111,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7452,
+    8.1324,
+    8.1324,
+    11.8111
+   ],
+   "rankTrend": [
+    128,
+    41,
+    43,
+    25
+   ]
+  },
+  {
+   "id": "a0327ca7-e6bc-4913-ac68-76ff114874ec",
+   "slug": "시나브로-재활운동전문스튜디오-광주점",
+   "name": "시나브로 재활운동전문스튜디오 광주점",
+   "rank": 26,
+   "previousRank": 33,
+   "score": 11.7659,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    3.3995,
+    7.4743,
+    9.354,
+    11.7659
+   ],
+   "rankTrend": [
+    143,
+    49,
+    33,
+    26
+   ]
+  },
+  {
+   "id": "462920c3-6b87-4e80-9117-ff4f92f636cf",
+   "slug": "머슬멜로우-pt-studio-파주",
+   "name": "머슬멜로우 PT Studio (파주)",
+   "rank": 27,
+   "previousRank": 36,
+   "score": 11.6031,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6487,
+    5.5916,
+    8.8073,
+    11.6031
+   ],
+   "rankTrend": [
+    192,
+    80,
+    36,
+    27
+   ]
+  },
+  {
+   "id": "0b30b108-fbc0-4b0d-b846-fac81cd12d8c",
+   "slug": "망고짐",
+   "name": "망고짐",
+   "rank": 28,
+   "previousRank": 31,
+   "score": 10.9969,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.3295,
+    8.5071,
+    9.4137,
+    10.9969
+   ],
+   "rankTrend": [
+    43,
+    38,
+    31,
+    28
+   ]
+  },
+  {
+   "id": "98fd6d56-0eae-4271-9c9c-4793369022dc",
+   "slug": "김현제pt",
+   "name": "김현제pt",
+   "rank": 29,
+   "previousRank": 15,
+   "score": 10.9306,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3129,
+    11.9414,
+    13.7265,
+    10.9306
+   ],
+   "rankTrend": [
+    24,
+    22,
+    15,
+    29
+   ]
+  },
+  {
+   "id": "085165a7-3ec4-4367-a6e9-9c6afef1b31e",
+   "slug": "어스트레이닝스튜디오",
+   "name": "어스트레이닝스튜디오",
+   "rank": 30,
+   "previousRank": 32,
+   "score": 10.3888,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0472,
+    8.6365,
+    9.3626,
+    10.3888
+   ],
+   "rankTrend": [
+    25,
+    37,
+    32,
+    30
+   ]
+  },
+  {
+   "id": "a462e7e7-443f-4be8-bd0e-28edcb308f2d",
+   "slug": "쎈pt-여성전용-인천도화점",
+   "name": "쎈PT 여성전용 인천도화점",
+   "rank": 31,
+   "previousRank": 25,
+   "score": 9.9868,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    10.831,
+    12.9383,
+    10.267,
+    9.9868
+   ],
+   "rankTrend": [
+    27,
+    19,
+    25,
+    31
+   ]
+  },
+  {
+   "id": "af28c1af-372d-4aee-b58d-d4ffa0dbc4ff",
+   "slug": "f45",
+   "name": "F45",
+   "rank": 32,
+   "previousRank": 61,
+   "score": 9.9502,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7969,
+    11.2407,
+    6.9288,
+    9.9502
+   ],
+   "rankTrend": [
+    28,
+    24,
+    61,
+    32
+   ]
+  },
+  {
+   "id": "ca6dabb5-aec7-4eec-af4f-a0a25f806956",
+   "slug": "에이펙스-이엠에스-스튜디오-용산점",
+   "name": "에이펙스 이엠에스 스튜디오 용산점",
+   "rank": 33,
+   "previousRank": 53,
+   "score": 9.8495,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    9.6602,
+    9.3108,
+    7.3108,
+    9.8495
+   ],
+   "rankTrend": [
+    35,
+    32,
+    53,
+    33
+   ]
+  },
+  {
+   "id": "78374448-6103-4ef0-b45c-75d240087e7a",
+   "slug": "도넛-pt-헬스-스튜디오-여성전용",
+   "name": "도넛 PT&헬스 스튜디오 여성전용",
+   "rank": 34,
+   "previousRank": 30,
+   "score": 9.7905,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    9.0834,
+    10.7048,
+    9.47,
+    9.7905
+   ],
+   "rankTrend": [
+    40,
+    27,
+    30,
+    34
+   ]
+  },
+  {
+   "id": "ddbc81ee-4725-44d1-b0ce-35501484e727",
+   "slug": "마이핏-스튜디오",
+   "name": "마이핏 스튜디오",
+   "rank": 35,
+   "previousRank": 17,
+   "score": 9.5838,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.9355,
+    9.7345,
+    12.9682,
+    9.5838
+   ],
+   "rankTrend": [
+    77,
+    31,
+    17,
+    35
+   ]
+  },
+  {
+   "id": "a76408e8-d75c-4cd9-8779-ddad76861920",
+   "slug": "공감pt여성전용공간-마곡점",
+   "name": "공감PT여성전용공간 마곡점",
+   "rank": 36,
+   "previousRank": 98,
+   "score": 9.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9389,
+    7.3244,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    61,
+    51,
+    98,
+    36
+   ]
+  },
+  {
+   "id": "fb9cf049-9965-4996-a127-9cb3c81d9ab0",
+   "slug": "더겟업-pt-studio",
+   "name": "더겟업 PT STUDIO",
+   "rank": 37,
+   "previousRank": 29,
+   "score": 9.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    4.75,
+    9.5,
+    9.5
+   ],
+   "rankTrend": [
+    107,
+    104,
+    29,
+    37
+   ]
+  },
+  {
+   "id": "16e1795e-a753-44ef-8bb0-210ca61b2d81",
+   "slug": "더겟업피티필라테스",
+   "name": "더겟업피티필라테스",
+   "rank": 38,
+   "previousRank": 50,
+   "score": 9.2828,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7441,
+    15.0328,
+    7.5534,
+    9.2828
+   ],
+   "rankTrend": [
+    16,
+    17,
+    50,
+    38
+   ]
+  },
+  {
+   "id": "9a857d7b-46a3-4151-9ecf-ca0af12f37aa",
+   "slug": "랜스앤제이",
+   "name": "랜스앤제이",
+   "rank": 39,
+   "previousRank": 35,
+   "score": 9.0351,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0833,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0799,
+    4.8039,
+    9.0351,
+    9.0351
+   ],
+   "rankTrend": [
+    91,
+    95,
+    35,
+    39
+   ]
+  },
+  {
+   "id": "fd50ba4b-d025-4644-b360-63cbf019f0eb",
+   "slug": "바비스튜디오",
+   "name": "바비스튜디오",
+   "rank": 40,
+   "previousRank": 161,
+   "score": 8.8664,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    4.75,
+    3.1164,
+    8.8664
+   ],
+   "rankTrend": [
+    108,
+    105,
+    161,
+    40
+   ]
+  },
+  {
+   "id": "0886a67b-69ed-48b2-b529-766418f36dd9",
+   "slug": "바디채널",
+   "name": "바디채널",
+   "rank": 41,
+   "previousRank": 51,
+   "score": 8.8063,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8735,
+    8.7603,
+    7.5409,
+    8.8063
+   ],
+   "rankTrend": [
+    21,
+    35,
+    51,
+    41
+   ]
+  },
+  {
+   "id": "50bc0cf3-45d3-4b85-9915-8ce73560a13e",
+   "slug": "stott-pilates",
+   "name": "STOTT PILATES",
+   "rank": 42,
+   "previousRank": 37,
+   "score": 8.7149,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    8.7149,
+    8.7149,
+    8.7149
+   ],
+   "rankTrend": [
+    182,
+    36,
+    37,
+    42
+   ]
+  },
+  {
+   "id": "fd91bfcd-7d05-489d-a7c2-10e831cafb37",
+   "slug": "balanced-body-2",
+   "name": "Balanced Body",
+   "rank": 43,
+   "previousRank": 38,
+   "score": 8.5694,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    2.6487,
+    7.2154,
+    8.5694,
+    8.5694
+   ],
+   "rankTrend": [
+    196,
+    53,
+    38,
+    43
+   ]
+  },
+  {
+   "id": "6769f51b-6ef9-4f9d-9649-682c4a82a4ca",
+   "slug": "빛나는pt스튜디오-행신점",
+   "name": "빛나는PT스튜디오 행신점",
+   "rank": 44,
+   "previousRank": 13,
+   "score": 8.3899,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.8606,
+    21.4483,
+    16.3557,
+    8.3899
+   ],
+   "rankTrend": [
+    12,
+    9,
+    13,
+    44
+   ]
+  },
+  {
+   "id": "70d3276e-a20c-4f7f-8786-21adc033d25a",
+   "slug": "소마플로우-pt-스튜디오",
+   "name": "소마플로우 PT 스튜디오",
+   "rank": 45,
+   "previousRank": 47,
+   "score": 7.7854,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.8927,
+    7.7854,
+    7.7854
+   ],
+   "rankTrend": [
+    null,
+    119,
+    47,
+    45
+   ]
+  },
+  {
+   "id": "10492b5e-d8cc-4121-b28d-bb1ec3d89815",
+   "slug": "오늘부터핏-pt",
+   "name": "오늘부터핏 PT",
+   "rank": 46,
+   "previousRank": 82,
+   "score": 7.7734,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    3.1455,
+    5.5234,
+    5.5234,
+    7.7734
+   ],
+   "rankTrend": [
+    158,
+    84,
+    82,
+    46
+   ]
+  },
+  {
+   "id": "8e4eb26c-e3dd-4936-a523-d2b37e2409f9",
+   "slug": "망원-에스라인피티스튜디오",
+   "name": "망원 에스라인피티스튜디오",
+   "rank": 47,
+   "previousRank": 24,
+   "score": 7.7167,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1794,
+    5.4671,
+    10.388,
+    7.7167
+   ],
+   "rankTrend": [
+    89,
+    85,
+    24,
+    47
+   ]
+  },
+  {
+   "id": "dcbad92d-8aa3-47e7-af04-47d47d79d9e5",
+   "slug": "좋은-움직임-연구소",
+   "name": "좋은 움직임 연구소",
+   "rank": 48,
+   "previousRank": 86,
+   "score": 7.7015,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.385,
+    2.708,
+    5.2048,
+    7.7015
+   ],
+   "rankTrend": [
+    147,
+    193,
+    86,
+    48
+   ]
+  },
+  {
+   "id": "1e5251b3-4809-47d3-bd45-1db2a499d0b9",
+   "slug": "여운핏",
+   "name": "여운핏",
+   "rank": 49,
+   "previousRank": 46,
+   "score": 7.5922,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5755,
+    12.7597,
+    7.917,
+    7.5922
+   ],
+   "rankTrend": [
+    15,
+    20,
+    46,
+    49
+   ]
+  },
+  {
+   "id": "e2c7c2ce-748e-4649-a7b5-cb34e829f6a3",
+   "slug": "바른몸pt스튜디오",
+   "name": "바른몸PT스튜디오",
+   "rank": 50,
+   "previousRank": 253,
+   "score": 7.4794,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    1.7294,
+    1.7294,
+    7.4794
+   ],
+   "rankTrend": [
+    null,
+    246,
+    253,
+    50
+   ]
   }
  ],
  "responses": {

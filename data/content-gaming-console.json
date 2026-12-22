@@ -599,6 +599,876 @@
     17,
     20
    ]
+  },
+  {
+   "id": "3bb1e270-93f3-45da-be42-49a766845d61",
+   "slug": "demon-s-souls-2020-remake",
+   "name": "데몬즈 소울 리메이크",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 31.2589,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0.2,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7686,
+    28.4428,
+    31.4355,
+    31.2589
+   ],
+   "rankTrend": [
+    26,
+    24,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "a49a7886-1289-494d-9036-7a6cb881418f",
+   "slug": "레드-데드-리뎀션-2",
+   "name": "레드 데드 리뎀션 2",
+   "rank": 22,
+   "previousRank": 15,
+   "score": 30.5867,
+   "mentionRate": 0.1167,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0.15,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    33.0791,
+    40.1109,
+    36.1202,
+    30.5867
+   ],
+   "rankTrend": [
+    16,
+    12,
+    15,
+    22
+   ]
+  },
+  {
+   "id": "8d334e48-5d48-4f69-840a-9e7683666033",
+   "slug": "nintendo-switch-2",
+   "name": "Nintendo Switch",
+   "rank": 23,
+   "previousRank": 30,
+   "score": 29.7695,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.15
+   },
+   "trend": [
+    22.5963,
+    3.2157,
+    20.8778,
+    29.7695
+   ],
+   "rankTrend": [
+    28,
+    150,
+    30,
+    23
+   ]
+  },
+  {
+   "id": "4ce64ca2-2084-4edd-b047-6812ab0a1b66",
+   "slug": "마인크래프트",
+   "name": "마인크래프트",
+   "rank": 24,
+   "previousRank": 18,
+   "score": 28.3215,
+   "mentionRate": 0.1,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.15,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    30.3337,
+    30.777,
+    35.5183,
+    28.3215
+   ],
+   "rankTrend": [
+    20,
+    20,
+    18,
+    24
+   ]
+  },
+  {
+   "id": "bca3c74c-0b52-4a9f-8229-e023d84e82f9",
+   "slug": "ghost-of-yōtei",
+   "name": "Ghost of Yōtei",
+   "rank": 25,
+   "previousRank": 21,
+   "score": 27.9786,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.2,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.4306,
+    35.3966,
+    30.7928,
+    27.9786
+   ],
+   "rankTrend": [
+    11,
+    16,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "7fe2a778-60b6-4757-a925-676151ebab8d",
+   "slug": "포르자-호라이즌-6",
+   "name": "포르자 호라이즌 6",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 26.5342,
+   "mentionRate": 0.0917,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.25,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.1468,
+    31.5544,
+    28.3626,
+    26.5342
+   ],
+   "rankTrend": [
+    21,
+    18,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "7b1647d4-473e-482e-8fec-d41f6b7d83f3",
+   "slug": "pokopia",
+   "name": "Pokopia",
+   "rank": 27,
+   "previousRank": 29,
+   "score": 25.2717,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0.15,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6261,
+    24.9949,
+    22.4205,
+    25.2717
+   ],
+   "rankTrend": [
+    32,
+    30,
+    29,
+    27
+   ]
+  },
+  {
+   "id": "990ad84b-fe65-4d5b-afcf-92ed17fca8fd",
+   "slug": "잇-테이크-투",
+   "name": "잇 테이크 투",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 23.7396,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0.15,
+    "gemini": 0.1,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    31.2107,
+    31.152,
+    23.8347,
+    23.7396
+   ],
+   "rankTrend": [
+    19,
+    19,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "0e0747b3-e095-4ca9-b99f-29c1030caa45",
+   "slug": "마블-울버린",
+   "name": "마블 울버린",
+   "rank": 29,
+   "previousRank": 33,
+   "score": 22.1846,
+   "mentionRate": 0.075,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    15.5483,
+    17.8192,
+    18.5614,
+    22.1846
+   ],
+   "rankTrend": [
+    43,
+    35,
+    33,
+    29
+   ]
+  },
+  {
+   "id": "cbcf6ab8-e402-4447-b63c-90eba2f0bc1e",
+   "slug": "사로스",
+   "name": "사로스",
+   "rank": 30,
+   "previousRank": 28,
+   "score": 21.7997,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.3,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.6775,
+    29.4272,
+    23.0862,
+    21.7997
+   ],
+   "rankTrend": [
+    22,
+    23,
+    28,
+    30
+   ]
+  },
+  {
+   "id": "a1cea633-019f-45ef-a617-e144349f639c",
+   "slug": "슈퍼-마리오-브라더스-원더",
+   "name": "슈퍼 마리오 브라더스 원더",
+   "rank": 31,
+   "previousRank": 56,
+   "score": 20.6291,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.286,
+    8.9194,
+    12.3189,
+    20.6291
+   ],
+   "rankTrend": [
+    52,
+    76,
+    56,
+    31
+   ]
+  },
+  {
+   "id": "4bffb2e5-22ca-404f-b3ff-a4de1bc9b69e",
+   "slug": "잭박스-파티팩",
+   "name": "잭박스 파티팩",
+   "rank": 32,
+   "previousRank": 24,
+   "score": 20.3902,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2696,
+    25.6031,
+    26.7053,
+    20.3902
+   ],
+   "rankTrend": [
+    33,
+    27,
+    24,
+    32
+   ]
+  },
+  {
+   "id": "f161347d-02e2-4760-99fd-5cf7d0d68bf4",
+   "slug": "pico-park-2",
+   "name": "PICO PARK 2",
+   "rank": 33,
+   "previousRank": 40,
+   "score": 20.3203,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    5.7861,
+    12.8385,
+    16.4276,
+    20.3203
+   ],
+   "rankTrend": [
+    117,
+    47,
+    40,
+    33
+   ]
+  },
+  {
+   "id": "880bc088-8f30-4846-bb08-4384ae030883",
+   "slug": "nintendo-switch-sports-2",
+   "name": "Nintendo Switch Sports",
+   "rank": 34,
+   "previousRank": 38,
+   "score": 20.2857,
+   "mentionRate": 0.0667,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.1064,
+    15.5418,
+    17.6019,
+    20.2857
+   ],
+   "rankTrend": [
+    40,
+    37,
+    38,
+    34
+   ]
+  },
+  {
+   "id": "b34959df-5223-46b1-bacf-886a6c202f9a",
+   "slug": "overcooked-2",
+   "name": "Overcooked! 2",
+   "rank": 35,
+   "previousRank": 32,
+   "score": 17.7389,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.05,
+    "gemini": 0.05,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0504,
+    19.5194,
+    18.9736,
+    17.7389
+   ],
+   "rankTrend": [
+    46,
+    34,
+    32,
+    35
+   ]
+  },
+  {
+   "id": "9b5f5197-5b0c-4733-adcc-314d410fee05",
+   "slug": "final-fantasy-vii-2",
+   "name": "Final Fantasy VII",
+   "rank": 36,
+   "previousRank": 48,
+   "score": 17.315,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0.15,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8631,
+    11.428,
+    14.0993,
+    17.315
+   ],
+   "rankTrend": [
+    78,
+    58,
+    48,
+    36
+   ]
+  },
+  {
+   "id": "ff80076f-fd9a-4bdc-a760-535490709f69",
+   "slug": "라쳇-앤-클랭크-리프트-어파트",
+   "name": "라쳇 앤 클랭크 리프트 어파트",
+   "rank": 37,
+   "previousRank": 25,
+   "score": 17.0848,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0.05,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1941,
+    24.3723,
+    24.3723,
+    17.0848
+   ],
+   "rankTrend": [
+    29,
+    31,
+    25,
+    37
+   ]
+  },
+  {
+   "id": "318bad46-d392-4743-9471-e05c670d2967",
+   "slug": "mario-kart-world-2",
+   "name": "Mario Kart World",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 16.9799,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    32.633,
+    25.5959,
+    15.0494,
+    16.9799
+   ],
+   "rankTrend": [
+    18,
+    28,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "2402e6f2-de45-4273-bf1d-d80b90965b1f",
+   "slug": "동키콩-바난자",
+   "name": "동키콩 바난자",
+   "rank": 39,
+   "previousRank": 52,
+   "score": 16.6105,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0.15,
+    "naver_briefing": 0,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0.1,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    17.2072,
+    14.1408,
+    13.5237,
+    16.6105
+   ],
+   "rankTrend": [
+    39,
+    42,
+    52,
+    39
+   ]
+  },
+  {
+   "id": "da88e099-a1d0-45d0-8ee4-56ac069e5ab7",
+   "slug": "어몽어스",
+   "name": "어몽어스",
+   "rank": 40,
+   "previousRank": 37,
+   "score": 16.227,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2,
+    "claude": 0.05,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1956,
+    15.1659,
+    17.7042,
+    16.227
+   ],
+   "rankTrend": [
+    66,
+    39,
+    37,
+    40
+   ]
+  },
+  {
+   "id": "01fb6cfd-7a33-48a5-ba04-8c902ba10195",
+   "slug": "갓-오브-워-라그나로크",
+   "name": "갓 오브 워 라그나로크",
+   "rank": 41,
+   "previousRank": 26,
+   "score": 16.2064,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.1,
+    "google_aio": 0.1,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.6378,
+    21.1868,
+    24.2863,
+    16.2064
+   ],
+   "rankTrend": [
+    27,
+    32,
+    26,
+    41
+   ]
+  },
+  {
+   "id": "a8fcba94-89e1-460c-9d69-649238ed2694",
+   "slug": "포르자-호라이즌-5",
+   "name": "포르자 호라이즌 5",
+   "rank": 42,
+   "previousRank": 57,
+   "score": 16.0927,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.2,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7948,
+    12.4793,
+    12.2304,
+    16.0927
+   ],
+   "rankTrend": [
+    61,
+    51,
+    57,
+    42
+   ]
+  },
+  {
+   "id": "f267c8c1-8b85-4a6d-8242-33829d15c9b2",
+   "slug": "젤다-시간의-오카리나-리메이크",
+   "name": "젤다 시간의 오카리나 리메이크",
+   "rank": 43,
+   "previousRank": 79,
+   "score": 16.0188,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.05,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    5.6434,
+    9.7987,
+    8.5503,
+    16.0188
+   ],
+   "rankTrend": [
+    120,
+    65,
+    79,
+    43
+   ]
+  },
+  {
+   "id": "2793a09a-8dad-4f05-bb18-4831f848e539",
+   "slug": "마블-스파이더맨-시리즈",
+   "name": "마블 스파이더맨 시리즈",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 15.5031,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0,
+    "gemini": 0.25,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.009,
+    13.3825,
+    15.2919,
+    15.5031
+   ],
+   "rankTrend": [
+    60,
+    44,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "d9a13f18-dad1-47da-b385-de474026a260",
+   "slug": "고스트-오브-쓰시마",
+   "name": "고스트 오브 쓰시마",
+   "rank": 45,
+   "previousRank": 54,
+   "score": 15.4361,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1,
+    "claude": 0,
+    "gemini": 0.15,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.7528,
+    12.9393,
+    12.9393,
+    15.4361
+   ],
+   "rankTrend": [
+    50,
+    46,
+    54,
+    45
+   ]
+  },
+  {
+   "id": "7374aae2-26be-4506-9a49-f57fb0b5e75e",
+   "slug": "xbox-2",
+   "name": "Xbox",
+   "rank": 46,
+   "previousRank": 113,
+   "score": 15.3015,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0.1,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4496,
+    null,
+    5.8417,
+    15.3015
+   ],
+   "rankTrend": [
+    35,
+    null,
+    113,
+    46
+   ]
+  },
+  {
+   "id": "46a24366-6bb1-4f7a-9371-fdc27c2ce394",
+   "slug": "엘든-링",
+   "name": "엘든 링",
+   "rank": 47,
+   "previousRank": 42,
+   "score": 15.0264,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.05,
+    "claude": 0.1,
+    "gemini": 0.15,
+    "google_aio": 0,
+    "naver_aitab": 0.05
+   },
+   "trend": [
+    15.3297,
+    16.61,
+    15.2668,
+    15.0264
+   ],
+   "rankTrend": [
+    44,
+    36,
+    42,
+    47
+   ]
+  },
+  {
+   "id": "9402f7e9-ba9f-4633-8c03-25609e4afd42",
+   "slug": "marvel-s-spider-man-video-game",
+   "name": "마블 스파이더맨 (게임)",
+   "rank": 48,
+   "previousRank": 36,
+   "score": 14.7185,
+   "mentionRate": 0.0333,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.15,
+    "claude": 0,
+    "gemini": 0.05,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6778,
+    25.1767,
+    17.8895,
+    14.7185
+   ],
+   "rankTrend": [
+    25,
+    29,
+    36,
+    48
+   ]
+  },
+  {
+   "id": "0cd98b3d-bea5-443b-aed0-c024692c9cdf",
+   "slug": "tetris-2",
+   "name": "Tetris",
+   "rank": 49,
+   "previousRank": 47,
+   "score": 14.4621,
+   "mentionRate": 0.0583,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.2,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9547,
+    10.4756,
+    14.2121,
+    14.4621
+   ],
+   "rankTrend": [
+    77,
+    63,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "3b161712-99d5-48ae-a94c-60227ee5d77b",
+   "slug": "super-mario-bros",
+   "name": "Super Mario Bros.",
+   "rank": 50,
+   "previousRank": 51,
+   "score": 13.3231,
+   "mentionRate": 0.05,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.15,
+    "gemini": 0,
+    "google_aio": 0.05,
+    "naver_aitab": 0.1
+   },
+   "trend": [
+    5.8771,
+    10.5334,
+    13.7491,
+    13.3231
+   ],
+   "rankTrend": [
+    116,
+    62,
+    51,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     17,
     20
    ]
+  },
+  {
+   "id": "73a3c04d-aa6c-4ae8-a6e9-ee66d397b024",
+   "slug": "올세인츠",
+   "name": "올세인츠",
+   "rank": 21,
+   "previousRank": 25,
+   "score": 27.1482,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4272,
+    29.2116,
+    24.1788,
+    27.1482
+   ],
+   "rankTrend": [
+    21,
+    20,
+    25,
+    21
+   ]
+  },
+  {
+   "id": "186e6447-a574-4536-bedd-605381283ada",
+   "slug": "쉬즈미스",
+   "name": "쉬즈미스",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 27.0521,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.4278,
+    20.2437,
+    25.4829,
+    27.0521
+   ],
+   "rankTrend": [
+    50,
+    28,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "f5d20328-9715-4f4c-9dd1-260276a7652e",
+   "slug": "탑텐",
+   "name": "탑텐",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 25.8596,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    24.3363,
+    25.6587,
+    25.6758,
+    25.8596
+   ],
+   "rankTrend": [
+    24,
+    24,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "e77b54e0-9262-4dcb-8f02-71548151da47",
+   "slug": "미쏘",
+   "name": "미쏘",
+   "rank": 24,
+   "previousRank": 27,
+   "score": 25.189,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.5615,
+    22.4303,
+    22.4152,
+    25.189
+   ],
+   "rankTrend": [
+    43,
+    26,
+    27,
+    24
+   ]
+  },
+  {
+   "id": "e50cdad9-6146-403a-96db-b7c00de79458",
+   "slug": "타임",
+   "name": "타임",
+   "rank": 25,
+   "previousRank": 26,
+   "score": 25.1123,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.017,
+    29.873,
+    23.8983,
+    25.1123
+   ],
+   "rankTrend": [
+    19,
+    19,
+    26,
+    25
+   ]
+  },
+  {
+   "id": "e48f2411-fb23-49ae-80c2-9950fb4e42bc",
+   "slug": "던스트",
+   "name": "던스트",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 23.2958,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6,
+    15.0001,
+    21.3142,
+    23.2958
+   ],
+   "rankTrend": [
+    42,
+    45,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "a58e1e9f-bebd-4327-8fdc-d2529f684118",
+   "slug": "lewis-leathers",
+   "name": "Lewis Leathers",
+   "rank": 27,
+   "previousRank": 36,
+   "score": 22.9248,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.4391,
+    21.1197,
+    17.4861,
+    22.9248
+   ],
+   "rankTrend": [
+    28,
+    27,
+    36,
+    27
+   ]
+  },
+  {
+   "id": "3e46ef6d-d516-41d9-8e46-b354246400de",
+   "slug": "지오지아",
+   "name": "지오지아",
+   "rank": 28,
+   "previousRank": 41,
+   "score": 21.6917,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.909,
+    19.6348,
+    16.2303,
+    21.6917
+   ],
+   "rankTrend": [
+    36,
+    31,
+    41,
+    28
+   ]
+  },
+  {
+   "id": "65e0831e-3435-4850-a77a-410e2dbc0218",
+   "slug": "드로우핏",
+   "name": "드로우핏",
+   "rank": 29,
+   "previousRank": 20,
+   "score": 21.6662,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0572,
+    18.2637,
+    28.2517,
+    21.6662
+   ],
+   "rankTrend": [
+    46,
+    38,
+    20,
+    29
+   ]
+  },
+  {
+   "id": "abfd248a-5e1c-41fd-8eb1-8f0cef29f65d",
+   "slug": "아이더",
+   "name": "아이더",
+   "rank": 30,
+   "previousRank": 28,
+   "score": 21.1866,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    20.0864,
+    16.0789,
+    22.3915,
+    21.1866
+   ],
+   "rankTrend": [
+    31,
+    41,
+    28,
+    30
+   ]
+  },
+  {
+   "id": "f249d203-151a-4687-934e-d5ccb5c0680d",
+   "slug": "파타고니아-r1-에어-재킷",
+   "name": "파타고니아 R1 에어 재킷",
+   "rank": 31,
+   "previousRank": 56,
+   "score": 19.0333,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.7294,
+    7.9794,
+    12.7833,
+    19.0333
+   ],
+   "rankTrend": [
+    53,
+    104,
+    56,
+    31
+   ]
+  },
+  {
+   "id": "fefe42aa-e297-4566-842e-00f3ca685047",
+   "slug": "aero-leather",
+   "name": "Aero Leather",
+   "rank": 32,
+   "previousRank": 29,
+   "score": 18.7219,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5208,
+    18.7148,
+    22.2233,
+    18.7219
+   ],
+   "rankTrend": [
+    34,
+    34,
+    29,
+    32
+   ]
+  },
+  {
+   "id": "fa9bb763-add4-4ce3-ab85-06a4ca484e3a",
+   "slug": "아크테릭스-카야나이트-재킷",
+   "name": "아크테릭스 카야나이트 재킷",
+   "rank": 33,
+   "previousRank": 65,
+   "score": 17.7663,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.312,
+    10.7124,
+    10.7124,
+    17.7663
+   ],
+   "rankTrend": [
+    126,
+    70,
+    65,
+    33
+   ]
+  },
+  {
+   "id": "f42ed6a2-74fd-4ef7-9bfd-3079285b7659",
+   "slug": "cos",
+   "name": "COS",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 17.6986,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.7535,
+    19.9195,
+    18.9779,
+    17.6986
+   ],
+   "rankTrend": [
+    20,
+    30,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "83ec4857-4c2e-4aab-bd18-decba8bed480",
+   "slug": "레알-맥코이",
+   "name": "레알 맥코이",
+   "rank": 35,
+   "previousRank": 22,
+   "score": 17.4146,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    40.8954,
+    28.8091,
+    26.8374,
+    17.4146
+   ],
+   "rankTrend": [
+    16,
+    21,
+    22,
+    35
+   ]
+  },
+  {
+   "id": "41c1c421-1b01-4e22-9668-753e4e5e418c",
+   "slug": "타임-옴므",
+   "name": "타임 옴므",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 17.0921,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1756,
+    17.2412,
+    17.727,
+    17.0921
+   ],
+   "rankTrend": [
+    40,
+    39,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "f9c031d6-7964-4a13-a576-34a5c1cf63e8",
+   "slug": "아디다스",
+   "name": "아디다스",
+   "rank": 37,
+   "previousRank": 90,
+   "score": 16.2849,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    9.8887,
+    8.3108,
+    8.3108,
+    16.2849
+   ],
+   "rankTrend": [
+    75,
+    96,
+    90,
+    37
+   ]
+  },
+  {
+   "id": "b0fa8886-f08b-40b4-b2f4-efe46d98989a",
+   "slug": "나이키",
+   "name": "나이키",
+   "rank": 38,
+   "previousRank": 46,
+   "score": 15.6165,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.3106,
+    15.4518,
+    14.9508,
+    15.6165
+   ],
+   "rankTrend": [
+    63,
+    43,
+    46,
+    38
+   ]
+  },
+  {
+   "id": "287a6f2f-a3c9-4821-8413-1b2ed34a5cc0",
+   "slug": "아디다스-에센셜-3-스트라이프-우븐-윈드브레이커",
+   "name": "아디다스 에센셜 3-스트라이프 우븐 윈드브레이커",
+   "rank": 39,
+   "previousRank": 61,
+   "score": 15.4263,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1309,
+    10.7834,
+    11.6723,
+    15.4263
+   ],
+   "rankTrend": [
+    55,
+    66,
+    61,
+    39
+   ]
+  },
+  {
+   "id": "1d39ecec-db8f-46e9-bc77-23cbcca175cb",
+   "slug": "쿠어",
+   "name": "쿠어",
+   "rank": 40,
+   "previousRank": 31,
+   "score": 14.9022,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.9623,
+    15.3294,
+    19.5862,
+    14.9022
+   ],
+   "rankTrend": [
+    32,
+    44,
+    31,
+    40
+   ]
+  },
+  {
+   "id": "d2d482aa-ca63-49a9-ae55-2c9b9939b81d",
+   "slug": "폴로-랄프-로렌",
+   "name": "폴로 랄프 로렌",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 14.8336,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.2744,
+    24.0205,
+    17.1514,
+    14.8336
+   ],
+   "rankTrend": [
+    30,
+    25,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "57b2a312-1b1a-4aa3-b1ee-e7cf69bf85fa",
+   "slug": "파타고니아-클래식-레트로-x",
+   "name": "파타고니아 클래식 레트로-X",
+   "rank": 42,
+   "previousRank": 37,
+   "score": 14.3598,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.6638,
+    18.3068,
+    17.4343,
+    14.3598
+   ],
+   "rankTrend": [
+    27,
+    37,
+    37,
+    42
+   ]
+  },
+  {
+   "id": "cf24b67e-8cdc-45a3-b750-1441f85eb658",
+   "slug": "carhartt-wip-2",
+   "name": "Carhartt WIP",
+   "rank": 43,
+   "previousRank": 45,
+   "score": 14.2366,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9697,
+    18.6383,
+    15.2338,
+    14.2366
+   ],
+   "rankTrend": [
+    56,
+    35,
+    45,
+    43
+   ]
+  },
+  {
+   "id": "b232b473-040d-4785-b710-5e18efdd6335",
+   "slug": "온앤온",
+   "name": "온앤온",
+   "rank": 44,
+   "previousRank": 44,
+   "score": 14.1814,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    6.2232,
+    11.2316,
+    15.4298,
+    14.1814
+   ],
+   "rankTrend": [
+    128,
+    62,
+    44,
+    44
+   ]
+  },
+  {
+   "id": "437b9b81-77a8-4a14-ae40-3b8956fbde80",
+   "slug": "나이키-프리미어-써마-핏-재킷",
+   "name": "나이키 프리미어 써마 핏 재킷",
+   "rank": 45,
+   "previousRank": 51,
+   "score": 14.0623,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0353,
+    8.3123,
+    14.0623,
+    14.0623
+   ],
+   "rankTrend": [
+    204,
+    95,
+    51,
+    45
+   ]
+  },
+  {
+   "id": "08b327fe-a726-40ad-82f8-e29dcff78ab8",
+   "slug": "디스커버리",
+   "name": "디스커버리",
+   "rank": 46,
+   "previousRank": 33,
+   "score": 13.9719,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.438,
+    15.7785,
+    18.8949,
+    13.9719
+   ],
+   "rankTrend": [
+    44,
+    42,
+    33,
+    46
+   ]
+  },
+  {
+   "id": "58c6ffda-3da9-495b-a142-0d107828bbb0",
+   "slug": "salomon-2",
+   "name": "Salomon",
+   "rank": 47,
+   "previousRank": 47,
+   "score": 13.7784,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.1126,
+    19.2266,
+    14.9265,
+    13.7784
+   ],
+   "rankTrend": [
+    39,
+    32,
+    47,
+    47
+   ]
+  },
+  {
+   "id": "2e868122-92ee-42b3-bfbd-ed48ee7f221c",
+   "slug": "유니클로-포켓터블-uv-protection-파카",
+   "name": "유니클로 포켓터블 UV PROTECTION 파카",
+   "rank": 48,
+   "previousRank": 34,
+   "score": 13.509,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5451,
+    18.3129,
+    18.3129,
+    13.509
+   ],
+   "rankTrend": [
+    54,
+    36,
+    34,
+    48
+   ]
+  },
+  {
+   "id": "6264f91d-0585-4d35-8942-7cd678a4a3f2",
+   "slug": "buco",
+   "name": "Buco",
+   "rank": 49,
+   "previousRank": 39,
+   "score": 13.175,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7514,
+    20.0747,
+    16.7642,
+    13.175
+   ],
+   "rankTrend": [
+    26,
+    29,
+    39,
+    49
+   ]
+  },
+  {
+   "id": "edca596f-688f-4dea-b69b-d66e66313268",
+   "slug": "엄브로-하이브리드-플리스-스탠넥-자켓",
+   "name": "엄브로 하이브리드 플리스 스탠넥 자켓",
+   "rank": 50,
+   "previousRank": 55,
+   "score": 12.7915,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5876,
+    14.8702,
+    12.916,
+    12.7915
+   ],
+   "rankTrend": [
+    77,
+    46,
+    55,
+    50
+   ]
   }
  ],
  "responses": {

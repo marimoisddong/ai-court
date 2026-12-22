@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "cdc519c4-e9c7-421f-b4c3-c23ecd78ef42",
+   "slug": "비비고-베이직-10kg",
+   "name": "비비고 베이직 10kg",
+   "rank": 21,
+   "previousRank": 55,
+   "score": 10.5583,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5852,
+    5.7544,
+    5.7544,
+    10.5583
+   ],
+   "rankTrend": [
+    63,
+    57,
+    55,
+    21
+   ]
+  },
+  {
+   "id": "6b55ce45-6317-4b2c-afc0-def89f766377",
+   "slug": "비비고-백김치",
+   "name": "비비고 백김치",
+   "rank": 22,
+   "previousRank": 39,
+   "score": 9.8316,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    3.2157,
+    6.8667,
+    9.8316
+   ],
+   "rankTrend": [
+    125,
+    108,
+    39,
+    22
+   ]
+  },
+  {
+   "id": "59a966e1-45a4-483f-a167-29b9f1cb4801",
+   "slug": "미소가-당일제조-총각김치",
+   "name": "미소가 당일제조 총각김치",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 8.9765,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9641,
+    9.8316,
+    8.9765,
+    8.9765
+   ],
+   "rankTrend": [
+    26,
+    25,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "36eb11fb-8f71-4ba5-b608-165e2c86523e",
+   "slug": "갈아만든-배",
+   "name": "갈아만든 배",
+   "rank": 24,
+   "previousRank": 28,
+   "score": 8.625,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    8.625,
+    8.625
+   ],
+   "rankTrend": [
+    68,
+    58,
+    28,
+    24
+   ]
+  },
+  {
+   "id": "bfdd4abe-dd24-4b9d-89c0-9085ef5fb325",
+   "slug": "안동학가산김치",
+   "name": "안동학가산김치",
+   "rank": 25,
+   "previousRank": 18,
+   "score": 8.4803,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1875
+   },
+   "trend": [
+    9.3407,
+    7.687,
+    11.2761,
+    8.4803
+   ],
+   "rankTrend": [
+    30,
+    33,
+    18,
+    25
+   ]
+  },
+  {
+   "id": "ef24ae78-1480-4953-83a6-5b61f66e5231",
+   "slug": "늘이네김치-100-국내산-포기김치",
+   "name": "늘이네김치 100% 국내산 포기김치",
+   "rank": 26,
+   "previousRank": 22,
+   "score": 8.3123,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8042,
+    9.6427,
+    9.6427,
+    8.3123
+   ],
+   "rankTrend": [
+    32,
+    28,
+    22,
+    26
+   ]
+  },
+  {
+   "id": "1d9486f5-509a-4e4c-9e01-38c228a389ed",
+   "slug": "루솔",
+   "name": "루솔",
+   "rank": 27,
+   "previousRank": 26,
+   "score": 7.9256,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5,
+    6.4968,
+    8.8512,
+    7.9256
+   ],
+   "rankTrend": [
+    72,
+    45,
+    26,
+    27
+   ]
+  },
+  {
+   "id": "418a2488-1b9b-4750-9426-76329edd175b",
+   "slug": "비비고-cj",
+   "name": "비비고(CJ)",
+   "rank": 28,
+   "previousRank": 30,
+   "score": 7.8784,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    7.8784,
+    7.8784
+   ],
+   "rankTrend": [
+    null,
+    null,
+    30,
+    28
+   ]
+  },
+  {
+   "id": "065a0f70-0de5-4c70-958c-c82af5bc482e",
+   "slug": "노브랜드-포기김치-3-5kg",
+   "name": "노브랜드 포기김치 3.5kg",
+   "rank": 29,
+   "previousRank": 21,
+   "score": 7.6544,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.6544,
+    9.9044,
+    9.9044,
+    7.6544
+   ],
+   "rankTrend": [
+    27,
+    24,
+    21,
+    29
+   ]
+  },
+  {
+   "id": "421e1108-69c1-415e-afb7-9a44987cd711",
+   "slug": "도미솔-포기김치",
+   "name": "도미솔 포기김치",
+   "rank": 30,
+   "previousRank": 102,
+   "score": 7.6128,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.1875,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.0446,
+    1.7294,
+    3.1338,
+    7.6128
+   ],
+   "rankTrend": [
+    226,
+    174,
+    102,
+    30
+   ]
+  },
+  {
+   "id": "7a5feb75-3950-4523-884c-1593d80b4ebb",
+   "slug": "새한-수입김치-10kg",
+   "name": "새한 수입김치 10kg",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 7.354,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    6.28,
+    8,
+    8,
+    7.354
+   ],
+   "rankTrend": [
+    49,
+    31,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "cef256bf-a981-4365-9ebd-359192e0945e",
+   "slug": "베네치아푸드-총각김치",
+   "name": "베네치아푸드 총각김치",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 7.3019,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4588,
+    3.651,
+    7.3019,
+    7.3019
+   ],
+   "rankTrend": [
+    104,
+    95,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "ea5c669c-d587-4993-a718-0b7f3b396e4c",
+   "slug": "쿠팡-곰곰-국내산-포기김치",
+   "name": "쿠팡 곰곰 국내산 포기김치",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 7.3019,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6676,
+    7.3019,
+    7.3019,
+    7.3019
+   ],
+   "rankTrend": [
+    40,
+    36,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "cbd648eb-6971-49ff-b18f-38e454e9b3c2",
+   "slug": "청원김치",
+   "name": "청원김치",
+   "rank": 34,
+   "previousRank": 20,
+   "score": 7.1783,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2295,
+    10.412,
+    10.412,
+    7.1783
+   ],
+   "rankTrend": [
+    52,
+    23,
+    20,
+    34
+   ]
+  },
+  {
+   "id": "35d639c9-18df-4d1d-a0ce-85da6e940ab0",
+   "slug": "예소담-특깍두기",
+   "name": "예소담 특깍두기",
+   "rank": 35,
+   "previousRank": 37,
+   "score": 7.0499,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6495,
+    7.0499,
+    7.0499,
+    7.0499
+   ],
+   "rankTrend": [
+    34,
+    38,
+    37,
+    35
+   ]
+  },
+  {
+   "id": "4ad05903-27e2-4805-8ed8-2203db5125d0",
+   "slug": "컬리-kurly",
+   "name": "컬리 (Kurly)",
+   "rank": 36,
+   "previousRank": 53,
+   "score": 7.0298,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1106,
+    11.3641,
+    5.7644,
+    7.0298
+   ],
+   "rankTrend": [
+    42,
+    20,
+    53,
+    36
+   ]
+  },
+  {
+   "id": "7b7c88ac-438b-4d99-b7c5-36d7f0bad55c",
+   "slug": "피코크",
+   "name": "피코크",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 6.898,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.3495,
+    6.898,
+    6.898,
+    6.898
+   ],
+   "rankTrend": [
+    110,
+    41,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "3d786d32-77ee-49d8-a31d-cab7520d4739",
+   "slug": "도미솔-김치",
+   "name": "도미솔 김치",
+   "rank": 38,
+   "previousRank": 40,
+   "score": 6.7057,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4414,
+    4.4562,
+    6.7057,
+    6.7057
+   ],
+   "rankTrend": [
+    270,
+    77,
+    40,
+    38
+   ]
+  },
+  {
+   "id": "06265c45-8e62-41f8-b75c-e308b4022fd2",
+   "slug": "한국농협김치",
+   "name": "한국농협김치",
+   "rank": 39,
+   "previousRank": 41,
+   "score": 6.4643,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.2676,
+    6.3826,
+    6.3826,
+    6.4643
+   ],
+   "rankTrend": [
+    50,
+    46,
+    41,
+    39
+   ]
+  },
+  {
+   "id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+   "slug": "쿠팡-곰곰",
+   "name": "쿠팡 곰곰",
+   "rank": 40,
+   "previousRank": 42,
+   "score": 6.3223,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5307,
+    6.3223,
+    6.3223,
+    6.3223
+   ],
+   "rankTrend": [
+    149,
+    47,
+    42,
+    40
+   ]
+  },
+  {
+   "id": "31b817eb-44a6-446a-b3f6-fb4b71c35e4d",
+   "slug": "사대부-10kg",
+   "name": "사대부 10kg",
+   "rank": 41,
+   "previousRank": null,
+   "score": 6.25,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    6.25
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    41
+   ]
+  },
+  {
+   "id": "b5c1419c-b850-4800-8970-85ee264add1a",
+   "slug": "대운가-본가명인-10kg",
+   "name": "대운가 본가명인 10kg",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 6.25,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    6.25,
+    6.25
+   ],
+   "rankTrend": [
+    null,
+    null,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "e3b3d58d-ee71-4811-9e86-662ccfa84136",
+   "slug": "마음심은-포기김치",
+   "name": "마음심은 포기김치",
+   "rank": 43,
+   "previousRank": 45,
+   "score": 6.25,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.25,
+    6.25,
+    6.25
+   ],
+   "rankTrend": [
+    null,
+    51,
+    45,
+    43
+   ]
+  },
+  {
+   "id": "4ef07a2e-0076-42bc-afad-c182033641b2",
+   "slug": "곰곰-국내산-백김치",
+   "name": "곰곰 국내산 백김치",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 6.1806,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    2.9649,
+    6.1806,
+    6.1806
+   ],
+   "rankTrend": [
+    135,
+    112,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "9ee5ed25-9f7d-4366-a08a-fb96e1cbfcd9",
+   "slug": "곰곰-포기김치",
+   "name": "곰곰 포기김치",
+   "rank": 45,
+   "previousRank": 48,
+   "score": 6.1477,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.5765,
+    null,
+    6.1477,
+    6.1477
+   ],
+   "rankTrend": [
+    257,
+    null,
+    48,
+    45
+   ]
+  },
+  {
+   "id": "f90f6ac2-dada-4511-982f-0cc4bf1c7bbd",
+   "slug": "운림가-55년전통-국산-전라도-깍두기",
+   "name": "운림가 55년전통 국산 전라도 깍두기",
+   "rank": 46,
+   "previousRank": 36,
+   "score": 5.9806,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    6.3837,
+    6.9383,
+    7.0646,
+    5.9806
+   ],
+   "rankTrend": [
+    48,
+    40,
+    36,
+    46
+   ]
+  },
+  {
+   "id": "bc14117c-3fb6-4817-90f1-0f642fdbeeb0",
+   "slug": "일품김치",
+   "name": "일품김치",
+   "rank": 47,
+   "previousRank": 51,
+   "score": 5.887,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    5.887,
+    5.887,
+    5.887
+   ],
+   "rankTrend": [
+    126,
+    55,
+    51,
+    47
+   ]
+  },
+  {
+   "id": "88923efe-98da-43d3-a3f3-4e008f19934d",
+   "slug": "종가-포기김치",
+   "name": "종가 포기김치",
+   "rank": 48,
+   "previousRank": 95,
+   "score": 5.8387,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2529,
+    3.5891,
+    3.5891,
+    5.8387
+   ],
+   "rankTrend": [
+    83,
+    98,
+    95,
+    48
+   ]
+  },
+  {
+   "id": "66616f3e-2033-4c52-9a2b-270e9f52a25e",
+   "slug": "풀무원-포기김치",
+   "name": "풀무원 포기김치",
+   "rank": 49,
+   "previousRank": 52,
+   "score": 5.7901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2157,
+    5.7901,
+    5.7901
+   ],
+   "rankTrend": [
+    null,
+    107,
+    52,
+    49
+   ]
+  },
+  {
+   "id": "d4037a93-0109-4024-9a13-5102244d710b",
+   "slug": "셰프애찬",
+   "name": "셰프애찬",
+   "rank": 50,
+   "previousRank": 56,
+   "score": 5.75,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8451,
+    11.5,
+    5.75,
+    5.75
+   ],
+   "rankTrend": [
+    20,
+    18,
+    56,
+    50
+   ]
   }
  ],
  "responses": {

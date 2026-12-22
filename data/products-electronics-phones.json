@@ -599,6 +599,876 @@
     35,
     20
    ]
+  },
+  {
+   "id": "15bb6963-cebd-4116-948f-6f83557990d4",
+   "slug": "갤럭시-s23",
+   "name": "갤럭시 S23",
+   "rank": 21,
+   "previousRank": 15,
+   "score": 24.8397,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.7683,
+    35.7831,
+    31.6258,
+    24.8397
+   ],
+   "rankTrend": [
+    13,
+    13,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "c579fa0f-9327-4bc2-abe9-704514e09194",
+   "slug": "아이폰-17-프로-맥스",
+   "name": "아이폰 17 프로 맥스",
+   "rank": 22,
+   "previousRank": 26,
+   "score": 24.7433,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1786,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2989,
+    18.5827,
+    23.3804,
+    24.7433
+   ],
+   "rankTrend": [
+    28,
+    32,
+    26,
+    22
+   ]
+  },
+  {
+   "id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+   "slug": "ipad-11th-generation",
+   "name": "iPad 11세대",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 23.6548,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    20.515,
+    25.622,
+    21.7292,
+    23.6548
+   ],
+   "rankTrend": [
+    33,
+    25,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+   "slug": "샤오미-포코-m8-5g",
+   "name": "샤오미 포코 M8 5G",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 23.1276,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    10.0276,
+    18.061,
+    19.8103,
+    23.1276
+   ],
+   "rankTrend": [
+    60,
+    34,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+   "slug": "삼성-갤럭시탭-s10-fe-플러스",
+   "name": "삼성 갤럭시탭 S10 FE 플러스",
+   "rank": 25,
+   "previousRank": 39,
+   "score": 22.8976,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    17.9036,
+    21.4725,
+    15.2491,
+    22.8976
+   ],
+   "rankTrend": [
+    38,
+    30,
+    39,
+    25
+   ]
+  },
+  {
+   "id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+   "slug": "oppo-find-x9-ultra",
+   "name": "Oppo Find X9 Ultra",
+   "rank": 26,
+   "previousRank": 21,
+   "score": 22.4627,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.2631,
+    26.3997,
+    26.7888,
+    22.4627
+   ],
+   "rankTrend": [
+    23,
+    21,
+    21,
+    26
+   ]
+  },
+  {
+   "id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+   "slug": "samsung-galaxy-folder2",
+   "name": "Samsung Galaxy Folder2",
+   "rank": 27,
+   "previousRank": 37,
+   "score": 22.3576,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.8262,
+    5.0554,
+    16.9531,
+    22.3576
+   ],
+   "rankTrend": [
+    253,
+    118,
+    37,
+    27
+   ]
+  },
+  {
+   "id": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+   "slug": "갤럭시-탭-a11-wi-fi-128gb",
+   "name": "갤럭시 탭 A11+ Wi‑Fi 128GB",
+   "rank": 28,
+   "previousRank": 29,
+   "score": 22.1078,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6117,
+    15.8578,
+    20.6617,
+    22.1078
+   ],
+   "rankTrend": [
+    40,
+    39,
+    29,
+    28
+   ]
+  },
+  {
+   "id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+   "slug": "samsung-galaxy-tab-a9-2",
+   "name": "Samsung Galaxy Tab A9+",
+   "rank": 29,
+   "previousRank": 16,
+   "score": 21.8907,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2553,
+    25.8951,
+    31.3974,
+    21.8907
+   ],
+   "rankTrend": [
+    29,
+    23,
+    16,
+    29
+   ]
+  },
+  {
+   "id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+   "slug": "vivo-x300-ultra-2",
+   "name": "Vivo X300 Ultra",
+   "rank": 30,
+   "previousRank": 23,
+   "score": 21.8427,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    18.1885,
+    24.2083,
+    21.8427
+   ],
+   "rankTrend": [
+    58,
+    33,
+    23,
+    30
+   ]
+  },
+  {
+   "id": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+   "slug": "samsung-galaxy-s26-fe",
+   "name": "Samsung Galaxy S26 FE",
+   "rank": 31,
+   "previousRank": 20,
+   "score": 21.1449,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    22.6715,
+    23.9058,
+    28.3379,
+    21.1449
+   ],
+   "rankTrend": [
+    27,
+    28,
+    20,
+    31
+   ]
+  },
+  {
+   "id": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+   "slug": "갤럭시-a56",
+   "name": "갤럭시 A56",
+   "rank": 32,
+   "previousRank": 22,
+   "score": 20.3022,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    24.9272,
+    31.7649,
+    25.4156,
+    20.3022
+   ],
+   "rankTrend": [
+    21,
+    16,
+    22,
+    32
+   ]
+  },
+  {
+   "id": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+   "slug": "삼성-갤럭시-a16",
+   "name": "삼성 갤럭시 A16",
+   "rank": 33,
+   "previousRank": 47,
+   "score": 20.0446,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    5.5073,
+    9.8956,
+    12.9701,
+    20.0446
+   ],
+   "rankTrend": [
+    104,
+    59,
+    47,
+    33
+   ]
+  },
+  {
+   "id": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+   "slug": "아이패드-에어-m4",
+   "name": "아이패드 에어 M4",
+   "rank": 34,
+   "previousRank": 43,
+   "score": 18.4812,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9492,
+    4.75,
+    13.7312,
+    18.4812
+   ],
+   "rankTrend": [
+    299,
+    126,
+    43,
+    34
+   ]
+  },
+  {
+   "id": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+   "slug": "samsung-notes",
+   "name": "Samsung Notes",
+   "rank": 35,
+   "previousRank": 46,
+   "score": 18.3884,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0268,
+    11.3159,
+    13.3628,
+    18.3884
+   ],
+   "rankTrend": [
+    192,
+    52,
+    46,
+    35
+   ]
+  },
+  {
+   "id": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+   "slug": "갤럭시-s24-fe",
+   "name": "갤럭시 S24 FE",
+   "rank": 36,
+   "previousRank": 49,
+   "score": 18.2925,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.2143,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.6572,
+    13.5404,
+    12.3915,
+    18.2925
+   ],
+   "rankTrend": [
+    22,
+    44,
+    49,
+    36
+   ]
+  },
+  {
+   "id": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+   "slug": "삼성-갤럭시-s25-ultra",
+   "name": "삼성 갤럭시 S25 Ultra",
+   "rank": 37,
+   "previousRank": 27,
+   "score": 16.0566,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.0402,
+    25.6981,
+    22.2627,
+    16.0566
+   ],
+   "rankTrend": [
+    19,
+    24,
+    27,
+    37
+   ]
+  },
+  {
+   "id": "5ad15b4d-fef4-41cb-9628-5053bb61283b",
+   "slug": "레노버-샤오신패드",
+   "name": "레노버 샤오신패드",
+   "rank": 38,
+   "previousRank": 38,
+   "score": 16,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1429,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4412,
+    17.3245,
+    16,
+    16
+   ],
+   "rankTrend": [
+    36,
+    35,
+    38,
+    38
+   ]
+  },
+  {
+   "id": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+   "slug": "갤럭시-탭-fe-시리즈",
+   "name": "갤럭시 탭 FE 시리즈",
+   "rank": 39,
+   "previousRank": 54,
+   "score": 15.8087,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2143,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4414,
+    6.2495,
+    11.3119,
+    15.8087
+   ],
+   "rankTrend": [
+    328,
+    98,
+    54,
+    39
+   ]
+  },
+  {
+   "id": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+   "slug": "삼성-갤럭시-s25-fe",
+   "name": "삼성 갤럭시 S25 FE",
+   "rank": 40,
+   "previousRank": 34,
+   "score": 15.5325,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7313,
+    16.7025,
+    18.1069,
+    15.5325
+   ],
+   "rankTrend": [
+    35,
+    36,
+    34,
+    40
+   ]
+  },
+  {
+   "id": "7a6fddb8-febb-4fef-a05f-91d1b59eb1ab",
+   "slug": "삼성-갤럭시-a-시리즈",
+   "name": "삼성 갤럭시 A 시리즈",
+   "rank": 41,
+   "previousRank": 25,
+   "score": 15.458,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.8265,
+    27,
+    23.458,
+    15.458
+   ],
+   "rankTrend": [
+    26,
+    20,
+    25,
+    41
+   ]
+  },
+  {
+   "id": "d6e86dda-258d-401c-b2a3-a4fdd129db3a",
+   "slug": "레노버-샤오신-패드-프로-13",
+   "name": "레노버 샤오신 패드 프로 13",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 15.4576,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    7.7854,
+    13.7282,
+    15.4576
+   ],
+   "rankTrend": [
+    155,
+    81,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+   "slug": "애플펜슬",
+   "name": "애플펜슬",
+   "rank": 43,
+   "previousRank": 41,
+   "score": 14.3785,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.5021,
+    8.5178,
+    14.3785,
+    14.3785
+   ],
+   "rankTrend": [
+    263,
+    71,
+    41,
+    43
+   ]
+  },
+  {
+   "id": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+   "slug": "lg-와인폰",
+   "name": "LG 와인폰",
+   "rank": 44,
+   "previousRank": 31,
+   "score": 14.25,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0765,
+    19,
+    19,
+    14.25
+   ],
+   "rankTrend": [
+    34,
+    31,
+    31,
+    44
+   ]
+  },
+  {
+   "id": "60f5a16b-42fa-47b7-8109-09f312e11706",
+   "slug": "samsung-galaxy-a25",
+   "name": "Samsung Galaxy A25",
+   "rank": 45,
+   "previousRank": 40,
+   "score": 14.0468,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2644,
+    12.7045,
+    14.5158,
+    14.0468
+   ],
+   "rankTrend": [
+    55,
+    46,
+    40,
+    45
+   ]
+  },
+  {
+   "id": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+   "slug": "pixel-11-pro-xl",
+   "name": "Pixel 11 Pro XL",
+   "rank": 46,
+   "previousRank": 42,
+   "score": 13.7451,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.806,
+    11.8985,
+    14.1866,
+    13.7451
+   ],
+   "rankTrend": [
+    48,
+    48,
+    42,
+    46
+   ]
+  },
+  {
+   "id": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+   "slug": "샤오미-포코-x7-프로",
+   "name": "샤오미 포코 X7 프로",
+   "rank": 47,
+   "previousRank": 52,
+   "score": 13.4473,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4471,
+    11.4931,
+    11.4931,
+    13.4473
+   ],
+   "rankTrend": [
+    54,
+    49,
+    52,
+    47
+   ]
+  },
+  {
+   "id": "5cf4ac37-d793-4b65-be93-72547789a89c",
+   "slug": "갤럭시-a07",
+   "name": "갤럭시 A07",
+   "rank": 48,
+   "previousRank": 100,
+   "score": 13.2329,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0901,
+    6.7688,
+    6.7688,
+    13.2329
+   ],
+   "rankTrend": [
+    183,
+    93,
+    100,
+    48
+   ]
+  },
+  {
+   "id": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+   "slug": "레노버-아이디어탭-11",
+   "name": "레노버 아이디어탭 11",
+   "rank": 49,
+   "previousRank": 59,
+   "score": 13.2217,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    4.1307,
+    7.5488,
+    10.5137,
+    13.2217
+   ],
+   "rankTrend": [
+    142,
+    84,
+    59,
+    49
+   ]
+  },
+  {
+   "id": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+   "slug": "iphone-17-pro",
+   "name": "iPhone 17 Pro",
+   "rank": 50,
+   "previousRank": 96,
+   "score": 13.1581,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9994,
+    10.9672,
+    6.9672,
+    13.1581
+   ],
+   "rankTrend": [
+    42,
+    54,
+    96,
+    50
+   ]
   }
  ],
  "responses": {

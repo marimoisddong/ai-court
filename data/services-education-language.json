@@ -599,6 +599,876 @@
     17,
     20
    ]
+  },
+  {
+   "id": "23c5fbd7-dbc1-4ca3-86be-61c3377b0eee",
+   "slug": "알리앙스-프랑세즈",
+   "name": "알리앙스 프랑세즈",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 26.0222,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.1875,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    25.5929,
+    25.199,
+    23.9252,
+    26.0222
+   ],
+   "rankTrend": [
+    16,
+    17,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "c64557c2-c6b5-42da-8d96-4ee1116019d6",
+   "slug": "민병철유폰",
+   "name": "민병철유폰",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 25.7247,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9776,
+    12.5969,
+    23.4752,
+    25.7247
+   ],
+   "rankTrend": [
+    31,
+    41,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "4738e2e7-bcb4-4b71-a0d4-52ff29ed0c34",
+   "slug": "랭귀지큐브",
+   "name": "랭귀지큐브",
+   "rank": 23,
+   "previousRank": 11,
+   "score": 23.4707,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    55.6313,
+    46.3389,
+    42.0043,
+    23.4707
+   ],
+   "rankTrend": [
+    8,
+    10,
+    11,
+    23
+   ]
+  },
+  {
+   "id": "fe58d4d6-2bca-47c4-8b62-53acf67f7ce6",
+   "slug": "한일어학원",
+   "name": "한일어학원",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 22.7234,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3201,
+    22.1431,
+    20.7154,
+    22.7234
+   ],
+   "rankTrend": [
+    20,
+    21,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "4acdf124-5df4-4894-83d3-f4267ea02bbe",
+   "slug": "아이토키",
+   "name": "아이토키",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 20.6315,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    31.4261,
+    31.5378,
+    25.5839,
+    20.6315
+   ],
+   "rankTrend": [
+    13,
+    13,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "97dcdbb4-85bc-48e0-99b5-590560bb067a",
+   "slug": "해커스",
+   "name": "해커스",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 20.0489,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.1875,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7655,
+    14.9082,
+    19.6279,
+    20.0489
+   ],
+   "rankTrend": [
+    32,
+    30,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "5b71dca4-1104-4d6d-bf6b-0873a7e9aaa5",
+   "slug": "ebsi",
+   "name": "EBSi",
+   "rank": 27,
+   "previousRank": 18,
+   "score": 19.7872,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    26.7088,
+    29.401,
+    26.651,
+    19.7872
+   ],
+   "rankTrend": [
+    15,
+    14,
+    18,
+    27
+   ]
+  },
+  {
+   "id": "b22554a6-e3bd-4805-bfab-6a107ec029df",
+   "slug": "쎄비앙-프랑스어학원",
+   "name": "쎄비앙 프랑스어학원",
+   "rank": 28,
+   "previousRank": 28,
+   "score": 17.2776,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.5942,
+    19.5494,
+    17.852,
+    17.2776
+   ],
+   "rankTrend": [
+    22,
+    26,
+    28,
+    28
+   ]
+  },
+  {
+   "id": "383e6795-7e3d-412f-b73c-8e73e3d08b50",
+   "slug": "포도스피킹-온라인-회화-플랫폼",
+   "name": "포도스피킹 (온라인 회화 플랫폼)",
+   "rank": 29,
+   "previousRank": null,
+   "score": 16.0062,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    16.0062
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    29
+   ]
+  },
+  {
+   "id": "fc0ea81c-8543-4973-907b-fe5ceb2291dc",
+   "slug": "신중성어학원",
+   "name": "신중성어학원",
+   "rank": 30,
+   "previousRank": 51,
+   "score": 15.9188,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    9.5832,
+    11.6126,
+    9.3244,
+    15.9188
+   ],
+   "rankTrend": [
+    50,
+    44,
+    51,
+    30
+   ]
+  },
+  {
+   "id": "490b2ba9-15e9-4b58-ac45-9f920c8b0e8a",
+   "slug": "한국외국어대학교-외대",
+   "name": "한국외국어대학교 (외대)",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 14.9242,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1482,
+    7.3562,
+    12.4601,
+    14.9242
+   ],
+   "rankTrend": [
+    81,
+    63,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "847a3260-7357-427d-bcf3-8e0db61608be",
+   "slug": "시원스쿨-프랑스어",
+   "name": "시원스쿨 프랑스어",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 14.7317,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.9309,
+    11.9556,
+    15.9521,
+    14.7317
+   ],
+   "rankTrend": [
+    37,
+    43,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "bb58901a-7dcf-4848-b120-f055e7f10385",
+   "slug": "lingoda",
+   "name": "Lingoda",
+   "rank": 33,
+   "previousRank": 30,
+   "score": 13.9903,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9805,
+    21.602,
+    16.0493,
+    13.9903
+   ],
+   "rankTrend": [
+    19,
+    23,
+    30,
+    33
+   ]
+  },
+  {
+   "id": "b477634a-93d2-49eb-8e69-5e3c2753b775",
+   "slug": "이지어학원",
+   "name": "이지어학원",
+   "rank": 34,
+   "previousRank": 29,
+   "score": 13.8519,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.8232,
+    20.0145,
+    16.1217,
+    13.8519
+   ],
+   "rankTrend": [
+    25,
+    24,
+    29,
+    34
+   ]
+  },
+  {
+   "id": "79c325fd-231f-468a-a3a7-9627e1b4ba7d",
+   "slug": "주한-프랑스문화원-어학센터",
+   "name": "주한 프랑스문화원 어학센터",
+   "rank": 35,
+   "previousRank": 48,
+   "score": 13.8158,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.7388,
+    14.3885,
+    9.5846,
+    13.8158
+   ],
+   "rankTrend": [
+    33,
+    33,
+    48,
+    35
+   ]
+  },
+  {
+   "id": "954c66a3-411b-45ed-98c4-ffbaf6d92a3d",
+   "slug": "해커스인강",
+   "name": "해커스인강",
+   "rank": 36,
+   "previousRank": 34,
+   "score": 13.8138,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    17.8281,
+    17.1203,
+    12.3711,
+    13.8138
+   ],
+   "rankTrend": [
+    24,
+    27,
+    34,
+    36
+   ]
+  },
+  {
+   "id": "8ca29b12-41e0-4a48-ad04-f4ef70c7f625",
+   "slug": "skyeng",
+   "name": "Skyeng",
+   "rank": 37,
+   "previousRank": 47,
+   "score": 13.6504,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.7149,
+    9.9995,
+    13.6504
+   ],
+   "rankTrend": [
+    89,
+    59,
+    47,
+    37
+   ]
+  },
+  {
+   "id": "21c5a422-ac15-4b43-b590-6be6208ae5ac",
+   "slug": "ybm-인강-2",
+   "name": "YBM (인강)",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 13.4117,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.7184,
+    6.2823,
+    11.6615,
+    13.4117
+   ],
+   "rankTrend": [
+    208,
+    73,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "a107e06e-e554-443c-84d3-d9e552051d68",
+   "slug": "다락원",
+   "name": "다락원",
+   "rank": 39,
+   "previousRank": 50,
+   "score": 11.5757,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.0534,
+    9.4078,
+    11.5757
+   ],
+   "rankTrend": [
+    null,
+    65,
+    50,
+    39
+   ]
+  },
+  {
+   "id": "a03a62da-0c8a-4d5a-a10b-c85104910e83",
+   "slug": "미라솔-스페인어학원",
+   "name": "미라솔 스페인어학원",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 11.5314,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.3036,
+    12.0027,
+    10.9549,
+    11.5314
+   ],
+   "rankTrend": [
+    28,
+    42,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "877454c6-f05a-453d-80dc-f180615ac6c2",
+   "slug": "카나우-일본어-학원",
+   "name": "카나우 일본어 학원",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 11.4838,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    0.9485,
+    5.2338,
+    11.4838,
+    11.4838
+   ],
+   "rankTrend": [
+    279,
+    84,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "910ffc51-3fef-44db-8947-31dc3812ea2f",
+   "slug": "엔구",
+   "name": "엔구",
+   "rank": 42,
+   "previousRank": 55,
+   "score": 11.3137,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.3844,
+    5.1502,
+    8.7393,
+    11.3137
+   ],
+   "rankTrend": [
+    118,
+    85,
+    55,
+    42
+   ]
+  },
+  {
+   "id": "e33bf9ca-cae9-4ce1-8d7e-0c2ac7d351d7",
+   "slug": "시원스쿨-일본어",
+   "name": "시원스쿨 일본어",
+   "rank": 43,
+   "previousRank": 42,
+   "score": 10.781,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.8089,
+    8.2842,
+    10.781,
+    10.781
+   ],
+   "rankTrend": [
+    160,
+    51,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "d657fff5-6d46-4986-8444-ed7634db70f4",
+   "slug": "투멘토잉글리쉬",
+   "name": "투멘토잉글리쉬",
+   "rank": 44,
+   "previousRank": 46,
+   "score": 10.0533,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.277,
+    3.5891,
+    10.0533,
+    10.0533
+   ],
+   "rankTrend": [
+    122,
+    123,
+    46,
+    44
+   ]
+  },
+  {
+   "id": "4bf226ed-5ee5-4531-8d56-33400a096cab",
+   "slug": "뉴잉글리쉬",
+   "name": "뉴잉글리쉬",
+   "rank": 45,
+   "previousRank": 32,
+   "score": 9.7916,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7561,
+    13.1338,
+    12.5875,
+    9.7916
+   ],
+   "rankTrend": [
+    55,
+    37,
+    32,
+    45
+   ]
+  },
+  {
+   "id": "a5ec6617-ec0a-4596-8c56-2e7badcf969a",
+   "slug": "주한독일문화원",
+   "name": "주한독일문화원",
+   "rank": 46,
+   "previousRank": 73,
+   "score": 9.7446,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.2188,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.1252,
+    5.5604,
+    6.7798,
+    9.7446
+   ],
+   "rankTrend": [
+    65,
+    81,
+    73,
+    46
+   ]
+  },
+  {
+   "id": "ecf66ef7-8910-4c49-bd6e-94dcae36855e",
+   "slug": "스카이벨-화상영어",
+   "name": "스카이벨 화상영어",
+   "rank": 47,
+   "previousRank": 80,
+   "score": 9.6395,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.2337,
+    6.0504,
+    9.6395
+   ],
+   "rankTrend": [
+    null,
+    132,
+    80,
+    47
+   ]
+  },
+  {
+   "id": "d0ff5f69-1932-455d-809e-9d9994fe1063",
+   "slug": "jk일본어학원",
+   "name": "jk일본어학원",
+   "rank": 48,
+   "previousRank": 86,
+   "score": 9.6014,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.4575,
+    5.3702,
+    5.3702,
+    9.6014
+   ],
+   "rankTrend": [
+    74,
+    83,
+    86,
+    48
+   ]
+  },
+  {
+   "id": "df630f5c-7d52-4fbe-919f-58693ffa8cdc",
+   "slug": "비바-스페인어학원",
+   "name": "비바 스페인어학원",
+   "rank": 49,
+   "previousRank": 75,
+   "score": 9.5746,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6969,
+    12.7178,
+    6.3589,
+    9.5746
+   ],
+   "rankTrend": [
+    44,
+    39,
+    75,
+    49
+   ]
+  },
+  {
+   "id": "9ca6e0ef-d787-48d5-a6e3-881ca3f0e686",
+   "slug": "파고다-인강",
+   "name": "파고다 (인강)",
+   "rank": 50,
+   "previousRank": 54,
+   "score": 8.8362,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7093,
+    8.8362,
+    8.8362,
+    8.8362
+   ],
+   "rankTrend": [
+    86,
+    49,
+    54,
+    50
+   ]
   }
  ],
  "responses": {

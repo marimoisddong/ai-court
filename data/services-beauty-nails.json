@@ -599,6 +599,876 @@
     24,
     20
    ]
+  },
+  {
+   "id": "c2ab24df-405d-43c6-b11d-3c1fbb23f23d",
+   "slug": "인스타그램",
+   "name": "인스타그램",
+   "rank": 21,
+   "previousRank": 15,
+   "score": 18.4671,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.2188,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5287,
+    18.7221,
+    25.7139,
+    18.4671
+   ],
+   "rankTrend": [
+    17,
+    21,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "9209d012-45f3-494f-879c-f22839be3d4f",
+   "slug": "네이버-지도",
+   "name": "네이버 지도",
+   "rank": 22,
+   "previousRank": 12,
+   "score": 18.3602,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.5462,
+    19.3399,
+    26.7612,
+    18.3602
+   ],
+   "rankTrend": [
+    20,
+    19,
+    12,
+    22
+   ]
+  },
+  {
+   "id": "9a177091-b83f-4b13-b949-8f6d0fa14431",
+   "slug": "터미널-온뷰티네일",
+   "name": "터미널 온뷰티네일",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 17.6085,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1853,
+    14.6038,
+    18.0437,
+    17.6085
+   ],
+   "rankTrend": [
+    29,
+    26,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "a5cc07b7-1807-4bb3-8a7c-a13ad0f01c73",
+   "slug": "힙노지",
+   "name": "힙노지",
+   "rank": 24,
+   "previousRank": 21,
+   "score": 16.9071,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7629,
+    19.9927,
+    21.4672,
+    16.9071
+   ],
+   "rankTrend": [
+    16,
+    17,
+    21,
+    24
+   ]
+  },
+  {
+   "id": "da22966c-aa9f-44d2-a96e-281256000251",
+   "slug": "ounail",
+   "name": "OUNail",
+   "rank": 25,
+   "previousRank": 19,
+   "score": 16,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6229,
+    13.2965,
+    21.5232,
+    16
+   ],
+   "rankTrend": [
+    19,
+    30,
+    19,
+    25
+   ]
+  },
+  {
+   "id": "a17983fd-b281-4c82-99bb-8dfca51fb034",
+   "slug": "위치네일스",
+   "name": "위치네일스",
+   "rank": 26,
+   "previousRank": 30,
+   "score": 14.5298,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2294,
+    9.3185,
+    12.6371,
+    14.5298
+   ],
+   "rankTrend": [
+    90,
+    48,
+    30,
+    26
+   ]
+  },
+  {
+   "id": "4d7e01a3-62bb-4dea-8638-85e3c13f3cd6",
+   "slug": "다루아",
+   "name": "다루아",
+   "rank": 27,
+   "previousRank": 40,
+   "score": 14.4702,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.2742,
+    15.4163,
+    9.6663,
+    14.4702
+   ],
+   "rankTrend": [
+    18,
+    24,
+    40,
+    27
+   ]
+  },
+  {
+   "id": "0b237a30-292a-4b03-8d6e-9cf9fd1ed240",
+   "slug": "퍼폼네일",
+   "name": "퍼폼네일",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 14.3047,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1929,
+    15.3399,
+    14.3047,
+    14.3047
+   ],
+   "rankTrend": [
+    27,
+    25,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "bbc3c4e1-9f74-4ef5-bbb7-2bad826d0579",
+   "slug": "컨셉트네일",
+   "name": "컨셉트네일",
+   "rank": 29,
+   "previousRank": 39,
+   "score": 13.7222,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.312,
+    9.9343,
+    9.6871,
+    13.7222
+   ],
+   "rankTrend": [
+    54,
+    40,
+    39,
+    29
+   ]
+  },
+  {
+   "id": "801d6996-7b43-43fe-922a-69199fa33e80",
+   "slug": "내성발톱전문-뷰티앤아카데미",
+   "name": "내성발톱전문 뷰티앤아카데미",
+   "rank": 30,
+   "previousRank": 29,
+   "score": 13.6242,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0292,
+    12.4038,
+    13.6242,
+    13.6242
+   ],
+   "rankTrend": [
+    32,
+    35,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "56b41b85-93be-403e-810e-ff7b2a821391",
+   "slug": "가디스네일",
+   "name": "가디스네일",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 12.955,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15,
+    14.3544,
+    16.955,
+    12.955
+   ],
+   "rankTrend": [
+    24,
+    27,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "8271a56e-d81a-4f88-8fd3-c10ce2eac62b",
+   "slug": "데싱디바",
+   "name": "데싱디바",
+   "rank": 32,
+   "previousRank": 35,
+   "score": 12.3653,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9913,
+    12.6375,
+    10.2635,
+    12.3653
+   ],
+   "rankTrend": [
+    58,
+    34,
+    35,
+    32
+   ]
+  },
+  {
+   "id": "d5fb6598-2806-460f-920c-a8554aa48a3c",
+   "slug": "김영주-네일",
+   "name": "김영주 네일",
+   "rank": 33,
+   "previousRank": 31,
+   "score": 12.1922,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.7881,
+    12.8629,
+    12.443,
+    12.1922
+   ],
+   "rankTrend": [
+    34,
+    31,
+    31,
+    33
+   ]
+  },
+  {
+   "id": "aa9dc1ea-98e0-457d-9bab-d5c16fdec751",
+   "slug": "블랜딩네일",
+   "name": "블랜딩네일",
+   "rank": 34,
+   "previousRank": 51,
+   "score": 11.7179,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.6504,
+    2.5066,
+    7.8252,
+    11.7179
+   ],
+   "rankTrend": [
+    288,
+    215,
+    51,
+    34
+   ]
+  },
+  {
+   "id": "270ace0b-7866-474b-96d9-0dec6bc37742",
+   "slug": "도비네일",
+   "name": "도비네일",
+   "rank": 35,
+   "previousRank": 73,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    5.75,
+    11.5
+   ],
+   "rankTrend": [
+    86,
+    82,
+    73,
+    35
+   ]
+  },
+  {
+   "id": "5751eaad-7fec-4cf9-88a4-543a81a46d85",
+   "slug": "오뜨네일",
+   "name": "오뜨네일",
+   "rank": 36,
+   "previousRank": 43,
+   "score": 11.3636,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.9122,
+    4.8512,
+    9.3167,
+    11.3636
+   ],
+   "rankTrend": [
+    271,
+    99,
+    43,
+    36
+   ]
+  },
+  {
+   "id": "c4f02f9e-b77d-49f3-acf7-afd0d3629f98",
+   "slug": "네일블룸",
+   "name": "네일블룸",
+   "rank": 37,
+   "previousRank": 28,
+   "score": 11.3114,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0281,
+    15.648,
+    13.8082,
+    11.3114
+   ],
+   "rankTrend": [
+    30,
+    23,
+    28,
+    37
+   ]
+  },
+  {
+   "id": "8feef1ea-08df-4dbe-b34b-2a2035d3d2f8",
+   "slug": "푸스케어",
+   "name": "푸스케어",
+   "rank": 38,
+   "previousRank": 37,
+   "score": 11.0229,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0862,
+    12.7524,
+    10.0444,
+    11.0229
+   ],
+   "rankTrend": [
+    23,
+    32,
+    37,
+    38
+   ]
+  },
+  {
+   "id": "bf3fed3f-8536-4ba9-9f47-306549903e88",
+   "slug": "ohora",
+   "name": "Ohora",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 10.5553,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.1342,
+    12.7523,
+    10.5553,
+    10.5553
+   ],
+   "rankTrend": [
+    57,
+    33,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "c56cf13f-3f15-4967-9865-de9430358972",
+   "slug": "네일메이커-네일샵-브랜드",
+   "name": "네일메이커 (네일샵 브랜드)",
+   "rank": 40,
+   "previousRank": 45,
+   "score": 10.4531,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.5891,
+    9.2048,
+    9.2048,
+    10.4531
+   ],
+   "rankTrend": [
+    48,
+    51,
+    45,
+    40
+   ]
+  },
+  {
+   "id": "ceeab94c-4979-4ff2-8bb0-5964877d6259",
+   "slug": "풋스올-footsall",
+   "name": "풋스올 (FootsAll)",
+   "rank": 41,
+   "previousRank": 49,
+   "score": 10.2644,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4532,
+    8.5783,
+    8.0196,
+    10.2644
+   ],
+   "rankTrend": [
+    41,
+    56,
+    49,
+    41
+   ]
+  },
+  {
+   "id": "5c47c744-bab1-4be9-8d97-5fc6a730ed49",
+   "slug": "이븐베러",
+   "name": "이븐베러",
+   "rank": 42,
+   "previousRank": 80,
+   "score": 10.1304,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    2.25,
+    5.3804,
+    10.1304
+   ],
+   "rankTrend": [
+    255,
+    228,
+    80,
+    42
+   ]
+  },
+  {
+   "id": "4b31727f-799f-4aac-87cb-30873a3686c3",
+   "slug": "네일포시즌",
+   "name": "네일포시즌",
+   "rank": 43,
+   "previousRank": 48,
+   "score": 9.69,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    12.2982,
+    8.6821,
+    8.6821,
+    9.69
+   ],
+   "rankTrend": [
+    31,
+    54,
+    48,
+    43
+   ]
+  },
+  {
+   "id": "b687db79-de45-40f6-9585-e03c964c49bf",
+   "slug": "트렌드-n",
+   "name": "트렌드 N",
+   "rank": 44,
+   "previousRank": 89,
+   "score": 9.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    null,
+    null,
+    89,
+    44
+   ]
+  },
+  {
+   "id": "780a8c92-e388-41e1-a760-fd8a7ce34088",
+   "slug": "큐릭스-마곡점",
+   "name": "큐릭스 마곡점",
+   "rank": 45,
+   "previousRank": 77,
+   "score": 9.3391,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    5.75,
+    9.3391
+   ],
+   "rankTrend": [
+    89,
+    86,
+    77,
+    45
+   ]
+  },
+  {
+   "id": "f9f81826-d9d9-487f-9538-ba3e1fdeee1e",
+   "slug": "지니네일",
+   "name": "지니네일",
+   "rank": 46,
+   "previousRank": 63,
+   "score": 9.2872,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5053,
+    6.6159,
+    6.6159,
+    9.2872
+   ],
+   "rankTrend": [
+    76,
+    69,
+    63,
+    46
+   ]
+  },
+  {
+   "id": "b65a9f33-15ba-4f91-92bb-61f6b756f018",
+   "slug": "네일포유-경기-동탄",
+   "name": "네일포유 (경기 동탄)",
+   "rank": 47,
+   "previousRank": 56,
+   "score": 9.069,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    5.1708,
+    7.5458,
+    9.069
+   ],
+   "rankTrend": [
+    257,
+    94,
+    56,
+    47
+   ]
+  },
+  {
+   "id": "5b3623ce-70c2-4b05-b7b5-22ba25b493cd",
+   "slug": "홍대-네일-헤이오브제",
+   "name": "홍대 네일 헤이오브제",
+   "rank": 48,
+   "previousRank": 62,
+   "score": 8.9374,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.7294,
+    6.6874,
+    6.6874,
+    8.9374
+   ],
+   "rankTrend": [
+    283,
+    68,
+    62,
+    48
+   ]
+  },
+  {
+   "id": "de3ddd7e-7a5b-43e2-8eea-b742fa1956b0",
+   "slug": "다뮤아네일",
+   "name": "다뮤아네일",
+   "rank": 49,
+   "previousRank": 47,
+   "score": 8.9178,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.7587,
+    6.0428,
+    8.9178,
+    8.9178
+   ],
+   "rankTrend": [
+    221,
+    75,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "7a80a97c-a4ec-4592-a7d4-80820bb18177",
+   "slug": "젤라또팩토리",
+   "name": "젤라또팩토리",
+   "rank": 50,
+   "previousRank": 32,
+   "score": 8.8948,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6324,
+    12.1105,
+    12.1105,
+    8.8948
+   ],
+   "rankTrend": [
+    39,
+    36,
+    32,
+    50
+   ]
   }
  ],
  "responses": {

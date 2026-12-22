@@ -599,6 +599,876 @@
     11,
     20
    ]
+  },
+  {
+   "id": "443f005a-a1b4-4370-972d-d8f59a8cecc3",
+   "slug": "베지밀",
+   "name": "베지밀",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 31.54,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4799,
+    19.3841,
+    27.8693,
+    31.54
+   ],
+   "rankTrend": [
+    23,
+    32,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "7d13664a-c237-492d-b377-6615d813f7b2",
+   "slug": "남양유업",
+   "name": "남양유업",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 29.9137,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.1875,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.6122,
+    22.1833,
+    24.8937,
+    29.9137
+   ],
+   "rankTrend": [
+    28,
+    25,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "e97f6ca6-06e6-4d43-9e59-befce48f2322",
+   "slug": "오늘좋은",
+   "name": "오늘좋은",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 29.261,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0035,
+    18.4156,
+    21.1356,
+    29.261
+   ],
+   "rankTrend": [
+    55,
+    36,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "91cf9235-dc0b-4f7f-8d45-7ca4365089be",
+   "slug": "anchor-dairy-brand",
+   "name": "Anchor",
+   "rank": 24,
+   "previousRank": 19,
+   "score": 26.6298,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    22.8629,
+    23.8596,
+    27.9947,
+    26.6298
+   ],
+   "rankTrend": [
+    25,
+    23,
+    19,
+    24
+   ]
+  },
+  {
+   "id": "eaeb6cd9-4f10-434a-ab6e-5d5e0bff520c",
+   "slug": "라꽁비에뜨",
+   "name": "라꽁비에뜨",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 24.9474,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    29.4986,
+    28.6512,
+    25.7981,
+    24.9474
+   ],
+   "rankTrend": [
+    16,
+    18,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "df1e6cb8-3972-49b0-8854-5c1d238fa261",
+   "slug": "매일-바이오-그릭요거트-무가당-플레인",
+   "name": "매일 바이오 그릭요거트 무가당 플레인",
+   "rank": 26,
+   "previousRank": 27,
+   "score": 24.7903,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.177,
+    21.2689,
+    21.7697,
+    24.7903
+   ],
+   "rankTrend": [
+    17,
+    27,
+    27,
+    26
+   ]
+  },
+  {
+   "id": "4ff4b846-df18-4a8c-b06b-b39516b32a75",
+   "slug": "빙그레",
+   "name": "빙그레",
+   "rank": 27,
+   "previousRank": 35,
+   "score": 24.7402,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.5398,
+    15.7742,
+    18.6899,
+    24.7402
+   ],
+   "rankTrend": [
+    32,
+    39,
+    35,
+    27
+   ]
+  },
+  {
+   "id": "15c88e8e-7d3d-47ae-9f27-a81f25b8cec2",
+   "slug": "매일우유",
+   "name": "매일우유",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 23.3024,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.7251,
+    25.4952,
+    23.5136,
+    23.3024
+   ],
+   "rankTrend": [
+    34,
+    20,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "204a10e9-3e39-456c-aead-a7b7541484e0",
+   "slug": "silk-plant-based-milk-brand",
+   "name": "Silk",
+   "rank": 29,
+   "previousRank": 31,
+   "score": 21.1923,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.8902,
+    20.14,
+    19.9269,
+    21.1923
+   ],
+   "rankTrend": [
+    21,
+    28,
+    31,
+    29
+   ]
+  },
+  {
+   "id": "d49e3bdc-d7ea-4e39-9d1b-44c144237957",
+   "slug": "베지밀-무첨가-국산콩-두유",
+   "name": "베지밀 무첨가 국산콩 두유",
+   "rank": 30,
+   "previousRank": 29,
+   "score": 21.1549,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6265,
+    18.4405,
+    20.6361,
+    21.1549
+   ],
+   "rankTrend": [
+    39,
+    35,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "7b440807-e12d-48f7-8821-4d2d99257090",
+   "slug": "président-dairy-brand",
+   "name": "Président",
+   "rank": 31,
+   "previousRank": 44,
+   "score": 19.5352,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.7946,
+    19.4581,
+    13.7456,
+    19.5352
+   ],
+   "rankTrend": [
+    33,
+    31,
+    44,
+    31
+   ]
+  },
+  {
+   "id": "5c4f8f5b-ff58-4722-82f1-bb5d1ac5cd68",
+   "slug": "동원f-b-덴마크-소화가-잘되는-우유-락토프리",
+   "name": "동원F&B 덴마크 소화가 잘되는 우유 락토프리",
+   "rank": 32,
+   "previousRank": 36,
+   "score": 18.9495,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    11.795,
+    10.7716,
+    17.4181,
+    18.9495
+   ],
+   "rankTrend": [
+    58,
+    60,
+    36,
+    32
+   ]
+  },
+  {
+   "id": "b34875d0-c2d3-4bac-805f-5e0ced2dbb4d",
+   "slug": "서울우유-더-진한-플레인-요거트",
+   "name": "서울우유 더 진한 플레인 요거트",
+   "rank": 33,
+   "previousRank": 23,
+   "score": 18.8301,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.0533,
+    27.3761,
+    24.9225,
+    18.8301
+   ],
+   "rankTrend": [
+    27,
+    19,
+    23,
+    33
+   ]
+  },
+  {
+   "id": "9a278de6-6694-470f-ae51-792d24b67ec4",
+   "slug": "이마트",
+   "name": "이마트",
+   "rank": 34,
+   "previousRank": 76,
+   "score": 18.1427,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.9607,
+    7.8927,
+    7.8927,
+    18.1427
+   ],
+   "rankTrend": [
+    79,
+    83,
+    76,
+    34
+   ]
+  },
+  {
+   "id": "18dc4abe-c6b2-4d47-af24-de3fc7f6b5dd",
+   "slug": "롯데마트",
+   "name": "롯데마트",
+   "rank": 35,
+   "previousRank": 49,
+   "score": 17.3851,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7474,
+    8.7503,
+    11.5158,
+    17.3851
+   ],
+   "rankTrend": [
+    81,
+    70,
+    49,
+    35
+   ]
+  },
+  {
+   "id": "ee446baf-5308-424b-af24-71f52fc6657a",
+   "slug": "danone-2",
+   "name": "Danone",
+   "rank": 36,
+   "previousRank": 41,
+   "score": 16.8399,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.8454,
+    13.6581,
+    14.5133,
+    16.8399
+   ],
+   "rankTrend": [
+    46,
+    43,
+    41,
+    36
+   ]
+  },
+  {
+   "id": "e0a7094a-d4b7-4d4d-a085-b9ed3fd447e0",
+   "slug": "룩트-꾸덕한-그릭요거트-아이슬란딕-요거트-띠크",
+   "name": "룩트 꾸덕한 그릭요거트 아이슬란딕 요거트 띠크",
+   "rank": 37,
+   "previousRank": 34,
+   "score": 16.8038,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    32.0388,
+    30.2039,
+    18.7305,
+    16.8038
+   ],
+   "rankTrend": [
+    15,
+    17,
+    34,
+    37
+   ]
+  },
+  {
+   "id": "ec6057b7-c6b5-4b67-91d9-19e0d4a09fbd",
+   "slug": "kerrygold-2",
+   "name": "Kerrygold",
+   "rank": 38,
+   "previousRank": 30,
+   "score": 16.6044,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.5271,
+    20.0081,
+    20.1596,
+    16.6044
+   ],
+   "rankTrend": [
+    22,
+    29,
+    30,
+    38
+   ]
+  },
+  {
+   "id": "23721359-a385-47db-a18d-c6b75d943d5d",
+   "slug": "오트사이드",
+   "name": "오트사이드",
+   "rank": 39,
+   "previousRank": 33,
+   "score": 16.3795,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.8555,
+    18.687,
+    18.7339,
+    16.3795
+   ],
+   "rankTrend": [
+    52,
+    33,
+    33,
+    39
+   ]
+  },
+  {
+   "id": "abf05133-bfc8-4eae-82d2-d2cdf9fa6a94",
+   "slug": "연세두유-무가당-국산약콩",
+   "name": "연세두유 무가당 국산약콩",
+   "rank": 40,
+   "previousRank": 51,
+   "score": 15.9721,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.385,
+    9.9026,
+    11.4839,
+    15.9721
+   ],
+   "rankTrend": [
+    174,
+    63,
+    51,
+    40
+   ]
+  },
+  {
+   "id": "8ad36850-f2ea-467f-a18f-1df487615b51",
+   "slug": "상하목장-유기농-우유-락토프리",
+   "name": "상하목장 유기농 우유 락토프리",
+   "rank": 41,
+   "previousRank": 58,
+   "score": 15.8207,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    7.9529,
+    8.8578,
+    9.5291,
+    15.8207
+   ],
+   "rankTrend": [
+    90,
+    68,
+    58,
+    41
+   ]
+  },
+  {
+   "id": "d24a3551-fd87-4a64-ab7e-07ffbd04450b",
+   "slug": "덴마크-하이-요구르트",
+   "name": "덴마크 하이 요구르트",
+   "rank": 42,
+   "previousRank": 55,
+   "score": 14.5726,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.7149,
+    10.6799,
+    14.5726
+   ],
+   "rankTrend": [
+    140,
+    87,
+    55,
+    42
+   ]
+  },
+  {
+   "id": "dd441a65-0b36-4b76-afb3-918800d6cfb7",
+   "slug": "얼티브-cj제일제당-brand",
+   "name": "얼티브 (CJ제일제당 brand)",
+   "rank": 43,
+   "previousRank": 39,
+   "score": 14.2566,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.6625,
+    13.5689,
+    15.5628,
+    14.2566
+   ],
+   "rankTrend": [
+    48,
+    44,
+    39,
+    43
+   ]
+  },
+  {
+   "id": "f40da3b8-614f-4770-a1c6-b3d040b8d42e",
+   "slug": "후디스-그릭요거트-플레인",
+   "name": "후디스 그릭요거트 플레인",
+   "rank": 44,
+   "previousRank": 107,
+   "score": 14.244,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3393,
+    7.1946,
+    6.1201,
+    14.244
+   ],
+   "rankTrend": [
+    76,
+    91,
+    107,
+    44
+   ]
+  },
+  {
+   "id": "7b7f1d97-92cd-4c6d-bf1b-ac9ca560e770",
+   "slug": "마르켄-버터",
+   "name": "마르켄 버터",
+   "rank": 45,
+   "previousRank": 32,
+   "score": 13.8382,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    13.7495,
+    19.5882,
+    13.8382
+   ],
+   "rankTrend": [
+    124,
+    42,
+    32,
+    45
+   ]
+  },
+  {
+   "id": "795be439-3f08-40a3-8640-f1381757faec",
+   "slug": "blue-diamond",
+   "name": "Blue Diamond",
+   "rank": 46,
+   "previousRank": 43,
+   "score": 13.7907,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1672,
+    11.702,
+    13.7907,
+    13.7907
+   ],
+   "rankTrend": [
+    38,
+    55,
+    43,
+    46
+   ]
+  },
+  {
+   "id": "7b7c88ac-438b-4d99-b7c5-36d7f0bad55c",
+   "slug": "피코크",
+   "name": "피코크",
+   "rank": 47,
+   "previousRank": 59,
+   "score": 13.7517,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.1144,
+    4.4374,
+    9.5205,
+    13.7517
+   ],
+   "rankTrend": [
+    128,
+    141,
+    59,
+    47
+   ]
+  },
+  {
+   "id": "e5c8d4be-43a9-40bc-8014-ef78af40a376",
+   "slug": "건국유업-착한목장-소화가-잘되는-우유-락토프리",
+   "name": "건국유업 착한목장 소화가 잘되는 우유 락토프리",
+   "rank": 48,
+   "previousRank": 45,
+   "score": 13.7333,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1394,
+    13.2981,
+    13.2981,
+    13.7333
+   ],
+   "rankTrend": [
+    78,
+    46,
+    45,
+    48
+   ]
+  },
+  {
+   "id": "7fbe829c-4385-4f00-afa2-bdf07b2eb874",
+   "slug": "연세우유-소화가-잘-되는-멸균우유",
+   "name": "연세우유 소화가 잘 되는 멸균우유",
+   "rank": 49,
+   "previousRank": 48,
+   "score": 13.6635,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.6761,
+    17.9905,
+    11.7093,
+    13.6635
+   ],
+   "rankTrend": [
+    36,
+    38,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "b0f1b6d8-72b2-4225-ad7d-089f9092126f",
+   "slug": "연세우유",
+   "name": "연세우유",
+   "rank": 50,
+   "previousRank": 37,
+   "score": 12.9518,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    27.8203,
+    18.6041,
+    15.9994,
+    12.9518
+   ],
+   "rankTrend": [
+    19,
+    34,
+    37,
+    50
+   ]
   }
  ],
  "responses": {

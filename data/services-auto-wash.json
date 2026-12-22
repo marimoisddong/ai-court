@@ -1,0 +1,1593 @@
+{
+ "key": "services-auto-wash",
+ "name": "세차 및 디테일링",
+ "group": "자동차 서비스",
+ "root": "서비스",
+ "question": "시설 좋은 셀프세차장 추천해 줘",
+ "questionSlug": "auto-wash-best-hand-wash-2",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "b2e3c44d-7095-4393-8710-9648e56aa7fa",
+   "slug": "갓차",
+   "name": "갓차",
+   "rank": 1,
+   "previousRank": 2,
+   "score": 43.6385,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    30.7986,
+    33.8164,
+    38.2154,
+    43.6385
+   ],
+   "rankTrend": [
+    4,
+    4,
+    2,
+    1
+   ]
+  },
+  {
+   "id": "b26d938c-64e4-49f7-bf81-319de8277b70",
+   "slug": "세차의-요정",
+   "name": "세차의 요정",
+   "rank": 2,
+   "previousRank": 3,
+   "score": 43.0891,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.1563,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    42.4073,
+    41.0711,
+    38.104,
+    43.0891
+   ],
+   "rankTrend": [
+    2,
+    1,
+    3,
+    2
+   ]
+  },
+  {
+   "id": "204ee294-a810-4262-8441-93d0f3c65722",
+   "slug": "미소",
+   "name": "미소",
+   "rank": 3,
+   "previousRank": 4,
+   "score": 38.4823,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.1563,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.902,
+    30.3638,
+    35.4192,
+    38.4823
+   ],
+   "rankTrend": [
+    9,
+    5,
+    4,
+    3
+   ]
+  },
+  {
+   "id": "bc5f95d7-6010-4d25-9353-f79cc9efd0ce",
+   "slug": "숨고",
+   "name": "숨고",
+   "rank": 4,
+   "previousRank": 1,
+   "score": 37.7249,
+   "mentionRate": 0.0781,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.1875,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    53.2142,
+    39.3438,
+    49.4241,
+    37.7249
+   ],
+   "rankTrend": [
+    1,
+    2,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "1ac29dbe-f6ee-4090-a141-a433c9a2fe1b",
+   "slug": "카앤피플",
+   "name": "카앤피플",
+   "rank": 5,
+   "previousRank": 6,
+   "score": 31.2366,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.5704,
+    19.7839,
+    28.6302,
+    31.2366
+   ],
+   "rankTrend": [
+    5,
+    9,
+    6,
+    5
+   ]
+  },
+  {
+   "id": "c9d34aee-e3cf-4e56-9df9-b325e3de26ba",
+   "slug": "미소-방문손세차",
+   "name": "미소 방문손세차",
+   "rank": 6,
+   "previousRank": 8,
+   "score": 27.6096,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.6324,
+    17.2208,
+    24.2891,
+    27.6096
+   ],
+   "rankTrend": [
+    10,
+    12,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "1717c40c-f182-4c99-9b79-bac2d637dd40",
+   "slug": "instawash",
+   "name": "INSTAWASH",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 27.4362,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.1563,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3789,
+    16.6721,
+    25.1094,
+    27.4362
+   ],
+   "rankTrend": [
+    11,
+    14,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "d584449d-e339-4ca2-a809-f5bb75115ced",
+   "slug": "킹카워시",
+   "name": "킹카워시",
+   "rank": 8,
+   "previousRank": 9,
+   "score": 26.7114,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.131,
+    22.2992,
+    21.8566,
+    26.7114
+   ],
+   "rankTrend": [
+    8,
+    7,
+    9,
+    8
+   ]
+  },
+  {
+   "id": "5aabe648-0cf3-4c17-8a92-b4abdbe0904e",
+   "slug": "xpel-2",
+   "name": "XPEL",
+   "rank": 9,
+   "previousRank": 5,
+   "score": 23.6148,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.9014,
+    36.8921,
+    34.7898,
+    23.6148
+   ],
+   "rankTrend": [
+    3,
+    3,
+    5,
+    9
+   ]
+  },
+  {
+   "id": "eb345a62-9c20-4cc6-b24d-bb2dccc0eedc",
+   "slug": "디테일링월드",
+   "name": "디테일링월드",
+   "rank": 10,
+   "previousRank": 11,
+   "score": 19.5991,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.121,
+    10.4968,
+    16.3665,
+    19.5991
+   ],
+   "rankTrend": [
+    52,
+    31,
+    11,
+    10
+   ]
+  },
+  {
+   "id": "de6bcf22-beda-4017-be89-5ac0c8ebea6f",
+   "slug": "테라워시",
+   "name": "테라워시",
+   "rank": 11,
+   "previousRank": 10,
+   "score": 19.2459,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.8035,
+    17.0703,
+    19.2459,
+    19.2459
+   ],
+   "rankTrend": [
+    12,
+    13,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "2b15d0d2-cc57-4441-bdef-d1d31c9a5974",
+   "slug": "스타일워시-디테일링샵",
+   "name": "스타일워시 디테일링샵",
+   "rank": 12,
+   "previousRank": 22,
+   "score": 15.5003,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    5.3236,
+    9.3197,
+    12.5354,
+    15.5003
+   ],
+   "rankTrend": [
+    106,
+    42,
+    22,
+    12
+   ]
+  },
+  {
+   "id": "f8be6f06-694d-401f-a604-438e00cfc342",
+   "slug": "제이워시",
+   "name": "제이워시",
+   "rank": 13,
+   "previousRank": 17,
+   "score": 15.2676,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9641,
+    14.1686,
+    14.1686,
+    15.2676
+   ],
+   "rankTrend": [
+    30,
+    17,
+    17,
+    13
+   ]
+  },
+  {
+   "id": "6b7ea9e5-06bd-4a98-aecc-e9a6775decf4",
+   "slug": "제이디테일",
+   "name": "제이디테일",
+   "rank": 14,
+   "previousRank": 13,
+   "score": 14.2967,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.5876,
+    15.4178,
+    15.2875,
+    14.2967
+   ],
+   "rankTrend": [
+    13,
+    15,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "194e3526-f3d4-4c68-8bf6-df1279f8df95",
+   "slug": "스팀맨",
+   "name": "스팀맨",
+   "rank": 15,
+   "previousRank": 28,
+   "score": 14.149,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9945,
+    11.0745,
+    11.0745,
+    14.149
+   ],
+   "rankTrend": [
+    28,
+    26,
+    28,
+    15
+   ]
+  },
+  {
+   "id": "d9c3943a-aaf1-4bca-9f60-c7bd9706bbb0",
+   "slug": "모터가드",
+   "name": "모터가드",
+   "rank": 16,
+   "previousRank": 44,
+   "score": 13.8956,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.8553,
+    9.1456,
+    9.1456,
+    13.8956
+   ],
+   "rankTrend": [
+    93,
+    43,
+    44,
+    16
+   ]
+  },
+  {
+   "id": "ed9da208-399a-4c9d-a062-a142499e51fd",
+   "slug": "에코스디테일",
+   "name": "에코스디테일",
+   "rank": 17,
+   "previousRank": 16,
+   "score": 13.602,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0053,
+    14.8324,
+    14.288,
+    13.602
+   ],
+   "rankTrend": [
+    21,
+    16,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "180b1b19-7e20-47e1-8785-fbbf1b42e69a",
+   "slug": "abc스팀세차",
+   "name": "ABC스팀세차",
+   "rank": 18,
+   "previousRank": 14,
+   "score": 13.5161,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.2993,
+    19.5942,
+    14.8081,
+    13.5161
+   ],
+   "rankTrend": [
+    7,
+    10,
+    14,
+    18
+   ]
+  },
+  {
+   "id": "d069b150-6f94-4c61-b699-d13aa9de27e7",
+   "slug": "카홀릭",
+   "name": "카홀릭",
+   "rank": 19,
+   "previousRank": 40,
+   "score": 13.151,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    9.5,
+    9.5,
+    13.151
+   ],
+   "rankTrend": [
+    139,
+    39,
+    40,
+    19
+   ]
+  },
+  {
+   "id": "76372a6d-ea77-4aa5-95f9-80c44842f3ba",
+   "slug": "워시존-개러지-상암수색점",
+   "name": "워시존 개러지 상암수색점",
+   "rank": 20,
+   "previousRank": 38,
+   "score": 13.0271,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    9.6427,
+    13.0271
+   ],
+   "rankTrend": [
+    null,
+    105,
+    38,
+    20
+   ]
+  },
+  {
+   "id": "f3bf7c36-94c8-4a69-aeef-6323010a1502",
+   "slug": "v-kool",
+   "name": "V-KOOL",
+   "rank": 21,
+   "previousRank": 33,
+   "score": 12.8564,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.7337,
+    10.5021,
+    10.5021,
+    12.8564
+   ],
+   "rankTrend": [
+    130,
+    30,
+    33,
+    21
+   ]
+  },
+  {
+   "id": "58c07817-4912-430e-b775-8a4916ca5828",
+   "slug": "퀀텀팩토리-서초점",
+   "name": "퀀텀팩토리 서초점",
+   "rank": 22,
+   "previousRank": 29,
+   "score": 12.5643,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    8.3688,
+    8.5608,
+    11.0576,
+    12.5643
+   ],
+   "rankTrend": [
+    47,
+    56,
+    29,
+    22
+   ]
+  },
+  {
+   "id": "e3d81125-3319-4c17-b257-fe8da2781635",
+   "slug": "에이스카",
+   "name": "에이스카",
+   "rank": 23,
+   "previousRank": 12,
+   "score": 12.4649,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.1178,
+    13.6448,
+    15.4299,
+    12.4649
+   ],
+   "rankTrend": [
+    27,
+    19,
+    12,
+    23
+   ]
+  },
+  {
+   "id": "5c439e77-8224-4cad-a6a3-7dbfedd0a513",
+   "slug": "광택보이",
+   "name": "광택보이",
+   "rank": 24,
+   "previousRank": 23,
+   "score": 12.1696,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    5.7853,
+    12.1696,
+    12.1696,
+    12.1696
+   ],
+   "rankTrend": [
+    94,
+    21,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "cf1d4744-cec7-41ac-bca8-6e44d82426a8",
+   "slug": "디테일링워시첨단점",
+   "name": "디테일링워시첨단점",
+   "rank": 25,
+   "previousRank": 27,
+   "score": 12.0899,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.2813,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9357,
+    8.6651,
+    11.1498,
+    12.0899
+   ],
+   "rankTrend": [
+    71,
+    53,
+    27,
+    25
+   ]
+  },
+  {
+   "id": "d0c1a91a-5c6b-4fba-9830-6bca3a6942a7",
+   "slug": "유워시-광명점",
+   "name": "유워시 광명점",
+   "rank": 26,
+   "previousRank": 51,
+   "score": 11.9014,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.5542,
+    3.8927,
+    8.3123,
+    11.9014
+   ],
+   "rankTrend": [
+    191,
+    177,
+    51,
+    26
+   ]
+  },
+  {
+   "id": "783283b8-7ef9-4646-92f9-a96eeae1188a",
+   "slug": "레이노",
+   "name": "레이노",
+   "rank": 27,
+   "previousRank": 31,
+   "score": 11.7233,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3541,
+    13.7208,
+    10.6933,
+    11.7233
+   ],
+   "rankTrend": [
+    60,
+    18,
+    31,
+    27
+   ]
+  },
+  {
+   "id": "4b6b123c-589a-4d24-ad18-6f08220edbe6",
+   "slug": "워시존",
+   "name": "워시존",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 11.5778,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0172,
+    11.5778,
+    11.5778,
+    11.5778
+   ],
+   "rankTrend": [
+    16,
+    24,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "63ecf06c-346d-4612-8984-42070991ae3c",
+   "slug": "킹콩샤워-송내직영점",
+   "name": "킹콩샤워 송내직영점",
+   "rank": 29,
+   "previousRank": 26,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    5.75,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    110,
+    103,
+    26,
+    29
+   ]
+  },
+  {
+   "id": "7c04e073-1fbb-4f58-b45e-a3b1cbc6fd37",
+   "slug": "jb모터스",
+   "name": "JB모터스",
+   "rank": 30,
+   "previousRank": 56,
+   "score": 11.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0088,
+    2.25,
+    8,
+    11.5
+   ],
+   "rankTrend": [
+    160,
+    331,
+    56,
+    30
+   ]
+  },
+  {
+   "id": "28385832-e0d5-483b-8276-d7e956774118",
+   "slug": "carpro-2",
+   "name": "CarPro",
+   "rank": 31,
+   "previousRank": 72,
+   "score": 11.458,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2649,
+    8.0325,
+    7.0745,
+    11.458
+   ],
+   "rankTrend": [
+    149,
+    60,
+    72,
+    31
+   ]
+  },
+  {
+   "id": "f178911c-f715-4998-a7b2-4b035f017374",
+   "slug": "랩케빈-더램-디오-ppf",
+   "name": "랩케빈 더램 디오 PPF",
+   "rank": 32,
+   "previousRank": 34,
+   "score": 11.2172,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9921,
+    9.8765,
+    10.2376,
+    11.2172
+   ],
+   "rankTrend": [
+    68,
+    35,
+    34,
+    32
+   ]
+  },
+  {
+   "id": "9441fe2d-680c-4a64-8b4f-d6ba240ea2dc",
+   "slug": "내차에반하다-고성점",
+   "name": "내차에반하다 고성점",
+   "rank": 33,
+   "previousRank": 70,
+   "score": 11.071,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.5891,
+    7.1783,
+    11.071
+   ],
+   "rankTrend": [
+    null,
+    195,
+    70,
+    33
+   ]
+  },
+  {
+   "id": "5b304b0b-acce-4251-bb68-44a1d771e050",
+   "slug": "랩지티",
+   "name": "랩지티",
+   "rank": 34,
+   "previousRank": 19,
+   "score": 10.9306,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6951,
+    8.9765,
+    13.7265,
+    10.9306
+   ],
+   "rankTrend": [
+    95,
+    47,
+    19,
+    34
+   ]
+  },
+  {
+   "id": "7f0de4b1-1cfc-4d77-86ba-ff88274fe4e2",
+   "slug": "네이버-카페",
+   "name": "네이버 카페",
+   "rank": 35,
+   "previousRank": 46,
+   "score": 10.715,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.121,
+    8.8512,
+    8.8512,
+    10.715
+   ],
+   "rankTrend": [
+    51,
+    49,
+    46,
+    35
+   ]
+  },
+  {
+   "id": "c6ecbeef-3365-4e6a-ba12-fb6493a6ada4",
+   "slug": "지바트",
+   "name": "지바트",
+   "rank": 36,
+   "previousRank": 21,
+   "score": 10.708,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8072,
+    8.6458,
+    12.857,
+    10.708
+   ],
+   "rankTrend": [
+    23,
+    54,
+    21,
+    36
+   ]
+  },
+  {
+   "id": "2d5acb50-7ec9-43b8-9d50-79f8786c4ea9",
+   "slug": "cw-디테일링",
+   "name": "CW 디테일링",
+   "rank": 37,
+   "previousRank": 73,
+   "score": 10.5891,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.4044,
+    2.25,
+    7,
+    10.5891
+   ],
+   "rankTrend": [
+    397,
+    327,
+    73,
+    37
+   ]
+  },
+  {
+   "id": "1e0f05e2-e00a-4f7c-a6e9-fa46a78856c1",
+   "slug": "카바차",
+   "name": "카바차",
+   "rank": 38,
+   "previousRank": 49,
+   "score": 10.2198,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8431,
+    5.7825,
+    8.4904,
+    10.2198
+   ],
+   "rankTrend": [
+    171,
+    98,
+    49,
+    38
+   ]
+  },
+  {
+   "id": "c6729479-c6de-4adb-9bce-884c6aeb46db",
+   "slug": "모터스킨",
+   "name": "모터스킨",
+   "rank": 39,
+   "previousRank": 35,
+   "score": 10.149,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.3941,
+    7.0745,
+    10.149,
+    10.149
+   ],
+   "rankTrend": [
+    105,
+    79,
+    35,
+    39
+   ]
+  },
+  {
+   "id": "edfffe2e-ea4f-4645-9367-97659c167d97",
+   "slug": "플레이앤드-울산점",
+   "name": "플레이앤드 울산점",
+   "rank": 40,
+   "previousRank": 20,
+   "score": 10.0977,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7561,
+    12.0384,
+    12.8935,
+    10.0977
+   ],
+   "rankTrend": [
+    42,
+    22,
+    20,
+    40
+   ]
+  },
+  {
+   "id": "f41b7797-ac01-44ca-8844-7c76e183e301",
+   "slug": "광택에미치다",
+   "name": "광택에미치다",
+   "rank": 41,
+   "previousRank": 47,
+   "score": 9.9421,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7527,
+    8.3599,
+    8.6178,
+    9.9421
+   ],
+   "rankTrend": [
+    32,
+    58,
+    47,
+    41
+   ]
+  },
+  {
+   "id": "21d5f92a-a6fc-4ea5-bb41-55d7d25bae3e",
+   "slug": "디테일리스트-송도점",
+   "name": "디테일리스트 송도점",
+   "rank": 42,
+   "previousRank": 55,
+   "score": 9.7264,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.7075,
+    8.0107,
+    8.0107,
+    9.7264
+   ],
+   "rankTrend": [
+    56,
+    63,
+    55,
+    42
+   ]
+  },
+  {
+   "id": "b5d4b4b8-b4f7-4631-8bf4-882adabfa4d1",
+   "slug": "카뉴-광택",
+   "name": "카뉴 광택",
+   "rank": 43,
+   "previousRank": 37,
+   "score": 9.6625,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9641,
+    10.5176,
+    9.6625,
+    9.6625
+   ],
+   "rankTrend": [
+    29,
+    29,
+    37,
+    43
+   ]
+  },
+  {
+   "id": "d0569f6d-9380-4086-a6bc-ac79b87fed97",
+   "slug": "abc스팀세차장-연지본점",
+   "name": "ABC스팀세차장 연지본점",
+   "rank": 44,
+   "previousRank": 186,
+   "score": 9.1344,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0426,
+    6.6181,
+    3.3844,
+    9.1344
+   ],
+   "rankTrend": [
+    90,
+    84,
+    186,
+    44
+   ]
+  },
+  {
+   "id": "18f86a3d-e476-492b-97ee-16a295c88694",
+   "slug": "태인-디테일링-동작구",
+   "name": "태인 디테일링 (동작구)",
+   "rank": 45,
+   "previousRank": 24,
+   "score": 8.9765,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6178,
+    8.7257,
+    11.9414,
+    8.9765
+   ],
+   "rankTrend": [
+    98,
+    52,
+    24,
+    45
+   ]
+  },
+  {
+   "id": "87eec066-a746-4359-83a9-32b2b68ccef5",
+   "slug": "셀세모-목원대점",
+   "name": "셀세모 목원대점",
+   "rank": 46,
+   "previousRank": 98,
+   "score": 8.852,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.6713,
+    5.6362,
+    8.852
+   ],
+   "rankTrend": [
+    null,
+    270,
+    98,
+    46
+   ]
+  },
+  {
+   "id": "1e9aabd7-f672-413a-b113-91d4841cf8a8",
+   "slug": "워시존-송파하남점",
+   "name": "워시존 송파하남점",
+   "rank": 47,
+   "previousRank": 90,
+   "score": 8.6828,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.0923,
+    4.4641,
+    5.887,
+    8.6828
+   ],
+   "rankTrend": [
+    447,
+    143,
+    90,
+    47
+   ]
+  },
+  {
+   "id": "4007da78-d772-4146-aa4b-eeb5f215952e",
+   "slug": "모스트디테일링",
+   "name": "모스트디테일링",
+   "rank": 48,
+   "previousRank": 43,
+   "score": 8.6828,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0929,
+    6.4314,
+    9.2272,
+    8.6828
+   ],
+   "rankTrend": [
+    88,
+    86,
+    43,
+    48
+   ]
+  },
+  {
+   "id": "794f0489-37f5-4543-8ad9-d90461c33d4e",
+   "slug": "오토쉴드",
+   "name": "오토쉴드",
+   "rank": 49,
+   "previousRank": 42,
+   "score": 8.6766,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7331,
+    8.755,
+    9.3963,
+    8.6766
+   ],
+   "rankTrend": [
+    24,
+    51,
+    42,
+    49
+   ]
+  },
+  {
+   "id": "d10c6d77-dad1-4aa8-be04-d347e0035fd5",
+   "slug": "팔로우틴팅",
+   "name": "팔로우틴팅",
+   "rank": 50,
+   "previousRank": 50,
+   "score": 8.401,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.75,
+    8.401,
+    8.401
+   ],
+   "rankTrend": [
+    null,
+    136,
+    50,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "지역을 알려주시면 더 정확히 고를 수 있어요. 지금 검색된 자료는 지역별 블로그 추천글이라 참고용으로 보시고, 방문 전에 영업시간과 시설을 확인하시는 게 좋습니다.\n\n**지역별 추천 (검색 결과 기준)**\n\n- **서울 광진구**: 와이퍼 구의점은 24시간 연중무휴로 운영해서 시간 제약이 적고, 메트로셀프세차장은 주차 공간이 넉넉한 편이라고 소개되어 있습니다. 두 곳 모두 셀프세차를 제공합니다.\n- **대전 유성구**: 셀세모 목원대점은 세차 후 옆 카페에서 쉴 수 있고, 세차 시설이 깔끔하게 관리된다는 평이 있습니다. 워시존원신흥점은 넓은 베이와 드라잉 존 덕분에 주민들이 많이 찾는다고 합니다.\n- **경기 하남시**: 워시존 송파하남점은 넓은 베이와 최신식 설비를 갖추고 있고, 고압 세차, 폼건, 하부 세차 같은 옵션도 있습니다. 드라잉 존도 넓은 편이라고 합니다.\n- **경기 오산시**: 올댓워시 오산점은 최신 장비와 효율적인 동선, 청결한 관리로 평가가 좋은 편입니다.\n- **전북 익산시**: 스파이더카워시 익산점은 약 1,000평 규모에 세차 베이가 8개라고 소개되어 있어 대기가 적은 편을 원하시면 참고할 만합니다. 서해고속 실내셀프세차장은 24시간 운영하고 앱으로 사전 예약이 가능합니다.\n- **충남 서산(태안권)**: 대진워시 서산대산점은 노브러쉬 자동세차기와 온수 세차 기능이 있어 겨울철에 유리하다고 합니다.\n- **경북 포항시**: 노터치 자동셀프세차장은 24시간 이용이 가능하고 스크래치 걱정이 적은 방식이라고 소개됩니다.\n\n**고르실 때 참고할 점**\n\n- 베이 수, 드라잉 공간, 24시간 운영, 실내 여부, 진공청소기 유무를 보시면 시설 차이를 비교하기 쉽습니다.\n- 주말은 대기가 길어지는 곳이 많아서 평일 저녁이나 이른 시간을 추천하는 자료가 많습니다.\n\n사시는 지역(시·구 단위)과 원하시는 조건(실내 여부, 24시간, 무인 자동세차 여부 등)을 알려주시면 그 지역 위주로 다시 정리해 드릴게요.",
+  "gemini": "최근 국내 셀프세차장들은 단순히 물을 뿌리고 닦는 공간을 넘어, 날씨의 구애를 받지 않는 **실내형 게러지**, **디테일링 숍 수준의 프리미엄 장비**, 그리고 **카페나 휴게 공간이 결합된 복합 문화 공간** 형태로 진화하고 있습니다. \n\n시설 좋기로 유명한 대표적인 브랜드와 세차장 유형을 정리해 드립니다. 거주하시는 지역 주변에 지점이 있는지 확인해 보세요!\n\n---\n\n### 1. 프리미엄 실내형 / 1인 개러지 세차장\n날씨(한파, 폭염, 비, 눈)와 미세먼지 걱정 없이 쾌적하게 세차를 즐길 수 있어 가장 선호도가 높은 형태입니다.\n\n* **테라워시 (TERAWASH)**\n  * **특징:** 최신 프리미엄 실내 셀프세차장의 대표격으로 꼽히는 곳입니다. 쾌적한 냉난방 시스템은 물론, 실내 세차 시 가장 골칫거리인 **습기를 빠르게 조절·제거**할 수 있는 대형 폴딩도어와 환기 시스템을 갖추고 있습니다. \n  * 차량 도장에 무리가 가지 않는 저압수 시스템, 전용 선반, 밝고 세련된 조명 등 디테일링 마니아들을 위한 맞춤형 시설이 돋보입니다.\n* **워시존 게러지 (WASH ZONE GARAGE)**\n  * **특징:** 프리미엄 셀프세차 브랜드인 '워시존'에서 운영하는 실내 개러지 형태입니다. 완전한 독립된 공간 혹은 실내 베이를 예약제나 시간제로 이용할 수 있어, 타인의 시선이나 눈치를 보지 않고 개인 세차 용품을 사용해 느긋하게 디테일링을 할 수 있습니다.\n\n### 2. 대형 복합 문화형 셀프세차장 (스튜디오·카페형)\n세차뿐만 아니라 동행인도 함께 즐겁고 편안하게 시간을 보낼 수 있도록 편의시설을 극대화한 곳들입니다.\n\n* **킹콩샤워 (KINGKONG SHOWER)**\n  * **특징:** 전국 여러 지점을 두고 있는 유명 프리미엄 셀프세차 브랜드입니다. 영국의 유명 디테일링 브랜드 등과 협업하거나 퀄리티 높은 케미컬을 갖추고 있으며, 넓은 드라잉 존과 편리한 1원화된 카드 시스템으로 인기가 높습니다.\n* **H카워시 / 기타 대형 스튜디오형 세차장**\n  * **특징:** 서울 및 수도권 등에 위치한 대형 세차장들 중에는 세차 베이와 드라잉 존이 클럽이나 스튜디오처럼 화려한 조명과 음악으로 꾸며진 곳이 많습니다. 내부에 전문 카페, 바비큐장, 용품점이 함께 입점해 있어 세차 모임(세차벙) 장소로도 자주 쓰입니다.\n\n### 3. 셀프세차와 '노터치 자동세차'를 함께 즐길 수 있는 곳\n직접 세차하기 귀찮거나 몸이 피곤할 때는 스크래치 없는 **노터치 자동세차**를 이용하고, 주말에는 직접 손세차를 할 수 있게 하이브리드로 운영되는 곳들도 인기가 많습니다.\n\n* **오토스테이 (AUTOSTAY) / 컴인워시 (COME IN WASH)**\n  * **특징:** 노터치 자동세차 브랜드로 유명하지만, 대형 지점의 경우 넓고 쾌적한 셀프 드라잉 존과 실내 세차 시설을 함께 완비한 곳들이 많습니다. 시설 전체가 신축이라 장비가 매우 깨끗하고 수압, 에어건 성능이 강력한 것이 장점입니다.\n\n---\n\n💡 **Tip (좋은 셀프세차장 고르는 ",
+  "chatgpt": "어느 지역에서 찾으세요? **시·구나 동네**를 알려주시면 시설 좋은 셀프세차장을 찾아 추천해 드릴게요. 세차베이 수, 실내 여부, 하부세차, 매트세척기 같은 선호 시설도 있으면 함께 알려주세요.",
+  "google_aio": "지역이 지정되지 않아 전국 기준으로는 [강조 표시 시작] 실내 베이·넓은 드라잉존·온수 지원·휴게공간을 갖춘 곳 [강조 표시 끝] 을 고르는 것이 가장 만족도가 높습니다.\n\n참고용으로 검색 결과에서 시설이 언급된 사례는 다음과 같으나, 오래된 후기나 지역 편차가 크므로 방문 전 운영 여부를 꼭 확인해야 합니다.\n\n## 참고 사례\n\n- 스타셀프카워시 (경기도 안성시 미양면 서운로 695): 카페형 휴게공간과 용품 구비가 언급된 사례입니다.\n\n- 스마트워시 24시 셀프세차장 (안성): 넓은 드라잉존과 24시간 운영이 특징으로 소개된 곳입니다.\n\n- 엔터카워시 (아산 탕정·불당 인근): 실내 베이 구성을 다룬 후기가 있는 곳입니다.\n\n## 이용 전 체크포인트\n\n- 비용 감각: 셀프세차 기본 이용료는 보통 회당 약 5,000~20,000원 선(용품·시간 추가 별도)으로 잡히는 경우가 많습니다.\n\n- 동절기 확인: 겨울철에는 온수 압력, 동파로 인한 베이 축소 , 실내/반실내 드라잉존 여부가 체감 만족도를 좌우합니다.\n\n- 규정 확인: 개인 폼랜스·버킷 반입 가능 여부, 작업 시간제한, 동호회·야간 혼잡도를 미리 확인하세요.",
+  "naver_aitab": "어느 지역에서 찾으시나요? 지역을 알려주시면 시설 좋은 셀프세차장으로 좁혀서 추천해 드릴게요.\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "시설이 좋고 쾌적한 실내 셀프세차장을 찾으신다면, 냉난방 시설이 갖춰져 있고 독립된 공간을 제공하는 곳을 고려해 보시는 것이 좋습니다.\n\n### 시설 및 특징 비교[1] [2]\n\n| 세차장 이름 | 위치 | 주요 시설 특징 | 이용 방식 |\n|---|---|---|---|\n| 올댓워시 천안백석점 | 천안 | 실내 게러지, 냉난방 시설 완비, 프라이빗 공간 | 앱/키오스크 예약 |\n| 워시보이게러지 | 인천 검단 | 독립형 실내 베이, 냉난방기, 개별 완비 시설 | RF 카드 전용 |\n| 테라워시 개러지 부천본점 | 부천 | 24시간 운영, 높은 천장, 따뜻한 실내 및 물 | 시간 예약제 |\n| 유워시 광명점 | 광명 소하동 | 개별 게러지 베이, 온수, 습식코팅 기능 | RF 세차카드 전용 |\n| 워시존개러지 상암수색점 | 고양시 | 실내 개러지형, 여름 에어컨/겨울 히터, 24시간 | 앱 예약 |\n\n### 추천 시 고려 사항\n\n*   쾌적한 환경을 원한다면 냉난방 시설이 갖춰진 실내 게러지형 세차장을 추천합니다.[1] [2]\n*   프라이빗한 공간에서 여유롭게 세차하고 싶다면 독립된 베이나 게러지 구조를 갖춘 곳이 적합합니다.[1] [2]\n*   세차 외에 추가적인 관리를 원한다면, 드라잉존이나 매트 세척기 등 부대시설이 잘 갖춰진 곳을 확인해 보세요.[5] [8]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 8
+   },
+   {
+    "domain": "carcare.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "miso.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "carsize.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "igotcha.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "miso.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "soonwidot.co.kr",
+    "type": "blog",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "youtube.com",
+    "type": "video",
+    "count": 4
+   },
+   {
+    "domain": "carcarescenter.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "xn--vj4b21h1qavx62m.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "112nara.tistory.com",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "igotcha.co.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "clien.net",
+    "type": "community",
+    "count": 2
+   },
+   {
+    "domain": "en.wikipedia.org",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "carsize.co.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "miso.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "soomgo.com",
+    "type": "blog",
+    "count": 1
+   }
+  ]
+ }
+}

@@ -599,6 +599,876 @@
     33,
     20
    ]
+  },
+  {
+   "id": "a196fa04-5043-4dfd-82c2-698e2692d262",
+   "slug": "nylabone",
+   "name": "Nylabone",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 18.7002,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.1397,
+    17.2619,
+    18.7002,
+    18.7002
+   ],
+   "rankTrend": [
+    18,
+    18,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "17d036ea-45f8-4797-a5d1-5399465864bf",
+   "slug": "펫모닝-우주선-노즈워크-푸드토이",
+   "name": "펫모닝 우주선 노즈워크 푸드토이",
+   "rank": 22,
+   "previousRank": 32,
+   "score": 18.5441,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6757,
+    7.1708,
+    14.4465,
+    18.5441
+   ],
+   "rankTrend": [
+    103,
+    76,
+    32,
+    22
+   ]
+  },
+  {
+   "id": "4bda4c2d-8b1f-44cd-9acd-5842496ba902",
+   "slug": "딩동펫-파닥피쉬",
+   "name": "딩동펫 파닥피쉬",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 18.0623,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.6631,
+    16.9459,
+    17.0221,
+    18.0623
+   ],
+   "rankTrend": [
+    17,
+    19,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "a1d4a7b4-3ca3-44a8-be0e-932ca7f4f21a",
+   "slug": "펫모닝-도그토이-미니로프",
+   "name": "펫모닝 도그토이 미니로프",
+   "rank": 24,
+   "previousRank": 41,
+   "score": 16.8019,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0053,
+    12.7157,
+    13.151,
+    16.8019
+   ],
+   "rankTrend": [
+    37,
+    34,
+    41,
+    24
+   ]
+  },
+  {
+   "id": "561ec09e-88ca-4021-9dca-93126e1185b6",
+   "slug": "kong-시그니처-듀얼매듭-로프",
+   "name": "KONG 시그니처 듀얼매듭 로프",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 16.7434,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    13.3451,
+    17.7467,
+    17.7467,
+    16.7434
+   ],
+   "rankTrend": [
+    30,
+    17,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "09e9f954-0623-4db5-b96d-3eaefd3c52ea",
+   "slug": "바램펫-피트니스-pro",
+   "name": "바램펫 피트니스 (Pro)",
+   "rank": 26,
+   "previousRank": 66,
+   "score": 16.4196,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4,
+    8,
+    16.4196
+   ],
+   "rankTrend": [
+    null,
+    151,
+    66,
+    26
+   ]
+  },
+  {
+   "id": "0a2f2f7d-13b3-409d-bde2-7e257103ddbe",
+   "slug": "펫긱-오토매틱-롤링-트릿볼",
+   "name": "펫긱 오토매틱 롤링 트릿볼",
+   "rank": 27,
+   "previousRank": 19,
+   "score": 16.3237,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.3553,
+    14.6121,
+    19.0316,
+    16.3237
+   ],
+   "rankTrend": [
+    34,
+    26,
+    19,
+    27
+   ]
+  },
+  {
+   "id": "fcda15fc-0a41-46cb-813f-2d234b1416b8",
+   "slug": "무무-투명-노즈워크-장난감",
+   "name": "무무 투명 노즈워크 장난감",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 16.2968,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5804,
+    12.6177,
+    16.5967,
+    16.2968
+   ],
+   "rankTrend": [
+    61,
+    35,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "7cc3c184-6d77-48d0-86b7-ae60b0032b27",
+   "slug": "바잇미-점핑부기-노즈워크-플레이볼",
+   "name": "바잇미 점핑부기 노즈워크 플레이볼",
+   "rank": 29,
+   "previousRank": 16,
+   "score": 15.9196,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    26.527,
+    25.2587,
+    21.6696,
+    15.9196
+   ],
+   "rankTrend": [
+    9,
+    11,
+    16,
+    29
+   ]
+  },
+  {
+   "id": "d33416fd-c0da-4d2c-ada0-4cd07d029e48",
+   "slug": "버디부-스니피볼",
+   "name": "버디부 스니피볼",
+   "rank": 30,
+   "previousRank": 14,
+   "score": 15.3581,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8682,
+    20.6554,
+    22.2248,
+    15.3581
+   ],
+   "rankTrend": [
+    22,
+    16,
+    14,
+    30
+   ]
+  },
+  {
+   "id": "f1bb8520-36df-4957-9306-4e248d6f8580",
+   "slug": "스마트코지-펫cctv",
+   "name": "스마트코지 펫CCTV",
+   "rank": 31,
+   "previousRank": 30,
+   "score": 14.5607,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.8366,
+    12.84,
+    15.6775,
+    14.5607
+   ],
+   "rankTrend": [
+    39,
+    33,
+    30,
+    31
+   ]
+  },
+  {
+   "id": "ac0d6d3a-157f-412e-a533-e89ce2a827ad",
+   "slug": "펫모닝-로봇버그-무당벌레-pmc-300",
+   "name": "펫모닝 로봇버그 무당벌레 PMC-300",
+   "rank": 32,
+   "previousRank": 21,
+   "score": 14.2321,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8042,
+    13.2318,
+    18.1249,
+    14.2321
+   ],
+   "rankTrend": [
+    58,
+    31,
+    21,
+    32
+   ]
+  },
+  {
+   "id": "893ba3be-51a1-4d54-810b-129d0338aec4",
+   "slug": "cheerble-wicked-ball-air-2",
+   "name": "Cheerble Wicked Ball AIR",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 13.7252,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.4206,
+    11.0539,
+    15.8578,
+    13.7252
+   ],
+   "rankTrend": [
+    14,
+    41,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "71aae188-242c-4c07-a9bf-7d7398335336",
+   "slug": "댄-디즈니-로프장난감",
+   "name": "댄 디즈니 로프장난감",
+   "rank": 34,
+   "previousRank": 48,
+   "score": 13.4826,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3141,
+    10.2668,
+    10.2668,
+    13.4826
+   ],
+   "rankTrend": [
+    52,
+    47,
+    48,
+    34
+   ]
+  },
+  {
+   "id": "a66125da-7e54-48e8-8486-29e5e7bad971",
+   "slug": "플라이굿-스마트-자동-롤링볼",
+   "name": "플라이굿 스마트 자동 롤링볼",
+   "rank": 35,
+   "previousRank": 36,
+   "score": 13.4826,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.3764,
+    14.6038,
+    13.9178,
+    13.4826
+   ],
+   "rankTrend": [
+    42,
+    27,
+    36,
+    35
+   ]
+  },
+  {
+   "id": "cf485792-3b2b-4b63-98c4-14cf2d946bab",
+   "slug": "챠밍펫-미국-astm-인증-토끼-인형",
+   "name": "챠밍펫 미국 ASTM 인증 토끼 인형",
+   "rank": 36,
+   "previousRank": 59,
+   "score": 13.151,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.75,
+    8.401,
+    13.151
+   ],
+   "rankTrend": [
+    null,
+    124,
+    59,
+    36
+   ]
+  },
+  {
+   "id": "6d5c4e48-2a7d-47a2-8f4c-e655d9408390",
+   "slug": "딩동펫-고양이-컬러풀-낚싯대-8종-세트",
+   "name": "딩동펫 고양이 컬러풀 낚싯대 8종 세트",
+   "rank": 37,
+   "previousRank": 40,
+   "score": 12.9569,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2261,
+    13.6856,
+    13.3768,
+    12.9569
+   ],
+   "rankTrend": [
+    44,
+    30,
+    40,
+    37
+   ]
+  },
+  {
+   "id": "0e020fda-fc22-46b6-8e77-a99f6bd2e578",
+   "slug": "펫케어-춤추는새",
+   "name": "펫케어 춤추는새",
+   "rank": 38,
+   "previousRank": 55,
+   "score": 12.5723,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5256,
+    8.9213,
+    8.9213,
+    12.5723
+   ],
+   "rankTrend": [
+    82,
+    59,
+    55,
+    38
+   ]
+  },
+  {
+   "id": "ec0d69cd-67d1-48ce-90f1-05621eed784d",
+   "slug": "nylabone-power-chew",
+   "name": "Nylabone Power Chew",
+   "rank": 39,
+   "previousRank": 42,
+   "score": 12.3248,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5663,
+    10.0977,
+    13.0108,
+    12.3248
+   ],
+   "rankTrend": [
+    51,
+    52,
+    42,
+    39
+   ]
+  },
+  {
+   "id": "18346738-835b-4fda-a968-291694b38d9e",
+   "slug": "gocat-da-bird",
+   "name": "GoCat Da Bird",
+   "rank": 40,
+   "previousRank": 72,
+   "score": 12.1713,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5307,
+    2.6713,
+    7.4213,
+    12.1713
+   ],
+   "rankTrend": [
+    282,
+    258,
+    72,
+    40
+   ]
+  },
+  {
+   "id": "487df70f-88c6-4d94-9b4b-92e01256ae6c",
+   "slug": "catit",
+   "name": "Catit",
+   "rank": 41,
+   "previousRank": 28,
+   "score": 11.9247,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4693,
+    16.6539,
+    15.9489,
+    11.9247
+   ],
+   "rankTrend": [
+    11,
+    21,
+    28,
+    41
+   ]
+  },
+  {
+   "id": "7eaeab19-f83d-4721-b95f-fdf7e49eaaa1",
+   "slug": "냥품멍품-노즈워크-멍티슈",
+   "name": "냥품멍품 노즈워크 멍티슈",
+   "rank": 42,
+   "previousRank": 39,
+   "score": 11.6784,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7789,
+    9.6611,
+    13.6934,
+    11.6784
+   ],
+   "rankTrend": [
+    40,
+    54,
+    39,
+    42
+   ]
+  },
+  {
+   "id": "56ea1fd0-1c69-4819-b810-e8273f353660",
+   "slug": "west-paw-rumpus",
+   "name": "West Paw Rumpus",
+   "rank": 43,
+   "previousRank": 27,
+   "score": 11.6781,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6582,
+    12.2508,
+    16.482,
+    11.6781
+   ],
+   "rankTrend": [
+    70,
+    36,
+    27,
+    43
+   ]
+  },
+  {
+   "id": "bd60a0d7-215d-4229-9c43-0b19232f94e8",
+   "slug": "버디부",
+   "name": "버디부",
+   "rank": 44,
+   "previousRank": 78,
+   "score": 11.5365,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    3.973,
+    6.7706,
+    6.9474,
+    11.5365
+   ],
+   "rankTrend": [
+    169,
+    81,
+    78,
+    44
+   ]
+  },
+  {
+   "id": "95f00565-3fb8-412e-975d-81315627987d",
+   "slug": "와프와프-스마트롤링볼",
+   "name": "와프와프 스마트롤링볼",
+   "rank": 45,
+   "previousRank": 68,
+   "score": 11.0402,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.5766,
+    3.0745,
+    7.8245,
+    11.0402
+   ],
+   "rankTrend": [
+    107,
+    212,
+    68,
+    45
+   ]
+  },
+  {
+   "id": "8b841024-2b0d-454f-9e74-e526934f5bc9",
+   "slug": "cat-dancer-charmer",
+   "name": "Cat Dancer Charmer",
+   "rank": 46,
+   "previousRank": 74,
+   "score": 10.9529,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.4389,
+    3.651,
+    7.3019,
+    10.9529
+   ],
+   "rankTrend": [
+    299,
+    168,
+    74,
+    46
+   ]
+  },
+  {
+   "id": "eed11f55-df76-4000-b7d0-df1580db29ba",
+   "slug": "benebone",
+   "name": "Benebone",
+   "rank": 47,
+   "previousRank": 38,
+   "score": 10.6343,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.9073,
+    16.7489,
+    13.8501,
+    10.6343
+   ],
+   "rankTrend": [
+    16,
+    20,
+    38,
+    47
+   ]
+  },
+  {
+   "id": "e8011c3c-3830-47ec-8c01-a9ed20da40d3",
+   "slug": "아이몬-바이론리볼-움직이는-공-장난감",
+   "name": "아이몬 바이론리볼 움직이는 공 장난감",
+   "rank": 48,
+   "previousRank": 82,
+   "score": 10.5176,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4262,
+    3.651,
+    6.8667,
+    10.5176
+   ],
+   "rankTrend": [
+    197,
+    173,
+    82,
+    48
+   ]
+  },
+  {
+   "id": "dd73e327-eda7-4dfb-b2a3-3d167b95a4bf",
+   "slug": "고넛-goughnuts-링",
+   "name": "고넛(Goughnuts) 링",
+   "rank": 49,
+   "previousRank": 37,
+   "score": 10.5171,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.096,
+    9.9919,
+    13.8932,
+    10.5171
+   ],
+   "rankTrend": [
+    45,
+    53,
+    37,
+    49
+   ]
+  },
+  {
+   "id": "6e62aaac-c5ff-4b08-a421-67f9e01422e9",
+   "slug": "리스펫-파스텔러버-로프-6종-세트",
+   "name": "리스펫 파스텔러버 로프 6종 세트",
+   "rank": 50,
+   "previousRank": 154,
+   "score": 10.4196,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    3.5112,
+    3.354,
+    4,
+    10.4196
+   ],
+   "rankTrend": [
+    188,
+    185,
+    154,
+    50
+   ]
   }
  ],
  "responses": {

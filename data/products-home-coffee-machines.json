@@ -599,6 +599,876 @@
     47,
     20
    ]
+  },
+  {
+   "id": "a7d8c0df-072b-4a91-a313-c44054fc3373",
+   "slug": "nescafé-dolce-gusto-genio-s-plus",
+   "name": "Nescafé Dolce Gusto Genio S Plus",
+   "rank": 21,
+   "previousRank": 26,
+   "score": 23.3689,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.7789,
+    26.4599,
+    20.0821,
+    23.3689
+   ],
+   "rankTrend": [
+    22,
+    21,
+    26,
+    21
+   ]
+  },
+  {
+   "id": "6c119f9c-5684-46e9-827e-c8040ee77c0b",
+   "slug": "드롱기-마그니피카-에보",
+   "name": "드롱기 마그니피카 에보",
+   "rank": 22,
+   "previousRank": 23,
+   "score": 22.5684,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    22.4871,
+    21.6389,
+    22.3233,
+    22.5684
+   ],
+   "rankTrend": [
+    23,
+    27,
+    23,
+    22
+   ]
+  },
+  {
+   "id": "8e3c85f9-2a55-489a-933e-f1c5468b2929",
+   "slug": "네스프레소-프로페셔널-제니우스",
+   "name": "네스프레소 프로페셔널 제니우스",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 20.1544,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.3411,
+    26.7294,
+    18.75,
+    20.1544
+   ],
+   "rankTrend": [
+    18,
+    19,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "767067c6-95de-46af-b629-78f070ef193d",
+   "slug": "유라-we8",
+   "name": "유라 WE8",
+   "rank": 24,
+   "previousRank": 33,
+   "score": 20.0865,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3918,
+    19.3481,
+    17.6606,
+    20.0865
+   ],
+   "rankTrend": [
+    24,
+    32,
+    33,
+    24
+   ]
+  },
+  {
+   "id": "c5818aae-4c25-409a-8b5e-a950c3254939",
+   "slug": "philips-daily-collection-hd7461-20",
+   "name": "Philips Daily Collection HD7461/20",
+   "rank": 25,
+   "previousRank": 25,
+   "score": 19.7732,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3247,
+    18.0232,
+    22.0232,
+    19.7732
+   ],
+   "rankTrend": [
+    32,
+    36,
+    25,
+    25
+   ]
+  },
+  {
+   "id": "29b7b10e-1b3d-40c5-8eea-3aff40d44906",
+   "slug": "네스프레소-버츄오-팝",
+   "name": "네스프레소 버츄오 팝",
+   "rank": 26,
+   "previousRank": 19,
+   "score": 19.5998,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    12.2419,
+    13.9431,
+    23.3521,
+    19.5998
+   ],
+   "rankTrend": [
+    51,
+    41,
+    19,
+    26
+   ]
+  },
+  {
+   "id": "9ee8ec45-09e2-44e1-b5ec-b6a050b5597b",
+   "slug": "닥터커피-f2",
+   "name": "닥터커피 F2",
+   "rank": 27,
+   "previousRank": 46,
+   "score": 19.3518,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.8518,
+    13.6018,
+    19.3518
+   ],
+   "rankTrend": [
+    null,
+    81,
+    46,
+    27
+   ]
+  },
+  {
+   "id": "8a6f4790-966d-4c00-bffb-2029e632467f",
+   "slug": "라마르조코-리네아-미크라",
+   "name": "라마르조코 리네아 미크라",
+   "rank": 28,
+   "previousRank": 40,
+   "score": 19.1623,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    6.1485,
+    11.4883,
+    15.2611,
+    19.1623
+   ],
+   "rankTrend": [
+    101,
+    52,
+    40,
+    28
+   ]
+  },
+  {
+   "id": "f2b34170-f75c-4921-8d0a-320bf7d81f71",
+   "slug": "illy-coffee-brand",
+   "name": "illy",
+   "rank": 29,
+   "previousRank": 35,
+   "score": 18.7736,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.1972,
+    18.1385,
+    16.8142,
+    18.7736
+   ],
+   "rankTrend": [
+    135,
+    35,
+    35,
+    29
+   ]
+  },
+  {
+   "id": "d5d3bb5e-c855-434c-90b1-8532d1f8995d",
+   "slug": "드롱기-디나미카",
+   "name": "드롱기 디나미카",
+   "rank": 30,
+   "previousRank": 30,
+   "score": 18.7365,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.7086,
+    15.8101,
+    18.167,
+    18.7365
+   ],
+   "rankTrend": [
+    27,
+    38,
+    30,
+    30
+   ]
+  },
+  {
+   "id": "448ea10e-7afd-4ac9-846c-0b4ff2834540",
+   "slug": "펠로우-에이든",
+   "name": "펠로우 에이든",
+   "rank": 31,
+   "previousRank": 24,
+   "score": 18.7195,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.3083,
+    28.7915,
+    22.1224,
+    18.7195
+   ],
+   "rankTrend": [
+    15,
+    15,
+    24,
+    31
+   ]
+  },
+  {
+   "id": "c26b6d07-439d-43dd-b5ff-826394742783",
+   "slug": "technivorm-moccamaster-2",
+   "name": "Technivorm Moccamaster",
+   "rank": 32,
+   "previousRank": 16,
+   "score": 18.3115,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.6663,
+    24.1569,
+    26.4333,
+    18.3115
+   ],
+   "rankTrend": [
+    25,
+    24,
+    16,
+    32
+   ]
+  },
+  {
+   "id": "a3b5acab-123f-40e8-8775-430dad92a969",
+   "slug": "보아르-모노-20bar",
+   "name": "보아르 모노 (20bar)",
+   "rank": 33,
+   "previousRank": 29,
+   "score": 18.0021,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    18.0325,
+    19.625,
+    18.7219,
+    18.0021
+   ],
+   "rankTrend": [
+    28,
+    31,
+    29,
+    33
+   ]
+  },
+  {
+   "id": "617f62d4-0d52-43ed-9144-b2eb8e1c7dc9",
+   "slug": "profitec-go-2",
+   "name": "Profitec Go",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 17.6078,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.3502,
+    20.6215,
+    18.0286,
+    17.6078
+   ],
+   "rankTrend": [
+    30,
+    29,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "693602b6-97ec-4951-8693-6e85ea2e4d05",
+   "slug": "필립스-1200시리즈-ep1220-19",
+   "name": "필립스 1200시리즈 EP1220/19",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 17.1783,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    7.4044,
+    6.25,
+    15.8243,
+    17.1783
+   ],
+   "rankTrend": [
+    88,
+    94,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "743a91a1-fdcf-41d4-8ef5-6b74dc23329f",
+   "slug": "쿠쿠-더크레마",
+   "name": "쿠쿠 더크레마",
+   "rank": 36,
+   "previousRank": 44,
+   "score": 16.7872,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    0.9842,
+    7.7429,
+    14.3381,
+    16.7872
+   ],
+   "rankTrend": [
+    383,
+    82,
+    44,
+    36
+   ]
+  },
+  {
+   "id": "58450610-bf24-4c63-89c4-f89a7a6217c2",
+   "slug": "필립스",
+   "name": "필립스",
+   "rank": 37,
+   "previousRank": 82,
+   "score": 16.5103,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5931,
+    3.0745,
+    7.4941,
+    16.5103
+   ],
+   "rankTrend": [
+    64,
+    201,
+    82,
+    37
+   ]
+  },
+  {
+   "id": "bd55fe2b-0945-4659-bd51-5aa07978e3d5",
+   "slug": "필립스-2200-시리즈",
+   "name": "필립스 2200 시리즈",
+   "rank": 38,
+   "previousRank": 27,
+   "score": 15.7634,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    35.3176,
+    28.5259,
+    19.1648,
+    15.7634
+   ],
+   "rankTrend": [
+    11,
+    16,
+    27,
+    38
+   ]
+  },
+  {
+   "id": "28a72441-fd72-41d7-80e0-253d4e04cf77",
+   "slug": "에센자미니-c30",
+   "name": "에센자미니 C30",
+   "rank": 39,
+   "previousRank": 20,
+   "score": 15.5724,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    28.0974,
+    30.1543,
+    23.1467,
+    15.5724
+   ],
+   "rankTrend": [
+    13,
+    12,
+    20,
+    39
+   ]
+  },
+  {
+   "id": "11970590-4766-4a6b-b9d5-e07743240570",
+   "slug": "gaggia-classic-espresso-machine",
+   "name": "Gaggia Classic espresso machine",
+   "rank": 40,
+   "previousRank": 88,
+   "score": 15.3406,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3146,
+    5.7544,
+    7.1961,
+    15.3406
+   ],
+   "rankTrend": [
+    91,
+    108,
+    88,
+    40
+   ]
+  },
+  {
+   "id": "2582d603-3514-415c-8ad1-0243fb816d6e",
+   "slug": "드롱기-icm12011-미니",
+   "name": "드롱기 ICM12011 미니",
+   "rank": 41,
+   "previousRank": 51,
+   "score": 14.278,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    9.6437,
+    8.6719,
+    12.2035,
+    14.278
+   ],
+   "rankTrend": [
+    68,
+    73,
+    51,
+    41
+   ]
+  },
+  {
+   "id": "e9568d5e-9b4d-4666-91ec-866b867b7b8f",
+   "slug": "드롱기-데디카-ec885",
+   "name": "드롱기 데디카 (EC885)",
+   "rank": 42,
+   "previousRank": 69,
+   "score": 14.2713,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.6502,
+    8.3,
+    8.3,
+    14.2713
+   ],
+   "rankTrend": [
+    57,
+    76,
+    69,
+    42
+   ]
+  },
+  {
+   "id": "36d538d6-6b65-40d3-a5ac-5728cdf3856a",
+   "slug": "현대큐밍-hqcb300b0b",
+   "name": "현대큐밍 HQCB300B0B",
+   "rank": 43,
+   "previousRank": 53,
+   "score": 14.2575,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    9.5,
+    11.8268,
+    14.2575
+   ],
+   "rankTrend": [
+    128,
+    64,
+    53,
+    43
+   ]
+  },
+  {
+   "id": "d1f23178-ceb7-4411-b687-83c744ff2c58",
+   "slug": "크룹스-커피크러쉬",
+   "name": "크룹스 커피크러쉬",
+   "rank": 44,
+   "previousRank": 124,
+   "score": 14.1363,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    5.2971,
+    14.1363
+   ],
+   "rankTrend": [
+    null,
+    null,
+    124,
+    44
+   ]
+  },
+  {
+   "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+   "slug": "스타벅스",
+   "name": "스타벅스",
+   "rank": 45,
+   "previousRank": 37,
+   "score": 13.2379,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.5902,
+    16.3124,
+    16.3124,
+    13.2379
+   ],
+   "rankTrend": [
+    76,
+    37,
+    37,
+    45
+   ]
+  },
+  {
+   "id": "c80cc749-b405-4b42-ad0b-f03de0c0f128",
+   "slug": "드롱기-primadonna-aromatic",
+   "name": "드롱기 PrimaDonna Aromatic",
+   "rank": 46,
+   "previousRank": 45,
+   "score": 13.0851,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0251,
+    12.6721,
+    13.7712,
+    13.0851
+   ],
+   "rankTrend": [
+    45,
+    47,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "3fbb9bc8-d1f1-47a2-a5b6-02fb21ca9751",
+   "slug": "balmuda-the-brew",
+   "name": "Balmuda The Brew",
+   "rank": 47,
+   "previousRank": 43,
+   "score": 13.0035,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0416,
+    10.5812,
+    14.3575,
+    13.0035
+   ],
+   "rankTrend": [
+    54,
+    57,
+    43,
+    47
+   ]
+  },
+  {
+   "id": "22bed5bc-ca0f-4e18-8b76-d4d90a486526",
+   "slug": "쿠잉-반자동",
+   "name": "쿠잉 반자동",
+   "rank": 48,
+   "previousRank": 60,
+   "score": 12.6354,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    7.5492,
+    10.1745,
+    10.5835,
+    12.6354
+   ],
+   "rankTrend": [
+    87,
+    60,
+    60,
+    48
+   ]
+  },
+  {
+   "id": "90124680-0f80-4eb2-9f1d-aa1e48827bfb",
+   "slug": "필립스-3000-시리즈-hd7411-70",
+   "name": "필립스 3000 시리즈 HD7411/70",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    18.75,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    29,
+    33,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "ffee52a2-efc4-44bd-a9d0-9d71c0f4dd5a",
+   "slug": "필립스-3200-라떼고",
+   "name": "필립스 3200 라떼고",
+   "rank": 50,
+   "previousRank": 64,
+   "score": 11.9101,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4051,
+    14.4101,
+    9.6601,
+    11.9101
+   ],
+   "rankTrend": [
+    48,
+    40,
+    64,
+    50
+   ]
   }
  ],
  "responses": {

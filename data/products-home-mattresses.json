@@ -599,6 +599,876 @@
     15,
     20
    ]
+  },
+  {
+   "id": "817ad866-a9c9-42a9-b696-f3cd9f74a5ea",
+   "slug": "몽제-딥슬립-토퍼",
+   "name": "몽제 딥슬립 토퍼",
+   "rank": 21,
+   "previousRank": 29,
+   "score": 16.5375,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0058,
+    10.309,
+    13.9631,
+    16.5375
+   ],
+   "rankTrend": [
+    116,
+    46,
+    29,
+    21
+   ]
+  },
+  {
+   "id": "500825d7-42df-466c-97cb-7aa249c9afa4",
+   "slug": "세진침대",
+   "name": "세진침대",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 16.0687,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.6208,
+    19.8896,
+    17.8538,
+    16.0687
+   ],
+   "rankTrend": [
+    27,
+    18,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "2a1fce30-01c2-48c9-8228-6b17a908b19a",
+   "slug": "oyeah-토퍼",
+   "name": "OYEAH 토퍼",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 15.7361,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1819,
+    13.7819,
+    15.7361,
+    15.7361
+   ],
+   "rankTrend": [
+    40,
+    29,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "baea9eaf-949d-41e7-8bf6-644a607572e8",
+   "slug": "삼분의일-바닥-토퍼",
+   "name": "삼분의일 바닥 토퍼",
+   "rank": 24,
+   "previousRank": 46,
+   "score": 14.9968,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5232,
+    10.25,
+    10.9968,
+    14.9968
+   ],
+   "rankTrend": [
+    28,
+    47,
+    46,
+    24
+   ]
+  },
+  {
+   "id": "8531bbf2-8b86-4bb4-b1e6-576bff0cac46",
+   "slug": "birch-natural",
+   "name": "Birch Natural",
+   "rank": 25,
+   "previousRank": 21,
+   "score": 14.4254,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0465,
+    19.5953,
+    17.6411,
+    14.4254
+   ],
+   "rankTrend": [
+    34,
+    19,
+    21,
+    25
+   ]
+  },
+  {
+   "id": "05008b62-3699-4687-ac48-52a4b742f45e",
+   "slug": "지누스-그린티-플러스",
+   "name": "지누스 그린티 플러스",
+   "rank": 26,
+   "previousRank": 25,
+   "score": 14.341,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    12.4986,
+    12.5338,
+    15.4657,
+    14.341
+   ],
+   "rankTrend": [
+    32,
+    31,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "6769b01a-50b9-455a-a42e-e471fa7a729f",
+   "slug": "바디프랜드",
+   "name": "바디프랜드",
+   "rank": 27,
+   "previousRank": 30,
+   "score": 13.931,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8759,
+    9.455,
+    13.106,
+    13.931
+   ],
+   "rankTrend": [
+    58,
+    56,
+    30,
+    27
+   ]
+  },
+  {
+   "id": "4bff2eed-7564-4762-99b4-fed691510b6b",
+   "slug": "엘라비아",
+   "name": "엘라비아",
+   "rank": 28,
+   "previousRank": 37,
+   "score": 13.8843,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    7.0858,
+    11.7462,
+    11.6857,
+    13.8843
+   ],
+   "rankTrend": [
+    82,
+    36,
+    37,
+    28
+   ]
+  },
+  {
+   "id": "cd193b5f-7555-4ccb-9fee-05a4c36511b6",
+   "slug": "파로마",
+   "name": "파로마",
+   "rank": 29,
+   "previousRank": 19,
+   "score": 13.6846,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0559,
+    18.5719,
+    18.6054,
+    13.6846
+   ],
+   "rankTrend": [
+    24,
+    20,
+    19,
+    29
+   ]
+  },
+  {
+   "id": "6829947c-9884-4d8e-a11d-50fd94c57b11",
+   "slug": "에코어-천연-라텍스-매트리스",
+   "name": "에코어 천연 라텍스 매트리스",
+   "rank": 30,
+   "previousRank": 56,
+   "score": 13.4159,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.135,
+    5.4159,
+    9.4159,
+    13.4159
+   ],
+   "rankTrend": [
+    154,
+    112,
+    56,
+    30
+   ]
+  },
+  {
+   "id": "69375ffc-7c65-4f09-a624-207b0e7b56ab",
+   "slug": "누잠-더블업-토퍼",
+   "name": "누잠 더블업 토퍼",
+   "rank": 31,
+   "previousRank": 36,
+   "score": 13.3898,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9,
+    13.8038,
+    11.8496,
+    13.3898
+   ],
+   "rankTrend": [
+    57,
+    28,
+    36,
+    31
+   ]
+  },
+  {
+   "id": "6953dc0b-5e2c-44ce-bb0f-db00a2aac565",
+   "slug": "게타라텍스-네이처퍼스트",
+   "name": "게타라텍스 네이처퍼스트",
+   "rank": 32,
+   "previousRank": 65,
+   "score": 13.3039,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.25,
+    6.25,
+    8.5,
+    13.3039
+   ],
+   "rankTrend": [
+    64,
+    99,
+    65,
+    32
+   ]
+  },
+  {
+   "id": "eb143e2c-eadb-493b-bb4f-aa848e8d0712",
+   "slug": "소닉슬립",
+   "name": "소닉슬립",
+   "rank": 33,
+   "previousRank": 53,
+   "score": 12.9634,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    7.2373,
+    5.028,
+    9.6723,
+    12.9634
+   ],
+   "rankTrend": [
+    81,
+    119,
+    53,
+    33
+   ]
+  },
+  {
+   "id": "ee9d40df-eda3-4dc5-a255-944cd84949ac",
+   "slug": "씰리",
+   "name": "씰리",
+   "rank": 34,
+   "previousRank": 32,
+   "score": 12.7312,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.5416,
+    15.6359,
+    12.6936,
+    12.7312
+   ],
+   "rankTrend": [
+    13,
+    23,
+    32,
+    34
+   ]
+  },
+  {
+   "id": "31331abc-c044-425c-83b6-b81f1f0f7319",
+   "slug": "qicco-무음-포켓스프링-바닥-매트리스",
+   "name": "Qicco 무음 포켓스프링 바닥 매트리스",
+   "rank": 35,
+   "previousRank": 51,
+   "score": 12.6274,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9641,
+    9.8316,
+    9.8316,
+    12.6274
+   ],
+   "rankTrend": [
+    50,
+    49,
+    51,
+    35
+   ]
+  },
+  {
+   "id": "4550e83f-a39d-403a-96e6-620e91eae705",
+   "slug": "지누스-그린티-메모리폼-토퍼-10cm",
+   "name": "지누스 그린티 메모리폼 토퍼 10cm",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12,
+    12.5,
+    12.5,
+    12.5
+   ],
+   "rankTrend": [
+    35,
+    32,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "669d92b4-8e9c-4951-9649-abb6cc4019af",
+   "slug": "vesteröy",
+   "name": "VESTERÖY",
+   "rank": 37,
+   "previousRank": 22,
+   "score": 12.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.4188,
+    14.9551,
+    17.3039,
+    12.5
+   ],
+   "rankTrend": [
+    20,
+    24,
+    22,
+    37
+   ]
+  },
+  {
+   "id": "7fca0e49-8f78-48df-af48-d5b5cd346154",
+   "slug": "모베",
+   "name": "모베",
+   "rank": 38,
+   "previousRank": 85,
+   "score": 12.1629,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    7.3861,
+    6.7634,
+    6.7634,
+    12.1629
+   ],
+   "rankTrend": [
+    76,
+    86,
+    85,
+    38
+   ]
+  },
+  {
+   "id": "bfd5d7f8-2d41-4347-bd11-0eeb1af42170",
+   "slug": "브랜드리스",
+   "name": "브랜드리스",
+   "rank": 39,
+   "previousRank": 31,
+   "score": 12.0567,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3226,
+    9.6662,
+    12.8395,
+    12.0567
+   ],
+   "rankTrend": [
+    30,
+    51,
+    31,
+    39
+   ]
+  },
+  {
+   "id": "4a089aef-db71-4737-a3f2-565410aab1c4",
+   "slug": "수면공감-우유토퍼",
+   "name": "수면공감 우유토퍼",
+   "rank": 40,
+   "previousRank": 38,
+   "score": 11.6444,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.5,
+    7.9657,
+    11.6444,
+    11.6444
+   ],
+   "rankTrend": [
+    138,
+    70,
+    38,
+    40
+   ]
+  },
+  {
+   "id": "e2f033e2-3a96-42ad-843f-6d6eb495501a",
+   "slug": "kurua-독립스프링",
+   "name": "KURUA 독립스프링",
+   "rank": 41,
+   "previousRank": 41,
+   "score": 11.1968,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6487,
+    6.4468,
+    11.1968,
+    11.1968
+   ],
+   "rankTrend": [
+    248,
+    93,
+    41,
+    41
+   ]
+  },
+  {
+   "id": "060c0e29-c5a7-4a7a-bc70-b56d79cdf341",
+   "slug": "지누스-그린티-에어-하이브리드",
+   "name": "지누스 그린티 에어 하이브리드",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 11.0539,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.4681,
+    6.25,
+    11.0539,
+    11.0539
+   ],
+   "rankTrend": [
+    90,
+    98,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "7e5ebcaf-1922-43af-ab8b-24aa6fc72f37",
+   "slug": "시몬스-n32",
+   "name": "시몬스 N32",
+   "rank": 43,
+   "previousRank": 48,
+   "score": 10.7098,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.4128,
+    7.8134,
+    10.7098,
+    10.7098
+   ],
+   "rankTrend": [
+    61,
+    75,
+    48,
+    43
+   ]
+  },
+  {
+   "id": "4d91b24c-4c11-49ff-a0a5-bd28d7c54b4f",
+   "slug": "소하임-통째로-빨아쓰는-사계절-토퍼",
+   "name": "소하임 통째로 빨아쓰는 사계절 토퍼",
+   "rank": 44,
+   "previousRank": 69,
+   "score": 10.6505,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.6238,
+    4.4991,
+    8.15,
+    10.6505
+   ],
+   "rankTrend": [
+    108,
+    137,
+    69,
+    44
+   ]
+  },
+  {
+   "id": "7085b11a-6977-461d-839c-75b8ff5948b3",
+   "slug": "더릭스홈-9존-토퍼",
+   "name": "더릭스홈 9존 토퍼",
+   "rank": 45,
+   "previousRank": 75,
+   "score": 10.0977,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.8504,
+    9.0313,
+    7.3019,
+    10.0977
+   ],
+   "rankTrend": [
+    69,
+    61,
+    75,
+    45
+   ]
+  },
+  {
+   "id": "d24d4829-31b6-41ed-89a4-0f16c2e0ba94",
+   "slug": "오키멧",
+   "name": "오키멧",
+   "rank": 46,
+   "previousRank": 68,
+   "score": 9.9392,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.0018,
+    10.3442,
+    8.2473,
+    9.9392
+   ],
+   "rankTrend": [
+    29,
+    45,
+    68,
+    46
+   ]
+  },
+  {
+   "id": "d6a17cbd-98c5-4461-bd4a-35b3156cd102",
+   "slug": "amerisleep-as3-2",
+   "name": "Amerisleep AS3",
+   "rank": 47,
+   "previousRank": 77,
+   "score": 9.6891,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    6.8025,
+    7.1147,
+    7.1147,
+    9.6891
+   ],
+   "rankTrend": [
+    88,
+    81,
+    77,
+    47
+   ]
+  },
+  {
+   "id": "d62b4d62-9abb-4eaf-8321-dda0c6d92cef",
+   "slug": "bear-elite-hybrid",
+   "name": "Bear Elite Hybrid",
+   "rank": 48,
+   "previousRank": 52,
+   "score": 9.6514,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.3916,
+    9.6577,
+    9.8268,
+    9.6514
+   ],
+   "rankTrend": [
+    75,
+    52,
+    52,
+    48
+   ]
+  },
+  {
+   "id": "6a7c6b39-2dac-4d4e-bf27-a7284f7cc2cd",
+   "slug": "슬립퍼-스테이블-하드-유로탑",
+   "name": "슬립퍼 스테이블 하드 유로탑",
+   "rank": 49,
+   "previousRank": 136,
+   "score": 9.5,
+   "mentionRate": 0.0104,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.5765,
+    null,
+    4.75,
+    9.5
+   ],
+   "rankTrend": [
+    479,
+    null,
+    136,
+    49
+   ]
+  },
+  {
+   "id": "e16450a4-e823-4496-89ff-63ffc69913ca",
+   "slug": "kurua-독립스프링-매트리스",
+   "name": "KURUA 독립스프링 매트리스",
+   "rank": 50,
+   "previousRank": 138,
+   "score": 9.2752,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.75,
+    4.75,
+    4.75,
+    9.2752
+   ],
+   "rankTrend": [
+    52,
+    130,
+    138,
+    50
+   ]
   }
  ],
  "responses": {

@@ -599,6 +599,876 @@
     13,
     20
    ]
+  },
+  {
+   "id": "40d89c5c-5e4c-4b13-839d-1db9b6fad502",
+   "slug": "하겐다즈-마카다미아넛",
+   "name": "하겐다즈 마카다미아넛",
+   "rank": 21,
+   "previousRank": 8,
+   "score": 23.9984,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    57.0681,
+    48.8087,
+    36.4938,
+    23.9984
+   ],
+   "rankTrend": [
+    3,
+    6,
+    8,
+    21
+   ]
+  },
+  {
+   "id": "8e289577-c756-4295-b3a7-75d0d794684e",
+   "slug": "노브랜드-아이스크림",
+   "name": "노브랜드 아이스크림",
+   "rank": 22,
+   "previousRank": 18,
+   "score": 23.959,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.3222,
+    24.9519,
+    27.7092,
+    23.959
+   ],
+   "rankTrend": [
+    24,
+    22,
+    18,
+    22
+   ]
+  },
+  {
+   "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+   "slug": "cu",
+   "name": "CU",
+   "rank": 23,
+   "previousRank": 24,
+   "score": 23.6881,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.1169,
+    30.0248,
+    23.5374,
+    23.6881
+   ],
+   "rankTrend": [
+    20,
+    14,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "5f852914-3ff3-4dbe-8dbb-2783015c7c17",
+   "slug": "본젤라또-프리미엄",
+   "name": "본젤라또 프리미엄",
+   "rank": 24,
+   "previousRank": 32,
+   "score": 23.3754,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    5.0277,
+    9.5932,
+    18.8703,
+    23.3754
+   ],
+   "rankTrend": [
+    161,
+    92,
+    32,
+    24
+   ]
+  },
+  {
+   "id": "b41c9580-d490-407c-81f6-f6709128d605",
+   "slug": "빙그레-딥앤로우-크런치초코",
+   "name": "빙그레 딥앤로우 크런치초코",
+   "rank": 25,
+   "previousRank": 27,
+   "score": 22.3911,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.5842,
+    14.4117,
+    20.9449,
+    22.3911
+   ],
+   "rankTrend": [
+    87,
+    50,
+    27,
+    25
+   ]
+  },
+  {
+   "id": "abefe019-1e38-4014-b1cf-445a8926c7a3",
+   "slug": "떼르드글라스-유기농-아이스크림",
+   "name": "떼르드글라스 유기농 아이스크림",
+   "rank": 26,
+   "previousRank": 35,
+   "score": 21.8158,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    14.7647,
+    15.0892,
+    16.7319,
+    21.8158
+   ],
+   "rankTrend": [
+    50,
+    47,
+    35,
+    26
+   ]
+  },
+  {
+   "id": "746826de-cda7-4e84-847c-68140744f82e",
+   "slug": "하겐다즈-벨지안-초콜릿-아이스크림",
+   "name": "하겐다즈 벨지안 초콜릿 아이스크림",
+   "rank": 27,
+   "previousRank": 28,
+   "score": 21.6399,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    25.2075,
+    26.4301,
+    20.7118,
+    21.6399
+   ],
+   "rankTrend": [
+    17,
+    19,
+    28,
+    27
+   ]
+  },
+  {
+   "id": "807be31a-e0e9-4db1-92ab-094dd73b3f6c",
+   "slug": "라라스윗-치즈케이크",
+   "name": "라라스윗 치즈케이크",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 20.4736,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.8475,
+    15.0987,
+    21.1596,
+    20.4736
+   ],
+   "rankTrend": [
+    34,
+    46,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "f75ddc1c-2125-4f2b-8b54-65381c9c8038",
+   "slug": "메가톤바",
+   "name": "메가톤바",
+   "rank": 29,
+   "previousRank": 38,
+   "score": 20.3645,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.2477,
+    15.9017,
+    16.0418,
+    20.3645
+   ],
+   "rankTrend": [
+    32,
+    43,
+    38,
+    29
+   ]
+  },
+  {
+   "id": "bdfcf59d-9b8a-4602-b698-0b0b7cd5ca5f",
+   "slug": "롯데-색고드름",
+   "name": "롯데 색고드름",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 20.0234,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.875,
+    18.4891,
+    20.0234,
+    20.0234
+   ],
+   "rankTrend": [
+    33,
+    33,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "e5b95332-2da4-470f-a32a-816bd0bd388b",
+   "slug": "빙그레-끌레도르-더-단백바-카라멜",
+   "name": "빙그레 끌레도르 더:단백바 (카라멜)",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 18.1918,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    19.4849,
+    18.7154,
+    20.4448,
+    18.1918
+   ],
+   "rankTrend": [
+    31,
+    32,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "8cf93140-d875-4802-a5bc-3115fedd81b9",
+   "slug": "ben-jerry-s-half-baked",
+   "name": "Ben & Jerry’s Half Baked",
+   "rank": 32,
+   "previousRank": 37,
+   "score": 17.7135,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9898,
+    17.7898,
+    16.309,
+    17.7135
+   ],
+   "rankTrend": [
+    26,
+    36,
+    37,
+    32
+   ]
+  },
+  {
+   "id": "259d78ac-92a0-4848-b1fb-1962270ec8a9",
+   "slug": "밀키파인트-더블프로틴-우유",
+   "name": "밀키파인트 더블프로틴 우유",
+   "rank": 33,
+   "previousRank": 69,
+   "score": 17.3039,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9277,
+    18.8271,
+    11.0539,
+    17.3039
+   ],
+   "rankTrend": [
+    49,
+    31,
+    69,
+    33
+   ]
+  },
+  {
+   "id": "b5d0a7fa-2550-4a01-9b40-e8bc3e4b50da",
+   "slug": "아이팝씨클",
+   "name": "아이팝씨클",
+   "rank": 34,
+   "previousRank": 34,
+   "score": 17.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    17.25,
+    17.25,
+    17.25
+   ],
+   "rankTrend": [
+    74,
+    39,
+    34,
+    34
+   ]
+  },
+  {
+   "id": "c1c81ed8-aca6-486d-a547-776cec073321",
+   "slug": "아맛나",
+   "name": "아맛나",
+   "rank": 35,
+   "previousRank": 54,
+   "score": 17.0699,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.8172,
+    12.4529,
+    13.5461,
+    17.0699
+   ],
+   "rankTrend": [
+    82,
+    59,
+    54,
+    35
+   ]
+  },
+  {
+   "id": "535387dc-abc9-48d8-b54e-cf164a51d23e",
+   "slug": "배스킨라빈스",
+   "name": "배스킨라빈스",
+   "rank": 36,
+   "previousRank": 22,
+   "score": 16.8409,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.5149,
+    28.6596,
+    24.6596,
+    16.8409
+   ],
+   "rankTrend": [
+    18,
+    17,
+    22,
+    36
+   ]
+  },
+  {
+   "id": "85184697-ee05-4ce1-8469-38fe79480a91",
+   "slug": "이마트트레이더스",
+   "name": "이마트트레이더스",
+   "rank": 37,
+   "previousRank": 51,
+   "score": 15.8756,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6127,
+    8.1281,
+    13.7385,
+    15.8756
+   ],
+   "rankTrend": [
+    123,
+    112,
+    51,
+    37
+   ]
+  },
+  {
+   "id": "ab5f8af4-cd79-4489-897b-9dda7ab93a3d",
+   "slug": "죠스바",
+   "name": "죠스바",
+   "rank": 38,
+   "previousRank": 30,
+   "score": 15.8723,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0924,
+    19.9669,
+    20.046,
+    15.8723
+   ],
+   "rankTrend": [
+    43,
+    29,
+    30,
+    38
+   ]
+  },
+  {
+   "id": "908568f1-8883-47f8-8106-0dd027fcdd52",
+   "slug": "단백질과자점-다크초콜릿",
+   "name": "단백질과자점 다크초콜릿",
+   "rank": 39,
+   "previousRank": 25,
+   "score": 15.8045,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    17.1119,
+    17.6412,
+    21.1832,
+    15.8045
+   ],
+   "rankTrend": [
+    38,
+    37,
+    25,
+    39
+   ]
+  },
+  {
+   "id": "3140651d-0894-460e-85d4-e08ac09f6bab",
+   "slug": "붕어싸만코",
+   "name": "붕어싸만코",
+   "rank": 40,
+   "previousRank": 85,
+   "score": 15.7916,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    4.6319,
+    12.4058,
+    9.8174,
+    15.7916
+   ],
+   "rankTrend": [
+    181,
+    60,
+    85,
+    40
+   ]
+  },
+  {
+   "id": "c83a86dd-bf92-4bf4-a378-86f37b009d3b",
+   "slug": "costco-2",
+   "name": "Costco",
+   "rank": 41,
+   "previousRank": 60,
+   "score": 15.4991,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    6.5012,
+    7.4941,
+    12.2347,
+    15.4991
+   ],
+   "rankTrend": [
+    136,
+    126,
+    60,
+    41
+   ]
+  },
+  {
+   "id": "20d7d4bf-8226-4c39-9329-3f0aadaef0a8",
+   "slug": "마이노멀",
+   "name": "마이노멀",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 14.9709,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    16.5008,
+    17.8604,
+    15.7071,
+    14.9709
+   ],
+   "rankTrend": [
+    40,
+    35,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "9bc23013-f350-410e-9f22-70ade316f79f",
+   "slug": "설악젤라또-저지밀크",
+   "name": "설악젤라또 저지밀크",
+   "rank": 43,
+   "previousRank": 40,
+   "score": 14.9466,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.2235,
+    15.8578,
+    15.8578,
+    14.9466
+   ],
+   "rankTrend": [
+    93,
+    44,
+    40,
+    43
+   ]
+  },
+  {
+   "id": "d04a13e0-5c23-45c1-9b21-2cddb2cd1fe8",
+   "slug": "피프레도-젤라또",
+   "name": "피프레도 젤라또",
+   "rank": 44,
+   "previousRank": 47,
+   "score": 14.7085,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9664,
+    8.8693,
+    14.7085,
+    14.7085
+   ],
+   "rankTrend": [
+    131,
+    97,
+    47,
+    44
+   ]
+  },
+  {
+   "id": "62c486c1-88a5-4f78-add5-f358a0c6eebd",
+   "slug": "벤앤제리스-초콜릿-퍼지-브라우니",
+   "name": "벤앤제리스 초콜릿 퍼지 브라우니",
+   "rank": 45,
+   "previousRank": 56,
+   "score": 14.3663,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    21.2806,
+    20.312,
+    13.3176,
+    14.3663
+   ],
+   "rankTrend": [
+    27,
+    27,
+    56,
+    45
+   ]
+  },
+  {
+   "id": "85b62252-3959-4fbc-a69f-1409f43693d5",
+   "slug": "월드콘-바닐라-저당",
+   "name": "월드콘 바닐라 저당",
+   "rank": 46,
+   "previousRank": 55,
+   "score": 14.1831,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2584,
+    16.2176,
+    13.4218,
+    14.1831
+   ],
+   "rankTrend": [
+    47,
+    42,
+    55,
+    46
+   ]
+  },
+  {
+   "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+   "slug": "노브랜드",
+   "name": "노브랜드",
+   "rank": 47,
+   "previousRank": 36,
+   "score": 13.6599,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.635,
+    13.2721,
+    16.3885,
+    13.6599
+   ],
+   "rankTrend": [
+    103,
+    56,
+    36,
+    47
+   ]
+  },
+  {
+   "id": "09fd4782-d50b-4fdd-8b40-31fda244ffaf",
+   "slug": "롯데웰푸드-이지프로틴-아이스크림바-커피",
+   "name": "롯데웰푸드 이지프로틴 아이스크림바 (커피)",
+   "rank": 48,
+   "previousRank": 50,
+   "score": 13.6172,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.9583,
+    7.0357,
+    13.8161,
+    13.6172
+   ],
+   "rankTrend": [
+    64,
+    136,
+    50,
+    48
+   ]
+  },
+  {
+   "id": "460d377b-d168-4e12-b63e-8ef8721a6762",
+   "slug": "빙그레-끌레도르-더-단백바-초코",
+   "name": "빙그레 끌레도르 더:단백바 (초코)",
+   "rank": 49,
+   "previousRank": 43,
+   "score": 13.458,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9318,
+    14.3607,
+    15.5598,
+    13.458
+   ],
+   "rankTrend": [
+    44,
+    51,
+    43,
+    49
+   ]
+  },
+  {
+   "id": "edda5276-92fc-4801-ad60-76f0cab9998e",
+   "slug": "ben-jerry-s-chocolate-chip-cookie-dough-2",
+   "name": "Ben & Jerry's Chocolate Chip Cookie Dough",
+   "rank": 50,
+   "previousRank": 44,
+   "score": 13.3017,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    22.959,
+    15.3888,
+    15.5469,
+    13.3017
+   ],
+   "rankTrend": [
+    23,
+    45,
+    44,
+    50
+   ]
   }
  ],
  "responses": {

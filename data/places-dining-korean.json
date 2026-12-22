@@ -558,6 +558,816 @@
     10,
     20
    ]
+  },
+  {
+   "id": "5ee39032-d9cd-423c-a958-4aac4cce4b2b",
+   "slug": "오봉집",
+   "name": "오봉집",
+   "rank": 21,
+   "previousRank": 27,
+   "score": 13.0012,
+   "mentionRate": 0.0926,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.3333,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.0251,
+    11.7213,
+    13.0012
+   ],
+   "rankTrend": [
+    23,
+    27,
+    21
+   ]
+  },
+  {
+   "id": "9712971d-7b74-4b58-996d-f7055fa98348",
+   "slug": "1953형제돼지국밥",
+   "name": "1953형제돼지국밥",
+   "rank": 22,
+   "previousRank": 11,
+   "score": 12.6667,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19,
+    19,
+    12.6667
+   ],
+   "rankTrend": [
+    14,
+    11,
+    22
+   ]
+  },
+  {
+   "id": "99a9814c-10c2-443e-a52b-477cd687a88e",
+   "slug": "두레유-평창동",
+   "name": "두레유(평창동)",
+   "rank": 23,
+   "previousRank": 12,
+   "score": 12.6667,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19,
+    19,
+    12.6667
+   ],
+   "rankTrend": [
+    15,
+    12,
+    23
+   ]
+  },
+  {
+   "id": "1a6b2ff1-9a0d-4cfa-90d3-7efcd9eaa539",
+   "slug": "옥동식-본점",
+   "name": "옥동식 본점",
+   "rank": 24,
+   "previousRank": 58,
+   "score": 12.4522,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.3565,
+    7.1783,
+    12.4522
+   ],
+   "rankTrend": [
+    22,
+    58,
+    24
+   ]
+  },
+  {
+   "id": "83eb37bd-4909-4097-85b8-c5781e4cf731",
+   "slug": "토속촌삼계탕",
+   "name": "토속촌삼계탕",
+   "rank": 25,
+   "previousRank": null,
+   "score": 11.944,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0.1111,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1111,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    11.944
+   ],
+   "rankTrend": [
+    null,
+    null,
+    25
+   ]
+  },
+  {
+   "id": "6c62083a-1b17-43cc-b858-d715ca074a84",
+   "slug": "곤지암할매소머리국밥",
+   "name": "곤지암할매소머리국밥",
+   "rank": 26,
+   "previousRank": 34,
+   "score": 11.7576,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9838,
+    10.3345,
+    11.7576
+   ],
+   "rankTrend": [
+    46,
+    34,
+    26
+   ]
+  },
+  {
+   "id": "68b7b235-28fa-40d4-af03-d33738b6c384",
+   "slug": "오이지-대학로-혜화",
+   "name": "오이지 대학로(혜화)",
+   "rank": 27,
+   "previousRank": 14,
+   "score": 11.4614,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.5214,
+    17.1921,
+    11.4614
+   ],
+   "rankTrend": [
+    13,
+    14,
+    27
+   ]
+  },
+  {
+   "id": "4242ce07-b3ff-42cb-9df6-2e71307dad0b",
+   "slug": "원할머니-보쌈족발",
+   "name": "원할머니 보쌈족발",
+   "rank": 28,
+   "previousRank": 26,
+   "score": 11.1912,
+   "mentionRate": 0.0741,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.7224,
+    11.7949,
+    11.1912
+   ],
+   "rankTrend": [
+    48,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "00a7d68f-0756-449f-87db-dab1e52f7091",
+   "slug": "서진섭돼지국밥",
+   "name": "서진섭돼지국밥",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 11.1832,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1832,
+    11.1832,
+    11.1832
+   ],
+   "rankTrend": [
+    34,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "6077a5ce-bb48-466a-9be5-50cf7c45dc10",
+   "slug": "더진국",
+   "name": "더진국",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 10.9664,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.8532,
+    10.858,
+    10.9664
+   ],
+   "rankTrend": [
+    70,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "95580dc3-bbc0-4fad-b901-d5fc4abbc15d",
+   "slug": "비범",
+   "name": "비범",
+   "rank": 31,
+   "previousRank": 60,
+   "score": 10.6783,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.1783,
+    10.6783
+   ],
+   "rankTrend": [
+    null,
+    60,
+    31
+   ]
+  },
+  {
+   "id": "e4adbc97-3e10-44ac-917a-5f3fba3c85ee",
+   "slug": "빠르크-parc-한남동",
+   "name": "빠르크 (Parc - 한남동)",
+   "rank": 32,
+   "previousRank": 16,
+   "score": 10.6667,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2222,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16,
+    16,
+    10.6667
+   ],
+   "rankTrend": [
+    18,
+    16,
+    32
+   ]
+  },
+  {
+   "id": "3baef411-ec77-4090-b839-7579b8e3c907",
+   "slug": "만족오향족발",
+   "name": "만족오향족발",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 10.4254,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.7313,
+    10.2955,
+    10.4254
+   ],
+   "rankTrend": [
+    71,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "8b420e3f-1ffc-4361-b411-432370e417cd",
+   "slug": "담솥",
+   "name": "담솥",
+   "rank": 34,
+   "previousRank": 23,
+   "score": 10.0653,
+   "mentionRate": 0.0741,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2222,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.1049,
+    12.0515,
+    10.0653
+   ],
+   "rankTrend": [
+    20,
+    23,
+    34
+   ]
+  },
+  {
+   "id": "cfa0f70d-e95f-4de9-a50f-e044a74be1db",
+   "slug": "감나무집-가마솥-돼지국밥",
+   "name": "감나무집 가마솥 돼지국밥",
+   "rank": 35,
+   "previousRank": 54,
+   "score": 9.9758,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5708,
+    7.7854,
+    9.9758
+   ],
+   "rankTrend": [
+    19,
+    54,
+    35
+   ]
+  },
+  {
+   "id": "3a715acc-e7d3-4181-98c3-f8761fa6ba4b",
+   "slug": "옥된장",
+   "name": "옥된장",
+   "rank": 36,
+   "previousRank": 21,
+   "score": 9.9416,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1111,
+    "claude": 0,
+    "gemini": 0.1111,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.7634,
+    12.3817,
+    9.9416
+   ],
+   "rankTrend": [
+    7,
+    21,
+    36
+   ]
+  },
+  {
+   "id": "b48b54cc-e34b-4414-83e8-c7273b2a87ee",
+   "slug": "인생아구찜",
+   "name": "인생아구찜",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 9.6472,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.1832,
+    9.9017,
+    9.6472
+   ],
+   "rankTrend": [
+    35,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "140c8423-26e7-43a6-98ce-320dbcc50d84",
+   "slug": "설동궁찜닭",
+   "name": "설동궁찜닭",
+   "rank": 38,
+   "previousRank": 42,
+   "score": 9.3972,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6853,
+    9.6019,
+    9.3972
+   ],
+   "rankTrend": [
+    39,
+    42,
+    38
+   ]
+  },
+  {
+   "id": "7efb7c62-e182-4172-bb32-62da9a3ff3d6",
+   "slug": "순수덮밥",
+   "name": "순수덮밥",
+   "rank": 39,
+   "previousRank": 40,
+   "score": 9.3038,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.3333,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3074,
+    9.6456,
+    9.3038
+   ],
+   "rankTrend": [
+    55,
+    40,
+    39
+   ]
+  },
+  {
+   "id": "b7e10dd7-1ed8-4df1-93e8-127c95d61926",
+   "slug": "이화수-전통육개장",
+   "name": "이화수 전통육개장",
+   "rank": 40,
+   "previousRank": 20,
+   "score": 9.2522,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0.1111,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1111,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.7567,
+    13.8783,
+    9.2522
+   ],
+   "rankTrend": [
+    4,
+    20,
+    40
+   ]
+  },
+  {
+   "id": "775d57b3-0bbc-42f7-b3aa-08398f6e08bb",
+   "slug": "청춘미나리식당",
+   "name": "청춘미나리식당",
+   "rank": 41,
+   "previousRank": 57,
+   "score": 8.8212,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    7.3019,
+    8.8212
+   ],
+   "rankTrend": [
+    null,
+    57,
+    41
+   ]
+  },
+  {
+   "id": "05dc9b4f-871f-4df7-a238-cc7275ba972d",
+   "slug": "제일식당-순천",
+   "name": "제일식당 (순천)",
+   "rank": 42,
+   "previousRank": 73,
+   "score": 8.4356,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.2222,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.8846,
+    8.4356
+   ],
+   "rankTrend": [
+    null,
+    73,
+    42
+   ]
+  },
+  {
+   "id": "711475be-e25f-4617-b59a-5783eaa19692",
+   "slug": "꽃밥에피다-인사동",
+   "name": "꽃밥에피다 (인사동)",
+   "rank": 43,
+   "previousRank": 22,
+   "score": 8.1986,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2222,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2979,
+    12.2979,
+    8.1986
+   ],
+   "rankTrend": [
+    29,
+    22,
+    43
+   ]
+  },
+  {
+   "id": "d5a5f966-2213-4c49-bee0-0f9eb869f56e",
+   "slug": "목촌돼지국밥",
+   "name": "목촌돼지국밥",
+   "rank": 44,
+   "previousRank": 25,
+   "score": 7.9065,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2222,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.8597,
+    11.8597,
+    7.9065
+   ],
+   "rankTrend": [
+    33,
+    25,
+    44
+   ]
+  },
+  {
+   "id": "cc2b2b45-40a6-4b92-b60b-c836b088f450",
+   "slug": "북촌",
+   "name": "북촌",
+   "rank": 45,
+   "previousRank": null,
+   "score": 7.6667,
+   "mentionRate": 0.0185,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1111,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    7.6667
+   ],
+   "rankTrend": [
+    null,
+    null,
+    45
+   ]
+  },
+  {
+   "id": "fcd0bae1-2e5f-4200-9b96-4836018a5e50",
+   "slug": "국밥참맛있는집",
+   "name": "국밥참맛있는집",
+   "rank": 46,
+   "previousRank": 28,
+   "score": 7.6667,
+   "mentionRate": 0.0185,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1111,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23,
+    11.5,
+    7.6667
+   ],
+   "rankTrend": [
+    9,
+    28,
+    46
+   ]
+  },
+  {
+   "id": "e813b61f-b5e0-4af6-809f-36e6a000d89f",
+   "slug": "월강부산돼지국밥-서울-마포구",
+   "name": "월강부산돼지국밥 (서울 마포구)",
+   "rank": 47,
+   "previousRank": null,
+   "score": 7.6585,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1111,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1111,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    7.6585
+   ],
+   "rankTrend": [
+    null,
+    null,
+    47
+   ]
+  },
+  {
+   "id": "b5dfaa59-b4b5-4208-9b77-d4984dda8ecc",
+   "slug": "애성회관",
+   "name": "애성회관",
+   "rank": 48,
+   "previousRank": 30,
+   "score": 7.4284,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.2222,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9871,
+    11.1425,
+    7.4284
+   ],
+   "rankTrend": [
+    44,
+    30,
+    48
+   ]
+  },
+  {
+   "id": "b73d2434-731f-4c06-ad63-a8dcf41095d9",
+   "slug": "한촌설렁탕",
+   "name": "한촌설렁탕",
+   "rank": 49,
+   "previousRank": 51,
+   "score": 7.2326,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1111,
+    "google_aio": 0.2222,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0801,
+    8.04,
+    7.2326
+   ],
+   "rankTrend": [
+    17,
+    51,
+    49
+   ]
+  },
+  {
+   "id": "b0a415dc-5e5b-4587-bd9a-da6686884d7b",
+   "slug": "hadongkwan",
+   "name": "Hadongkwan",
+   "rank": 50,
+   "previousRank": 95,
+   "score": 7.1454,
+   "mentionRate": 0.037,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1111,
+    "gemini": 0.1111,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.1382,
+    4.5691,
+    7.1454
+   ],
+   "rankTrend": [
+    58,
+    95,
+    50
+   ]
   }
  ],
  "responses": {

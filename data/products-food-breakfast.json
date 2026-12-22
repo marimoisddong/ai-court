@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "93c678ee-8b78-44c9-ac5a-0748e576458f",
+   "slug": "켈로그-프로틴-그래놀라",
+   "name": "켈로그 프로틴 그래놀라",
+   "rank": 21,
+   "previousRank": 8,
+   "score": 19.4588,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    35.984,
+    33.8359,
+    29.7832,
+    19.4588
+   ],
+   "rankTrend": [
+    5,
+    5,
+    8,
+    21
+   ]
+  },
+  {
+   "id": "6bdffd2a-9fb9-4249-94bc-56f2e4624ab6",
+   "slug": "빙그레-더단백-드링크",
+   "name": "빙그레 - 더단백 (드링크)",
+   "rank": 22,
+   "previousRank": 35,
+   "score": 18.7508,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.3426,
+    5.1213,
+    13.5131,
+    18.7508
+   ],
+   "rankTrend": [
+    57,
+    145,
+    35,
+    22
+   ]
+  },
+  {
+   "id": "f68ac5b2-87ce-4d63-bf6a-45d2642bc60d",
+   "slug": "펄리시리얼",
+   "name": "펄리시리얼",
+   "rank": 23,
+   "previousRank": 21,
+   "score": 18.5154,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5154,
+    12.7654,
+    18.5154,
+    18.5154
+   ],
+   "rankTrend": [
+    97,
+    39,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "c11f581f-cf0a-4fcd-b2d7-f905397ef6bb",
+   "slug": "키즐키즐",
+   "name": "키즐키즐",
+   "rank": 24,
+   "previousRank": 30,
+   "score": 18.2234,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.0026,
+    7.6722,
+    14.3307,
+    18.2234
+   ],
+   "rankTrend": [
+    191,
+    85,
+    30,
+    24
+   ]
+  },
+  {
+   "id": "13195f5b-d427-45f6-902c-f06f634811f4",
+   "slug": "베베스트",
+   "name": "베베스트",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 17.7864,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    6.719,
+    10.3641,
+    18.8609,
+    17.7864
+   ],
+   "rankTrend": [
+    92,
+    54,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "155029f0-a753-4f85-9070-d4eacc3253f1",
+   "slug": "제로핵-프로틴그래놀라-곡물맛",
+   "name": "제로핵 프로틴그래놀라 (곡물맛)",
+   "rank": 26,
+   "previousRank": 18,
+   "score": 17.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8395,
+    19.8123,
+    21.1427,
+    17.25
+   ],
+   "rankTrend": [
+    39,
+    14,
+    18,
+    26
+   ]
+  },
+  {
+   "id": "b99239c5-325b-4671-b8ae-9267a8e9e966",
+   "slug": "랩노쉬-슬림쉐이크-더블초코",
+   "name": "랩노쉬 슬림쉐이크 더블초코",
+   "rank": 27,
+   "previousRank": 53,
+   "score": 16.7312,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    10.4812,
+    10.4812,
+    16.7312
+   ],
+   "rankTrend": [
+    null,
+    53,
+    53,
+    27
+   ]
+  },
+  {
+   "id": "94030341-dc39-47f3-974f-75ab8f7f843e",
+   "slug": "오리온-오-그래놀라-저당-카카오",
+   "name": "오리온 오!그래놀라 저당 카카오",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 16.0086,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    6.7953,
+    9.8668,
+    17.1334,
+    16.0086
+   ],
+   "rankTrend": [
+    90,
+    58,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "3fef12e3-acb3-4412-ae69-923febc97d7a",
+   "slug": "그레인킹-수제-그래놀라-오리지널-500g",
+   "name": "그레인킹 수제 그래놀라 오리지널 500g",
+   "rank": 29,
+   "previousRank": 29,
+   "score": 15.9314,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.2004,
+    13.9772,
+    14.3971,
+    15.9314
+   ],
+   "rankTrend": [
+    44,
+    33,
+    29,
+    29
+   ]
+  },
+  {
+   "id": "fe1a8ce5-730a-4c80-b626-8a6a42a46ad3",
+   "slug": "헤이씨리-프로틴-시리얼",
+   "name": "헤이씨리 프로틴 시리얼",
+   "rank": 30,
+   "previousRank": 82,
+   "score": 15.5766,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.6618,
+    14.8226,
+    7.7885,
+    15.5766
+   ],
+   "rankTrend": [
+    19,
+    28,
+    82,
+    30
+   ]
+  },
+  {
+   "id": "d7799b29-551f-49ef-b1c2-1ab94d3020b7",
+   "slug": "분더-무설탕-그래놀라-카카오헤이즐넛",
+   "name": "분더 무설탕 그래놀라 카카오헤이즐넛",
+   "rank": 31,
+   "previousRank": 41,
+   "score": 15.0034,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.1075,
+    9.4117,
+    12.2076,
+    15.0034
+   ],
+   "rankTrend": [
+    109,
+    63,
+    41,
+    31
+   ]
+  },
+  {
+   "id": "d2d15ab1-0699-49d7-8ed6-86b9b48886a0",
+   "slug": "포스트-저당-렌틸-오트",
+   "name": "포스트 저당 렌틸 오트",
+   "rank": 32,
+   "previousRank": 26,
+   "score": 14.9288,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.339,
+    7.8203,
+    14.9288,
+    14.9288
+   ],
+   "rankTrend": [
+    80,
+    81,
+    26,
+    32
+   ]
+  },
+  {
+   "id": "b5ac1e6c-5b85-46ea-bbfb-28ac94dca5f0",
+   "slug": "퀘이커-마시는-오트밀",
+   "name": "퀘이커 마시는 오트밀",
+   "rank": 33,
+   "previousRank": 19,
+   "score": 14.9227,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0055,
+    16.6486,
+    19.2355,
+    14.9227
+   ],
+   "rankTrend": [
+    28,
+    23,
+    19,
+    33
+   ]
+  },
+  {
+   "id": "8ca86f94-7460-4992-8297-7c9b0d99e15e",
+   "slug": "쉐이키-미숫가루맛",
+   "name": "쉐이키 미숫가루맛",
+   "rank": 34,
+   "previousRank": 37,
+   "score": 14.1911,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.6485,
+    12.9606,
+    13.2114,
+    14.1911
+   ],
+   "rankTrend": [
+    40,
+    37,
+    37,
+    34
+   ]
+  },
+  {
+   "id": "5ff27c43-fd8a-4be7-918d-9b93aa1380bc",
+   "slug": "칼로바이-다밀-뉴트리션-단백질-쉐이크",
+   "name": "칼로바이 다밀 뉴트리션 단백질 쉐이크",
+   "rank": 35,
+   "previousRank": 38,
+   "score": 14.149,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.385,
+    12.857,
+    12.857,
+    14.149
+   ],
+   "rankTrend": [
+    65,
+    38,
+    38,
+    35
+   ]
+  },
+  {
+   "id": "381dc712-361d-49ef-bd25-c99cb4249f68",
+   "slug": "밀잇-식단관리-단백질-쉐이크",
+   "name": "밀잇 식단관리 단백질 쉐이크",
+   "rank": 36,
+   "previousRank": 34,
+   "score": 13.3487,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.233,
+    14.6328,
+    13.8488,
+    13.3487
+   ],
+   "rankTrend": [
+    16,
+    30,
+    34,
+    36
+   ]
+  },
+  {
+   "id": "6752e242-1744-4745-bd7c-8fb068fb1e56",
+   "slug": "제로핵-프로틴그래놀라-초코맛",
+   "name": "제로핵 프로틴그래놀라 (초코맛)",
+   "rank": 37,
+   "previousRank": 22,
+   "score": 13.2587,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.3205,
+    19.0087,
+    17.6783,
+    13.2587
+   ],
+   "rankTrend": [
+    38,
+    17,
+    22,
+    37
+   ]
+  },
+  {
+   "id": "fdc1e567-079e-4e42-9d06-40783d584fce",
+   "slug": "후르츠링",
+   "name": "후르츠링",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 13.2034,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.4701,
+    12.2439,
+    11.9551,
+    13.2034
+   ],
+   "rankTrend": [
+    53,
+    42,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "6eb4b594-450b-43d5-ae1d-8ad7c4b1362a",
+   "slug": "노브랜드-그래놀라-애플크럼블",
+   "name": "노브랜드 그래놀라 애플크럼블",
+   "rank": 39,
+   "previousRank": 58,
+   "score": 12.8764,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    5.75,
+    9.6427,
+    12.8764
+   ],
+   "rankTrend": [
+    null,
+    129,
+    58,
+    39
+   ]
+  },
+  {
+   "id": "476e65fc-4c1c-4920-94c6-8a3c538b970b",
+   "slug": "켈로그-콘푸로스트-다크초코",
+   "name": "켈로그 콘푸로스트 다크초코",
+   "rank": 40,
+   "previousRank": 68,
+   "score": 12.7319,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9485,
+    3.8927,
+    8.3123,
+    12.7319
+   ],
+   "rankTrend": [
+    471,
+    207,
+    68,
+    40
+   ]
+  },
+  {
+   "id": "7013973b-9858-4fa9-a356-7c70e6656574",
+   "slug": "그라놀로지-시그니처",
+   "name": "그라놀로지 시그니처",
+   "rank": 41,
+   "previousRank": 145,
+   "score": 12.3157,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.75,
+    4.8039,
+    4.8039,
+    12.3157
+   ],
+   "rankTrend": [
+    518,
+    156,
+    145,
+    41
+   ]
+  },
+  {
+   "id": "068a8fcc-069e-4df5-9515-6776d4ea2b37",
+   "slug": "크런친-블루베리요거팝",
+   "name": "크런친 블루베리요거팝",
+   "rank": 42,
+   "previousRank": 44,
+   "score": 12.205,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.9397,
+    11.3745,
+    11.9014,
+    12.205
+   ],
+   "rankTrend": [
+    35,
+    48,
+    44,
+    42
+   ]
+  },
+  {
+   "id": "a6d6e1b6-44c2-4a5a-8e4b-e2c1f6bab122",
+   "slug": "이롬-whole-grain-저당-그래놀라",
+   "name": "이롬 WHOLE GRAIN 저당 그래놀라",
+   "rank": 43,
+   "previousRank": 31,
+   "score": 12.1921,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.1358,
+    16.7497,
+    14.319,
+    12.1921
+   ],
+   "rankTrend": [
+    12,
+    22,
+    31,
+    43
+   ]
+  },
+  {
+   "id": "c43ba22c-e8b7-477d-b556-5d176cd46731",
+   "slug": "퀘이커-오트밀-오리지널",
+   "name": "퀘이커 오트밀 오리지널",
+   "rank": 44,
+   "previousRank": 71,
+   "score": 12.1368,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.2777,
+    7.7703,
+    8.1368,
+    12.1368
+   ],
+   "rankTrend": [
+    82,
+    84,
+    71,
+    44
+   ]
+  },
+  {
+   "id": "2acca26c-3a42-4e0c-bb32-d4d0ce79646e",
+   "slug": "밀잇-식사대용-단백질-쉐이크",
+   "name": "밀잇 식사대용 단백질 쉐이크",
+   "rank": 45,
+   "previousRank": 70,
+   "score": 11.9288,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    6.941,
+    5.5992,
+    8.3072,
+    11.9288
+   ],
+   "rankTrend": [
+    86,
+    136,
+    70,
+    45
+   ]
+  },
+  {
+   "id": "3d07c581-55cb-4ccc-a5ab-c95980b3112f",
+   "slug": "빙그레-더-단백-그래놀라",
+   "name": "빙그레 더:단백 그래놀라",
+   "rank": 46,
+   "previousRank": 47,
+   "score": 11.6202,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.4451,
+    13.0458,
+    11.6202,
+    11.6202
+   ],
+   "rankTrend": [
+    47,
+    36,
+    47,
+    46
+   ]
+  },
+  {
+   "id": "c2b72cec-6677-41ef-b170-2e71abe1ddb9",
+   "slug": "플라하반-포리지-오트밀",
+   "name": "플라하반 포리지 오트밀",
+   "rank": 47,
+   "previousRank": 63,
+   "score": 11.6175,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    3.4503,
+    6.1124,
+    8.543,
+    11.6175
+   ],
+   "rankTrend": [
+    231,
+    118,
+    63,
+    47
+   ]
+  },
+  {
+   "id": "f16e3c9e-d806-41ac-9389-a5a5396139c4",
+   "slug": "켈로그-리얼-그래놀라",
+   "name": "켈로그 리얼 그래놀라",
+   "rank": 48,
+   "previousRank": 33,
+   "score": 11.5654,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    18.9124,
+    15.7693,
+    13.9198,
+    11.5654
+   ],
+   "rankTrend": [
+    18,
+    26,
+    33,
+    48
+   ]
+  },
+  {
+   "id": "04469af2-c2fc-4ca6-a74e-95fefc56a963",
+   "slug": "뉴욕웨이-라이트-단백질-보충제-2kg",
+   "name": "뉴욕웨이 라이트 단백질 보충제 (2kg)",
+   "rank": 49,
+   "previousRank": 50,
+   "score": 11.1968,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.1487,
+    15.9468,
+    11.1968,
+    11.1968
+   ],
+   "rankTrend": [
+    23,
+    24,
+    50,
+    49
+   ]
+  },
+  {
+   "id": "d8d4a904-7bf7-447c-97fa-ad680ee90438",
+   "slug": "조니스그로서리-한끼-그래놀라",
+   "name": "조니스그로서리 한끼 그래놀라",
+   "rank": 50,
+   "previousRank": 102,
+   "score": 11.0887,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8472,
+    6.6691,
+    6.6691,
+    11.0887
+   ],
+   "rankTrend": [
+    88,
+    100,
+    102,
+    50
+   ]
   }
  ],
  "responses": {

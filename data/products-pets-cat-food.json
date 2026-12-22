@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "3327c681-0181-4a8b-84a8-1388a3d33c1f",
+   "slug": "캐츠랑-비타플러스",
+   "name": "캐츠랑 비타플러스",
+   "rank": 21,
+   "previousRank": 23,
+   "score": 25.6711,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    4.0307,
+    12.0024,
+    23.5802,
+    25.6711
+   ],
+   "rankTrend": [
+    183,
+    56,
+    23,
+    21
+   ]
+  },
+  {
+   "id": "6d1cffc8-ce34-4733-9065-a9a76fa3fd5d",
+   "slug": "밥이보약-전연령-걱정없는-헤어볼-사료",
+   "name": "밥이보약 전연령 걱정없는 헤어볼 사료",
+   "rank": 22,
+   "previousRank": 24,
+   "score": 25.0618,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.1983,
+    23.5386,
+    23.5386,
+    25.0618
+   ],
+   "rankTrend": [
+    31,
+    24,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "d41ad0c0-45a0-453c-a5b7-55a588d9f580",
+   "slug": "캐츠랑-전연령-5kg",
+   "name": "캐츠랑 전연령 5kg",
+   "rank": 23,
+   "previousRank": 20,
+   "score": 23.0196,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.4878,
+    29.6355,
+    26.6706,
+    23.0196
+   ],
+   "rankTrend": [
+    22,
+    17,
+    20,
+    23
+   ]
+  },
+  {
+   "id": "ee6fe3b4-1c68-41d1-a892-004ef86f8ffb",
+   "slug": "알모네이쳐-hfc-아워-베스트",
+   "name": "알모네이쳐 HFC 아워 베스트",
+   "rank": 24,
+   "previousRank": 25,
+   "score": 23,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.5,
+    17.25,
+    23,
+    23
+   ],
+   "rankTrend": [
+    65,
+    32,
+    25,
+    24
+   ]
+  },
+  {
+   "id": "9abf97ce-b2be-44c3-ae2a-6d731b03c1ec",
+   "slug": "오리젠-캐트-앤-키튼",
+   "name": "오리젠 캐트 앤 키튼",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 22.9074,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    18.3179,
+    20.4472,
+    24.0206,
+    22.9074
+   ],
+   "rankTrend": [
+    30,
+    26,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "557a9b77-2c37-4107-b490-3a1edeeed487",
+   "slug": "로얄캐닌",
+   "name": "로얄캐닌",
+   "rank": 26,
+   "previousRank": 37,
+   "score": 22.8252,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.2487,
+    8.066,
+    15.8603,
+    22.8252
+   ],
+   "rankTrend": [
+    25,
+    87,
+    37,
+    26
+   ]
+  },
+  {
+   "id": "c88c4b81-3753-42db-892e-2bc9494eb3cd",
+   "slug": "템테이션",
+   "name": "템테이션",
+   "rank": 27,
+   "previousRank": 21,
+   "score": 22.4315,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.0383,
+    25.9461,
+    24.0725,
+    22.4315
+   ],
+   "rankTrend": [
+    21,
+    23,
+    21,
+    27
+   ]
+  },
+  {
+   "id": "ffcca76e-6de1-4f70-af15-d4b215d31b0f",
+   "slug": "쉬바-1세-이상-주식-파우치",
+   "name": "쉬바 1세 이상 주식 파우치",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 20.3929,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.375,
+    13.749,
+    20.3929,
+    20.3929
+   ],
+   "rankTrend": [
+    94,
+    48,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "e74802a9-8502-4c84-8a69-db4bce1e34fe",
+   "slug": "메가츄-짜먹는-츄르",
+   "name": "메가츄 짜먹는 츄르",
+   "rank": 29,
+   "previousRank": 52,
+   "score": 20.0325,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.9614,
+    7.458,
+    12.208,
+    20.0325
+   ],
+   "rankTrend": [
+    186,
+    92,
+    52,
+    29
+   ]
+  },
+  {
+   "id": "97271ee0-6f89-4dc9-88a9-e2d31c8228dd",
+   "slug": "purina-pro-plan-kitten",
+   "name": "Purina Pro Plan Kitten",
+   "rank": 30,
+   "previousRank": 29,
+   "score": 19.6949,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.3682,
+    20.4133,
+    19.6949,
+    19.6949
+   ],
+   "rankTrend": [
+    38,
+    27,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "11678fc2-834f-45cd-bfec-83fdcadf4e87",
+   "slug": "캐츠랑-libre",
+   "name": "캐츠랑 Libre",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 18.4463,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    9.6495,
+    16.0966,
+    17.4463,
+    18.4463
+   ],
+   "rankTrend": [
+    75,
+    37,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "609c59c0-4b18-493d-a96d-11403dd1d10f",
+   "slug": "네네린도-라온-짜먹는-고양이-간식",
+   "name": "네네린도 라온 짜먹는 고양이 간식",
+   "rank": 32,
+   "previousRank": 59,
+   "score": 17.2795,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    null,
+    3.8927,
+    11.3868,
+    17.2795
+   ],
+   "rankTrend": [
+    null,
+    190,
+    59,
+    32
+   ]
+  },
+  {
+   "id": "08dd0804-0c68-47e2-8747-f841e0973634",
+   "slug": "이아스-iams",
+   "name": "이아스 (Iams)",
+   "rank": 33,
+   "previousRank": 35,
+   "score": 16.8899,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.6311,
+    22.7415,
+    17.0591,
+    16.8899
+   ],
+   "rankTrend": [
+    62,
+    25,
+    35,
+    33
+   ]
+  },
+  {
+   "id": "4889b6f1-34f3-4a6d-8a17-9a60b0bae067",
+   "slug": "퓨리나-원",
+   "name": "퓨리나 원",
+   "rank": 34,
+   "previousRank": 36,
+   "score": 16.7317,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    12.5834,
+    15.0023,
+    16.7317,
+    16.7317
+   ],
+   "rankTrend": [
+    47,
+    42,
+    36,
+    34
+   ]
+  },
+  {
+   "id": "eee5f6db-1232-4e0a-b5ff-000f08160ee4",
+   "slug": "하림-더리얼-캣-파테",
+   "name": "하림 더리얼 캣 파테",
+   "rank": 35,
+   "previousRank": 28,
+   "score": 16.321,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.8312,
+    15.4905,
+    19.9101,
+    16.321
+   ],
+   "rankTrend": [
+    100,
+    39,
+    28,
+    35
+   ]
+  },
+  {
+   "id": "e08df402-8435-4f13-ad01-364edcab57fb",
+   "slug": "티키캣",
+   "name": "티키캣",
+   "rank": 36,
+   "previousRank": 66,
+   "score": 15.9067,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2215,
+    11.3594,
+    9.8251,
+    15.9067
+   ],
+   "rankTrend": [
+    56,
+    59,
+    66,
+    36
+   ]
+  },
+  {
+   "id": "e0c46e0b-b738-4be7-a564-a7caea14cfd1",
+   "slug": "purina-2",
+   "name": "Purina",
+   "rank": 37,
+   "previousRank": 44,
+   "score": 15.731,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2413,
+    15.269,
+    14.2893,
+    15.731
+   ],
+   "rankTrend": [
+    55,
+    40,
+    44,
+    37
+   ]
+  },
+  {
+   "id": "81e9bb5d-3ae8-4ec2-9c75-61ab6103bf21",
+   "slug": "잘먹잘싸-가수분해-연어-2kg",
+   "name": "잘먹잘싸 가수분해 연어 2kg",
+   "rank": 38,
+   "previousRank": 31,
+   "score": 15.6806,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.1116,
+    14.8955,
+    18.1112,
+    15.6806
+   ],
+   "rankTrend": [
+    39,
+    43,
+    31,
+    38
+   ]
+  },
+  {
+   "id": "298d5b28-a5dc-4ba9-894f-2c010e2c8d1a",
+   "slug": "hill-s-science-diet-2",
+   "name": "Hill’s Science Diet",
+   "rank": 39,
+   "previousRank": 38,
+   "score": 15.5825,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.3825,
+    28.96,
+    15.5825,
+    15.5825
+   ],
+   "rankTrend": [
+    24,
+    18,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "8b0b6c2b-172b-42c2-bcb3-67e6e339bb6e",
+   "slug": "닥터클라우더-캣-인도어",
+   "name": "닥터클라우더 캣 인도어",
+   "rank": 40,
+   "previousRank": 45,
+   "score": 15.2858,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.1198,
+    18.1433,
+    14.2506,
+    15.2858
+   ],
+   "rankTrend": [
+    26,
+    31,
+    45,
+    40
+   ]
+  },
+  {
+   "id": "43fc39e9-5d2b-4dae-b4dd-a61d5a406edc",
+   "slug": "캐츠랑-전연령",
+   "name": "캐츠랑 전연령",
+   "rank": 41,
+   "previousRank": 96,
+   "score": 15.2792,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    null,
+    null,
+    7.3783,
+    15.2792
+   ],
+   "rankTrend": [
+    null,
+    null,
+    96,
+    41
+   ]
+  },
+  {
+   "id": "2c888daa-d6b1-498e-815e-384c5cb984a3",
+   "slug": "뽀시래기-큐브-트릿-동결건조간식",
+   "name": "뽀시래기 큐브 트릿 동결건조간식",
+   "rank": 42,
+   "previousRank": 40,
+   "score": 15.1228,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.8456,
+    13.4812,
+    15.1228,
+    15.1228
+   ],
+   "rankTrend": [
+    46,
+    51,
+    40,
+    42
+   ]
+  },
+  {
+   "id": "b2df1cfa-0cfd-4e93-9525-8499b148cbe8",
+   "slug": "무마진-고양이-짜먹는-간식-40p",
+   "name": "무마진 고양이 짜먹는 간식 40p",
+   "rank": 43,
+   "previousRank": 63,
+   "score": 14.6038,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4588,
+    7.3019,
+    10.9529,
+    14.6038
+   ],
+   "rankTrend": [
+    204,
+    95,
+    63,
+    43
+   ]
+  },
+  {
+   "id": "37d44ebd-34e7-47c1-aa1a-7bbc39ab0751",
+   "slug": "인디고-바이오뉴트리션-캣-유리너리",
+   "name": "인디고 바이오뉴트리션 캣 유리너리",
+   "rank": 44,
+   "previousRank": 32,
+   "score": 14.5831,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.5705,
+    19.0087,
+    17.6783,
+    14.5831
+   ],
+   "rankTrend": [
+    29,
+    29,
+    32,
+    44
+   ]
+  },
+  {
+   "id": "96bc78ec-aca3-4594-b682-f163986c7b13",
+   "slug": "캣츠러브-전연령-오리-닭고기-건식사료",
+   "name": "캣츠러브 전연령 오리·닭고기 건식사료",
+   "rank": 45,
+   "previousRank": 42,
+   "score": 14.5816,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0105,
+    13.2981,
+    14.8324,
+    14.5816
+   ],
+   "rankTrend": [
+    45,
+    52,
+    42,
+    45
+   ]
+  },
+  {
+   "id": "c4922c51-9599-4f38-895d-10d05a35dcac",
+   "slug": "본프로핏-캣-요로-소화",
+   "name": "본프로핏 캣 요로&소화",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 14.4554,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.1081,
+    14.1518,
+    14.1518,
+    14.4554
+   ],
+   "rankTrend": [
+    44,
+    47,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "b5d159ac-06bf-4da0-9e9f-81e4b6a05e67",
+   "slug": "팬시피스트",
+   "name": "팬시피스트",
+   "rank": 47,
+   "previousRank": 39,
+   "score": 14.294,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    34.588,
+    28.271,
+    15.2897,
+    14.294
+   ],
+   "rankTrend": [
+    14,
+    19,
+    39,
+    47
+   ]
+  },
+  {
+   "id": "9aa58f5d-951c-44bc-9ee9-9db7ba55ac31",
+   "slug": "anf-식스프리-인도어-캣",
+   "name": "ANF 식스프리 인도어 캣",
+   "rank": 48,
+   "previousRank": 50,
+   "score": 12.9264,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.0104,
+    11.8274,
+    12.9264,
+    12.9264
+   ],
+   "rankTrend": [
+    58,
+    58,
+    50,
+    48
+   ]
+  },
+  {
+   "id": "e562ae4b-9d09-495c-80c9-87cc5cb8cdbb",
+   "slug": "펫츠몬-짜먹는-스틱-60개입",
+   "name": "펫츠몬 짜먹는 스틱 60개입",
+   "rank": 49,
+   "previousRank": 84,
+   "score": 12.7319,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.4196,
+    8.3123,
+    12.7319
+   ],
+   "rankTrend": [
+    null,
+    170,
+    84,
+    49
+   ]
+  },
+  {
+   "id": "27654827-c05b-45a7-9af2-bc1a1e1297d2",
+   "slug": "캐츠랑-키튼",
+   "name": "캐츠랑 키튼",
+   "rank": 50,
+   "previousRank": 41,
+   "score": 12.6441,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    13.5717,
+    14.259,
+    15.0328,
+    12.6441
+   ],
+   "rankTrend": [
+    43,
+    45,
+    41,
+    50
+   ]
   }
  ],
  "responses": {

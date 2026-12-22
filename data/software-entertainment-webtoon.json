@@ -1,0 +1,1637 @@
+{
+ "key": "software-entertainment-webtoon",
+ "name": "웹툰 및 웹소설 플랫폼",
+ "group": "엔터테인먼트 및 미디어 앱",
+ "root": "소프트웨어 및 디지털 제품",
+ "question": "웹툰 플랫폼 순위 알려줘",
+ "questionSlug": "entertainment-webtoon-best-general",
+ "questionIntent": "best",
+ "week": "2026-12-20",
+ "previousWeek": "2026-12-13",
+ "methodologyVersion": "7.2",
+ "weeks": [
+  "2026-11-29",
+  "2026-12-06",
+  "2026-12-13",
+  "2026-12-20"
+ ],
+ "window": {
+  "from_week": "2026-11-29",
+  "to_week": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "8c51f06b-c05d-46fc-a1e3-e82a25f45565",
+   "slug": "카카오페이지",
+   "name": "카카오페이지",
+   "rank": 1,
+   "previousRank": 1,
+   "score": 421.9413,
+   "mentionRate": 0.8393,
+   "byModel": {
+    "chatgpt": 0.6786,
+    "naver_briefing": 0.8929,
+    "claude": 0.8571,
+    "gemini": 0.9643,
+    "google_aio": 0.8571,
+    "naver_aitab": 0.7857
+   },
+   "trend": [
+    421.2983,
+    427.4703,
+    426.1052,
+    421.9413
+   ],
+   "rankTrend": [
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "id": "767149ea-68ba-4a57-be9e-e520d8ffb4e6",
+   "slug": "네이버웹툰",
+   "name": "네이버웹툰",
+   "rank": 2,
+   "previousRank": 2,
+   "score": 388.8973,
+   "mentionRate": 0.5595,
+   "byModel": {
+    "chatgpt": 0.5357,
+    "naver_briefing": 0.5714,
+    "claude": 0.5714,
+    "gemini": 0.5714,
+    "google_aio": 0.5357,
+    "naver_aitab": 0.5714
+   },
+   "trend": [
+    375.955,
+    379.4941,
+    378.5687,
+    388.8973
+   ],
+   "rankTrend": [
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "id": "1e73b543-a9ea-46f4-8760-64f6a2a82b98",
+   "slug": "리디",
+   "name": "리디",
+   "rank": 3,
+   "previousRank": 3,
+   "score": 290.0497,
+   "mentionRate": 0.6786,
+   "byModel": {
+    "chatgpt": 0.5714,
+    "naver_briefing": 0.6786,
+    "claude": 0.75,
+    "gemini": 0.6429,
+    "google_aio": 0.7143,
+    "naver_aitab": 0.7143
+   },
+   "trend": [
+    290.5024,
+    292.1771,
+    286.4744,
+    290.0497
+   ],
+   "rankTrend": [
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "id": "378748b4-512a-45c0-895e-ee7ed9c0c5af",
+   "slug": "네이버시리즈",
+   "name": "네이버시리즈",
+   "rank": 4,
+   "previousRank": 4,
+   "score": 263.5387,
+   "mentionRate": 0.5179,
+   "byModel": {
+    "chatgpt": 0.4286,
+    "naver_briefing": 0.5,
+    "claude": 0.4286,
+    "gemini": 0.5357,
+    "google_aio": 0.5714,
+    "naver_aitab": 0.6429
+   },
+   "trend": [
+    265.3597,
+    262.2521,
+    262.9443,
+    263.5387
+   ],
+   "rankTrend": [
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "id": "082b35cb-cedc-43fb-a28b-bc3a3b309263",
+   "slug": "문피아",
+   "name": "문피아",
+   "rank": 5,
+   "previousRank": 5,
+   "score": 244.8627,
+   "mentionRate": 0.4107,
+   "byModel": {
+    "chatgpt": 0.4286,
+    "naver_briefing": 0.3929,
+    "claude": 0.4286,
+    "gemini": 0.4286,
+    "google_aio": 0.3929,
+    "naver_aitab": 0.3929
+   },
+   "trend": [
+    245.3414,
+    245.3683,
+    244.051,
+    244.8627
+   ],
+   "rankTrend": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "1a701857-f146-461d-a387-0e25345dbde4",
+   "slug": "카카오웹툰",
+   "name": "카카오웹툰",
+   "rank": 6,
+   "previousRank": 6,
+   "score": 211.3586,
+   "mentionRate": 0.4524,
+   "byModel": {
+    "chatgpt": 0.3571,
+    "naver_briefing": 0.3929,
+    "claude": 0.5714,
+    "gemini": 0.5357,
+    "google_aio": 0.5,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    191.1821,
+    197.1664,
+    213.7377,
+    211.3586
+   ],
+   "rankTrend": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "id": "f38e9870-0e54-4a73-9a43-ac4598f2a4ff",
+   "slug": "레진코믹스",
+   "name": "레진코믹스",
+   "rank": 7,
+   "previousRank": 7,
+   "score": 185.6549,
+   "mentionRate": 0.4464,
+   "byModel": {
+    "chatgpt": 0.3929,
+    "naver_briefing": 0.3571,
+    "claude": 0.5714,
+    "gemini": 0.5,
+    "google_aio": 0.5,
+    "naver_aitab": 0.3571
+   },
+   "trend": [
+    152.6547,
+    162.8285,
+    171.3549,
+    185.6549
+   ],
+   "rankTrend": [
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "id": "a50112a8-2b43-46ab-ae23-8addfa5c00ed",
+   "slug": "노벨피아",
+   "name": "노벨피아",
+   "rank": 8,
+   "previousRank": 8,
+   "score": 127.1786,
+   "mentionRate": 0.3095,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.25,
+    "claude": 0.4286,
+    "gemini": 0.3929,
+    "google_aio": 0.3571,
+    "naver_aitab": 0.2857
+   },
+   "trend": [
+    115.1597,
+    112.1507,
+    128.4902,
+    127.1786
+   ],
+   "rankTrend": [
+    8,
+    9,
+    8,
+    8
+   ]
+  },
+  {
+   "id": "8db4aa2d-fd7c-4c62-b7d5-32fc127578da",
+   "slug": "조아라-웹소설-플랫폼",
+   "name": "조아라 (웹소설 플랫폼)",
+   "rank": 9,
+   "previousRank": 9,
+   "score": 118.3327,
+   "mentionRate": 0.2679,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.2857,
+    "claude": 0.4286,
+    "gemini": 0.25,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    113.757,
+    112.3404,
+    121.5776,
+    118.3327
+   ],
+   "rankTrend": [
+    9,
+    8,
+    9,
+    9
+   ]
+  },
+  {
+   "id": "47221ca7-7935-4aa8-a593-4c5d06331fec",
+   "slug": "탑툰",
+   "name": "탑툰",
+   "rank": 10,
+   "previousRank": 10,
+   "score": 103.4074,
+   "mentionRate": 0.2738,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1071,
+    "claude": 0.5,
+    "gemini": 0.4643,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    87.8463,
+    95.8767,
+    106.4318,
+    103.4074
+   ],
+   "rankTrend": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "b473e23b-43e7-4e1c-9cb4-ca018db4eba0",
+   "slug": "postype",
+   "name": "Postype",
+   "rank": 11,
+   "previousRank": 11,
+   "score": 58.3472,
+   "mentionRate": 0.1488,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.1786,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.25,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    62.326,
+    55.9399,
+    60.6126,
+    58.3472
+   ],
+   "rankTrend": [
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "id": "5fe22f9f-8f36-4fdf-9168-6e8067efd3c3",
+   "slug": "투믹스",
+   "name": "투믹스",
+   "rank": 12,
+   "previousRank": 12,
+   "score": 55.8926,
+   "mentionRate": 0.1726,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0.3571,
+    "google_aio": 0.2857,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    54.0212,
+    49.9231,
+    58.0817,
+    55.8926
+   ],
+   "rankTrend": [
+    12,
+    12,
+    12,
+    12
+   ]
+  },
+  {
+   "id": "d0c75647-2374-4616-a5ad-1447f297eb05",
+   "slug": "봄툰",
+   "name": "봄툰",
+   "rank": 13,
+   "previousRank": 13,
+   "score": 49.9242,
+   "mentionRate": 0.1548,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.25,
+    "google_aio": 0.3214,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    42.62,
+    43.1671,
+    50.7826,
+    49.9242
+   ],
+   "rankTrend": [
+    14,
+    14,
+    13,
+    13
+   ]
+  },
+  {
+   "id": "c2ab24df-405d-43c6-b11d-3c1fbb23f23d",
+   "slug": "인스타그램",
+   "name": "인스타그램",
+   "rank": 14,
+   "previousRank": 14,
+   "score": 40.2496,
+   "mentionRate": 0.1012,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.2143,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    52.1122,
+    47.2769,
+    40.8968,
+    40.2496
+   ],
+   "rankTrend": [
+    13,
+    13,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "2e464ed0-b3ad-49e0-a3a0-d005e70b875c",
+   "slug": "미스터블루",
+   "name": "미스터블루",
+   "rank": 15,
+   "previousRank": 15,
+   "score": 30.5234,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2857,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    33.7715,
+    37.4199,
+    40.0797,
+    30.5234
+   ],
+   "rankTrend": [
+    16,
+    16,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "ff57f061-5230-4b07-afca-e991fb7cc054",
+   "slug": "네이버웹소설",
+   "name": "네이버웹소설",
+   "rank": 16,
+   "previousRank": 17,
+   "score": 30.0568,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    19.5304,
+    17.042,
+    19.5388,
+    30.0568
+   ],
+   "rankTrend": [
+    18,
+    20,
+    17,
+    16
+   ]
+  },
+  {
+   "id": "337d2637-d4f9-430f-b06f-39a19b62c495",
+   "slug": "webtoon-canvas",
+   "name": "WEBTOON Canvas",
+   "rank": 17,
+   "previousRank": 21,
+   "score": 16.091,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.6966,
+    17.522,
+    14.6865,
+    16.091
+   ],
+   "rankTrend": [
+    24,
+    19,
+    21,
+    17
+   ]
+  },
+  {
+   "id": "596af1fe-50d1-42a2-814b-16a87a67734b",
+   "slug": "키위웹툰",
+   "name": "키위웹툰",
+   "rank": 18,
+   "previousRank": 20,
+   "score": 16.082,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    0.75,
+    4.5877,
+    14.9048,
+    16.082
+   ],
+   "rankTrend": [
+    109,
+    46,
+    20,
+    18
+   ]
+  },
+  {
+   "id": "b5ef123f-0857-41ef-ad7e-11f9c52571c6",
+   "slug": "카카오웹툰-스튜디오",
+   "name": "카카오웹툰 스튜디오",
+   "rank": 19,
+   "previousRank": 19,
+   "score": 15.8291,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0839,
+    15.1599,
+    14.996,
+    15.8291
+   ],
+   "rankTrend": [
+    20,
+    21,
+    19,
+    19
+   ]
+  },
+  {
+   "id": "ba596ac5-2829-4589-ad2f-cf6b945d5bfb",
+   "slug": "tapas",
+   "name": "Tapas",
+   "rank": 20,
+   "previousRank": 18,
+   "score": 14.7946,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.5447,
+    19.2009,
+    17.4345,
+    14.7946
+   ],
+   "rankTrend": [
+    25,
+    18,
+    18,
+    20
+   ]
+  },
+  {
+   "id": "72fa6fd7-d2e9-4f35-b3c6-86e425bc6050",
+   "slug": "리디셀렉트",
+   "name": "리디셀렉트",
+   "rank": 21,
+   "previousRank": 29,
+   "score": 14.7292,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.2179,
+    8.1187,
+    8.1187,
+    14.7292
+   ],
+   "rankTrend": [
+    44,
+    28,
+    29,
+    21
+   ]
+  },
+  {
+   "id": "99f7a87c-1763-4011-8341-806bc1f8364e",
+   "slug": "무툰",
+   "name": "무툰",
+   "rank": 22,
+   "previousRank": 22,
+   "score": 12.4534,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.2857
+   },
+   "trend": [
+    10.0623,
+    11.3398,
+    14.5882,
+    12.4534
+   ],
+   "rankTrend": [
+    28,
+    24,
+    22,
+    22
+   ]
+  },
+  {
+   "id": "0d38fa89-f41d-4290-99d1-ea6fc1c45045",
+   "slug": "카카오-스테이지",
+   "name": "카카오 스테이지",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 11.7956,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.8338,
+    6.6724,
+    10.3233,
+    11.7956
+   ],
+   "rankTrend": [
+    45,
+    33,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "6b67e546-8ca8-47f9-9726-7cc896ccb8cd",
+   "slug": "탑픽",
+   "name": "탑픽",
+   "rank": 24,
+   "previousRank": 26,
+   "score": 11.6209,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.2478,
+    8.1137,
+    10.5443,
+    11.6209
+   ],
+   "rankTrend": [
+    38,
+    29,
+    26,
+    24
+   ]
+  },
+  {
+   "id": "0224f91a-0a19-4eda-ad45-b654c1e7d3ba",
+   "slug": "디리토",
+   "name": "디리토",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 8.5847,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    18.1062,
+    13.5206,
+    12.4774,
+    8.5847
+   ],
+   "rankTrend": [
+    19,
+    23,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "efdc3907-4d43-43f6-8639-503c5f410cf8",
+   "slug": "네이버웹소설-챌린지리그",
+   "name": "네이버웹소설 챌린지리그",
+   "rank": 26,
+   "previousRank": null,
+   "score": 8.4548,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    null,
+    8.4548
+   ],
+   "rankTrend": [
+    null,
+    null,
+    null,
+    26
+   ]
+  },
+  {
+   "id": "893aa128-2c73-4f9f-92f1-3264a9a95036",
+   "slug": "재담미디어",
+   "name": "재담미디어",
+   "rank": 27,
+   "previousRank": 39,
+   "score": 7.1379,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.4218,
+    2.6713,
+    5.2457,
+    7.1379
+   ],
+   "rankTrend": [
+    117,
+    68,
+    39,
+    27
+   ]
+  },
+  {
+   "id": "55166ac9-88e0-46aa-a779-de2d074445e2",
+   "slug": "연재직행열차",
+   "name": "연재직행열차",
+   "rank": 28,
+   "previousRank": 32,
+   "score": 6.4314,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0465,
+    3.2157,
+    6.4314,
+    6.4314
+   ],
+   "rankTrend": [
+    53,
+    53,
+    32,
+    28
+   ]
+  },
+  {
+   "id": "b4a973cd-7de1-4fc5-8756-176f5c2f943a",
+   "slug": "supertoon-2",
+   "name": "SuperToon",
+   "rank": 29,
+   "previousRank": 33,
+   "score": 6.2551,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.2551,
+    6.2551,
+    6.2551
+   ],
+   "rankTrend": [
+    null,
+    35,
+    33,
+    29
+   ]
+  },
+  {
+   "id": "76fedc5a-dfeb-4e0f-91cc-37ad1b76ab91",
+   "slug": "도전만화",
+   "name": "도전만화",
+   "rank": 30,
+   "previousRank": 16,
+   "score": 6.25,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    40.54,
+    38.8499,
+    24.0539,
+    6.25
+   ],
+   "rankTrend": [
+    15,
+    15,
+    16,
+    30
+   ]
+  },
+  {
+   "id": "6ddaa7a1-5aa4-443d-9dd9-13397e9536ab",
+   "slug": "t-money-go",
+   "name": "T-money GO",
+   "rank": 31,
+   "previousRank": 58,
+   "score": 6.1378,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.1164,
+    6.1378
+   ],
+   "rankTrend": [
+    null,
+    null,
+    58,
+    31
+   ]
+  },
+  {
+   "id": "b57903f0-4550-4c98-8813-3bf8e1f202a2",
+   "slug": "kakao-entertainment",
+   "name": "Kakao Entertainment",
+   "rank": 32,
+   "previousRank": 28,
+   "score": 5.9005,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.6203,
+    10.903,
+    8.656,
+    5.9005
+   ],
+   "rankTrend": [
+    29,
+    25,
+    28,
+    32
+   ]
+  },
+  {
+   "id": "eafd0f26-359d-48ce-83e2-797817d7d2d1",
+   "slug": "네이버웹툰-고등-최강자전",
+   "name": "네이버웹툰 고등 최강자전",
+   "rank": 33,
+   "previousRank": 38,
+   "score": 5.3399,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.25,
+    2.375,
+    5.3399,
+    5.3399
+   ],
+   "rankTrend": [
+    86,
+    83,
+    38,
+    33
+   ]
+  },
+  {
+   "id": "7380b190-6432-4fce-a840-d590588c02de",
+   "slug": "판무림",
+   "name": "판무림",
+   "rank": 34,
+   "previousRank": 24,
+   "score": 5.2457,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.728,
+    14.3142,
+    11.8182,
+    5.2457
+   ],
+   "rankTrend": [
+    21,
+    22,
+    24,
+    34
+   ]
+  },
+  {
+   "id": "f5f31540-022f-48b9-8734-f9dae4b5b378",
+   "slug": "밀리루즈",
+   "name": "밀리루즈",
+   "rank": 35,
+   "previousRank": 70,
+   "score": 5.2264,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3027,
+    2.4306,
+    2.4306,
+    5.2264
+   ],
+   "rankTrend": [
+    83,
+    77,
+    70,
+    35
+   ]
+  },
+  {
+   "id": "005b9747-8439-4627-b5ad-69afb0d8da6b",
+   "slug": "미소설",
+   "name": "미소설",
+   "rank": 36,
+   "previousRank": 69,
+   "score": 4.9266,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    2.4959,
+    4.9266
+   ],
+   "rankTrend": [
+    null,
+    null,
+    69,
+    36
+   ]
+  },
+  {
+   "id": "6fd05d5b-2cf1-4269-8385-617ca25bfe13",
+   "slug": "만화경",
+   "name": "만화경",
+   "rank": 37,
+   "previousRank": 46,
+   "score": 4.9266,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.3243,
+    1.3243,
+    3.7549,
+    4.9266
+   ],
+   "rankTrend": [
+    94,
+    92,
+    46,
+    37
+   ]
+  },
+  {
+   "id": "0f12d029-3452-4023-b400-a6fc79bce7b5",
+   "slug": "저스툰",
+   "name": "저스툰",
+   "rank": 38,
+   "previousRank": 74,
+   "score": 4.8056,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    2.375,
+    4.8056
+   ],
+   "rankTrend": [
+    null,
+    null,
+    74,
+    38
+   ]
+  },
+  {
+   "id": "ed5206cd-f91f-42a1-a620-fc109bdae7a1",
+   "slug": "웹툰-엔터테인먼트",
+   "name": "웹툰 엔터테인먼트",
+   "rank": 39,
+   "previousRank": 43,
+   "score": 4.75,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    4.75,
+    4.75,
+    4.75
+   ],
+   "rankTrend": [
+    null,
+    44,
+    43,
+    39
+   ]
+  },
+  {
+   "id": "9a279ba5-f8a8-49f6-9e6e-0370c8e3565c",
+   "slug": "툰랭킹",
+   "name": "툰랭킹",
+   "rank": 40,
+   "previousRank": 35,
+   "score": 4.7384,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    5.1703,
+    5.7618,
+    5.7618,
+    4.7384
+   ],
+   "rankTrend": [
+    39,
+    38,
+    35,
+    40
+   ]
+  },
+  {
+   "id": "7c9ce9f1-6112-4471-8eae-960e6031a045",
+   "slug": "픽코마",
+   "name": "픽코마",
+   "rank": 41,
+   "previousRank": 34,
+   "score": 4.5436,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0739,
+    5.809,
+    5.809,
+    4.5436
+   ],
+   "rankTrend": [
+    33,
+    37,
+    34,
+    41
+   ]
+  },
+  {
+   "id": "06fd4cc6-c1b8-42a9-ace6-569238e332eb",
+   "slug": "지상최대공모전-웹툰부문-슈퍼루키전",
+   "name": "지상최대공모전 웹툰부문 '슈퍼루키전'",
+   "rank": 42,
+   "previousRank": 47,
+   "score": 3.651,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.4588,
+    3.651,
+    3.651,
+    3.651
+   ],
+   "rankTrend": [
+    47,
+    48,
+    47,
+    42
+   ]
+  },
+  {
+   "id": "a426862f-688c-4fb1-9b91-2b354c7ab0f6",
+   "slug": "카카오",
+   "name": "카카오",
+   "rank": 43,
+   "previousRank": 49,
+   "score": 3.651,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    3.651,
+    3.651,
+    3.651
+   ],
+   "rankTrend": [
+    null,
+    50,
+    49,
+    43
+   ]
+  },
+  {
+   "id": "d944fc8b-f74c-4599-90b7-2ff57ba22c01",
+   "slug": "네이버-웹소설-플랫폼",
+   "name": "네이버 (웹소설 플랫폼)",
+   "rank": 44,
+   "previousRank": 42,
+   "score": 3.651,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.9842,
+    4.7757,
+    4.7757,
+    3.651
+   ],
+   "rankTrend": [
+    101,
+    43,
+    42,
+    44
+   ]
+  },
+  {
+   "id": "ac7949fe-9e4f-4d70-8ca8-555b13ce9e1a",
+   "slug": "inkroost",
+   "name": "Inkroost",
+   "rank": 45,
+   "previousRank": 30,
+   "score": 3.5891,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9212,
+    10.5627,
+    7.1783,
+    3.5891
+   ],
+   "rankTrend": [
+    23,
+    26,
+    30,
+    45
+   ]
+  },
+  {
+   "id": "911c4127-f522-4216-82a7-a3fc276fc6d2",
+   "slug": "webtoon-manga-comics-manhwa",
+   "name": "WEBTOON: Manga, Comics, Manhwa",
+   "rank": 46,
+   "previousRank": 51,
+   "score": 3.3844,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0901,
+    3.3844,
+    3.3844,
+    3.3844
+   ],
+   "rankTrend": [
+    50,
+    51,
+    51,
+    46
+   ]
+  },
+  {
+   "id": "07cf2b2b-1764-4954-80e7-0c4b7fb92b2a",
+   "slug": "트위터",
+   "name": "트위터",
+   "rank": 47,
+   "previousRank": 52,
+   "score": 3.3144,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.5616,
+    2.1894,
+    3.3144,
+    3.3144
+   ],
+   "rankTrend": [
+    73,
+    87,
+    52,
+    47
+   ]
+  },
+  {
+   "id": "402acd32-5b7f-499a-ac2a-5164e73615c3",
+   "slug": "쿼터풀",
+   "name": "쿼터풀",
+   "rank": 48,
+   "previousRank": 54,
+   "score": 3.2337,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.2337,
+    3.2337
+   ],
+   "rankTrend": [
+    null,
+    null,
+    54,
+    48
+   ]
+  },
+  {
+   "id": "64d38f25-6385-40b0-8f61-566224427488",
+   "slug": "brunch-story",
+   "name": "Brunch Story",
+   "rank": 49,
+   "previousRank": 57,
+   "score": 3.2337,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.0354,
+    3.1164,
+    3.1164,
+    3.2337
+   ],
+   "rankTrend": [
+    34,
+    56,
+    57,
+    49
+   ]
+  },
+  {
+   "id": "05b5c581-45d2-425b-972e-0ba587382c66",
+   "slug": "리디웹툰",
+   "name": "리디웹툰",
+   "rank": 50,
+   "previousRank": 63,
+   "score": 2.7958,
+   "mentionRate": 0.006,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.0552,
+    2.7958,
+    2.7958,
+    2.7958
+   ],
+   "rankTrend": [
+    51,
+    64,
+    63,
+    50
+   ]
+  }
+ ],
+ "responses": {
+  "claude": "2026년 기준으로 **이용률 순위**를 보면 다음과 같습니다. 출처는 한 블로그가 인용한 조사 자료라서 원자료 확인이 필요합니다.\n\n1. **네이버웹툰**: 이용률 81.4%로 1위입니다. 전년 대비 떨어졌지만 여전히 압도적인 시장 지배력을 유지하고 있습니다. 남성 이용자 비중이 높습니다.\n2. **카카오페이지**: 이용률 44.0%로 2위입니다. 2024년 37.6%에서 6.4%p 상승했습니다. 웹소설 기반 노블코믹스 IP가 강점입니다.\n3. **인스타그램 인스타툰**: 이용률 23.9%로 3위입니다. 일상툰과 공감툰이 인기입니다.\n4. **카카오웹툰**: 이용률 20.8%로 4위입니다. 그래픽 개편 이후 하락세를 겪었으나 여성 이용자층의 선호도가 여전히 높습니다.\n5. **레진코믹스(9.5%)**와 **탑툰(8.8%)**: 특정 마니아 장르 및 성인 콘텐츠 시장에서 탄탄한 독자층을 확보하고 있습니다.\n\n**무료 이용 기준**으로는 카카오페이지가 기다무 효율로 전체 1위이고, 네이버웹툰은 신작을 빠르게 즐기려는 20~30대에게, 리디는 로판·BL 완결을 몰아보려는 분들에게 많이 추천되고 있습니다. 다만 이 순위는 블로그 자체 기준이라 공신력 있는 통계는 아닙니다.\n\n**주의할 점:** 검색 결과에는 '무료웹툰 사이트 순위'라는 이름의 목록이 많았는데, 대부분 저작권 침해 사이트(불법 복제 사이트)입니다. 이런 사이트는 작가와 출판사에 피해를 주고, 악성 광고나 개인정보 유출 위험도 있습니다. 합법적으로 무료로 보려면 네이버웹툰·카카오페이지·리디의 무료 회차나 기다무 기능을 이용하시는 것을 권합니다.\n\n원하시면 특정 장르(로판, BL, 일상툰 등)나 유료 결제 기준으로 더 자세히 비교해 드릴 수 있습니다.",
+  "gemini": "국내 웹툰 플랫폼 시장은 **네이버와 카카오 계열의 빅테크 플랫폼이 양강 구도**를 형성하며 압도적인 점유율을 차지하고 있으며, 그 뒤를 중소·전문 플랫폼들이 틈새시장 공략으로 추격하는 형태를 보이고 있습니다. \n\n한국콘텐츠진흥원의 만화·웹툰 이용자 실태조사 및 업계 리포트 등을 바탕으로 한 주요 웹툰 플랫폼 순위와 현황은 다음과 같습니다.\n\n---\n\n### 1. 주요 플랫폼 이용률 및 점유율 순위 (1~5위)\n이용자들이 주로 이용하는 플랫폼(복수 응답 포함)을 기준으로 한 순위는 대형 포털 및 콘텐츠 플랫폼이 상위권을 독점하고 있습니다.\n\n1. **네이버웹툰 (Naver Webtoon)**\n   * **특징:** 국내 시장 점유율 및 이용률 부동의 **1위**. 압도적인 작품 수와 대중성을 자랑하며, 요일별 연재 시스템의 표준을 만든 플랫폼입니다. 글로벌 시장(북미 'WEBTOON', 일본 '라인망가' 등)에서도 가장 큰 영향력을 행사하고 있습니다.\n2. **카카오페이지 (Kakao Page)**\n   * **특징:** 최근 몇 년간 무서운 상승세를 보이며 네이버를 바짝 추격하고 있는 **2위** 플랫폼입니다. 강력한 웹소설 IP를 웹툰화하는 '노블코믹스' 전략이 매우 성공적이며, 유료 결제 이용자 비율이 높습니다.\n3. **네이버 시리즈 (Naver Series)**\n   * **특징:** 네이버웹툰 중에서도 조금 더 성인층을 아우르는 작품이나 독점 웹소설·웹툰, 단행본 등에 특화된 플랫폼으로 상위권을 유지하고 있습니다.\n4. **인스타그램 (인스타툰)**\n   * **특징:** 정식 웹툰 플랫폼은 아니지만, SNS 피드를 통해 가볍고 빠르게 소비하는 일상툰·공감툰(인스타툰)의 인기가 치솟으면서 주요 콘텐츠 소비 채널로 자리 잡았습니다.\n5. **카카오웹툰 (Kakao Webtoon)**\n   * **특징:** 과거 '다음웹툰'의 명성을 이어받은 플랫폼으로, 특유의 입체적이고 역동적인 UX/UI 디자인이 특징입니다. 카카오엔터테인먼트의 주요 IP들을 공급받고 있습니다.\n\n---\n\n### 2. 전문 및 틈새 공략 플랫폼 (중소·스타트업 계열)\n빅테크 플랫폼이 다루지 않는 특정 장르(성인물, 로맨스판타지, 여성향 등)나 자체 제작(CP) 역량을 무기로 탄탄한 충성 고객층을 확보하고 있는 플랫폼들입니다.\n\n* **레진코믹스 (Lezhin Comics):** 키다리스튜디오 산하의 플랫폼으로, 다양한 장르의 유료 웹툰 및 성인 장르에서 강력한 충성도를 가지고 있습니다.\n* **탑툰 (Toptoon):** 남성향 장르 및 성인 웹툰을 중심으로 꾸준히 상위권 진입을 유지하며 높은 매출을 올리는 대표적인 플랫폼입니다.\n* **봄툰 (Bomtoon):** 여성향 웹툰, 로맨스, BL(Boys Love) 장르에 특화되어 있어 특정 팬층 사이에서 매우 높은 이용률을 보이는 플랫폼입니다.\n\n---\n\n### 요약\n* **대중성과 오리지널 웹툰 중심:** 네이버웹툰 / 카카오페이지 / 카카오웹툰\n* **장르 특화 및 마니아층 중심:** 레진코믹스, 탑툰, 봄",
+  "chatgpt": "한국 기준으로 보면 **네이버웹툰이 1위**예요. 다만 순위는 이용자 수, 매출, 설문 응답 중 무엇을 기준으로 하느냐에 따라 달라집니다.\n\n가장 최근 공개된 **2025 만화·웹툰 이용자 조사**에서 웹툰 이용자들이 자주 이용한다고 답한 순위는 다음과 같아요. *(복수응답, 1~3순위 합산)* ([kaomwc.org](https://kaomwc.org/file/1015477589#page=48))\n\n| 순위 | 서비스 | 이용 응답률 |\n|---|---|---:|\n| 1 | 네이버웹툰 | 81.4% |\n| 2 | 카카오페이지 | 44.0% |\n| 3 | 네이버시리즈 | 28.8% |\n| 4 | 인스타그램(인스타툰 포함) | 23.9% |\n| 5 | 카카오웹툰 | 21.0% |\n| 6 | 레진코믹스 | 10.1% |\n| 7 | 탑툰 | 7.9% |\n| 8 | 리디 | 6.7% |\n\n**전용 웹툰 서비스만** 꼽으면 인스타그램을 제외해 카카오웹툰이 4위입니다. 또 “가장 주로 쓰는 곳 하나”만 고르게 한 조사에서도 네이버웹툰(70.0%), 카카오페이지(10.6%), 네이버시리즈(7.4%) 순이었어요. 응답률은 시장점유율이나 매출 비중과는 다르다는 점은 참고하세요. ([kaomwc.org](https://kaomwc.org/file/1015477589#page=48))",
+  "google_aio": "국내 웹툰 플랫폼 순위는\n\n한국콘텐츠진흥원의 만화산업백서 및 최신 이용률 조사 결과를 바탕으로 정리한 주요 순위입니다.\n\n## 국내 웹툰 플랫폼 주요 순위 (이용률 기준)\n\n순위 | 플랫폼명 | 주요 특징 및 강점\n\n1위 | 네이버웹툰 | 압도적 1위(이용률 80%대), 전 연령대 대중성 및 요일별 연재 시스템\n\n2위 | 카카오페이지 | 웹소설 원작의 '노블코믹스' 및 로맨스 판타지·현대 판타지 강세\n\n3위 | 인스타그램 (인스타툰) | 가벼운 일상툰·공감툰 중심의 SNS 기반 웹툰 소비 급증\n\n4위 | 카카오웹툰 | 기존 다음웹툰 계승, 드라마화 등 검증된 대형 IP 및 감각적인 UI 제공\n\n5위 | 레진코믹스 | 중소 플랫폼 중 1위, 다양한 장르의 성인 웹툰 및 마니아층 확보\n\n6위 | 탑툰 | 남성향 성인 웹툰 및 자체 제작(CP) 콘텐츠 특화\n\n7위 | 리디 (RIDI) | 웹소설·전자책과 연계된 로맨스·BL 및 여성향 고퀄리티 웹툰 강세\n\n(※ 조사 시점과 기준—주 이용률, 월간 활성 사용자 수(MAU), 결제 매출 등—에 따라 네이버시리즈, 투믹스, 봄툰, 포스타입 등이 상위권에 포함되기도 합니다.)\n\n## 플랫폼 선택 팁\n\n- 무료 연재 및 대중적인 작품. 요일마다 기다리며 무료로 정주행하기 좋은 네이버웹툰이나 카카오웹툰이 가장 무난합니다.\n\n- 웹소설 원작(회빙환·판타지) 선호. '기다리면 무료' 시스템과 방대한 소설 원작 웹툰을 보유한 카카오페이지나 네이버시리즈가 적합합니다.\n\n- 성인물 및 특정 장르(BL·로맨스 등) 특화. 수위 높은 작품이나 마니아 장르를 찾는다면 레진코믹스, 리디, 봄툰, 탑툰 등 전문 플랫폼이 유리합니다.\n\n혹시 찾으시는 선호 장르(로맨스, 판타지, 무협, 일상툰 등)나 결제 방식(무료 감상 위주, 유료 소장 등)을 알려주시면, 취향에 딱 맞는 플랫폼과 대표작을 추천해 드릴 수 있습니다.",
+  "naver_aitab": "웹툰 플랫폼 순위는 **[네이버웹툰](https://comic.naver.com/), 카카오페이지, 카카오웹툰, 레진코믹스, 탑툰** 순으로 소개됩니다. 다만 이 순위는 공식 매출이나 최신 월간 이용자 수를 기준으로 한 확정 순위는 아니에요. [1, 2]\n\n### 주요 웹툰 플랫폼별 특징과 강점\n\n#### [네이버웹툰](https://comic.naver.com/)\n요일별 무료 연재가 기본이라 **대중적인 인기작과 신작 흐름**을 살펴보기 좋아요. [3]\n\n#### 카카오페이지\n**웹소설 원작 웹툰**이 활발하게 올라오며, ‘기다리면 무료’로 완결작을 이어서 보기 좋습니다. [3]\n\n#### 카카오웹툰\n카카오페이지와 함께 카카오 계열의 웹툰 플랫폼으로, **웹소설 원작 작품**을 찾는다면 함께 살펴볼 만해요. [3]\n\n#### 레진코믹스\n**다양한 장르의 독점작**을 찾는다면 살펴볼 만해요. [4]\n\n#### 탑툰\n**성인 독자층을 대상으로 한 작품**과 장르 웹툰에 강점이 있습니다. [2]\n\n#### 네이버시리즈\n웹툰뿐 아니라 **웹소설과 전자책**도 함께 이용할 수 있어요. [4]\n\n#### 리디\n**완결작을 소장하며 정주행**하기 편해요. 유료 단행본에 강점이 있고, 성인물 구분도 명확합니다. [3]\n\n#### 미스터블루\n**무협 만화와 웹툰**을 즐겨 본다면 살펴볼 만해요. 웹소설과 장르소설도 제공합니다. [2]\n\n#### 투믹스\n**액션·판타지·무협** 등 여러 장르의 연재작과 완결작을 함께 볼 수 있어요. [2]\n\n#### 봄툰\n**로맨스와 BL**을 중심으로 로맨스 판타지, GL 등 다양한 장르를 제공합니다. [2]\n\n### 순위 기준과 참고 사항\n\n위 순위는 **2026년 4월 26일 ~ 27일**에 수집된 공개 랭킹을 바탕으로 한 소개입니다. 툰랭킹은 플랫폼 순위를 주 1 ~ 2회 새로 수집한다고 안내해요. 따라서 현재 순위와는 차이가 있을 수 있습니다. [1, 3]\n\n플랫폼마다 주력으로 다루는 장르가 다르기 때문에 선호하는 장르를 먼저 확인하면 더 만족스러운 작품을 찾을 수 있어요.\n관심 있는 장르에 맞는 웹툰 플랫폼의 인기 작품을 찾아드릴까요?\n\n[1] [웹툰 플랫폼 순위 알려줘 | GenRank.com](https://www.genrank.com/ko-kr/q/entertainment-webtoon-best-general)\n[2] [국내 웹툰 플랫폼 TOP 10｜네이버웹툰부터 레진코믹스까지](https://blog.naver.com/hongboaz/224474137773)\n[3] [웹툰·웹소설 플랫폼 안내 — 네이버·카카오·리디 비교](https://toonranking.com/platforms)\n[4] [웹툰 플랫폼 추천 Top 7, 만화부터 웹소설까지 어플 종류 비교하기](https://blog.naver.com/information-note7/224512475617)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+  "naver_briefing": "웹툰 플랫폼의 순위는 조사 기관이나 평가 기준에 따라 다르게 나타나며, 주요 플랫폼으로는 네이버웹툰, 카카오페이지, 레진코믹스 등이 언급됩니다.\n\n### 주요 웹툰 플랫폼 순위 및 특징[2] [5]\n| 순위 | 플랫폼명 | 주요 특징 |\n|---|---|---|\n| 1 | 네이버웹툰 | AI 브랜드 인덱스에서 1위를 차지하며, 다양한 장르와 도전만화 시스템을 갖추고 있습니다. |\n| 2 | 카카오페이지 | AI 브랜드 인덱스에서 높은 순위를 보이며, 로판이나 현대 판타지 장르에 특화되어 있습니다. |\n| 3 | 레진코믹스 | AI 브랜드 인덱스에서 순위가 언급되며, 성인물 등 특정 장르를 서비스합니다. |\n\n### 플랫폼별 세부 정보\n*   네이버웹툰은 AI 브랜드 인덱스에서 91.1점의 높은 점수를 기록하며 1위를 차지했습니다.[5]\n*   카카오페이지는 AI 브랜드 인덱스에서 74.6점을 기록했으며, 이용률 상승세가 관찰되었습니다.[5]\n*   작품 수 기준으로 볼 때, 네이버시리즈가 4,925작으로 가장 많은 작품 수를 보유하고 있습니다.[6]\n*   일부 통합 랭킹 서비스는 독자의 후기와 추천을 기반으로 한 자체 순위를 제공하기도 합니다.[4]"
+ },
+ "responsesFetched": true,
+ "citations": {
+  "naver_briefing": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 5
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 4
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "storybench.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "google_aio": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 4
+   },
+   {
+    "domain": "typetak.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "blog.iinfo.kr",
+    "type": "blog",
+    "count": 1
+   },
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 1
+   }
+  ],
+  "naver_aitab": [
+   {
+    "domain": "blog.naver.com",
+    "type": "blog",
+    "count": 7
+   },
+   {
+    "domain": "comic.naver.com",
+    "type": "news",
+    "count": 4
+   },
+   {
+    "domain": "series.naver.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "genrank.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "claude": [
+   {
+    "domain": "blog.iinfo.kr",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "gflix.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "typetak.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "munpia.com",
+    "type": "official",
+    "count": 1
+   },
+   {
+    "domain": "pyozi.com",
+    "type": "official",
+    "count": 1
+   }
+  ],
+  "gemini": [
+   {
+    "domain": "namu.wiki",
+    "type": "encyclopedia",
+    "count": 2
+   },
+   {
+    "domain": "pyozi.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "storybench.kr",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "typetak.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "videoproc.com",
+    "type": "official",
+    "count": 2
+   }
+  ],
+  "chatgpt": [
+   {
+    "domain": "help.naver.com",
+    "type": "news",
+    "count": 3
+   },
+   {
+    "domain": "play.google.com",
+    "type": "blog",
+    "count": 2
+   },
+   {
+    "domain": "ridibooks.com",
+    "type": "official",
+    "count": 2
+   },
+   {
+    "domain": "series.naver.com",
+    "type": "news",
+    "count": 2
+   },
+   {
+    "domain": "munpia.com",
+    "type": "official",
+    "count": 1
+   }
+  ]
+ }
+}

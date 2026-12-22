@@ -599,6 +599,876 @@
     18,
     20
    ]
+  },
+  {
+   "id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+   "slug": "에이닷",
+   "name": "에이닷",
+   "rank": 21,
+   "previousRank": 23,
+   "score": 19.9999,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0.1786,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    18.3052,
+    17.0621,
+    19.7202,
+    19.9999
+   ],
+   "rankTrend": [
+    24,
+    26,
+    23,
+    21
+   ]
+  },
+  {
+   "id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+   "slug": "clovanote",
+   "name": "ClovaNote",
+   "rank": 22,
+   "previousRank": 36,
+   "score": 18.5342,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    4.9538,
+    9.0639,
+    12.4483,
+    18.5342
+   ],
+   "rankTrend": [
+    63,
+    38,
+    36,
+    22
+   ]
+  },
+  {
+   "id": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+   "slug": "talkie",
+   "name": "Talkie",
+   "rank": 23,
+   "previousRank": 29,
+   "score": 18.4488,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.8705,
+    21.7198,
+    15.7868,
+    18.4488
+   ],
+   "rankTrend": [
+    23,
+    23,
+    29,
+    23
+   ]
+  },
+  {
+   "id": "fa410363-c393-41ac-9656-9ccdecc7f293",
+   "slug": "galaxy-ai",
+   "name": "Galaxy AI",
+   "rank": 24,
+   "previousRank": 24,
+   "score": 18.0734,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.3818,
+    29.6224,
+    19.6992,
+    18.0734
+   ],
+   "rankTrend": [
+    13,
+    15,
+    24,
+    24
+   ]
+  },
+  {
+   "id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+   "slug": "elicit-2",
+   "name": "Elicit",
+   "rank": 25,
+   "previousRank": 22,
+   "score": 17.382,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.9398,
+    23.2091,
+    20.5978,
+    17.382
+   ],
+   "rankTrend": [
+    17,
+    21,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+   "slug": "glean",
+   "name": "Glean",
+   "rank": 26,
+   "previousRank": 21,
+   "score": 17.1294,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.7258,
+    21.6838,
+    22.7317,
+    17.1294
+   ],
+   "rankTrend": [
+    21,
+    24,
+    21,
+    26
+   ]
+  },
+  {
+   "id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+   "slug": "claude-pro-2",
+   "name": "Claude Pro",
+   "rank": 27,
+   "previousRank": 25,
+   "score": 16.7756,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    16.7756,
+    16.7756
+   ],
+   "rankTrend": [
+    null,
+    null,
+    25,
+    27
+   ]
+  },
+  {
+   "id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+   "slug": "gemini-챗봇",
+   "name": "Gemini (챗봇)",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 16.0977,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    16.0977,
+    16.0977
+   ],
+   "rankTrend": [
+    null,
+    null,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+   "slug": "클로바-x",
+   "name": "클로바 X",
+   "rank": 29,
+   "previousRank": 35,
+   "score": 15.692,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.1786,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.9886,
+    15.052,
+    12.4751,
+    15.692
+   ],
+   "rankTrend": [
+    32,
+    30,
+    35,
+    29
+   ]
+  },
+  {
+   "id": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+   "slug": "스토리엔진",
+   "name": "스토리엔진",
+   "rank": 30,
+   "previousRank": 31,
+   "score": 15.2388,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.405,
+    15.4511,
+    15.2388,
+    15.2388
+   ],
+   "rankTrend": [
+    25,
+    29,
+    31,
+    30
+   ]
+  },
+  {
+   "id": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+   "slug": "chatgpt-business-2",
+   "name": "ChatGPT Business",
+   "rank": 31,
+   "previousRank": 26,
+   "score": 14.1202,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.0299,
+    11.4131,
+    16.617,
+    14.1202
+   ],
+   "rankTrend": [
+    31,
+    34,
+    26,
+    31
+   ]
+  },
+  {
+   "id": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+   "slug": "polybuzz",
+   "name": "PolyBuzz",
+   "rank": 32,
+   "previousRank": 32,
+   "score": 13.7333,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0181,
+    14.7025,
+    14.7025,
+    13.7333
+   ],
+   "rankTrend": [
+    28,
+    32,
+    32,
+    32
+   ]
+  },
+  {
+   "id": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+   "slug": "notion-ai-2",
+   "name": "Notion AI",
+   "rank": 33,
+   "previousRank": 33,
+   "score": 13.6565,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.0874,
+    20.7876,
+    13.6565,
+    13.6565
+   ],
+   "rankTrend": [
+    22,
+    25,
+    33,
+    33
+   ]
+  },
+  {
+   "id": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+   "slug": "gemini-ai-어시스턴트",
+   "name": "Gemini (AI 어시스턴트)",
+   "rank": 34,
+   "previousRank": 37,
+   "score": 12.2964,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0357,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    12.2964,
+    12.2964
+   ],
+   "rankTrend": [
+    null,
+    null,
+    37,
+    34
+   ]
+  },
+  {
+   "id": "653fc7cf-21bb-485f-9269-511a4b82677d",
+   "slug": "리핀-ai-캐릭터-앱",
+   "name": "리핀 (AI 캐릭터 앱)",
+   "rank": 35,
+   "previousRank": 28,
+   "score": 11.8952,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    14.8206,
+    15.9926,
+    15.7879,
+    11.8952
+   ],
+   "rankTrend": [
+    30,
+    27,
+    28,
+    35
+   ]
+  },
+  {
+   "id": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+   "slug": "chai-2",
+   "name": "Chai",
+   "rank": 36,
+   "previousRank": 30,
+   "score": 11.5508,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.9765,
+    14.7723,
+    15.6173,
+    11.5508
+   ],
+   "rankTrend": [
+    29,
+    31,
+    30,
+    36
+   ]
+  },
+  {
+   "id": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+   "slug": "openai-2",
+   "name": "OpenAI",
+   "rank": 37,
+   "previousRank": 44,
+   "score": 11.5119,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.75,
+    4,
+    8.4374,
+    11.5119
+   ],
+   "rankTrend": [
+    55,
+    72,
+    44,
+    37
+   ]
+  },
+  {
+   "id": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+   "slug": "google-workspace-2",
+   "name": "Google Workspace",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 11.3458,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    8.5368,
+    2.1018,
+    8.6745,
+    11.3458
+   ],
+   "rankTrend": [
+    42,
+    133,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+   "slug": "루비-ai-캐릭터-앱",
+   "name": "루비 (AI 캐릭터 앱)",
+   "rank": 39,
+   "previousRank": 38,
+   "score": 11.3391,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    null,
+    7.75,
+    11.3391,
+    11.3391
+   ],
+   "rankTrend": [
+    null,
+    46,
+    38,
+    39
+   ]
+  },
+  {
+   "id": "d465a858-4a04-4187-a568-1b91c7311740",
+   "slug": "claude-team",
+   "name": "Claude Team",
+   "rank": 40,
+   "previousRank": 39,
+   "score": 11.1716,
+   "mentionRate": 0.0298,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.5473,
+    5.9282,
+    11.0668,
+    11.1716
+   ],
+   "rankTrend": [
+    46,
+    54,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+   "slug": "duck-ai",
+   "name": "Duck.ai",
+   "rank": 41,
+   "previousRank": 47,
+   "score": 10.9343,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.0614,
+    5.3426,
+    8.1384,
+    10.9343
+   ],
+   "rankTrend": [
+    61,
+    55,
+    47,
+    41
+   ]
+  },
+  {
+   "id": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+   "slug": "consensus-2",
+   "name": "Consensus",
+   "rank": 42,
+   "previousRank": 40,
+   "score": 10.8179,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.121,
+    8.3211,
+    10.8179,
+    10.8179
+   ],
+   "rankTrend": [
+    93,
+    40,
+    40,
+    42
+   ]
+  },
+  {
+   "id": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+   "slug": "amazon-q-business-2",
+   "name": "Amazon Q Business",
+   "rank": 43,
+   "previousRank": 48,
+   "score": 10.5883,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.9696,
+    7.917,
+    7.917,
+    10.5883
+   ],
+   "rankTrend": [
+    62,
+    43,
+    48,
+    43
+   ]
+  },
+  {
+   "id": "3616dcb8-020a-40ae-a804-b644e724bacf",
+   "slug": "anthropic-2",
+   "name": "Anthropic",
+   "rank": 44,
+   "previousRank": 54,
+   "score": 9.3614,
+   "mentionRate": 0.0238,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.4196,
+    3.0745,
+    6.8646,
+    9.3614
+   ],
+   "rankTrend": [
+    68,
+    87,
+    54,
+    44
+   ]
+  },
+  {
+   "id": "1c7de254-adab-4168-a844-cff3169b635e",
+   "slug": "agent-factory",
+   "name": "Agent Factory",
+   "rank": 45,
+   "previousRank": 103,
+   "score": 9.1344,
+   "mentionRate": 0.0119,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    null,
+    3.3844,
+    9.1344
+   ],
+   "rankTrend": [
+    null,
+    null,
+    103,
+    45
+   ]
+  },
+  {
+   "id": "760fcf2c-c1a2-454a-9020-d7e3fd826130",
+   "slug": "피클-pickle",
+   "name": "피클 (Pickle)",
+   "rank": 46,
+   "previousRank": 96,
+   "score": 8.9735,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    null,
+    null,
+    3.5891,
+    8.9735
+   ],
+   "rankTrend": [
+    null,
+    null,
+    96,
+    46
+   ]
+  },
+  {
+   "id": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+   "slug": "나비-ai친구",
+   "name": "나비 AI친구",
+   "rank": 47,
+   "previousRank": 46,
+   "score": 8.3275,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    3.277,
+    8.3275,
+    8.3275,
+    8.3275
+   ],
+   "rankTrend": [
+    89,
+    39,
+    46,
+    47
+   ]
+  },
+  {
+   "id": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+   "slug": "otter-ai-3",
+   "name": "Otter.ai",
+   "rank": 48,
+   "previousRank": 65,
+   "score": 8.304,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.4389,
+    2.4959,
+    5.0703,
+    8.304
+   ],
+   "rankTrend": [
+    118,
+    118,
+    65,
+    48
+   ]
+  },
+  {
+   "id": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+   "slug": "nomi",
+   "name": "Nomi",
+   "rank": 49,
+   "previousRank": 45,
+   "score": 8.166,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8887,
+    10.8834,
+    8.3874,
+    8.166
+   ],
+   "rankTrend": [
+    36,
+    35,
+    45,
+    49
+   ]
+  },
+  {
+   "id": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+   "slug": "fireflies-ai-2",
+   "name": "Fireflies.ai",
+   "rank": 50,
+   "previousRank": 69,
+   "score": 8.043,
+   "mentionRate": 0.0179,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    2.4306,
+    4.9266,
+    8.043
+   ],
+   "rankTrend": [
+    null,
+    119,
+    69,
+    50
+   ]
   }
  ],
  "responses": {

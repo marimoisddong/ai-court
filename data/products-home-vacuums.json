@@ -599,6 +599,876 @@
     13,
     20
    ]
+  },
+  {
+   "id": "6605d2d3-3430-43d6-800a-0f336570b94e",
+   "slug": "shark-2",
+   "name": "Shark",
+   "rank": 21,
+   "previousRank": 15,
+   "score": 24.1574,
+   "mentionRate": 0.0677,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    23.7117,
+    25.3397,
+    27.2462,
+    24.1574
+   ],
+   "rankTrend": [
+    26,
+    19,
+    15,
+    21
+   ]
+  },
+  {
+   "id": "0b9538fc-f4cd-460f-8320-15462883b0cb",
+   "slug": "lg-코드제로-오브제컬렉션-a9s",
+   "name": "LG 코드제로 오브제컬렉션 A9S",
+   "rank": 22,
+   "previousRank": 20,
+   "score": 23.6526,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.6588,
+    22.3286,
+    24.5781,
+    23.6526
+   ],
+   "rankTrend": [
+    17,
+    27,
+    20,
+    22
+   ]
+  },
+  {
+   "id": "1e8343f9-f234-4770-baad-be5e1a9661f1",
+   "slug": "삼성",
+   "name": "삼성",
+   "rank": 23,
+   "previousRank": 25,
+   "score": 23.281,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    11.1284,
+    10.9519,
+    23.5542,
+    23.281
+   ],
+   "rankTrend": [
+    68,
+    76,
+    25,
+    23
+   ]
+  },
+  {
+   "id": "c4dc0897-9b81-4dee-9181-bba4ca431b48",
+   "slug": "로보락",
+   "name": "로보락",
+   "rank": 24,
+   "previousRank": 77,
+   "score": 22.9009,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    20.0603,
+    17.1688,
+    10.9315,
+    22.9009
+   ],
+   "rankTrend": [
+    32,
+    40,
+    77,
+    24
+   ]
+  },
+  {
+   "id": "19b7ab09-baa1-49b7-af64-c97bee4f64cd",
+   "slug": "비브르-스톰파워-v50",
+   "name": "비브르 스톰파워 V50",
+   "rank": 25,
+   "previousRank": 29,
+   "score": 21.9646,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0.125,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    29.4949,
+    28.9818,
+    21.394,
+    21.9646
+   ],
+   "rankTrend": [
+    14,
+    14,
+    29,
+    25
+   ]
+  },
+  {
+   "id": "d4095f29-9223-4017-a24c-bcdc0d2417a8",
+   "slug": "dyson-v15-detect",
+   "name": "다이슨 V15 Detect",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 21.5697,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.5053,
+    15.2676,
+    21.1516,
+    21.5697
+   ],
+   "rankTrend": [
+    44,
+    51,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "de53a0f8-46a3-41cf-ae21-f126dbb35f94",
+   "slug": "홈플래닛-무선-핸디-청소기",
+   "name": "홈플래닛 무선 핸디 청소기",
+   "rank": 27,
+   "previousRank": 23,
+   "score": 21.5339,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.9483,
+    25.3223,
+    23.788,
+    21.5339
+   ],
+   "rankTrend": [
+    27,
+    20,
+    23,
+    27
+   ]
+  },
+  {
+   "id": "c7fc0e66-7503-4669-991b-1e9e3f996087",
+   "slug": "dreame",
+   "name": "Dreame",
+   "rank": 28,
+   "previousRank": 35,
+   "score": 21.3414,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.4378,
+    18.9745,
+    19.1805,
+    21.3414
+   ],
+   "rankTrend": [
+    21,
+    36,
+    35,
+    28
+   ]
+  },
+  {
+   "id": "5b5ddce9-61cd-464f-aaac-d77455f597da",
+   "slug": "디베아-dibea-the-new",
+   "name": "디베아 (DIBEA) THE NEW",
+   "rank": 29,
+   "previousRank": 51,
+   "score": 21.2307,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    4.3508,
+    6.4589,
+    14.8763,
+    21.2307
+   ],
+   "rankTrend": [
+    183,
+    114,
+    51,
+    29
+   ]
+  },
+  {
+   "id": "2615f989-118f-423b-9448-2cf39ad4e2e7",
+   "slug": "드리미-x1-slim",
+   "name": "드리미 X1 Slim",
+   "rank": 30,
+   "previousRank": 42,
+   "score": 21.1525,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    16.9213,
+    16.9213,
+    21.1525
+   ],
+   "rankTrend": [
+    39,
+    41,
+    42,
+    30
+   ]
+  },
+  {
+   "id": "b047b14f-8067-4a78-aad3-f0a8dc57c2b5",
+   "slug": "삼성-bespoke-jet-ai",
+   "name": "삼성 Bespoke Jet AI",
+   "rank": 31,
+   "previousRank": 34,
+   "score": 20.7157,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.6284,
+    16.2441,
+    19.4598,
+    20.7157
+   ],
+   "rankTrend": [
+    90,
+    46,
+    34,
+    31
+   ]
+  },
+  {
+   "id": "dc7938fa-3a76-4cbd-a79e-65168319a195",
+   "slug": "홈리아-차이슨-초경량-무선청소기",
+   "name": "홈리아 차이슨 초경량 무선청소기",
+   "rank": 32,
+   "previousRank": 28,
+   "score": 20.5331,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    19.4417,
+    21.5285,
+    21.4492,
+    20.5331
+   ],
+   "rankTrend": [
+    36,
+    29,
+    28,
+    32
+   ]
+  },
+  {
+   "id": "1ff03c20-f8c8-4e64-9947-9d2d208988dd",
+   "slug": "삼성-비스포크-ai-스팀-로봇청소기",
+   "name": "삼성 비스포크 AI 스팀 로봇청소기",
+   "rank": 33,
+   "previousRank": 36,
+   "score": 20.4351,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.0661,
+    5.6489,
+    19.1083,
+    20.4351
+   ],
+   "rankTrend": [
+    96,
+    144,
+    36,
+    33
+   ]
+  },
+  {
+   "id": "08da9849-7bf1-4446-8a40-a84ea659c465",
+   "slug": "보아르-딥슬립클린",
+   "name": "보아르 딥슬립클린",
+   "rank": 34,
+   "previousRank": 45,
+   "score": 20.0989,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    10.7581,
+    16.1755,
+    16.5973,
+    20.0989
+   ],
+   "rankTrend": [
+    71,
+    48,
+    45,
+    34
+   ]
+  },
+  {
+   "id": "a7c9a083-1ee1-4e33-bada-d799edf75210",
+   "slug": "디베아-allnew-시리즈",
+   "name": "디베아 ALLNEW 시리즈",
+   "rank": 35,
+   "previousRank": 30,
+   "score": 19.3627,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.2507,
+    24.5326,
+    21.3169,
+    19.3627
+   ],
+   "rankTrend": [
+    22,
+    22,
+    30,
+    35
+   ]
+  },
+  {
+   "id": "d0a67dca-2f6a-434e-80aa-5ea39a0da6bb",
+   "slug": "파나소닉-mc-dc25w",
+   "name": "파나소닉 MC-DC25W",
+   "rank": 36,
+   "previousRank": 65,
+   "score": 18.75,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.25,
+    12.5,
+    18.75
+   ],
+   "rankTrend": [
+    null,
+    124,
+    65,
+    36
+   ]
+  },
+  {
+   "id": "ddb7a89c-b0a4-4498-9689-bb8b131f507e",
+   "slug": "삼성-제트-핏",
+   "name": "삼성 제트 핏",
+   "rank": 37,
+   "previousRank": 19,
+   "score": 18.75,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24,
+    25,
+    25,
+    18.75
+   ],
+   "rankTrend": [
+    25,
+    21,
+    19,
+    37
+   ]
+  },
+  {
+   "id": "ac814d02-b302-45b4-84d1-69d53f80cb11",
+   "slug": "홈마블-h80",
+   "name": "홈마블 H80",
+   "rank": 38,
+   "previousRank": 67,
+   "score": 18.6051,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.0528,
+    12.7904,
+    12.3551,
+    18.6051
+   ],
+   "rankTrend": [
+    46,
+    62,
+    67,
+    38
+   ]
+  },
+  {
+   "id": "6d007a05-918a-4198-b5fb-040b1bf0cea0",
+   "slug": "드리미-h12-pro-flexreach",
+   "name": "드리미 H12 Pro FlexReach",
+   "rank": 39,
+   "previousRank": 21,
+   "score": 18.3816,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.1683,
+    26.4863,
+    24.0096,
+    18.3816
+   ],
+   "rankTrend": [
+    30,
+    16,
+    21,
+    39
+   ]
+  },
+  {
+   "id": "9be1e52d-ef5b-4192-b6de-9a2091a6fcf6",
+   "slug": "디에스가추몰-충전식-무선-멀티-핸디-청소기",
+   "name": "디에스가추몰 충전식 무선 멀티 핸디 청소기",
+   "rank": 40,
+   "previousRank": 50,
+   "score": 17.8453,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.2677,
+    15.0168,
+    15.0168,
+    17.8453
+   ],
+   "rankTrend": [
+    45,
+    52,
+    50,
+    40
+   ]
+  },
+  {
+   "id": "2858ac3a-19d3-4a28-9215-6f048c12efc4",
+   "slug": "신일-svc-bcl20",
+   "name": "신일 SVC-BCL20",
+   "rank": 41,
+   "previousRank": 24,
+   "score": 16.8399,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    27.4614,
+    32.0596,
+    23.564,
+    16.8399
+   ],
+   "rankTrend": [
+    18,
+    12,
+    24,
+    41
+   ]
+  },
+  {
+   "id": "50484a47-2958-4515-b53a-9d957a8db991",
+   "slug": "다이슨-디지털-슬림",
+   "name": "다이슨 디지털 슬림",
+   "rank": 42,
+   "previousRank": 26,
+   "score": 16.3479,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1875,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.959,
+    19.005,
+    22.6174,
+    16.3479
+   ],
+   "rankTrend": [
+    42,
+    35,
+    26,
+    42
+   ]
+  },
+  {
+   "id": "182ae24f-1406-4e09-8480-909b35b81ab9",
+   "slug": "드리미-아쿠아10-울트라-롤러",
+   "name": "드리미 아쿠아10 울트라 롤러",
+   "rank": 43,
+   "previousRank": 27,
+   "score": 16.3455,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24.118,
+    19.8527,
+    22.4272,
+    16.3455
+   ],
+   "rankTrend": [
+    24,
+    33,
+    27,
+    43
+   ]
+  },
+  {
+   "id": "bdf998a7-7897-4b42-8677-13fa29f14953",
+   "slug": "dreame-l10s-ultra-gen3",
+   "name": "Dreame L10s Ultra Gen3",
+   "rank": 44,
+   "previousRank": 72,
+   "score": 15.8388,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.5117,
+    18.0053,
+    11.6076,
+    15.8388
+   ],
+   "rankTrend": [
+    34,
+    38,
+    72,
+    44
+   ]
+  },
+  {
+   "id": "2c744124-47cf-465e-98b5-69305894f4de",
+   "slug": "아이룸-제트클린",
+   "name": "아이룸 제트클린",
+   "rank": 45,
+   "previousRank": 38,
+   "score": 15.0582,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    9.0838,
+    16.8521,
+    18.7406,
+    15.0582
+   ],
+   "rankTrend": [
+    84,
+    42,
+    38,
+    45
+   ]
+  },
+  {
+   "id": "f7b0fb8d-207a-4b24-8ce9-380aebfe397d",
+   "slug": "드리미-x60-ultra",
+   "name": "드리미 X60 Ultra",
+   "rank": 46,
+   "previousRank": 33,
+   "score": 14.8752,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.5891,
+    14.195,
+    19.9246,
+    14.8752
+   ],
+   "rankTrend": [
+    49,
+    58,
+    33,
+    46
+   ]
+  },
+  {
+   "id": "848600b9-cfed-472a-9fef-213123b6951c",
+   "slug": "lg전자-코드제로-오브제컬렉션-a9-무선청소기",
+   "name": "LG전자 코드제로 오브제컬렉션 A9 무선청소기",
+   "rank": 47,
+   "previousRank": 55,
+   "score": 14.873,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.3807,
+    6.1427,
+    13.9618,
+    14.873
+   ],
+   "rankTrend": [
+    116,
+    127,
+    55,
+    47
+   ]
+  },
+  {
+   "id": "fbb03e4b-dbf3-4045-b01c-5e120c4e196f",
+   "slug": "다이슨-v16-피스톤-애니멀",
+   "name": "다이슨 V16 피스톤 애니멀",
+   "rank": 48,
+   "previousRank": 52,
+   "score": 14.8491,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.4469,
+    13.8783,
+    14.8491,
+    14.8491
+   ],
+   "rankTrend": [
+    101,
+    59,
+    52,
+    48
+   ]
+  },
+  {
+   "id": "c5c8abd5-2031-458c-8fbf-360d3f397716",
+   "slug": "미닉스-더슬림",
+   "name": "미닉스 더슬림",
+   "rank": 49,
+   "previousRank": 53,
+   "score": 14.8127,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3606,
+    12.6274,
+    14.8127,
+    14.8127
+   ],
+   "rankTrend": [
+    58,
+    64,
+    53,
+    49
+   ]
+  },
+  {
+   "id": "2c60ed40-277b-456f-9772-01af2c2a232b",
+   "slug": "에어르-더-그램",
+   "name": "에어르 더 그램",
+   "rank": 50,
+   "previousRank": 47,
+   "score": 14.5447,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1563
+   },
+   "trend": [
+    21.7933,
+    18.659,
+    16.3585,
+    14.5447
+   ],
+   "rankTrend": [
+    29,
+    37,
+    47,
+    50
+   ]
   }
  ],
  "responses": {

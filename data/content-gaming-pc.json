@@ -599,6 +599,876 @@
     25,
     20
    ]
+  },
+  {
+   "id": "0ed9f92e-3f26-46d3-b58c-0dbc54d91a41",
+   "slug": "메이플스토리",
+   "name": "메이플스토리",
+   "rank": 21,
+   "previousRank": 20,
+   "score": 49.9742,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1786,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    58.4092,
+    58.7297,
+    55.0819,
+    49.9742
+   ],
+   "rankTrend": [
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "0772abff-5e1d-46d2-9b25-b9e7c287206f",
+   "slug": "검은사막",
+   "name": "검은사막",
+   "rank": 22,
+   "previousRank": 28,
+   "score": 45.8157,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.1429,
+    "naver_aitab": 0
+   },
+   "trend": [
+    43.4259,
+    42.8142,
+    42.7412,
+    45.8157
+   ],
+   "rankTrend": [
+    25,
+    26,
+    28,
+    22
+   ]
+  },
+  {
+   "id": "9685309e-3253-4d0d-99c7-d4fb16124775",
+   "slug": "발라트로",
+   "name": "발라트로",
+   "rank": 23,
+   "previousRank": 27,
+   "score": 45.635,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.2143,
+    "gemini": 0.0357,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    36.0126,
+    38.1482,
+    44.2164,
+    45.635
+   ],
+   "rankTrend": [
+    29,
+    31,
+    27,
+    23
+   ]
+  },
+  {
+   "id": "b34959df-5223-46b1-bacf-886a6c202f9a",
+   "slug": "overcooked-2",
+   "name": "Overcooked! 2",
+   "rank": 24,
+   "previousRank": 21,
+   "score": 44.8096,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.1429,
+    "claude": 0.1071,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    43.5075,
+    51.3362,
+    52.3682,
+    44.8096
+   ],
+   "rankTrend": [
+    24,
+    21,
+    21,
+    24
+   ]
+  },
+  {
+   "id": "7901d007-6e01-4823-942c-9827cbb10e51",
+   "slug": "split-fiction-2025-video-game",
+   "name": "스플릿 픽션",
+   "rank": 25,
+   "previousRank": 23,
+   "score": 44.179,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    29.1361,
+    40.5875,
+    46.7767,
+    44.179
+   ],
+   "rankTrend": [
+    38,
+    30,
+    23,
+    25
+   ]
+  },
+  {
+   "id": "200671ff-88c6-49bf-8a1f-275cbf3df21b",
+   "slug": "오버워치",
+   "name": "오버워치",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 42.4724,
+   "mentionRate": 0.1131,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.1429,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    51.8609,
+    49.8929,
+    45.1995,
+    42.4724
+   ],
+   "rankTrend": [
+    21,
+    23,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "53dd0f42-236c-4396-ba8d-c4a3319c0584",
+   "slug": "detroit-become-human",
+   "name": "Detroit: Become Human",
+   "rank": 27,
+   "previousRank": 22,
+   "score": 41.716,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0.1786,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    41.2013,
+    42.6469,
+    47.1803,
+    41.716
+   ],
+   "rankTrend": [
+    27,
+    27,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "f26c9967-b914-4d89-9429-3334484d8f3c",
+   "slug": "팰월드",
+   "name": "팰월드",
+   "rank": 28,
+   "previousRank": 32,
+   "score": 41.1194,
+   "mentionRate": 0.1071,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.2143,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    28.5572,
+    29.1797,
+    36.0576,
+    41.1194
+   ],
+   "rankTrend": [
+    39,
+    38,
+    32,
+    28
+   ]
+  },
+  {
+   "id": "5829f748-9b23-44ab-8e17-4bca02e4b6bf",
+   "slug": "아이온-2",
+   "name": "아이온 2",
+   "rank": 29,
+   "previousRank": 24,
+   "score": 39.6127,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0714,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    53.6357,
+    51.1913,
+    45.2425,
+    39.6127
+   ],
+   "rankTrend": [
+    19,
+    22,
+    24,
+    29
+   ]
+  },
+  {
+   "id": "90a688b3-940d-4a82-bc22-53b58982aafd",
+   "slug": "서든어택",
+   "name": "서든어택",
+   "rank": 30,
+   "previousRank": 29,
+   "score": 38.3655,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0714
+   },
+   "trend": [
+    44.7587,
+    47.3839,
+    41.2939,
+    38.3655
+   ],
+   "rankTrend": [
+    23,
+    24,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "a432ce42-a8be-4bcc-b441-45b3930c90a0",
+   "slug": "스타크래프트",
+   "name": "스타크래프트",
+   "rank": 31,
+   "previousRank": 31,
+   "score": 37.8166,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0.0714,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    34.5027,
+    33.9096,
+    37.9693,
+    37.8166
+   ],
+   "rankTrend": [
+    32,
+    33,
+    31,
+    31
+   ]
+  },
+  {
+   "id": "98bd21cd-129b-4ac1-9f22-92d43fc4be5a",
+   "slug": "lineage-classic",
+   "name": "Lineage Classic",
+   "rank": 32,
+   "previousRank": 30,
+   "score": 36.604,
+   "mentionRate": 0.0952,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0.0357,
+    "claude": 0.0714,
+    "gemini": 0.1429,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    41.8507,
+    41.6801,
+    39.7187,
+    36.604
+   ],
+   "rankTrend": [
+    26,
+    29,
+    30,
+    32
+   ]
+  },
+  {
+   "id": "1b52fa3d-eccf-49d4-a1f6-68f3464928f5",
+   "slug": "언패킹",
+   "name": "언패킹",
+   "rank": 33,
+   "previousRank": 43,
+   "score": 32.8784,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0714,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.2105,
+    24.899,
+    26.6284,
+    32.8784
+   ],
+   "rankTrend": [
+    49,
+    44,
+    43,
+    33
+   ]
+  },
+  {
+   "id": "46a24366-6bb1-4f7a-9371-fdc27c2ce394",
+   "slug": "엘든-링",
+   "name": "엘든 링",
+   "rank": 34,
+   "previousRank": 37,
+   "score": 32.5788,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0.0357,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    33.7509,
+    32.3084,
+    29.4503,
+    32.5788
+   ],
+   "rankTrend": [
+    34,
+    35,
+    37,
+    34
+   ]
+  },
+  {
+   "id": "ad043001-b088-4652-8a69-c48f3bfa4a93",
+   "slug": "roblox-2",
+   "name": "Roblox",
+   "rank": 35,
+   "previousRank": 35,
+   "score": 32.2496,
+   "mentionRate": 0.0893,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1071,
+    "gemini": 0.1429,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    34.5276,
+    34.1126,
+    32.4927,
+    32.2496
+   ],
+   "rankTrend": [
+    31,
+    32,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "27093d6f-12f6-4a52-816b-f52a8cd92ee0",
+   "slug": "사이버펑크-2077",
+   "name": "사이버펑크 2077",
+   "rank": 36,
+   "previousRank": 33,
+   "score": 31.2984,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    30.7345,
+    32.414,
+    34.6221,
+    31.2984
+   ],
+   "rankTrend": [
+    36,
+    34,
+    33,
+    36
+   ]
+  },
+  {
+   "id": "d35fd93a-c41a-4a6a-ad2f-41fafbd52cb2",
+   "slug": "deep-rock-galactic-video-game",
+   "name": "Deep Rock Galactic (게임)",
+   "rank": 37,
+   "previousRank": 39,
+   "score": 30.5594,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0.1429,
+    "gemini": 0.0357,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    24.4639,
+    26.9843,
+    27.7583,
+    30.5594
+   ],
+   "rankTrend": [
+    44,
+    40,
+    39,
+    37
+   ]
+  },
+  {
+   "id": "aa563187-f020-40fa-8665-3849e07dfaa3",
+   "slug": "발레이름",
+   "name": "발레이름",
+   "rank": 38,
+   "previousRank": 36,
+   "score": 30.4954,
+   "mentionRate": 0.0774,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1071,
+    "claude": 0.1429,
+    "gemini": 0.1071,
+    "google_aio": 0.0714,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    24.2081,
+    26.3805,
+    31.3305,
+    30.4954
+   ],
+   "rankTrend": [
+    45,
+    41,
+    36,
+    38
+   ]
+  },
+  {
+   "id": "9250955a-5f71-4241-bccb-64998282ddd8",
+   "slug": "언더테일",
+   "name": "언더테일",
+   "rank": 39,
+   "previousRank": 34,
+   "score": 29.1581,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0357,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0714,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    35.7585,
+    42.8447,
+    33.1542,
+    29.1581
+   ],
+   "rankTrend": [
+    30,
+    25,
+    34,
+    39
+   ]
+  },
+  {
+   "id": "15f2e213-fb9c-4c75-bdce-291736389679",
+   "slug": "데이브-더-다이버",
+   "name": "데이브 더 다이버",
+   "rank": 40,
+   "previousRank": 40,
+   "score": 28.8374,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0357,
+    "claude": 0,
+    "gemini": 0.1786,
+    "google_aio": 0.0714,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.704,
+    23.0478,
+    27.6456,
+    28.8374
+   ],
+   "rankTrend": [
+    46,
+    46,
+    40,
+    40
+   ]
+  },
+  {
+   "id": "279062eb-5fea-4af7-9b6a-f32c34146336",
+   "slug": "into-the-breach-2",
+   "name": "Into the Breach",
+   "rank": 41,
+   "previousRank": 53,
+   "score": 28.096,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.0714,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.0907,
+    16.2,
+    20.9572,
+    28.096
+   ],
+   "rankTrend": [
+    61,
+    61,
+    53,
+    41
+   ]
+  },
+  {
+   "id": "53fd85e2-4f64-4221-90c2-e7084c9e7af7",
+   "slug": "disco-elysium-the-final-cut-2",
+   "name": "Disco Elysium: The Final Cut",
+   "rank": 42,
+   "previousRank": 38,
+   "score": 28.0557,
+   "mentionRate": 0.0357,
+   "byModel": {
+    "chatgpt": 0.1429,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    30.5923,
+    25.8057,
+    28.0557,
+    28.0557
+   ],
+   "rankTrend": [
+    37,
+    42,
+    38,
+    42
+   ]
+  },
+  {
+   "id": "b8e78166-3353-46b4-a49b-886530858753",
+   "slug": "전략적-팀-전투",
+   "name": "전략적 팀 전투",
+   "rank": 43,
+   "previousRank": 52,
+   "score": 27.9383,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0.1071,
+    "naver_briefing": 0,
+    "claude": 0.0714,
+    "gemini": 0.1071,
+    "google_aio": 0.1071,
+    "naver_aitab": 0.1071
+   },
+   "trend": [
+    6.7059,
+    13.7036,
+    20.9577,
+    27.9383
+   ],
+   "rankTrend": [
+    99,
+    67,
+    52,
+    43
+   ]
+  },
+  {
+   "id": "85b0bd9b-37d4-4942-bdbc-b0d46c2023ff",
+   "slug": "outer-wilds-2",
+   "name": "Outer Wilds",
+   "rank": 44,
+   "previousRank": 42,
+   "score": 26.6298,
+   "mentionRate": 0.0536,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0.1071,
+    "claude": 0.1071,
+    "gemini": 0.0357,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.7587,
+    27.2677,
+    26.7281,
+    26.6298
+   ],
+   "rankTrend": [
+    43,
+    39,
+    42,
+    44
+   ]
+  },
+  {
+   "id": "d47afbcc-7154-45cc-9660-907101d1c02c",
+   "slug": "더-라스트-오브-어스-파트-1",
+   "name": "더 라스트 오브 어스 파트 1",
+   "rank": 45,
+   "previousRank": 44,
+   "score": 25.5989,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0357,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    37.2724,
+    29.3626,
+    25.8975,
+    25.5989
+   ],
+   "rankTrend": [
+    28,
+    37,
+    44,
+    45
+   ]
+  },
+  {
+   "id": "abc31474-8700-4dcc-b2a4-2f93b6b20056",
+   "slug": "grand-theft-auto-v-2",
+   "name": "Grand Theft Auto V",
+   "rank": 46,
+   "previousRank": 41,
+   "score": 24.6347,
+   "mentionRate": 0.0655,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.0714,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1786
+   },
+   "trend": [
+    31.9093,
+    31.292,
+    27.552,
+    24.6347
+   ],
+   "rankTrend": [
+    35,
+    36,
+    41,
+    46
+   ]
+  },
+  {
+   "id": "04bc3b45-475a-42a6-9996-ee28401f1fee",
+   "slug": "hades-2",
+   "name": "Hades",
+   "rank": 47,
+   "previousRank": 57,
+   "score": 24.3933,
+   "mentionRate": 0.0595,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.2143,
+    "gemini": 0.1071,
+    "google_aio": 0.0357,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.5039,
+    16.8232,
+    18.8316,
+    24.3933
+   ],
+   "rankTrend": [
+    59,
+    60,
+    57,
+    47
+   ]
+  },
+  {
+   "id": "75b5aad8-f2a0-4f98-a467-0f675d23cde9",
+   "slug": "albion-online",
+   "name": "Albion Online",
+   "rank": 48,
+   "previousRank": 55,
+   "score": 23.1121,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0.1429,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    16.3457,
+    16.9804,
+    19.6721,
+    23.1121
+   ],
+   "rankTrend": [
+    60,
+    58,
+    55,
+    48
+   ]
+  },
+  {
+   "id": "d992ca8f-ac3b-4f72-906a-2ce8cfde4f0b",
+   "slug": "peak-협동-등반-게임",
+   "name": "PEAK (협동 등반 게임)",
+   "rank": 49,
+   "previousRank": 46,
+   "score": 21.9028,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0.0714,
+    "naver_briefing": 0,
+    "claude": 0.1786,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0357
+   },
+   "trend": [
+    20.0742,
+    22.6874,
+    24.3335,
+    21.9028
+   ],
+   "rankTrend": [
+    53,
+    47,
+    46,
+    49
+   ]
+  },
+  {
+   "id": "65ba18d4-b3ba-47ac-8635-84e494792491",
+   "slug": "라이즈-오브-툼레이더",
+   "name": "라이즈 오브 툼레이더",
+   "rank": 50,
+   "previousRank": 51,
+   "score": 21.5058,
+   "mentionRate": 0.0476,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1429,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.1429
+   },
+   "trend": [
+    19.144,
+    21.0835,
+    21.0835,
+    21.5058
+   ],
+   "rankTrend": [
+    55,
+    49,
+    51,
+    50
+   ]
   }
  ],
  "responses": {

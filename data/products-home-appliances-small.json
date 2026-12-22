@@ -599,6 +599,876 @@
     18,
     20
    ]
+  },
+  {
+   "id": "1639828b-4645-4c66-b066-42e73bae60cc",
+   "slug": "린클-프라임-300",
+   "name": "린클 프라임 300",
+   "rank": 21,
+   "previousRank": 22,
+   "score": 24.0508,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    11.2478,
+    11.3988,
+    23.8294,
+    24.0508
+   ],
+   "rankTrend": [
+    63,
+    58,
+    22,
+    21
+   ]
+  },
+  {
+   "id": "b80c4371-05da-4a54-9ffa-1f39b27127be",
+   "slug": "닌자-디텍트-파워-블렌더-프로",
+   "name": "닌자 디텍트 파워 블렌더 프로",
+   "rank": 22,
+   "previousRank": 33,
+   "score": 23.7612,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    19.1823,
+    26.2708,
+    20.4407,
+    23.7612
+   ],
+   "rankTrend": [
+    28,
+    16,
+    33,
+    22
+   ]
+  },
+  {
+   "id": "0f84ff14-b1b8-4cfb-94fc-8f8cea9217d5",
+   "slug": "쿠쿠-cuckoo-트윈프레셔-마스터셰프",
+   "name": "쿠쿠(CUCKOO) 트윈프레셔 / 마스터셰프",
+   "rank": 23,
+   "previousRank": 23,
+   "score": 23.6353,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0313,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.8918,
+    21.4657,
+    23.6353,
+    23.6353
+   ],
+   "rankTrend": [
+    15,
+    25,
+    23,
+    23
+   ]
+  },
+  {
+   "id": "98074db3-a2e4-4b19-b3f0-349e92b8963c",
+   "slug": "스메그",
+   "name": "스메그",
+   "rank": 24,
+   "previousRank": 15,
+   "score": 23.2882,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.0905,
+    19.8305,
+    29.5348,
+    23.2882
+   ],
+   "rankTrend": [
+    36,
+    30,
+    15,
+    24
+   ]
+  },
+  {
+   "id": "3c6ddf16-87dd-4df0-80cd-056b3b8b565e",
+   "slug": "리빙웰-스텐-16l-af16",
+   "name": "리빙웰 스텐 16L (AF16)",
+   "rank": 25,
+   "previousRank": 20,
+   "score": 22.8477,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.8453,
+    24.8286,
+    26.4987,
+    22.8477
+   ],
+   "rankTrend": [
+    20,
+    21,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "3de12040-2571-4631-a74f-22592831fff0",
+   "slug": "엔유씨-nj-120k",
+   "name": "엔유씨 NJ-120K",
+   "rank": 26,
+   "previousRank": 26,
+   "score": 22.5425,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0625
+   },
+   "trend": [
+    15.9923,
+    19.4553,
+    22.134,
+    22.5425
+   ],
+   "rankTrend": [
+    39,
+    31,
+    26,
+    26
+   ]
+  },
+  {
+   "id": "09cc075b-907e-4b9f-a64e-755c638771a4",
+   "slug": "테팔-퍼펙트믹스-플러스-트라이탄",
+   "name": "테팔 퍼펙트믹스 플러스 트라이탄",
+   "rank": 27,
+   "previousRank": 37,
+   "score": 22.4383,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.7854,
+    19.2417,
+    16.1883,
+    22.4383
+   ],
+   "rankTrend": [
+    21,
+    33,
+    37,
+    27
+   ]
+  },
+  {
+   "id": "86c370d3-ac3e-4356-ae6e-c4efe8e038d3",
+   "slug": "쿠첸-브레인-듀얼프레셔-ih-6인용-crh-tws0610w",
+   "name": "쿠첸 브레인 듀얼프레셔 IH 6인용 CRH-TWS0610W",
+   "rank": 28,
+   "previousRank": 27,
+   "score": 21.7937,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.268,
+    15.7016,
+    21.8475,
+    21.7937
+   ],
+   "rankTrend": [
+    50,
+    40,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "f5a9f27a-fcef-4562-995e-d5859505cc97",
+   "slug": "oyeah-저소음-에어프라이어-4-5l",
+   "name": "OYEAH 저소음 에어프라이어 4.5L",
+   "rank": 29,
+   "previousRank": 30,
+   "score": 21.377,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    22.4878,
+    15.6936,
+    20.9423,
+    21.377
+   ],
+   "rankTrend": [
+    23,
+    41,
+    30,
+    29
+   ]
+  },
+  {
+   "id": "2b5e42b8-518a-40e1-9185-125ebf713b2c",
+   "slug": "린클-그래비티-rc-gt500",
+   "name": "린클 그래비티 (RC-GT500)",
+   "rank": 30,
+   "previousRank": 53,
+   "score": 21.2981,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    10.3939,
+    11.7863,
+    12.9392,
+    21.2981
+   ],
+   "rankTrend": [
+    67,
+    55,
+    53,
+    30
+   ]
+  },
+  {
+   "id": "7f1e1048-eee5-45e5-80e1-d2135ad69741",
+   "slug": "바리미-미생물-처리기",
+   "name": "바리미 미생물 처리기",
+   "rank": 31,
+   "previousRank": 32,
+   "score": 21.2313,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.4325,
+    21.8117,
+    20.6869,
+    21.2313
+   ],
+   "rankTrend": [
+    66,
+    24,
+    32,
+    31
+   ]
+  },
+  {
+   "id": "b1b51944-4be5-4f17-98e0-f8347a28b7fb",
+   "slug": "홈플래닛-미니-에어프라이어",
+   "name": "홈플래닛 미니 에어프라이어",
+   "rank": 32,
+   "previousRank": 31,
+   "score": 20.901,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.513,
+    20.901,
+    20.901,
+    20.901
+   ],
+   "rankTrend": [
+    34,
+    28,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "7960c4d1-4715-4362-9d99-c2c48c803d8e",
+   "slug": "위즈웰-wj400",
+   "name": "위즈웰 WJ400",
+   "rank": 33,
+   "previousRank": 19,
+   "score": 20.7353,
+   "mentionRate": 0.0469,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    19.7219,
+    25.3879,
+    26.7622,
+    20.7353
+   ],
+   "rankTrend": [
+    27,
+    18,
+    19,
+    33
+   ]
+  },
+  {
+   "id": "8cb1a178-0157-40e5-bc72-6637f68adb53",
+   "slug": "쿠쿠-에코웨일-큐브-2l",
+   "name": "쿠쿠 에코웨일 큐브 2L",
+   "rank": 34,
+   "previousRank": 24,
+   "score": 18.7959,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0313,
+    "claude": 0.0625,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    31.1401,
+    25.5984,
+    23.6228,
+    18.7959
+   ],
+   "rankTrend": [
+    13,
+    17,
+    24,
+    34
+   ]
+  },
+  {
+   "id": "11847864-a68b-4ac3-8407-6bc4887d7995",
+   "slug": "쿠쿠-8l-대용량-투명도어-에어프라이어-caf-e0810tw",
+   "name": "쿠쿠 8L 대용량 투명도어 에어프라이어 CAF-E0810TW",
+   "rank": 35,
+   "previousRank": 46,
+   "score": 16.7289,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    3.3863,
+    11.435,
+    14.1545,
+    16.7289
+   ],
+   "rankTrend": [
+    219,
+    57,
+    46,
+    35
+   ]
+  },
+  {
+   "id": "2144b830-8014-4ed6-ab20-7ff4f183b46a",
+   "slug": "제니퍼룸",
+   "name": "제니퍼룸",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 16.2096,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.2302,
+    12.9255,
+    17.6723,
+    16.2096
+   ],
+   "rankTrend": [
+    48,
+    50,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "366a2f68-cd79-4084-9c35-13f4b2e461cc",
+   "slug": "쿠쿠-18l-오븐형-에어프라이어-cafo-c1810edg",
+   "name": "쿠쿠 18L 오븐형 에어프라이어 CAFO-C1810EDG",
+   "rank": 37,
+   "previousRank": 25,
+   "score": 16.1544,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18,
+    14.75,
+    22.4044,
+    16.1544
+   ],
+   "rankTrend": [
+    32,
+    45,
+    25,
+    37
+   ]
+  },
+  {
+   "id": "f10c2dcd-751a-4f50-a0f6-1e42f00bb7a1",
+   "slug": "필립스-5000시리즈-뉴-프로파워",
+   "name": "필립스 5000시리즈 뉴 프로파워",
+   "rank": 38,
+   "previousRank": 43,
+   "score": 15.7892,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.4339,
+    9.1274,
+    15.0702,
+    15.7892
+   ],
+   "rankTrend": [
+    53,
+    75,
+    43,
+    38
+   ]
+  },
+  {
+   "id": "26ff6a7e-1559-49a1-8bae-c8ba350ec71a",
+   "slug": "리빙웰-30l-특대용량-af300",
+   "name": "리빙웰 30L 특대용량 (AF300)",
+   "rank": 39,
+   "previousRank": 45,
+   "score": 15.5836,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0313,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.0291,
+    12.3766,
+    14.2295,
+    15.5836
+   ],
+   "rankTrend": [
+    57,
+    53,
+    45,
+    39
+   ]
+  },
+  {
+   "id": "12abafb1-8ff6-41a3-a012-88d99fe563ee",
+   "slug": "휴롬-h420",
+   "name": "휴롬 H420",
+   "rank": 40,
+   "previousRank": 34,
+   "score": 14.7875,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    20.5509,
+    22.4297,
+    18.0101,
+    14.7875
+   ],
+   "rankTrend": [
+    26,
+    22,
+    34,
+    40
+   ]
+  },
+  {
+   "id": "8797a3d9-93b6-4e3c-a97c-d4d658fb43c2",
+   "slug": "lg전자",
+   "name": "LG전자",
+   "rank": 41,
+   "previousRank": 59,
+   "score": 14.4246,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    12.2079,
+    10.2793,
+    12.0978,
+    14.4246
+   ],
+   "rankTrend": [
+    55,
+    63,
+    59,
+    41
+   ]
+  },
+  {
+   "id": "82d69cfc-04ca-4269-b930-1e6b81c7c216",
+   "slug": "매직쉐프-mbl-x1500w",
+   "name": "매직쉐프 MBL-X1500W",
+   "rank": 42,
+   "previousRank": 54,
+   "score": 14.25,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0938,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.5053,
+    11.6167,
+    12.7157,
+    14.25
+   ],
+   "rankTrend": [
+    100,
+    56,
+    54,
+    42
+   ]
+  },
+  {
+   "id": "727df666-021f-4592-bb53-d7605a1894a2",
+   "slug": "휴롬-h25",
+   "name": "휴롬 H25",
+   "rank": 43,
+   "previousRank": 47,
+   "score": 14.0623,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    5.25,
+    10.1696,
+    14.0623,
+    14.0623
+   ],
+   "rankTrend": [
+    132,
+    65,
+    47,
+    43
+   ]
+  },
+  {
+   "id": "5523d82f-9b06-4123-9bbc-a7905c956365",
+   "slug": "린클-그래비티w",
+   "name": "린클 그래비티W",
+   "rank": 44,
+   "previousRank": 28,
+   "score": 13.965,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    18.4388,
+    18.047,
+    21.5937,
+    13.965
+   ],
+   "rankTrend": [
+    29,
+    35,
+    28,
+    44
+   ]
+  },
+  {
+   "id": "de3cfda2-1110-476a-b7da-c3acea6c10f5",
+   "slug": "홈플래닛-af-611",
+   "name": "홈플래닛 AF-611",
+   "rank": 45,
+   "previousRank": 39,
+   "score": 13.9606,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    18.2815,
+    16.9135,
+    16.1096,
+    13.9606
+   ],
+   "rankTrend": [
+    31,
+    37,
+    39,
+    45
+   ]
+  },
+  {
+   "id": "2549a9cc-0fbd-4adc-9d6a-8d228cb5c50b",
+   "slug": "바이타믹스-e310",
+   "name": "바이타믹스 E310",
+   "rank": 46,
+   "previousRank": 42,
+   "score": 13.839,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6,
+    10.4812,
+    15.2851,
+    13.839
+   ],
+   "rankTrend": [
+    114,
+    60,
+    42,
+    46
+   ]
+  },
+  {
+   "id": "313476b0-a021-4ff2-93e6-23d72bc29183",
+   "slug": "쿠쿠-미니-에어프라이어",
+   "name": "쿠쿠 미니 에어프라이어",
+   "rank": 47,
+   "previousRank": 74,
+   "score": 13.7789,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.4202,
+    6.2971,
+    9.8862,
+    13.7789
+   ],
+   "rankTrend": [
+    88,
+    104,
+    74,
+    47
+   ]
+  },
+  {
+   "id": "54527bdb-9216-4a5e-a9c2-684b1b914227",
+   "slug": "브레빌-시트러스-프레스-프로",
+   "name": "브레빌 시트러스 프레스 프로",
+   "rank": 48,
+   "previousRank": 71,
+   "score": 13.5336,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    6.9015,
+    9.8827,
+    10.3179,
+    13.5336
+   ],
+   "rankTrend": [
+    95,
+    68,
+    71,
+    48
+   ]
+  },
+  {
+   "id": "94999243-fb24-433c-94f9-7e6a3adc93f2",
+   "slug": "코웨이-제로-미생물형",
+   "name": "코웨이 제로 미생물형",
+   "rank": 49,
+   "previousRank": 49,
+   "score": 13.509,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.8617,
+    19.259,
+    13.509,
+    13.509
+   ],
+   "rankTrend": [
+    69,
+    32,
+    49,
+    49
+   ]
+  },
+  {
+   "id": "6e26d0c1-862c-4363-8ac5-f2af1e973bab",
+   "slug": "바이타믹스",
+   "name": "바이타믹스",
+   "rank": 50,
+   "previousRank": 41,
+   "score": 13.4922,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0.0938,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    12.3943,
+    16.099,
+    15.9953,
+    13.4922
+   ],
+   "rankTrend": [
+    54,
+    38,
+    41,
+    50
+   ]
   }
  ],
  "responses": {

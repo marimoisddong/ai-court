@@ -599,6 +599,876 @@
     19,
     20
    ]
+  },
+  {
+   "id": "3ffd2da1-355d-4cd4-bd83-da034fb23643",
+   "slug": "투디터",
+   "name": "투디터",
+   "rank": 21,
+   "previousRank": 26,
+   "score": 30.3926,
+   "mentionRate": 0.0729,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.2813
+   },
+   "trend": [
+    17.5489,
+    24.8415,
+    25.7438,
+    30.3926
+   ],
+   "rankTrend": [
+    36,
+    26,
+    26,
+    21
+   ]
+  },
+  {
+   "id": "6134c4c7-f5ca-4b61-b66f-e1a7268397a8",
+   "slug": "dior",
+   "name": "Dior",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 29.8792,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.1875,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2239,
+    12.3005,
+    23.7683,
+    29.8792
+   ],
+   "rankTrend": [
+    65,
+    55,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "c5c5a764-ea69-42a4-b21b-cd60d02eaa6c",
+   "slug": "마수나가",
+   "name": "마수나가",
+   "rank": 23,
+   "previousRank": 28,
+   "score": 29.3028,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    13.5733,
+    20.39,
+    23.7431,
+    29.3028
+   ],
+   "rankTrend": [
+    47,
+    31,
+    28,
+    23
+   ]
+  },
+  {
+   "id": "66e1393d-0e66-4456-8b87-f70a340ec5e3",
+   "slug": "smith-optics-2",
+   "name": "Smith Optics",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 29.2351,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0625,
+    "claude": 0.0625,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    36.0384,
+    37.6199,
+    32.3006,
+    29.2351
+   ],
+   "rankTrend": [
+    16,
+    15,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "e069cf0d-2d33-4529-af99-d8326e9720d9",
+   "slug": "chanel-2",
+   "name": "Chanel",
+   "rank": 25,
+   "previousRank": 32,
+   "score": 28.9358,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.619,
+    23.2782,
+    23.0812,
+    28.9358
+   ],
+   "rankTrend": [
+    28,
+    29,
+    32,
+    25
+   ]
+  },
+  {
+   "id": "4ad74616-3f78-4abf-9280-3fd5ae6a50ef",
+   "slug": "유니클로-보스턴-선글라스",
+   "name": "유니클로 보스턴 선글라스",
+   "rank": 26,
+   "previousRank": 31,
+   "score": 28.3582,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.7971,
+    17.3534,
+    23.1344,
+    28.3582
+   ],
+   "rankTrend": [
+    62,
+    38,
+    31,
+    26
+   ]
+  },
+  {
+   "id": "8324a1b3-b574-4b6c-8491-bfc3175c1108",
+   "slug": "nikon-2",
+   "name": "니콘",
+   "rank": 27,
+   "previousRank": 22,
+   "score": 27.9053,
+   "mentionRate": 0.0573,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0.0313,
+    "gemini": 0.0938,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    29.7937,
+    30.2263,
+    30.7588,
+    27.9053
+   ],
+   "rankTrend": [
+    17,
+    19,
+    22,
+    27
+   ]
+  },
+  {
+   "id": "b52e29ab-63e9-4521-b62d-184c4dc1f04b",
+   "slug": "tifosi-2",
+   "name": "Tifosi",
+   "rank": 28,
+   "previousRank": 23,
+   "score": 27.7527,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.0313,
+    "claude": 0.125,
+    "gemini": 0.0938,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    28.6732,
+    27.2352,
+    29.8726,
+    27.7527
+   ],
+   "rankTrend": [
+    19,
+    23,
+    23,
+    28
+   ]
+  },
+  {
+   "id": "a6ac8bf8-6faa-4a3d-a0d1-ec96b3c2a936",
+   "slug": "goodr-2",
+   "name": "Goodr",
+   "rank": 29,
+   "previousRank": 25,
+   "score": 25.9518,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    25.289,
+    23.5189,
+    25.8139,
+    25.9518
+   ],
+   "rankTrend": [
+    21,
+    28,
+    25,
+    29
+   ]
+  },
+  {
+   "id": "d8df077a-d894-4c39-9031-26d753cf0096",
+   "slug": "projekt-produkt",
+   "name": "Projekt Produkt",
+   "rank": 30,
+   "previousRank": 35,
+   "score": 25.2102,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0.0938
+   },
+   "trend": [
+    11.5891,
+    13.2713,
+    20.612,
+    25.2102
+   ],
+   "rankTrend": [
+    58,
+    51,
+    35,
+    30
+   ]
+  },
+  {
+   "id": "a6c0494c-0360-41a9-89b6-fb6132d64f10",
+   "slug": "oliver-peoples-2",
+   "name": "Oliver Peoples",
+   "rank": 31,
+   "previousRank": 33,
+   "score": 24.3156,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0.0625,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.3835,
+    20.9079,
+    21.6974,
+    24.3156
+   ],
+   "rankTrend": [
+    25,
+    30,
+    33,
+    31
+   ]
+  },
+  {
+   "id": "7ba23034-7fdf-4452-9a23-feb0c7a868ac",
+   "slug": "실루엣",
+   "name": "실루엣",
+   "rank": 32,
+   "previousRank": 24,
+   "score": 23.983,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0,
+    "claude": 0.1563,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.1396,
+    28.3478,
+    29.3285,
+    23.983
+   ],
+   "rankTrend": [
+    27,
+    21,
+    24,
+    32
+   ]
+  },
+  {
+   "id": "a9e2b6a7-43d8-49d7-b191-d4cb46dddb4a",
+   "slug": "미우미우",
+   "name": "미우미우",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 22.9687,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0.1563,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0.0313
+   },
+   "trend": [
+    19.3769,
+    15.1005,
+    21.2229,
+    22.9687
+   ],
+   "rankTrend": [
+    32,
+    42,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "ce4cf58c-096f-4588-94ac-8b47b47fa9d6",
+   "slug": "리에티",
+   "name": "리에티",
+   "rank": 34,
+   "previousRank": 44,
+   "score": 21.2747,
+   "mentionRate": 0.0521,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    16.8593,
+    9.0785,
+    15.2545,
+    21.2747
+   ],
+   "rankTrend": [
+    37,
+    69,
+    44,
+    34
+   ]
+  },
+  {
+   "id": "50e13707-52f0-482d-9d43-7ca168fc22a5",
+   "slug": "프랭크스텀",
+   "name": "프랭크스텀",
+   "rank": 35,
+   "previousRank": 29,
+   "score": 21.0273,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0625,
+    "claude": 0.0938,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.4752,
+    26.178,
+    23.7353,
+    21.0273
+   ],
+   "rankTrend": [
+    29,
+    24,
+    29,
+    35
+   ]
+  },
+  {
+   "id": "5dee6cf8-5339-4a9b-ac32-b8fd009146bb",
+   "slug": "matsuda-2",
+   "name": "Matsuda",
+   "rank": 36,
+   "previousRank": 30,
+   "score": 20.86,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    23.5798,
+    24.2285,
+    23.6558,
+    20.86
+   ],
+   "rankTrend": [
+    24,
+    27,
+    30,
+    36
+   ]
+  },
+  {
+   "id": "a4a7b8bd-8692-4b1a-aa23-c46879b91ce3",
+   "slug": "essilor",
+   "name": "Essilor",
+   "rank": 37,
+   "previousRank": 57,
+   "score": 18.9052,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0938,
+    "claude": 0.0625,
+    "gemini": 0,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8992,
+    13.9553,
+    12.3511,
+    18.9052
+   ],
+   "rankTrend": [
+    41,
+    48,
+    57,
+    37
+   ]
+  },
+  {
+   "id": "cedf0665-f6cb-4eb3-83d4-d419a98ac303",
+   "slug": "nine-accord",
+   "name": "Nine Accord",
+   "rank": 38,
+   "previousRank": 49,
+   "score": 18.7608,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0938,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    8.2772,
+    6.3895,
+    13.0108,
+    18.7608
+   ],
+   "rankTrend": [
+    77,
+    111,
+    49,
+    38
+   ]
+  },
+  {
+   "id": "dcb1c020-4923-41b6-bc9d-f4b6d70fbfa0",
+   "slug": "카린",
+   "name": "카린",
+   "rank": 39,
+   "previousRank": 50,
+   "score": 18.2516,
+   "mentionRate": 0.0365,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    21.2014,
+    17.7861,
+    12.9822,
+    18.2516
+   ],
+   "rankTrend": [
+    30,
+    36,
+    50,
+    39
+   ]
+  },
+  {
+   "id": "5fb62e79-85d7-4a94-9c20-f47facd17506",
+   "slug": "블루엘리펀트",
+   "name": "블루엘리펀트",
+   "rank": 40,
+   "previousRank": 42,
+   "score": 17.7854,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0625,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0938,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4154,
+    12.1274,
+    15.5148,
+    17.7854
+   ],
+   "rankTrend": [
+    50,
+    56,
+    42,
+    40
+   ]
+  },
+  {
+   "id": "a8b38590-2f40-4fe4-b3a9-0b1c26f18860",
+   "slug": "유니클로-선글라스",
+   "name": "유니클로 선글라스",
+   "rank": 41,
+   "previousRank": 38,
+   "score": 16.4196,
+   "mentionRate": 0.0156,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    24,
+    18.75,
+    18.25,
+    16.4196
+   ],
+   "rankTrend": [
+    23,
+    34,
+    38,
+    41
+   ]
+  },
+  {
+   "id": "470c38ce-a8b5-4202-a032-24c8ca9a24ad",
+   "slug": "reclow",
+   "name": "Reclow",
+   "rank": 42,
+   "previousRank": 51,
+   "score": 16.1187,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0.0938,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0313,
+    "google_aio": 0.0625,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9351,
+    8.1324,
+    12.9398,
+    16.1187
+   ],
+   "rankTrend": [
+    67,
+    80,
+    51,
+    42
+   ]
+  },
+  {
+   "id": "344086fa-2ab6-4c15-acc5-20de6a410a6f",
+   "slug": "로우로우",
+   "name": "로우로우",
+   "rank": 43,
+   "previousRank": 62,
+   "score": 15.9012,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.0313,
+    "naver_briefing": 0.0625,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.7291,
+    9.0378,
+    11.7171,
+    15.9012
+   ],
+   "rankTrend": [
+    42,
+    70,
+    62,
+    43
+   ]
+  },
+  {
+   "id": "cff2de9f-5254-4939-b34b-789cc34fe2e8",
+   "slug": "하루홀릭-오버사이즈-하금테-미러-편광-선글라스",
+   "name": "하루홀릭 오버사이즈 하금테 미러 편광 선글라스",
+   "rank": 44,
+   "previousRank": 41,
+   "score": 15.7029,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    14.5152,
+    15.417,
+    15.8522,
+    15.7029
+   ],
+   "rankTrend": [
+    44,
+    41,
+    41,
+    44
+   ]
+  },
+  {
+   "id": "a096e0ff-a3b9-45c2-a1fc-21c0d375b518",
+   "slug": "피오비노",
+   "name": "피오비노",
+   "rank": 45,
+   "previousRank": 43,
+   "score": 15.3435,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0313,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.8859,
+    10.7556,
+    15.3435,
+    15.3435
+   ],
+   "rankTrend": [
+    60,
+    60,
+    43,
+    45
+   ]
+  },
+  {
+   "id": "493f8332-ae77-4514-b123-d1614470e882",
+   "slug": "자라",
+   "name": "자라",
+   "rank": 46,
+   "previousRank": 46,
+   "score": 15.2423,
+   "mentionRate": 0.0313,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.486,
+    14.6609,
+    14.9898,
+    15.2423
+   ],
+   "rankTrend": [
+    64,
+    44,
+    46,
+    46
+   ]
+  },
+  {
+   "id": "96aa49bc-f5ec-46e3-955b-abb545fee24d",
+   "slug": "julbo-2",
+   "name": "Julbo",
+   "rank": 47,
+   "previousRank": 36,
+   "score": 15.1746,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0313,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.4309,
+    19.7667,
+    19.87,
+    15.1746
+   ],
+   "rankTrend": [
+    49,
+    32,
+    36,
+    47
+   ]
+  },
+  {
+   "id": "323d3263-a14a-4936-8fd7-d46f7c9bbf39",
+   "slug": "아이언빅",
+   "name": "아이언빅",
+   "rank": 48,
+   "previousRank": 75,
+   "score": 15.1597,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6865,
+    6.176,
+    9.4097,
+    15.1597
+   ],
+   "rankTrend": [
+    232,
+    116,
+    75,
+    48
+   ]
+  },
+  {
+   "id": "8c974d4d-b30c-4c10-bcb8-53638de23cf2",
+   "slug": "마이키타",
+   "name": "마이키타",
+   "rank": 49,
+   "previousRank": 47,
+   "score": 14.5182,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.1563,
+    "google_aio": 0.0938,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.9685,
+    8.7642,
+    14.2604,
+    14.5182
+   ],
+   "rankTrend": [
+    40,
+    73,
+    47,
+    49
+   ]
+  },
+  {
+   "id": "ef68a53c-9821-468f-bcc8-59856a88cd8f",
+   "slug": "ray-ban-rb2140f",
+   "name": "Ray-Ban RB2140F",
+   "rank": 50,
+   "previousRank": 138,
+   "score": 13.4234,
+   "mentionRate": 0.026,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0625,
+    "gemini": 0.0625,
+    "google_aio": 0.0313,
+    "naver_aitab": 0
+   },
+   "trend": [
+    0.75,
+    null,
+    4.7958,
+    13.4234
+   ],
+   "rankTrend": [
+    444,
+    null,
+    138,
+    50
+   ]
   }
  ],
  "responses": {

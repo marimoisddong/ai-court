@@ -599,6 +599,876 @@
     22,
     20
    ]
+  },
+  {
+   "id": "44402987-1219-4f4b-835b-459b8c4ef5b0",
+   "slug": "스쿠트-항공",
+   "name": "스쿠트 항공",
+   "rank": 21,
+   "previousRank": 21,
+   "score": 31.547,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.25,
+    "gemini": 0.0833,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    34.1085,
+    34.239,
+    26.0169,
+    31.547
+   ],
+   "rankTrend": [
+    20,
+    19,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "6328762c-4951-47f7-b6d9-dcd676008261",
+   "slug": "사우디아-항공",
+   "name": "사우디아 항공",
+   "rank": 22,
+   "previousRank": 27,
+   "score": 26.7998,
+   "mentionRate": 0.0694,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.125,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    12.103,
+    14.0998,
+    17.438,
+    26.7998
+   ],
+   "rankTrend": [
+    33,
+    30,
+    27,
+    22
+   ]
+  },
+  {
+   "id": "e38b6280-9ad3-4417-9f13-7125710b7e1a",
+   "slug": "콴타스항공",
+   "name": "콴타스항공",
+   "rank": 23,
+   "previousRank": 33,
+   "score": 24.3529,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    4.6482,
+    8.6482,
+    13.3982,
+    24.3529
+   ],
+   "rankTrend": [
+    50,
+    42,
+    33,
+    23
+   ]
+  },
+  {
+   "id": "8775bdfe-32a3-4abd-b5c3-48f91c6d0af8",
+   "slug": "하이난항공",
+   "name": "하이난항공",
+   "rank": 24,
+   "previousRank": 20,
+   "score": 23.0935,
+   "mentionRate": 0.0833,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.2083,
+    "google_aio": 0.1667,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    29.9405,
+    26.3986,
+    26.5722,
+    23.0935
+   ],
+   "rankTrend": [
+    22,
+    22,
+    20,
+    24
+   ]
+  },
+  {
+   "id": "21e90697-f18c-4261-bdea-7ecd53ffc1b4",
+   "slug": "베트남항공",
+   "name": "베트남항공",
+   "rank": 25,
+   "previousRank": 28,
+   "score": 21.4188,
+   "mentionRate": 0.0764,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.25
+   },
+   "trend": [
+    14.1933,
+    16.4136,
+    17.2867,
+    21.4188
+   ],
+   "rankTrend": [
+    30,
+    29,
+    28,
+    25
+   ]
+  },
+  {
+   "id": "bc3de723-5f30-4594-804f-fe3a441207e2",
+   "slug": "hk-express",
+   "name": "HK Express",
+   "rank": 26,
+   "previousRank": 23,
+   "score": 21.2957,
+   "mentionRate": 0.0556,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.25,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    33.5095,
+    29.6141,
+    21.8985,
+    21.2957
+   ],
+   "rankTrend": [
+    21,
+    21,
+    23,
+    26
+   ]
+  },
+  {
+   "id": "6789427c-5f4b-4d87-b35a-175d62ea1a3d",
+   "slug": "파라타항공-대한민국-항공사",
+   "name": "파라타항공 (대한민국 항공사)",
+   "rank": 27,
+   "previousRank": 24,
+   "score": 21.0485,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    11.8451,
+    18.5526,
+    21.0485,
+    21.0485
+   ],
+   "rankTrend": [
+    34,
+    27,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "736d8941-944a-4e8c-8f36-baa82f0cac1d",
+   "slug": "이스타항공",
+   "name": "이스타항공",
+   "rank": 28,
+   "previousRank": 25,
+   "score": 20.1386,
+   "mentionRate": 0.0625,
+   "byModel": {
+    "chatgpt": 0.125,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.125
+   },
+   "trend": [
+    13.5762,
+    19.2402,
+    18.9156,
+    20.1386
+   ],
+   "rankTrend": [
+    32,
+    24,
+    25,
+    28
+   ]
+  },
+  {
+   "id": "d25c17fc-836a-448e-b4cd-b35058fdf34c",
+   "slug": "루프트한자",
+   "name": "루프트한자",
+   "rank": 29,
+   "previousRank": 36,
+   "score": 19.6735,
+   "mentionRate": 0.0486,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.761,
+    11.4274,
+    11.4274,
+    19.6735
+   ],
+   "rankTrend": [
+    37,
+    41,
+    36,
+    29
+   ]
+  },
+  {
+   "id": "bd18623b-c20e-4dbc-b338-a1952c132213",
+   "slug": "필리핀항공",
+   "name": "필리핀항공",
+   "rank": 30,
+   "previousRank": 32,
+   "score": 17.8328,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0.0417,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    17.5327,
+    20.4402,
+    13.8328,
+    17.8328
+   ],
+   "rankTrend": [
+    26,
+    23,
+    32,
+    30
+   ]
+  },
+  {
+   "id": "2cda4d47-9ff4-48f2-a814-d1be19dc5d2e",
+   "slug": "알래스카항공",
+   "name": "알래스카항공",
+   "rank": 31,
+   "previousRank": 29,
+   "score": 17.1572,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0417,
+    "claude": 0.125,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    11.4266,
+    19.1261,
+    16.3,
+    17.1572
+   ],
+   "rankTrend": [
+    36,
+    25,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "8cb16b43-9ff8-4a33-9099-7911e01f5eca",
+   "slug": "에게안항공",
+   "name": "에게안항공",
+   "rank": 32,
+   "previousRank": 26,
+   "score": 16.0857,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.125,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.8015,
+    13.277,
+    18.8815,
+    16.0857
+   ],
+   "rankTrend": [
+    28,
+    33,
+    26,
+    32
+   ]
+  },
+  {
+   "id": "b3490d8d-d18c-4f51-9a2d-43ead3a62d58",
+   "slug": "비엣젯항공",
+   "name": "비엣젯항공",
+   "rank": 33,
+   "previousRank": 34,
+   "score": 15.2674,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0833,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.9246,
+    12.6572,
+    12.8924,
+    15.2674
+   ],
+   "rankTrend": [
+    42,
+    34,
+    34,
+    33
+   ]
+  },
+  {
+   "id": "ff2e0eeb-83d6-4814-a879-949239b57f44",
+   "slug": "etihad-2",
+   "name": "Etihad",
+   "rank": 34,
+   "previousRank": 30,
+   "score": 14.3754,
+   "mentionRate": 0.0347,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0.125,
+    "naver_aitab": 0
+   },
+   "trend": [
+    10.2524,
+    13.3319,
+    16.0819,
+    14.3754
+   ],
+   "rankTrend": [
+    38,
+    32,
+    30,
+    34
+   ]
+  },
+  {
+   "id": "d2a686d3-391b-4f51-a451-0bea4eff3fdc",
+   "slug": "버진애틀랜틱",
+   "name": "버진애틀랜틱",
+   "rank": 35,
+   "previousRank": 39,
+   "score": 14.3096,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.1667,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    7.2512,
+    12.4519,
+    10.0769,
+    14.3096
+   ],
+   "rankTrend": [
+    45,
+    35,
+    39,
+    35
+   ]
+  },
+  {
+   "id": "0ced9a1e-b98d-4eef-bccc-cbbb9a73d5c7",
+   "slug": "밤부-에어웨이즈",
+   "name": "밤부 에어웨이즈",
+   "rank": 36,
+   "previousRank": 35,
+   "score": 11.5,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    15.75,
+    11.5,
+    11.5,
+    11.5
+   ],
+   "rankTrend": [
+    29,
+    40,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "df5aa476-89af-40da-a23a-d5259d70f57e",
+   "slug": "에어서울",
+   "name": "에어서울",
+   "rank": 37,
+   "previousRank": 38,
+   "score": 10.9329,
+   "mentionRate": 0.0417,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0.0833
+   },
+   "trend": [
+    8.4503,
+    12.1724,
+    10.9625,
+    10.9329
+   ],
+   "rankTrend": [
+    41,
+    37,
+    38,
+    37
+   ]
+  },
+  {
+   "id": "ddcb1508-438b-4da0-a69f-0531fccf80a9",
+   "slug": "에어로케이",
+   "name": "에어로케이",
+   "rank": 38,
+   "previousRank": 31,
+   "score": 10.8651,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0.0833,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    18.7809,
+    18.5749,
+    14.1824,
+    10.8651
+   ],
+   "rankTrend": [
+    23,
+    26,
+    31,
+    38
+   ]
+  },
+  {
+   "id": "e787f25c-be91-4e86-bf8e-4f15b8a38699",
+   "slug": "사우디아",
+   "name": "사우디아",
+   "rank": 39,
+   "previousRank": 44,
+   "score": 9.0351,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0417,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    7.899,
+    5.0745,
+    7.3057,
+    9.0351
+   ],
+   "rankTrend": [
+    43,
+    50,
+    44,
+    39
+   ]
+  },
+  {
+   "id": "b01c5d32-6584-4e52-8f7d-f57f6889686c",
+   "slug": "southwest-2",
+   "name": "Southwest",
+   "rank": 40,
+   "previousRank": 37,
+   "score": 8.8388,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    9.9192,
+    11.554,
+    11.4103,
+    8.8388
+   ],
+   "rankTrend": [
+    39,
+    39,
+    37,
+    40
+   ]
+  },
+  {
+   "id": "79024539-c80d-4c3f-a8ce-f933ac162535",
+   "slug": "피치항공",
+   "name": "피치항공",
+   "rank": 41,
+   "previousRank": 50,
+   "score": 8.7678,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0.0417,
+    "google_aio": 0.0833,
+    "naver_aitab": 0
+   },
+   "trend": [
+    13.691,
+    7.4919,
+    5.9546,
+    8.7678
+   ],
+   "rankTrend": [
+    31,
+    43,
+    50,
+    41
+   ]
+  },
+  {
+   "id": "d4721e2a-2f1f-4a91-b115-0f40c31a6573",
+   "slug": "젯스타",
+   "name": "젯스타",
+   "rank": 42,
+   "previousRank": 41,
+   "score": 8.2825,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0.0417,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.6273,
+    5.0668,
+    8.2825,
+    8.2825
+   ],
+   "rankTrend": [
+    66,
+    51,
+    41,
+    42
+   ]
+  },
+  {
+   "id": "208b602e-6414-47d8-afaf-c321178f3c1e",
+   "slug": "iberia-express",
+   "name": "Iberia Express",
+   "rank": 43,
+   "previousRank": 58,
+   "score": 8.0063,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.9842,
+    4.5436,
+    4.0063,
+    8.0063
+   ],
+   "rankTrend": [
+    55,
+    60,
+    58,
+    43
+   ]
+  },
+  {
+   "id": "6daeb4d1-4ed9-4831-80fe-17e9708023ae",
+   "slug": "중국남방항공",
+   "name": "중국남방항공",
+   "rank": 44,
+   "previousRank": 42,
+   "score": 7.9794,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    1.7294,
+    7.9794,
+    7.9794
+   ],
+   "rankTrend": [
+    null,
+    78,
+    42,
+    44
+   ]
+  },
+  {
+   "id": "cdbcb1cc-4534-45bf-8c2b-1baa7e20869f",
+   "slug": "라이앤에어",
+   "name": "라이앤에어",
+   "rank": 45,
+   "previousRank": 46,
+   "score": 7.6548,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.125,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.75,
+    4.2846,
+    6.8589,
+    7.6548
+   ],
+   "rankTrend": [
+    76,
+    61,
+    46,
+    45
+   ]
+  },
+  {
+   "id": "17a4bef8-d45e-4582-a9f0-3fe871c83302",
+   "slug": "이베리아",
+   "name": "이베리아",
+   "rank": 46,
+   "previousRank": 56,
+   "score": 6.8534,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.125,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    3.7312,
+    4.6039,
+    4.4991,
+    6.8534
+   ],
+   "rankTrend": [
+    56,
+    58,
+    56,
+    46
+   ]
+  },
+  {
+   "id": "c80eccd1-9c73-409f-a849-ef0da6abeaef",
+   "slug": "티웨이",
+   "name": "티웨이",
+   "rank": 47,
+   "previousRank": 48,
+   "score": 6.7271,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0.0417,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    null,
+    6.7271,
+    6.7271,
+    6.7271
+   ],
+   "rankTrend": [
+    null,
+    46,
+    48,
+    47
+   ]
+  },
+  {
+   "id": "9ed4512e-4b4c-41fe-b62a-4db91483efad",
+   "slug": "american-airlines-2",
+   "name": "American Airlines",
+   "rank": 48,
+   "previousRank": 82,
+   "score": 6.2896,
+   "mentionRate": 0.0278,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0417,
+    "gemini": 0,
+    "google_aio": 0.0833,
+    "naver_aitab": 0.0417
+   },
+   "trend": [
+    3.992,
+    0.9461,
+    0.9461,
+    6.2896
+   ],
+   "rankTrend": [
+    54,
+    84,
+    82,
+    48
+   ]
+  },
+  {
+   "id": "a271fc7a-2965-422e-8bca-1b72e42fa6a4",
+   "slug": "latam",
+   "name": "LATAM",
+   "rank": 49,
+   "previousRank": 57,
+   "score": 5.7403,
+   "mentionRate": 0.0208,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0,
+    "gemini": 0.0833,
+    "google_aio": 0.0417,
+    "naver_aitab": 0
+   },
+   "trend": [
+    1.4044,
+    2.1679,
+    4.3358,
+    5.7403
+   ],
+   "rankTrend": [
+    81,
+    75,
+    57,
+    49
+   ]
+  },
+  {
+   "id": "6ef00f46-add8-441a-81bf-6ee307c0e3df",
+   "slug": "vueling-2",
+   "name": "Vueling",
+   "rank": 50,
+   "previousRank": 66,
+   "score": 5.7117,
+   "mentionRate": 0.0139,
+   "byModel": {
+    "chatgpt": 0,
+    "naver_briefing": 0,
+    "claude": 0.0833,
+    "gemini": 0,
+    "google_aio": 0,
+    "naver_aitab": 0
+   },
+   "trend": [
+    2.3646,
+    2.4959,
+    2.4959,
+    5.7117
+   ],
+   "rankTrend": [
+    70,
+    68,
+    66,
+    50
+   ]
   }
  ],
  "responses": {
